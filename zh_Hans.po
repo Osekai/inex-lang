@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 13:13+0000\n"
+"PO-Revision-Date: 2026-12-02 13:21+0000\n"
 "Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
@@ -342,7 +342,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "已添加谱面！"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
