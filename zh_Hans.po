@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 17:50+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -31,7 +31,7 @@ msgstr "(在发布时！)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr "个成就"
+msgstr "个主页徽章"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -88,7 +88,7 @@ msgstr ""
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "张社区喜爱 (Loved) 谱面"
 
 #: frontend/src/js/views/medals/MedalsUI.js:205
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
@@ -97,7 +97,7 @@ msgstr ""
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "个成就"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
@@ -522,11 +522,11 @@ msgstr "取消"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "分类"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "更改最喜欢的成就"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
@@ -564,11 +564,11 @@ msgstr "正在查看你的最差成绩..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "经典/Eclipse 应用"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "点击这里来查看发送了什么信息。"
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
@@ -578,11 +578,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:52
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "进度"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -615,7 +615,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "确认"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
@@ -659,11 +659,11 @@ msgstr "国家/地区排名"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "创建横幅"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "创建横幅"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -788,7 +788,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "实验性"
 
 #: views/home.php:31
 msgid "Explore INEX"
