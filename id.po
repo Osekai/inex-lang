@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 14:53+0000\n"
+"PO-Revision-Date: 2026-12-02 15:18+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -764,7 +764,7 @@ msgstr "Hilangkan"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr "Hapus perubahan anda?"
+msgstr "Hapus perubahanmu?"
 
 #: views/404.php:28
 msgid ""
@@ -891,11 +891,11 @@ msgstr "Temukan profil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Finding the best match for you..."
-msgstr "Mencari opsi yang paling cocok untuk Anda..."
+msgstr "Mencari opsi yang paling cocok untukmu..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Finding your least favourite medals..."
-msgstr "Mencari medali yang paling Anda tidak sukai..."
+msgstr "Mencari medali yang paling tidak kamu sukai..."
 
 #: views/badges.php:69
 msgid "first achieved <0>2 years ago</0>"
@@ -934,8 +934,8 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
-"Dapatkan informasi mendalam mengenai profil osu! anda, petakan masa lalu "
-"anda dalam sebuah lini masa, dan buat tujuan untuk masa depan!"
+"Dapatkan informasi mendalam mengenai profil osu!-mu, petakan masa lalu-mu "
+"dalam sebuah linimasa, dan buat tujuan untuk masa depan!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
@@ -1019,8 +1019,8 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
-"Bantu kami menjaga sejarah osu!. Jika anda memiliki versi yang belum kami "
-"miliki, kirimkan!"
+"Bantu kami menjaga sejarah osu!. Jika kamu memiliki versi yang belum kami "
+"miliki, kirimkan pada kami!"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
@@ -1045,7 +1045,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr "Seberapa penting ini untuk Anda?"
+msgstr "Seberapa penting ini untukmu?"
 
 #: views/home.php:189
 msgid "How to help"
@@ -1053,7 +1053,7 @@ msgstr "Cara membantu kami"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr "Bagaimana pengalaman anda menggunakan {readableType}?"
+msgstr "Bagaimana pengalamanmu menggunakan {readableType}?"
 
 #: views/404.php:26
 msgid ""
@@ -1065,7 +1065,7 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
-"Jika anda menemukan bug apapun, mohon laporkan di repositori github kami di "
+"Jika kamu menemukan bug apapun, mohon laporkan di repositori github kami di "
 "<0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
@@ -1074,7 +1074,7 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
-"Jika Anda tertarik untuk berkontribusi, harap kunjungi repositori github di "
+"Jika kamu tertarik untuk berkontribusi, harap kunjungi repositori github di "
 "<0>https://github.com/osekai/inex</0> atau bergabung dengan discord tim "
 "pengembang kami di <1>discord.gg/zJY3W5smpU</1>"
 
@@ -1220,7 +1220,7 @@ msgstr "Login untuk mendapatkan rekomendasi medali!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr "Login untuk melihat apakah Anda memiliki medali ini!"
+msgstr "Login untuk melihat apakah kamu memiliki medali ini!"
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
@@ -1240,7 +1240,7 @@ msgstr "Login untuk menggunakan fitur ini"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr "Login untuk melihat dan mengubah profil Anda"
+msgstr "Login untuk melihat dan mengubah profilmu"
 
 #: templates/page.php:199
 msgid "Log in with osu!"
@@ -1579,7 +1579,7 @@ msgstr ""
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr "Rekomendasi kami untuk Anda"
+msgstr "Rekomendasi kami untukmu"
 
 #: views/home.php:138
 msgid "Our Team"
@@ -1640,7 +1640,7 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
-"Mohon jangan melakukan spam ke banyak pengguna! Apabila Anda ingin "
+"Tolong jangan melakukan spam ke banyak pengguna! Apabila kamu ingin "
 "menambahkan banyak orang, hubungi kami!"
 
 #: frontend/src/js/views/profiles.js:100
@@ -1906,7 +1906,7 @@ msgid ""
 "device."
 msgstr ""
 "Pengiriman laporan ini akan mencakup informasi tentang browser, OS, dan "
-"perangkat anda."
+"perangkatmu."
 
 #: templates/page.php:120
 msgid "settings"
@@ -2037,7 +2037,7 @@ msgstr "Teks"
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr "Terima kasih atas masukan Anda!"
+msgstr "Terima kasih atas masukanmu!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:162
@@ -2341,7 +2341,7 @@ msgid ""
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
 "Kami memperbarui secara perlahan data osu! semua orang, memprioritaskan "
-"pemain terbaik terlebih dahulu. Ini muncul saat data milik anda adalah yang "
+"pemain terbaik terlebih dahulu. Ini muncul saat data milikmu adalah yang "
 "selanjutnya. Perubahan bisa memakan waktu beberapa jam untuk muncul."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
@@ -2349,7 +2349,7 @@ msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
-"Kami akan memeriksa medali yang anda miliki dan menemukan medali mana yang "
+"Kami akan memeriksa medali yang kamu miliki dan menemukan medali mana yang "
 "terbaik untuk selanjutnya"
 
 #: views/home.php:190
@@ -2382,7 +2382,7 @@ msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
-"Kami masih sedang menyiapkan profil Anda, jadi beberapa fitur mungkin saja "
+"Kami masih sedang menyiapkan profilmu, jadi beberapa fitur mungkin saja "
 "tidak tersedia, periksa kembali beberapa menit lagi!"
 
 #: views/home.php:24
@@ -2422,7 +2422,7 @@ msgstr "Apa itu goals?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr "Apa yang anda harapkan untuk terjadi? (Opsional)"
+msgstr "Apa yang kamu harapkan untuk terjadi? (Opsional)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
@@ -2438,7 +2438,7 @@ msgstr "Apa masalahnya?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr "Apa ide anda?"
+msgstr "Apa idemu?"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
@@ -2482,31 +2482,31 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr "Anda belum memiliki medali ini."
+msgstr "Kamu belum memiliki medali ini."
 
 #: frontend/src/js/ui/notifications.js:199
 msgid "You have no notifications!"
-msgstr "Anda tidak memiliki notifikasi!"
+msgstr "Kamu tidak memiliki notifikasi!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr "Anda memiliki medali ini!"
+msgstr "Kamu sudah memiliki medali ini!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
-"Anda memiliki perubahan yang belum tersimpan di {bannerName}, membuka banner "
+"Kamu memiliki perubahan yang belum tersimpan di {bannerName}, membuka banner "
 "lain akan menghilangkan perubahan tersebut."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr "Anda belum menulis bio, tekan edit untuk menambahkan!"
+msgstr "Kamu belum menulis bio, tekan edit untuk menambahkan sesuatu!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr "Anda harus login untuk melihat peringkat ini!"
+msgstr "Kamu harus login untuk melihat peringkat ini!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
@@ -2514,11 +2514,11 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
-msgstr "Anda berada di posisi {position} di dalam antrian."
+msgstr "Kamu berada di posisi {position} di dalam antrian."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr "Anda tidak berada di dalam antrian."
+msgstr "Kamu tidak berada di dalam antrian."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2530,7 +2530,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr "Bio Anda dapat ditulis sebanyak {maxLength} karakter"
+msgstr "Bio-mu dapat ditulis sebanyak {maxLength} karakter"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Your medal date awaits..."
@@ -2538,19 +2538,19 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr "Profil anda"
+msgstr "Profilmu"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr "Profil anda"
+msgstr "Profilmu"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
-msgstr "Profil anda di osu!"
+msgstr "Profilmu di osu!"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
-msgstr "Foto profil anda"
+msgstr "Foto profilmu"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
