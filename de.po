@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 21:36+0000\n"
+"PO-Revision-Date: 2026-12-02 23:36+0000\n"
 "Last-Translator: AndiTafel <andittafel@gmail.com>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -30,9 +30,8 @@ msgid "(on release day!)"
 msgstr "(am Tag der Veröffentlichung!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
-#, fuzzy
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr "{badgeCount, plural, one {ein Abzeichen} other {# Abzeichen}}"
+msgstr "{badgeCount, plural, one {# Abzeichen} other {# Abzeichen}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -42,15 +41,13 @@ msgstr ""
 "werden nicht mehr funktionieren."
 
 #: views/badges.php:17
-#, fuzzy
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# Spieler} other {# Spieler}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
-#, fuzzy
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
-"{count, plural, one {Verdiene ein Abzeichen} other {Verdiene <0>#</0> "
+"{count, plural, one {Verdiene <0>#</0> Abzeichen} other {Verdiene <0>#</0> "
 "Abzeichen}}"
 
 #. SS is an osu! rank, keep it in English
@@ -547,7 +544,7 @@ msgstr "Kategorie"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr "Lieblings-Medaille ändern"
+msgstr "Lieblingsmedaille ändern"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
@@ -819,21 +816,23 @@ msgstr "Experimentell"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Erkunde INEX"
 
 #: views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Erkunde interaktive Spieler-Ranglisten bzgl. Medaillen, Mapping, pp aller "
+"Spielmodi und mehr"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Erkunde osu!s Ranglisten"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Erkunde unser Archiv an osu!-Versionen, von 2007 bis heute!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -859,7 +858,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Lieblingsmedaille"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
