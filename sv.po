@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 19:36+0000\n"
+"PO-Revision-Date: 2026-12-02 21:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -59,20 +59,20 @@ msgstr ""
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# dag} other {# dagar}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# nedladdning} other {# nedladdningar}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
 msgid "{duration} ago"
-msgstr ""
+msgstr "sedan"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} till"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
