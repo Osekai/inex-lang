@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 09:36+0000\n"
+"PO-Revision-Date: 2026-12-02 11:36+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -745,7 +745,7 @@ msgstr "Experimental"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr "Explorar INEX"
+msgstr "Explora INEX"
 
 #: views/home.php:44
 msgid ""
@@ -796,7 +796,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "¡Feedback enviado!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -836,7 +836,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "¡Síguenos!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Fun awaits!"
@@ -844,7 +844,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Modo de juego"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -858,11 +858,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Proveer feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Proveer feedback sobre {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
@@ -870,11 +870,11 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Clasificación global"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Objetivos"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -906,7 +906,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Entendido"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
