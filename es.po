@@ -2131,7 +2131,7 @@ msgstr ""
 msgid "User {userId}"
 msgstr ""
 
-#: php/Data/Rankings.php:284
+#: php/Data/Rankings.php:287
 msgid "User already exists"
 msgstr ""
 
@@ -2139,7 +2139,7 @@ msgstr ""
 msgid "User ID"
 msgstr ""
 
-#: php/Data/Rankings.php:282
+#: php/Data/Rankings.php:285
 msgid "User not found"
 msgstr ""
 

@@ -2231,7 +2231,7 @@ msgstr "Pengguna"
 msgid "User {userId}"
 msgstr "Pengguna {userId}"
 
-#: php/Data/Rankings.php:284
+#: php/Data/Rankings.php:287
 msgid "User already exists"
 msgstr "Pengguna ini sudah ada"
 
@@ -2239,7 +2239,7 @@ msgstr "Pengguna ini sudah ada"
 msgid "User ID"
 msgstr "ID Pengguna"
 
-#: php/Data/Rankings.php:282
+#: php/Data/Rankings.php:285
 msgid "User not found"
 msgstr "Pengguna tidak ditemukan"
 
