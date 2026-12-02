@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 17:35+0000\n"
-"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
+"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -2484,7 +2484,7 @@ msgstr "kamu nyasar kemana?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "Kamu abis dari mana aja, sih?"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
@@ -2499,12 +2499,16 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Kamu bisa menggunakan ini untuk menambahkan lencana yang hilang ke bagian "
+"Lencana atau meningkatan keakuratan data kami!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Kamu belum memiliki item apa pun di linimasamu, klik di mana saja di "
+"sepanjang linimasa tersebut untuk menambahkan satu item!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
@@ -2536,7 +2540,7 @@ msgstr "Kamu harus login untuk melihat peringkat ini!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "kayaknya kamu nyasar!"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
@@ -2552,7 +2556,7 @@ msgstr "Tujuan {goalValue} {typeName} akan dihapus selamanya."
 
 #: frontend/src/js/utils/requests.js:83
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Akunmu saat ini tidak diizinkan melakukan tindakan ini."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
