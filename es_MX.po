@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+
+#: views/home.php:193
+msgid "Bugs?"
+msgstr ""
+
+#: views/home.php:52
+msgid "Check out every badge across the entirety of osu!, along with which players have them, and when they got them!"
+msgstr ""
+
+#: views/home.php:67
+msgid "Classic/Eclipse Apps"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:197
+msgid "Experimental"
+msgstr ""
+
+#: views/home.php:31
+msgid "Explore INEX"
+msgstr ""
+
+#: views/home.php:44
+msgid "Explore interactive player rankings across medals, mapping, all-mode pp, and more"
+msgstr ""
+
+#: views/home.php:45
+msgid "Explore osu!'s rankings"
+msgstr ""
+
+#: views/home.php:73
+msgid "Explore our archive of osu! versions, dating from 2007 to now!"
+msgstr ""
+
+#: views/home.php:74
+msgid "Explore Snapshots"
+msgstr ""
+
+#: views/home.php:36
+msgid "Explore solutions, leave comments, and suggest beatmaps on every medal across osu!, all in one place!"
+msgstr ""
+
+#: views/home.php:53
+msgid "Explore the badges of osu!"
+msgstr ""
+
+#: views/home.php:37
+msgid "Explore the Medals"
+msgstr ""
+
+#: templates/page.php:118
+msgid "Feature request / Other feedback"
+msgstr ""
+
+#: views/home.php:61
+msgid "Get in-depth information about your osu! profile, map out your past in a timeline, and create future goals!"
+msgstr ""
+
+#: templates/page.php:116
+msgid "Help us make Osekai better"
+msgstr ""
+
+#: views/home.php:190
+msgid "How to help"
+msgstr ""
+
+#: views/home.php:194
+msgid "If you find any bugs, please report them on our github repository at <0>https://github.com/osekai/inex/issues</0>!"
+msgstr ""
+
+#: views/home.php:192
+msgid "If you're interested in contributing, please check out the github repository at <0>https://github.com/osekai/inex</0> or join our development discord at <1>discord.gg/zJY3W5smpU</1>"
+msgstr ""
+
+#: templates/page.php:94
+msgid "language"
+msgstr ""
+
+#: templates/page.php:100
+msgid "Language"
+msgstr ""
+
+#: views/home.php:138
+msgid "Our Team"
+msgstr ""
+
+#: views/home.php:25
+msgid "Over the years, the previous version of Osekai, known as \"Eclipse\", grew large and unmaintainable, and in such a state we felt a rewrite was worth the effort!"
+msgstr ""
+
+#: templates/page.php:117
+msgid "Report a bug"
+msgstr ""
+
+#: templates/page.php:158
+msgid "Settings"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:198
+msgid "This translation is still in progress"
+msgstr ""
+
+#: views/home.php:62
+msgid "Visit Profiles!"
+msgstr ""
+
+#: views/home.php:191
+msgid "We're always looking for new contributors to help us out with the site, and we're always looking for new ideas to implement!"
+msgstr ""
+
+#: views/home.php:26
+msgid "We're hoping to bring over Snapshots soon, but we don't feel right doing it without doing it properly, so it'll be a little while longer for those!"
+msgstr ""
+
+#: views/home.php:24
+msgid "We've been working on rewriting the entire site from the ground up, and the rewrite currently features Medals, Rankings, and Badges!"
+msgstr ""
+
+#: views/home.php:23
+msgid "Welcome to the new Osekai!"
+msgstr ""
