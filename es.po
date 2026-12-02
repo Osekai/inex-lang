@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 05:36+0000\n"
-"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 09:36+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -586,48 +586,48 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Continuar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "¡Enlace de cartel copiado!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Copiar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Copiar enlace"
 
 #: views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Colaboradores principales"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "País"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "País <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Clasificación nacional"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Crear cartel"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Crear cartel"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Crítico"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
@@ -635,15 +635,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Fecha"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Fecha de obtención"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Fecha de publicación"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
@@ -659,28 +659,28 @@ msgstr "Por defecto"
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Eliminar"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Eliminar objetivo"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "¿Eliminar este cartel?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "¿Eliminar este objetivo?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "¿Eliminar este evento de la línea temporal?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:44
 msgid "Deleting"
-msgstr ""
+msgstr "Eliminando"
 
 #: views/archive.php:181
 msgid "Description"
@@ -692,44 +692,44 @@ msgstr "Descartar"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "¿Descartar los cambios?"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Hecho"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Descargar"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Descargar desde Osekai"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Descargar enlace"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "descargas"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Arrastrar imagen aquí"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "¿Soltar para subir?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Editar evento de la línea temporal"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -737,15 +737,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "¡Todas las medallas obtenidas!"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "Experimental"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Explorar INEX"
 
 #: views/home.php:44
 msgid ""
@@ -755,37 +755,40 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Explora las clasificaciones de osu!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgstr ""
+"¡Explora nuestro archivo de versiones de osu! desde 2007 hasta la actualidad!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Explorar Snapshots"
 
 #: views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"¡Explora soluciones, deja comentarios y sugiere mapas para cada medalla de "
+"osu!, todo en un solo lugar!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Explora las insignias de osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Explora las medallas"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Información adicional"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Medalla favorita"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
