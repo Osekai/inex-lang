@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 15:18+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -325,11 +325,11 @@ msgstr ""
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "添加用户"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "继续添加"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
@@ -341,16 +341,16 @@ msgstr "添加谱面"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "添加于 {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
-msgstr ""
+msgstr "将玩家添加到 Osekai - 过 1-5 天就会显示在排行榜！"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "添加时间点"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -526,7 +526,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "更改主题"
 
 #: views/archive.php:188
 msgid "Changelog"
