@@ -1,11 +1,16 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-02 05:36+0000\n"
+"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
+"Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
+">\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
@@ -642,7 +647,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Por defecto"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -679,11 +684,11 @@ msgstr ""
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "Descripción"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Descartar"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
@@ -1270,7 +1275,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Nota (opcional)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
@@ -1572,11 +1577,11 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:150
 msgid "Report"
-msgstr ""
+msgstr "Reportar"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "Reportar el comentario de {reportedUsername}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:154
 msgid "Report {songTitle}"
@@ -1646,7 +1651,7 @@ msgstr ""
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
@@ -1688,7 +1693,7 @@ msgstr ""
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
-msgstr ""
+msgstr "Solución"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
@@ -1700,7 +1705,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "Código Fuente"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
@@ -1727,7 +1732,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Desviación Estándar"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2159,15 +2164,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Todavía no tienes esta medalla."
 
 #: frontend/src/js/ui/notifications.js:199
 msgid "You have no notifications!"
-msgstr ""
+msgstr "¡No tienes notificaciones!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "¡Tienes esta medalla!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
@@ -2205,7 +2210,7 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr ""
+msgstr "Tu perfil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
@@ -2213,7 +2218,7 @@ msgstr ""
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Tu perfil en osu!"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
