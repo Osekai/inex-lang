@@ -57,12 +57,17 @@ msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
 
-#: frontend/src/js/utils/time.js:28 frontend/src/js/utils/timeago.js:90
+#: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveHome.js:122
+#: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
+msgstr ""
+
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
+#: frontend/src/js/utils/timeago.js:160
+msgid "{duration} ago"
 msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
@@ -75,10 +80,6 @@ msgstr ""
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
-
-#: frontend/src/js/utils/timeago.js:97
-msgid "{joined} ago"
 msgstr ""
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
@@ -136,10 +137,6 @@ msgstr ""
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
-msgstr ""
-
-#: frontend/src/js/utils/timeago.js:88
-msgid "{months, plural, one {# month} other {# months}}"
 msgstr ""
 
 #: frontend/src/js/views/badges.js:237
@@ -225,14 +222,6 @@ msgid ""
 "{versionCount, plural, one {archiving <0>#</0> osu! version from "
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
-msgstr ""
-
-#: frontend/src/js/views/archive/ArchiveHome.js:108
-msgid "{years, plural, one {# year ago} other {# years ago}}"
-msgstr ""
-
-#: frontend/src/js/utils/timeago.js:87
-msgid "{years, plural, one {# year} other {# years}}"
 msgstr ""
 
 #: views/profiles.php:57
@@ -409,7 +398,7 @@ msgstr ""
 msgid "archived by"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveHome.js:158
+#: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr ""
 
@@ -432,6 +421,11 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:41
 msgid "Are you sure you want to delete this post?"
+msgstr ""
+
+#. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
+#: frontend/src/js/utils/timeago.js:101
+msgid "around {number}"
 msgstr ""
 
 #: views/404.php:53
@@ -1033,8 +1027,9 @@ msgstr ""
 msgid "Important"
 msgstr ""
 
-#: frontend/src/js/utils/timeago.js:97
-msgid "in {joined}"
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
+#: frontend/src/js/utils/timeago.js:155
+msgid "in {duration}"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:101
@@ -1059,10 +1054,6 @@ msgstr ""
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
-
-#: frontend/src/js/utils/timeago.js:93
-msgid "just now"
 msgstr ""
 
 #: templates/page.php:94
@@ -1726,7 +1717,7 @@ msgstr ""
 msgid "released"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveHome.js:155
+#: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:46
 msgid "released {releaseDate}"
 msgstr ""
@@ -2225,7 +2216,7 @@ msgstr ""
 msgid "View on osu!"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveHome.js:166
+#: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
 msgstr ""
 
