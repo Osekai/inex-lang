@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 17:35+0000\n"
-"Last-Translator: A-pigeon <3173134021@qq.com>\n"
+"PO-Revision-Date: 2026-12-02 17:50+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -289,7 +289,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> 全球排名"
 
 #: views/retro_achiever.php:6
 msgid ""
@@ -1919,7 +1919,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "开始于 <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
