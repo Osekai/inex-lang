@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 16:21+0000\n"
-"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
+"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -1102,7 +1102,7 @@ msgstr "Informasi telah dikirim dengan laporan bug"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr "Waduh, kok bisa nyasar ke sini?"
+msgstr "Hayo loh, jangan nyasar kemana mana yah! Halaman ini udah gaada loh!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1347,7 +1347,7 @@ msgstr "medali yang diurutkan berdasarkan tingkat kelangkaan"
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Medali-medali dibutuhkan untuk"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
@@ -1384,7 +1384,7 @@ msgstr "Paling banyak diunduh"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Kebanyakan pemain terlebih dahulu"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
@@ -1484,11 +1484,11 @@ msgstr "Notifikasi"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "walah, halamannya ngga ada cuy!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Waduh! Yang kamu cari ngga ketemu nih!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
@@ -1516,15 +1516,15 @@ msgstr "Pada hari ini"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Waduh, nyasar nih kita!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "Yahh, ngga ada nih halamannya!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "waduh, salah tempat!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
@@ -1550,7 +1550,7 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Kontribusi Osekai"
 
 #: views/home.php:139
 msgid ""
@@ -1571,6 +1571,8 @@ msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai dibangun dari banyak perangkat lunak open-source. Terima kasih kepada "
+"semua orang yang turut berkontribusi pada perangkat lunak tersebut!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1612,7 +1614,7 @@ msgstr ""
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Performa"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
@@ -1620,7 +1622,7 @@ msgstr "Pilih medali favorit"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "pilihlah salah satu tempat dari pilihan menarik kami di bawah ini!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
@@ -1632,7 +1634,7 @@ msgstr "Komentar yang disematkan"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "Planning your medal getaway"
-msgstr ""
+msgstr "Menyusun rencana perjalanan medalimu"
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
@@ -1676,10 +1678,12 @@ msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"Silakan pilih bagian dari sebuah halaman untuk melaporkan bug! Jika tidak "
+"memungkinkan, cukup kirimkan dengan 'Tidak ada' dan beri penjelasan."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "Versi yang diarsipkan sebelumnya: {previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
@@ -2039,7 +2043,7 @@ msgstr "Saran / bug"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Sistem Bermasalah"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
@@ -2549,7 +2553,7 @@ msgstr "Bio-mu dapat ditulis sebanyak {maxLength} karakter"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Momen penerimaan medalimu sudah menanti..."
 
 #: templates/page.php:193
 msgid "Your profile"
