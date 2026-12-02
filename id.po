@@ -201,8 +201,8 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# pengguna (+{earnedCount})} other {# pengguna "
-"(+{earnedCount})}}"
+"{userCount, plural, one {# pengguna (+{earnedCount})} other {# pengguna (+"
+"{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -321,8 +321,8 @@ msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
-"Daftar semua medali yang diperlukan untuk mendapatkan medali "
-"\"Retro Achiever\" di server Discord osu! Medal Hunters!"
+"Daftar semua medali yang diperlukan untuk mendapatkan medali \"Retro "
+"Achiever\" di server Discord osu! Medal Hunters!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
@@ -608,7 +608,7 @@ msgstr "Aplikasi Klasik/Eclipse"
 msgid "Click here to view what information is sent."
 msgstr "Klik disini untuk melihat informasi apa yang telah dikirimkan."
 
-#: frontend/src/js/utils/requests.js:120
+#: frontend/src/js/utils/requests.js:125
 msgid "close"
 msgstr "tutup"
 
@@ -667,7 +667,7 @@ msgstr "Lanjutkan"
 msgid "Copied banner link!"
 msgstr "Tautan banner telah disalin!"
 
-#: frontend/src/js/utils/d2.js:319
+#: frontend/src/js/utils/d2.js:343
 msgid "copied!"
 msgstr "tersalin!"
 
@@ -1067,7 +1067,8 @@ msgstr "Bagaimana pengalamanmu menggunakan {readableType}?"
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr "Kami mencoba mencari keberadaanmu, tapi kami tidak tahu kamu di mana..."
+msgstr ""
+"Kami mencoba mencari keberadaanmu, tapi kami tidak tahu kamu di mana..."
 
 #: views/home.php:193
 msgid ""
@@ -1217,7 +1218,7 @@ msgstr "Memuat editor"
 msgid "Loading editor..."
 msgstr "Memuat editor..."
 
-#: frontend/src/js/utils/d2.js:381
+#: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
 msgstr "Memuat..."
 
@@ -1370,7 +1371,7 @@ msgstr "Mirror"
 msgid "Moderators"
 msgstr "Moderator"
 
-#: frontend/src/js/utils/requests.js:97
+#: frontend/src/js/utils/requests.js:102
 msgid "More Info"
 msgstr "Info Lain"
 
@@ -1951,7 +1952,7 @@ msgstr "Tampilkan jejak"
 msgid "Skip to content"
 msgstr "Langsung ke isi"
 
-#: frontend/src/js/utils/requests.js:88
+#: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
 msgstr "Pelan-pelan! Kamu kena rate limit."
 
@@ -2202,7 +2203,7 @@ msgstr "waduh, kamu sepertinya tersesat!"
 msgid "Unknown"
 msgstr "Tidak diketahui"
 
-#: frontend/src/js/utils/requests.js:95
+#: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
 msgstr "Terjadi kesalahan backend, mohon hubungi support"
 
@@ -2554,7 +2555,7 @@ msgstr "Kamu tidak berada di dalam antrian."
 msgid "Your {goalValue} {typeName} goal will be gone for good."
 msgstr "Tujuan {goalValue} {typeName} akan dihapus selamanya."
 
-#: frontend/src/js/utils/requests.js:83
+#: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
 msgstr "Akunmu saat ini tidak diizinkan melakukan tindakan ini."
 

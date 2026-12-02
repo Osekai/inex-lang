@@ -44,14 +44,16 @@ msgstr "{count, plural, one {# 名玩家} other {# 名玩家}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
-msgstr "{count, plural, one {获得 <0>#</0> 枚奖牌} other {获得 <0>#</0> 枚奖牌}}"
+msgstr ""
+"{count, plural, one {获得 <0>#</0> 枚奖牌} other {获得 <0>#</0> 枚奖牌}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
-msgstr "{count, plural, one {获得 <0>#</0> 次 SS 评级} other {获得 <0>#</0> 次 SS "
-"评级}}"
+msgstr ""
+"{count, plural, one {获得 <0>#</0> 次 SS 评级} other {获得 <0>#</0> 次 SS 评"
+"级}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -160,8 +162,8 @@ msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
-"{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {"
-"已达成成就 <0>{achieved}</0>/<1>#</1>}}"
+"{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {已"
+"达成成就 <0>{achieved}</0>/<1>#</1>}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -568,7 +570,7 @@ msgstr ""
 msgid "Click here to view what information is sent."
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:120
+#: frontend/src/js/utils/requests.js:125
 msgid "close"
 msgstr ""
 
@@ -627,7 +629,7 @@ msgstr "继续"
 msgid "Copied banner link!"
 msgstr "已复制横幅链接！"
 
-#: frontend/src/js/utils/d2.js:319
+#: frontend/src/js/utils/d2.js:343
 msgid "copied!"
 msgstr "已复制！"
 
@@ -1149,7 +1151,7 @@ msgstr "正在加载编辑器"
 msgid "Loading editor..."
 msgstr "正在加载编辑器..."
 
-#: frontend/src/js/utils/d2.js:381
+#: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
 msgstr "加载中..."
 
@@ -1302,7 +1304,7 @@ msgstr ""
 msgid "Moderators"
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:97
+#: frontend/src/js/utils/requests.js:102
 msgid "More Info"
 msgstr ""
 
@@ -1591,7 +1593,8 @@ msgstr "请在页面内选择你要反馈的区域！如果无法选择，请以
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
-msgstr "请在页面内选择你要报告 Bug 的区域！如果无法选择，请以“无”提交并试着说明。"
+msgstr ""
+"请在页面内选择你要报告 Bug 的区域！如果无法选择，请以“无”提交并试着说明。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
@@ -1863,7 +1866,7 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:88
+#: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
 msgstr ""
 
@@ -2103,7 +2106,7 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:95
+#: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
 msgstr ""
 
@@ -2253,9 +2256,9 @@ msgstr "我们仅追踪8万名玩家，因此 #{rankCutoff} 后的数据并不�
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
-msgstr "我们会逐步刷新每个人的 osu! "
-"数据，并优先处理顶尖玩家。这里会显示下一次轮到你的时间，变更可能要花上数小时"
-"才会生效。"
+msgstr ""
+"我们会逐步刷新每个人的 osu! 数据，并优先处理顶尖玩家。这里会显示下一次轮到你"
+"的时间，变更可能要花上数小时才会生效。"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid ""
@@ -2424,7 +2427,7 @@ msgstr "你不在队列里。"
 msgid "Your {goalValue} {typeName} goal will be gone for good."
 msgstr "你的 {goalValue} {typeName} 目标将彻底消失。"
 
-#: frontend/src/js/utils/requests.js:83
+#: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
 msgstr "你的账户暂时无法进行这项操作。"
 
