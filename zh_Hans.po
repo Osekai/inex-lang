@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 17:35+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -27,7 +27,7 @@ msgstr "(未找到许可文本)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr "(在版本发布时！)"
+msgstr "(在发布时！)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
@@ -483,7 +483,7 @@ msgstr "谱面"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "最好的情况下，处理时间<0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -874,7 +874,7 @@ msgstr ""
 
 #: views/badges.php:16
 msgid "First awarded {date}"
-msgstr ""
+msgstr "首次获得日期：{date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -1711,7 +1711,7 @@ msgstr ""
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr ""
+msgstr "发布日期"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
@@ -1889,7 +1889,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "stable 版本差异"
 
 #: views/home.php:152
 msgid "Staff"
@@ -2348,7 +2348,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "当访问玩家链接时打开哪个"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2360,11 +2360,11 @@ msgstr ""
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "前面的区域，以后再来探索吧！"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "最坏的情况下，处理时间<0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
@@ -2410,7 +2410,7 @@ msgstr "需要登录才能查看排行榜！"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "迷途知返！"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
