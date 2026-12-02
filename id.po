@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 13:29+0000\n"
-"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-02 13:50+0000\n"
+"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -255,7 +255,7 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% Medali"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
