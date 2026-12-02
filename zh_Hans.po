@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 14:53+0000\n"
-"Last-Translator: CloneWith <clonewith@qq.com>\n"
+"PO-Revision-Date: 2026-12-02 15:18+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -44,13 +44,14 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
-msgstr "{count, plural, one {获得 <0>#</0> 奖牌} other {获得 <0>#</0> 奖牌}}"
+msgstr "{count, plural, one {获得 <0>#</0> 枚奖牌} other {获得 <0>#</0> 枚奖牌}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
-msgstr ""
+msgstr "{count, plural, one {获得 <0>#</0> 次 SS 评级} other {获得 <0>#</0> 次 SS "
+"评级}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -472,11 +473,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
-msgstr ""
+msgstr "谱面 URL"
 
 #: views/medals.php:172
 msgid "Beatmaps"
-msgstr ""
+msgstr "谱面"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
@@ -1376,7 +1377,7 @@ msgstr "Osekai 目前还无人获得此成就，之后再来看吧！"
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "无"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
@@ -1572,23 +1573,23 @@ msgstr ""
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
-msgstr ""
+msgstr "请不要刷取过多用户！如果你要添加很多人，请联系我们！"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "请确保 URL 正确"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
-msgstr ""
+msgstr "请在页面内选择你要反馈的区域！如果无法选择，请以“无”提交并试着说明！"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
-msgstr ""
+msgstr "请在页面内选择你要报告 Bug 的区域！如果无法选择，请以“无”提交并试着说明。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
@@ -2006,7 +2007,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:71
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr ""
+msgstr "这张谱面提交于 {submittedAgo}。它可能已经失效了！"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:41
