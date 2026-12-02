@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 15:18+0000\n"
-"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
+"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -294,27 +294,27 @@ msgstr "<0>{percentage}%</0> dari seluruh pengguna"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> Negara"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> Global"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{stdevCountry}</0> Negara"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{stdevGlobal}</0> Global"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{totalCountry}</0> Negara"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> Global"
 
 #: views/retro_achiever.php:6
 msgid ""
@@ -338,7 +338,7 @@ msgstr "Akun"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "Akurasi"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
@@ -346,7 +346,7 @@ msgstr "Diperoleh pada {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:356
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "Dicapai pada {achievedAt}"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
@@ -372,7 +372,7 @@ msgstr "Tambahkan beatmap"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Ditambah pada {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -383,7 +383,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Tambah titik pada linimasa"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -404,6 +404,7 @@ msgstr "dikenal juga sebagai {names}"
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
 msgstr ""
+"Alternatifnya, kamu bisa mengirim email ke saya melalui archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
@@ -415,6 +416,8 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Tinjauan mendalam tentang profil osu! kamu, lengkap dengan medali, linimasa, "
+"target, dan lainnya — kini hadir di INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -426,7 +429,7 @@ msgstr "arsip"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr ""
+msgstr "Beranda Arsip"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
@@ -460,15 +463,15 @@ msgstr "Apa kamu yakin ingin menghapus postingan ini?"
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:101
 msgid "around {number}"
-msgstr ""
+msgstr "sekitar {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "karya oleh {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "Sudah di atas."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
@@ -484,13 +487,13 @@ msgstr "Kembali ke banners"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr ""
+msgstr "lencana"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr ""
+msgstr "Lencana"
 
 #: views/profiles.php:88
 msgid "Banners"
@@ -498,11 +501,11 @@ msgstr "Banner"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "Upvote Saran Beatmap"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "Saran Beatmap"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -510,7 +513,7 @@ msgstr "URL Beatmap"
 
 #: views/medals.php:172
 msgid "Beatmaps"
-msgstr ""
+msgstr "Beatmap"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
@@ -578,12 +581,16 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Jelajahi Osekai Profiles! Dilengkapi dengan statistik, medali, target, "
+"linimasa, dan banyak lagi untuk setiap pengguna osu!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Jelajahi halaman Osekai Profiles untuk {username}! Dilengkapi dengan "
+"statistik, medali, tujuan, linimasa, dan lainnya!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your best scores..."
@@ -613,11 +620,11 @@ msgstr "Tutup"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Klub"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Kolom"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
@@ -634,7 +641,7 @@ msgstr "Pedoman Komunitas"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Padat"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
@@ -642,7 +649,7 @@ msgstr "Selesai"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Selesai <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -662,7 +669,7 @@ msgstr "Tautan banner telah disalin!"
 
 #: frontend/src/js/utils/d2.js:319
 msgid "copied!"
-msgstr ""
+msgstr "tersalin!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
@@ -699,7 +706,7 @@ msgstr "Buat banner"
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Kritis"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
@@ -735,7 +742,7 @@ msgstr "Hapus"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Hapus tujuan"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -743,11 +750,11 @@ msgstr "Hapus banner ini?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Hapus tujuan ini?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Hapus titik linimasa ini?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:44
@@ -771,6 +778,8 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Jangan khawatir, kami siap membantu. Jelajahi beberapa bagian populer kami "
+"di bawah ini dan temukan jalan untuk kembali ke tujuanmu."
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -807,7 +816,7 @@ msgstr "Ubah"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Ubah titik linimasa"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -1028,7 +1037,7 @@ msgstr "Bantu kami membuat Osekai menjadi lebih baik"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Hai! Ingin menghubungi kami?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1041,7 +1050,7 @@ msgstr "Tinggi"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "beranda"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
@@ -1058,7 +1067,7 @@ msgstr "Bagaimana pengalamanmu menggunakan {readableType}?"
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
+msgstr "Kami mencoba mencari keberadaanmu, tapi kami tidak tahu kamu di mana..."
 
 #: views/home.php:193
 msgid ""
@@ -1085,7 +1094,7 @@ msgstr "Penting"
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
 #: frontend/src/js/utils/timeago.js:155
 msgid "in {duration}"
-msgstr ""
+msgstr "dalam {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
@@ -1093,7 +1102,7 @@ msgstr "Informasi telah dikirim dengan laporan bug"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Waduh, kok bisa nyasar ke sini?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
