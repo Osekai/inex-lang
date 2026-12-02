@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 16:21+0000\n"
-"Last-Translator: A-pigeon <3173134021@qq.com>\n"
+"PO-Revision-Date: 2026-12-02 17:35+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -40,7 +40,7 @@ msgstr "{bannerName} 将会彻底消失，且任何指向它的链接都将失�
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# 名玩家} other {# 名玩家}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -160,6 +160,8 @@ msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {"
+"已达成成就 <0>{achieved}</0>/<1>#</1>}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -1078,11 +1080,11 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "留下一条评论"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "留下一条回复"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1137,19 +1139,19 @@ msgstr ""
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "加载中"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "正在加载编辑器"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "正在加载编辑器..."
 
 #: frontend/src/js/utils/d2.js:381
 msgid "Loading..."
-msgstr ""
+msgstr "加载中..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:20
 msgid "Log in"
@@ -1957,7 +1959,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "目标"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
@@ -2196,7 +2198,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "版本（例如：b20140127）"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
@@ -2204,7 +2206,7 @@ msgstr ""
 
 #: views/archive.php:206 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "视频"
 
 #: views/badges.php:4
 msgid "view (almost) all of osu!'s badges"
@@ -2212,7 +2214,7 @@ msgstr ""
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "在 osu! 查看"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2224,7 +2226,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "同时我们会记录报告此 Bug 的用户是谁。"
 
 #: frontend/src/js/views/medals/MedalsUI.js:330
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
@@ -2251,9 +2253,9 @@ msgstr "我们仅追踪8万名玩家，因此 #{rankCutoff} 后的数据并不�
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
-msgstr ""
-"我们会逐步刷新每个人的 osu! 数据，并优先处理顶尖玩家。这里显示下一次轮到你的"
-"时间，可能要花上数小时才会生效。"
+msgstr "我们会逐步刷新每个人的 osu! "
+"数据，并优先处理顶尖玩家。这里会显示下一次轮到你的时间，变更可能要花上数小时"
+"才会生效。"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid ""
@@ -2318,11 +2320,11 @@ msgstr "欢迎来到新版 Osekai！"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "什么是“目标”？"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "你预期会发生什么？（选填）"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
