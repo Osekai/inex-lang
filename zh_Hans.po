@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 13:29+0000\n"
-"Last-Translator: A-pigeon <3173134021@qq.com>\n"
+"PO-Revision-Date: 2026-12-02 13:50+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -231,7 +231,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:108
 msgid "{years, plural, one {# year ago} other {# years ago}}"
-msgstr ""
+msgstr "{years, plural, one {# 年前} other {# 年前}}"
 
 #: frontend/src/js/utils/timeago.js:87
 msgid "{years, plural, one {# year} other {# years}}"
@@ -795,7 +795,7 @@ msgstr ""
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "探索 INEX"
 
 #: views/home.php:44
 msgid ""
@@ -867,7 +867,7 @@ msgstr ""
 
 #: views/badges.php:69
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "首位达成于 <0>2 年前</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
@@ -1382,7 +1382,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:368
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Osekai 目前还无人获得此成就，之后再来看吧！"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1487,7 +1487,7 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Osekai 贡献者"
 
 #: views/home.php:139
 msgid ""
@@ -2303,11 +2303,11 @@ msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "欢迎回到 Osekai 成就，{name}！"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "欢迎回到 Osekai 成就！"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
@@ -2324,7 +2324,7 @@ msgstr "欢迎使用“目标”"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "欢迎来到新版 Osekai！"
 
 #: views/profiles.php:159
 msgid "What are goals?"
