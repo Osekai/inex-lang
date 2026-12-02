@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 17:35+0000\n"
-"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 19:36+0000\n"
+"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -868,7 +868,7 @@ msgstr "Jelajahi lencana-lencana di osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr "Jelajahi medali-medali"
+msgstr "Jelajahi semua medali"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
@@ -1339,7 +1339,7 @@ msgstr "medali"
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr "Medali-medali"
+msgstr "Medali"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
