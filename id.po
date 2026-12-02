@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 16:21+0000\n"
-"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 17:35+0000\n"
+"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -1977,7 +1977,7 @@ msgstr "Kode Sumber"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Perbedaan dari Stable"
 
 #: views/home.php:152
 msgid "Staff"
@@ -2000,7 +2000,7 @@ msgstr "penyimpangan pp standar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr "Penyimpangan Standar"
+msgstr "Deviasi Standar"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2047,7 +2047,7 @@ msgstr "Sistem Bermasalah"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Sasaran"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
@@ -2081,13 +2081,15 @@ msgstr "Informasi berikut telah terkirim:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "Perangkat lunak open-source yang digunakan Osekai"
 
 #: views/contact.php:5
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Cara paling cepat adalah bergabung ke server Discord Osekai atau langsung "
+"menghubungi saya (Tanza) melalui Discord di @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2118,6 +2120,8 @@ msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Klien ini awalnya melakukan pembaruan otomatis. Untuk mencegahnya, kami "
+"telah menambahkan file _staging."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
@@ -2145,15 +2149,15 @@ msgstr "Pengguna ini tidak ada"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Pengguna ini belum memiliki tujuan."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Pengguna ini belum menambahkan apa pun ke linimasanya."
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Linimasa"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2162,22 +2166,22 @@ msgstr "Hari ini"
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "akurasi total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "level total"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "pp total"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2185,11 +2189,11 @@ msgstr "Ketik disini..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "Waduh, sepertinya kita mentok di sini!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "waduh, kamu sepertinya tersesat!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:490
 #: frontend/src/js/views/profiles.js:238
@@ -2200,7 +2204,7 @@ msgstr "Tidak diketahui"
 
 #: frontend/src/js/utils/requests.js:95
 msgid "Unknown backend error, please contact support"
-msgstr ""
+msgstr "Terjadi kesalahan backend, mohon hubungi support"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
@@ -2212,11 +2216,11 @@ msgstr "Pengguna tidak diketahui"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Tidak Ranked"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Dukungan"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
@@ -2232,7 +2236,7 @@ msgstr "Pengguna ini sudah ada"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "ID Pengguna"
 
 #: php/Data/Rankings.php:282
 msgid "User not found"
@@ -2240,11 +2244,11 @@ msgstr "Pengguna tidak ditemukan"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Nama Pengguna"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Username atau ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2257,39 +2261,39 @@ msgstr "Pengguna"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan akurasi — total dan deviasi standar!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan lencana"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan banyak medali yang mereka miliki!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan level — total dan deviasi standar!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan mapset"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan pp — total dan deviasi standar!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan replay yang ditonton"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "pengguna diurutkan berdasarkan pengikut"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "menggunakan tema {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
@@ -2297,15 +2301,15 @@ msgstr "Versi (misalnya b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "versi yang diarsip"
 
 #: views/archive.php:206 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: views/badges.php:4
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "lihat (hampir) semua lencana osu!"
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
@@ -2409,6 +2413,8 @@ msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Kami sedang membangun ulang seluruh situs dari nol! Versi terbaru saat ini "
+"sudah menghadirkan fitur Medali, Peringkat, dan Lencana!"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2450,6 +2456,7 @@ msgstr "Apa yang terjadi?"
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
 msgstr ""
+"Apa langkah yang kamu lakukan untuk mereproduksi masalah ini? (Opsional)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
@@ -2469,11 +2476,11 @@ msgstr "Beralih ke mana saat mengunjungi tautan pemain"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "ke mana kita sampai tersesat begini?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "kamu nyasar kemana?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
@@ -2541,7 +2548,7 @@ msgstr "Kamu tidak berada di dalam antrian."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Tujuan {goalValue} {typeName} akan dihapus selamanya."
 
 #: frontend/src/js/utils/requests.js:83
 msgid "Your account is not currently allowed to do this action."
