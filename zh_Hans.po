@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 13:50+0000\n"
-"Last-Translator: A-pigeon <3173134021@qq.com>\n"
+"PO-Revision-Date: 2026-12-02 14:53+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -23,7 +23,7 @@ msgstr ""
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(未找到许可文本)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
@@ -36,7 +36,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
-msgstr ""
+msgstr "{bannerName} 将会彻底消失，且任何指向它的链接都将失效。"
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -44,7 +44,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
-msgstr ""
+msgstr "{count, plural, one {获得 <0>#</0> 奖牌} other {获得 <0>#</0> 奖牌}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -452,13 +452,13 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr ""
+msgstr "奖牌"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr ""
+msgstr "奖牌"
 
 #: views/profiles.php:88
 msgid "Banners"
@@ -1345,7 +1345,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "没有匹配搜索结果的成就"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
@@ -1802,23 +1802,23 @@ msgstr ""
 
 #: views/archive.php:50 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "搜索"
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "搜索"
 
 #: views/badges.php:34
 msgid "Search Badges"
-msgstr ""
+msgstr "搜索奖牌"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "搜索用户..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr ""
+msgstr "搜索你的成就..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
