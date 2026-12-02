@@ -1,11 +1,17 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-02 19:36+0000\n"
+"Last-Translator: Gabriel C <gabydev14@gmail.com>\n"
+"Language-Team: Romanian <http://weblate.untone.uk/projects/osekai-inex/web/"
+"ro/>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
@@ -14,19 +20,20 @@ msgstr ""
 
 #: views/badges.php:12
 msgid ", +{count} more"
-msgstr ""
+msgstr ", + încă {count}"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(textul licenței nu a fost găsit)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(în ziua lansării!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgstr ""
+"{badgeCount, plural, one {# insignă} few {# insigne} other {# de insigne}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -59,19 +66,21 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr ""
+"{downloads, plural, one {# descărcare} few {# descărcări} other {# de "
+"descărcări}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
 msgid "{duration} ago"
-msgstr ""
+msgstr "acum {duration}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + încă {otherCount}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} obținute"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
@@ -90,17 +99,22 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
 msgstr ""
+"{medalCount, plural, one {# medalie} few {# medalii} other {# de medalii}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medalie</0> ({percentage}%)} few {<0># "
+"medalii</0> ({percentage}%)} other {<0># de medalii</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
+"{medalCount, plural, one {<0>#</0> medalie nouă} few {<0>#</0> medalii noi} "
+"other {<0>#</0> de medalii noi}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
@@ -1998,6 +2012,8 @@ msgstr ""
 #: frontend/src/js/views/medals/MedalsUI.js:71
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
+"Acest beatmap a fost trimis {submittedAgo}. Este posibil să nu mai "
+"funcționeze!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:41
@@ -2206,7 +2222,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Vezi această versiune!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
@@ -2278,10 +2294,12 @@ msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Am lucrat la rescrierea întregului site de la zero, iar noua versiune "
+"include în prezent Medalii, Clasamente și Insigne!"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Bine ai revenit la Medalii Osekai, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
@@ -2302,7 +2320,7 @@ msgstr ""
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Bine ai venit la noul Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
