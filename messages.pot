@@ -530,7 +530,7 @@ msgstr ""
 msgid "Click here to view what information is sent."
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:120
+#: frontend/src/js/utils/requests.js:125
 msgid "close"
 msgstr ""
 
@@ -593,7 +593,7 @@ msgstr ""
 msgid "Copied banner link!"
 msgstr ""
 
-#: frontend/src/js/utils/d2.js:319
+#: frontend/src/js/utils/d2.js:343
 msgid "copied!"
 msgstr ""
 
@@ -1089,7 +1089,7 @@ msgstr ""
 msgid "Loading editor..."
 msgstr ""
 
-#: frontend/src/js/utils/d2.js:381
+#: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
 msgstr ""
 
@@ -1247,7 +1247,7 @@ msgstr ""
 msgid "Moderators"
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:97
+#: frontend/src/js/utils/requests.js:102
 msgid "More Info"
 msgstr ""
 
@@ -1791,7 +1791,7 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:88
+#: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
 msgstr ""
 
@@ -2027,7 +2027,7 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:95
+#: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
 msgstr ""
 
@@ -2325,7 +2325,7 @@ msgstr ""
 msgid "Your {goalValue} {typeName} goal will be gone for good."
 msgstr ""
 
-#: frontend/src/js/utils/requests.js:83
+#: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
 msgstr ""
 
