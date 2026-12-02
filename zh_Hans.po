@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 16:21+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -31,7 +31,7 @@ msgstr "(在版本发布时！)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "个成就"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -2366,45 +2366,45 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "先写点什么！"
 
 #: views/rankings_home.php:22
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
-msgstr ""
+msgstr "你可以利用这个把缺失的成就添加到“成就”页面，或者提高我们的数据准确性！"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
-msgstr ""
+msgstr "你的时间线上还什么都没有，点击任意位置来添加一条！"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "你还没有获得这个成就。"
 
 #: frontend/src/js/ui/notifications.js:199
 msgid "You have no notifications!"
-msgstr ""
+msgstr "还没有通知！"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "你已经获得了这个成就！"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
-msgstr ""
+msgstr "你还没有保存{bannerName}，打开另一个会丢失现在的内容。"
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "你还没有添加个人简介，点击“编辑”开始吧！"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "需要登录才能查看排行榜！"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
@@ -2416,7 +2416,7 @@ msgstr "你目前排第 {position} 位。"
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr ""
+msgstr "你不在队列里。"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2424,11 +2424,11 @@ msgstr "你的 {goalValue} {typeName} 目标将彻底消失。"
 
 #: frontend/src/js/utils/requests.js:83
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "你的账户暂时无法进行这项操作。"
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "个人简介最长 {maxLength} 字符"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Your medal date awaits..."
@@ -2448,11 +2448,11 @@ msgstr "你的 osu! 个人资料"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "你的个人主页图片"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "字母表倒序"
 
 #~ msgid "{years, plural, one {# year ago} other {# years ago}}"
 #~ msgstr "{years, plural, one {# 年前} other {# 年前}}"
