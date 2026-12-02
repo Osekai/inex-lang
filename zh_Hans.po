@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 15:18+0000\n"
-"Last-Translator: CloneWith <clonewith@qq.com>\n"
+"PO-Revision-Date: 2026-12-02 16:21+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -257,7 +257,7 @@ msgstr ""
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:68
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> 回复了你的评论"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
@@ -552,11 +552,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "正在查看你的最佳成绩..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "正在查看你的最差成绩..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -615,27 +615,27 @@ msgstr ""
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "联系我们"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "继续"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "已复制横幅链接！"
 
 #: frontend/src/js/utils/d2.js:319
 msgid "copied!"
-msgstr ""
+msgstr "已复制！"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "复制"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "复制链接"
 
 #: views/home.php:142
 msgid "Core Contributors"
@@ -680,7 +680,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "发送日期"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
@@ -985,7 +985,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "高"
 
 #: views/404.php:44
 msgid "home"
@@ -1203,11 +1203,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "低"
 
 #: frontend/src/js/views/medals/MedalsUI.js:83
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "谱师：{mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
@@ -1290,7 +1290,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "中"
 
 #: views/archive.php:197
 msgid "Mirrors"
@@ -1508,7 +1508,7 @@ msgstr ""
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}，发布于 {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
@@ -1516,11 +1516,11 @@ msgstr ""
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "为你推荐"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "我们的团队"
 
 #: views/home.php:25
 msgid ""
@@ -1547,7 +1547,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "置顶评论"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "Planning your medal getaway"
@@ -1555,7 +1555,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "玩家数量"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
@@ -1738,7 +1738,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "回复数量"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
@@ -1879,7 +1879,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:436
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "按 <0>{sortName}</0> 排序"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
@@ -2119,7 +2119,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "点赞数量"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
@@ -2330,15 +2330,15 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "你是经历了哪些步骤发现此 Bug 的？（选填）"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "发生了什么问题？"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "你的想法？"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
@@ -2412,7 +2412,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "你目前排第 {position} 位。"
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
@@ -2420,7 +2420,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "你的 {goalValue} {typeName} 目标将彻底消失。"
 
 #: frontend/src/js/utils/requests.js:83
 msgid "Your account is not currently allowed to do this action."
