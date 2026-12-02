@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 13:50+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -78,10 +78,8 @@ msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr ""
 
 #: frontend/src/js/utils/timeago.js:97
-#, fuzzy
-#| msgid "Joined osu!"
 msgid "{joined} ago"
-msgstr "加入 osu! 于"
+msgstr "{joined} 前"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
