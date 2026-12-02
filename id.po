@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 13:13+0000\n"
+"PO-Revision-Date: 2026-12-02 13:21+0000\n"
 "Last-Translator: Y <kaupec1@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -27,7 +27,7 @@ msgstr "(pas hari rilis!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# lencana} other {# lencana}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -38,11 +38,13 @@ msgstr ""
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# pemain} other {# players}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Mendapat <0>#</0> Lencana} other {Mendapat <0>#</0> "
+"Lencana}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
