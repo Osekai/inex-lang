@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 13:21+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 13:29+0000\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -15,7 +15,7 @@ msgstr ""
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "在 {title} 的个人资料中"
 
 #: views/badges.php:12
 msgid ", +{count} more"
