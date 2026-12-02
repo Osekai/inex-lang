@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 07:36+0000\n"
+"PO-Revision-Date: 2026-12-02 09:36+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -633,7 +633,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Terpilih saat ini"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -1474,7 +1474,7 @@ msgstr ""
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
