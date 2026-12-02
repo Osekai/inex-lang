@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 13:50+0000\n"
+"PO-Revision-Date: 2026-12-02 14:53+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
-"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/"
-">\n"
+"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
+"\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2065,7 +2065,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "całkowita celność"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
