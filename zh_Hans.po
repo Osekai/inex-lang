@@ -1,11 +1,16 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-02 13:13+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
+"projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
@@ -95,11 +100,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · {percentage}% 的用户拥有此成就"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · 达成于 {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:501
 msgid "{medalName} video"
@@ -282,7 +287,7 @@ msgstr ""
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "关于"
 
 #: views/profiles.php:99
 msgid "Account"
@@ -316,11 +321,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "添加谱面"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "添加谱面"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
@@ -397,7 +402,7 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:41
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "你确定要删除这篇帖子吗？"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
@@ -409,7 +414,7 @@ msgstr ""
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
@@ -480,7 +485,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
@@ -496,7 +501,7 @@ msgstr ""
 
 #: views/archive.php:188
 msgid "Changelog"
-msgstr ""
+msgstr "更新日志"
 
 #: views/home.php:52
 msgid ""
@@ -553,7 +558,7 @@ msgstr ""
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "评论"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
@@ -597,11 +602,11 @@ msgstr ""
 
 #: views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "核心贡献者"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "国家/地区"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
@@ -609,7 +614,7 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "国家/地区排名"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -662,11 +667,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "删除此横幅？"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "删除此目标？"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -828,7 +833,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "关注我们！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Fun awaits!"
@@ -866,7 +871,7 @@ msgstr ""
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "目标"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -937,7 +942,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "对于你的重要性？"
 
 #: views/home.php:189
 msgid "How to help"
@@ -959,6 +964,8 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"如果你有兴趣参与贡献，请查看我们的 GitHub 仓库：<0>https://github.com/osekai/"
+"inex</0>，或者加入我们的 Discord 开发频道：<1>discord.gg/zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -974,11 +981,11 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "加入 Osekai 于"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "加入 osu! 于"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
@@ -990,7 +997,7 @@ msgstr ""
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "语言"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
@@ -1087,7 +1094,7 @@ msgstr ""
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "登出"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -1668,7 +1675,7 @@ msgstr ""
 
 #: templates/page.php:36 templates/page.php:158
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
@@ -2036,13 +2043,15 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
-msgstr ""
+msgstr "我们仅追踪8万名玩家，因此 #{rankCutoff} 后的数据并不准确"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
-msgstr ""
+msgstr "我们会逐步刷新每个人的 osu! "
+"数据，并优先处理顶尖玩家。这里显示下一次轮到你的时间，可能要花上数小时才会生"
+"效。"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid ""
@@ -2099,7 +2108,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "欢迎使用“目标”"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2205,15 +2214,15 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr ""
+msgstr "你的个人资料"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "你的个人资料"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "你的 osu! 个人资料"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
