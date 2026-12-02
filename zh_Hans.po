@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 17:50+0000\n"
+"PO-Revision-Date: 2026-12-02 19:36+0000\n"
 "Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
@@ -75,7 +75,7 @@ msgstr "{duration} 前"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} 和另外 {otherCount} 个"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
@@ -2225,7 +2225,7 @@ msgstr ""
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "查看个人资料！"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
