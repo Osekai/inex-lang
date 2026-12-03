@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 07:36+0000\n"
-"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -713,7 +713,7 @@ msgstr "Crítico"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Seleccionado actualmente"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -840,6 +840,8 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Explora las clasificaciones interactivas de jugadores por medallas, mapping, "
+"pp de todos los modos de juego y más"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
