@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 01:36+0000\n"
+"PO-Revision-Date: 2026-12-03 05:36+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -403,8 +403,7 @@ msgstr "dikenal juga sebagai {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
-"Alternatifnya, kamu bisa mengirim email ke saya melalui archie@untone.uk"
+msgstr "Alternatifnya, kamu bisa mengirim email padaku melalui archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
