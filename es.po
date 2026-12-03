@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 17:36+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -652,7 +652,7 @@ msgstr "Completado"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Completado <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -1027,7 +1027,7 @@ msgstr ""
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr "Ayudanos a hacer Osekai mejor"
+msgstr "Ayúdanos a hacer Osekai mejor"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1052,7 +1052,7 @@ msgstr ""
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Como ayudar"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1970,7 +1970,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "pp con desviación estándar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
@@ -2343,7 +2343,7 @@ msgid ""
 "minutes"
 msgstr ""
 "Todavía estamos recopilando los datos de este jugador de osu!, vuelve a "
-"intentarlo dentro de unos minutos."
+"intentarlo dentro de unos minutos"
 
 #: views/profiles.php:48
 msgid ""
