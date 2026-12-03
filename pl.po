@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 15:36+0000\n"
+"PO-Revision-Date: 2026-12-03 23:36+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -816,6 +816,8 @@ msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Znajdź rozwiązania, zostaw komentarze i zasugeruj beatmapy, dla każdego "
+"medalu z osu!, i to wszystko w jednym miejscu!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
