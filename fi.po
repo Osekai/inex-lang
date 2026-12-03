@@ -1,20 +1,25 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"Last-Translator: Alfie <cosmoere@gmail.com>\n"
+"Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
+">\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "{title}n profiilissa"
 
 #: views/badges.php:12
 msgid ", +{count} more"
-msgstr ""
+msgstr ",+{count} muuta"
 
 #: views/licences.php:53
 msgid "(license text not found)"
