@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 02:26+0000\n"
-"Last-Translator: A-pigeon <3173134021@qq.com>\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -305,7 +305,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "字母表正序"
 
 #: views/profiles.php:142
 msgid "About"
@@ -317,7 +317,7 @@ msgstr "账户"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "准确率"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
@@ -325,7 +325,7 @@ msgstr "达成于 {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:356
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "在 {achievedAt} 达成"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
@@ -380,7 +380,7 @@ msgstr "也叫 {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "或者你也可以发封邮件给我：archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
@@ -578,7 +578,7 @@ msgstr "点击这里来查看发送了什么信息。"
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "关闭"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
@@ -674,11 +674,11 @@ msgstr "创建横幅"
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "严重"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "当前选中"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -686,7 +686,7 @@ msgstr "日期"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "达成日期"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
@@ -694,7 +694,7 @@ msgstr "发送日期"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "默认"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -706,11 +706,11 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "删除"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "删除目标"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -986,7 +986,7 @@ msgstr "帮助我们让 Osekai 变得更好"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "嗨！想联系我们吗？"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1069,7 +1069,7 @@ msgstr ""
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "语言"
 
 #: templates/page.php:100
 msgid "Language"
@@ -1935,7 +1935,7 @@ msgstr "<0>{time}</0> 开始"
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:55
 #: views/archive.php:57
 msgid "Submit"
-msgstr ""
+msgstr "提交"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:104
 msgid "Submit a version"
@@ -1980,7 +1980,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "感谢你的反馈！"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:162
@@ -2046,7 +2046,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:45
 msgid "This is hard..."
-msgstr ""
+msgstr "有点难..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
@@ -2054,7 +2054,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:197
 msgid "This translation is still in progress"
-msgstr ""
+msgstr "此翻译仍在持续完善"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
@@ -2157,11 +2157,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "用户名"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "用户名或 ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2242,7 +2242,7 @@ msgstr "同时我们会记录报告此 Bug 的用户是谁。"
 
 #: frontend/src/js/views/medals/MedalsUI.js:330
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
-msgstr ""
+msgstr "我们暂未知晓有谁达成了这个成就，之后再来看吧！"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
