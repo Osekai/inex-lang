@@ -1,61 +1,75 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"Last-Translator: Argyi <xaver.futo@gmail.com>\n"
+"Language-Team: Hungarian <http://weblate.untone.uk/projects/osekai-inex/web/"
+"hu/>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "{title} profilján"
 
 #: views/badges.php:12
 msgid ", +{count} more"
-msgstr ""
+msgstr ", +{count} egyéb"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(Licencszöveg nem található)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(a megjelenés napján!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# jelvény} other {# jelvények}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"{bannerName} el fog tünni véglegesen, és a rá mutató hivatkozások nem fognak "
+"működni."
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# játékos} other {# játékosok}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
+#, fuzzy
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Szerezz <0>#</0> Jelvényt} other {Szerezz <0>#</0> "
+"Jelvényt}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Szerezz <0>#</0> SS rangot} other {Szerezz <0>#</0> SS "
+"rangot}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# nappal a megjelenés után)} other {(# nappal a "
+"megjelenés után)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# nap} other {# napok}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# letöltés} other {# letöltések}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
@@ -64,49 +78,52 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} egyéb"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} megszerezve"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# óra} other {# óra}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# loved beatmap} other {# loved beatmap-ek}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:205
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# beatmap} other {# beatmap-ek}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {# medál} other {# medálok}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medál</0> ({percentage}%)} other {<0># medál</"
+"0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {<0>#</0> új medál} other {<0>#</0> új medál}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
+#, fuzzy
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · a felhasználók {percentage}%-ának van meg"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · elérve {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:501
 msgid "{medalName} video"
-msgstr ""
+msgstr "{medalName} videó"
 
 #: frontend/src/js/views/profiles.js:355
 msgid "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} other {# medals to go until you get to {clubRank}% club!}}"
