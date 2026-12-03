@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 19:36+0000\n"
-"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-03 01:36+0000\n"
+"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -417,7 +417,7 @@ msgid ""
 "more - now on INEX!"
 msgstr ""
 "Tinjauan mendalam tentang profil osu! kamu, lengkap dengan medali, linimasa, "
-"target, dan lainnya — kini hadir di INEX!"
+"tujuan, dan lainnya — kini hadir di INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -581,7 +581,7 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
-"Jelajahi Osekai Profiles! Dilengkapi dengan statistik, medali, target, "
+"Jelajahi Osekai Profiles! Dilengkapi dengan statistik, medali, tujuan, "
 "linimasa, dan banyak lagi untuk setiap pengguna osu!"
 
 #: views/profiles.php:22
@@ -944,7 +944,7 @@ msgid ""
 "timeline, and create future goals!"
 msgstr ""
 "Dapatkan informasi mendalam mengenai profil osu!-mu, petakan masa lalu-mu "
-"dalam sebuah linimasa, dan buat tujuan untuk masa depan!"
+"dalam sebuah linimasa, dan buat tujuan untuk masa mendatang!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
