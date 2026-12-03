@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 23:36+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1637,7 +1637,7 @@ msgstr "Tiempo de juego"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Por favor, describe el fallo con tanto detalle como sea posible"
 
 #: views/rankings_home.php:30
 msgid ""
@@ -1663,7 +1663,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "Versión archivada previamente: {previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
@@ -1671,7 +1671,7 @@ msgstr "Página anterior"
 
 #: php/Data/Home/Member.php:72
 msgid "Previously: {role}"
-msgstr ""
+msgstr "Anteriormente: {role}"
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
@@ -1683,7 +1683,7 @@ msgstr "Política de privacidad"
 
 #: templates/page.php:108
 msgid "process state"
-msgstr ""
+msgstr "estado del proceso"
 
 #: views/profiles.php:80
 msgid "Profile"
@@ -1741,7 +1741,7 @@ msgstr "Rareza"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
-msgstr ""
+msgstr "Enlace sin formato"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
@@ -1749,7 +1749,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "Alcanza <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
@@ -1761,7 +1761,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
-msgstr ""
+msgstr "Alcanza el nivel <0>{value}</0>"
 
 #: views/archive.php:117
 msgid "Recently Added"
@@ -1773,11 +1773,11 @@ msgstr "Visitados Recientemente"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
-msgstr ""
+msgstr "fecha de salida"
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr ""
+msgstr "Fecha de salida"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
