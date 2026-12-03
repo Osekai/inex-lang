@@ -1,174 +1,201 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"Last-Translator: Finnley Veraart <finnleyveraart@gmail.com>\n"
+"Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
+"\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "op {titlePossessive} profiel"
 
 #: views/badges.php:12
 msgid ", +{count} more"
-msgstr ""
+msgstr ", +{count} meer"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(Licentietekst niet gevonden)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(op dag van uitgave!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# medaille} other {# medailles}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"{bannerName} zal voorgoed weg zijn, en elke links ernaar zal stoppen met "
+"werken."
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# speler} other {# spelers}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Verdien <0>#</0> Badge} other {Verdien <0>#</0> Badges}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Krijg <0>#</0> SS Rang} other {Krijg <0>#/0> SS Rangen}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid "{days, plural, one {(# day after release)} other {(# days after release)}}"
-msgstr ""
+msgstr "{days, plural, one {(# dag na uitgave)} other {(# dagen na uitgave)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# dag} other {# dagen}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# download} other {# downloads}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
 msgid "{duration} ago"
-msgstr ""
+msgstr "{duration} geleden"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} meer"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} gehaald"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# uur} other {# uren}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# loved beatmap} other {# loved beatmaps}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:205
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# beatmap} other {# beatmaps}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {# medaille} other {# medailles}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medaille</0> ({percentage}%)} other {<0># "
+"medailles</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
+"{medalCount, plural, one {<0>#</0> nieuwe medaille} other {<0>#</0> nieuwe "
+"medailles}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · {percentage}% van gebruikers hebben deze medaille"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · bereikt {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:501
 msgid "{medalName} video"
-msgstr ""
+msgstr "{medalName} video"
 
 #: frontend/src/js/views/profiles.js:355
 msgid "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {nog # medaille te gaan totdat je bij de {clubRank}"
+"% club behoort!} other {nog # medailles te gaan totdat je bij de {clubRank}% "
+"behoort!}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> medaille tot de <1/> <2/>} other {<0>#</"
+"0> medailles tot de <1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
-msgstr ""
+msgstr "{medalsToGoText} tot <0/>"
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
-msgstr ""
+msgstr "{mins, plural, one {# minuut} other {# minuten}}"
 
 #: frontend/src/js/views/badges.js:237
 msgid "{playerCount, plural, one {# player} other {# players}}"
-msgstr ""
+msgstr "{playerCount, plural, one {# speler} other {# spelers}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# ranked beatmap} other {# ranked beatmaps}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid "{releaseCount, plural, one {No medals obtained, while # new batch came out} other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Geen medailles behaald, terwijl # nieuwe reeks "
+"medailles uitkwam} other {Geen medailles behaald, terwijl # nieuwe reeks "
+"medailles uitkwam}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medaille behaald} "
+"other {<0>{achieved}</0>/<1>#</1> medailles behaald}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
-msgstr ""
+msgstr "{replayCount, plural, one {# replay bekeken} other {# replays bekeken}}"
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
-msgstr ""
+msgstr "{replyCount, plural, one {# Reacties} other {# Reacties}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{stdevHours, plural, one {# uur} other {# uren}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# abonnee} other {# abonnees}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:324
 msgid "{userCount, plural, one {# user (+{earnedCount})} other {# users (+{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# gebruiker (+{earnedCount})} other {# gebruikers "
+"(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, one {# gebruiker} other {# gebruikers}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other {<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage}%</0> van gebruikers · # gebruiker} "
+"other {<0>{percentage}%</0> van gebruikers · # gebruikers}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:335
@@ -345,7 +372,7 @@ msgstr ""
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: views/profiles_home.php:21
 msgid "An in-depth look at your osu! profile, with medals, timeline, goals, and more - now on INEX!"
@@ -1225,7 +1252,7 @@ msgstr ""
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Medailles nodig voor"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
@@ -2212,7 +2239,7 @@ msgstr ""
 #: views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Welkom bij"
 
 #: views/archive.php:91
 msgid "Welcome to <0/>"
