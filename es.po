@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-02 19:36+0000\n"
-"Last-Translator: aleph <albertotroko@gmail.com>\n"
+"PO-Revision-Date: 2026-12-03 02:26+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -493,13 +493,13 @@ msgstr "Volver a los carteles"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr ""
+msgstr "insignias"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr ""
+msgstr "Insignias"
 
 #: views/profiles.php:88
 msgid "Banners"
@@ -511,15 +511,15 @@ msgstr ""
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "Sugerencias de mapas"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
-msgstr ""
+msgstr "URL del mapa"
 
 #: views/medals.php:172
 msgid "Beatmaps"
-msgstr ""
+msgstr "Mapas"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
@@ -527,19 +527,19 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "¡Reporte de error enviado!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "¿Errores?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "¡No pudimos encontrar esa medalla!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr ""
+msgstr "¡No pudimos encontrar esa versión!"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -556,29 +556,31 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "Categoría"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "Cambiar medalla favorita"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Cambiar tema"
 
 #: views/archive.php:188
 msgid "Changelog"
-msgstr ""
+msgstr "Registro de cambios"
 
 #: views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
+"¡Explora todas las insignias de osu! y descubre qué jugadores las poseen y "
+"cuándo las obtuvieron!"
 
 #: views/profiles_home.php:11
 msgid ""
