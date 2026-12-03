@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 04:03+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"PO-Revision-Date: 2026-12-03 04:19+0000\n"
+"Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -15,7 +15,7 @@ msgstr ""
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr "在 {title} 的个人资料中"
+msgstr "在 {titlePossessive} 的个人资料中"
 
 #: views/badges.php:12
 msgid ", +{count} more"
@@ -163,7 +163,8 @@ msgstr "{rankedCount, plural, one {# 张上架谱面} other {# 张上架谱面}}
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
-msgstr ""
+msgstr "{releaseCount, plural, one {没有获得成就，# 批新成就出炉} other "
+"{没有获得成就，# 批新成就出炉}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -221,6 +222,8 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> "
+"位用户。} other {列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位用户。}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
@@ -815,7 +818,7 @@ msgstr "探索 INEX"
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
-msgstr ""
+msgstr "探索涵盖成就、作图、全模式表现分等维度的互动式玩家排行榜"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
@@ -861,7 +864,7 @@ msgstr "反馈已发送！"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "最少玩家在前"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -944,6 +947,9 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Goals 是用于跟踪 osu! "
+"进展的一种方式，从成就数量与表现分，到徽章与排名。选一个目标类型、设定目标、"
+"点击“添加”，我们就会持续更新你的进度，直到你达成目标、将其标为完成！"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
@@ -1242,11 +1248,11 @@ msgstr "谱面集"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr "标为已获得"
+msgstr "标注已获取"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "正在匹配六边形..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
@@ -1266,7 +1272,7 @@ msgstr "成就"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "成就趋势"
 
 #: views/profiles.php:220
 msgid "Medal History"
@@ -1336,7 +1342,7 @@ msgstr "最多下载"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "最多玩家在前"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
@@ -1530,7 +1536,7 @@ msgstr "Osekai Ranking · osu! 最好的备选排名"
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
-msgstr ""
+msgstr "Osekai Rankings 是查找 osu! 成就、上架谱面等替代排名的最佳去处！"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
@@ -2008,7 +2014,7 @@ msgstr "谢谢！我们很快会看看的。"
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
-msgstr ""
+msgstr "查找 osu! 成就、上架谱面等替代排名的最佳去处！"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
