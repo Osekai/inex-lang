@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"PO-Revision-Date: 2026-12-03 23:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -823,12 +823,13 @@ msgid "Explore the Medals"
 msgstr "Utforska medaljer"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
+#, fuzzy
 msgid "Extra Info"
-msgstr ""
+msgstr "Extra Info"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Favorit Medalj"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
