@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 04:19+0000\n"
+"PO-Revision-Date: 2026-12-03 05:36+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -110,8 +110,7 @@ msgid ""
 "medals</0> ({percentage}%)}}"
 msgstr ""
 "{medalCount, plural, one {<0># medalla</0> ({percentage}%)} other {<0># "
-"medallas</0> (\n"
-"{percentage}%)}}"
+"medallas</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -138,8 +137,7 @@ msgid ""
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
 "{medalsToGo, plural, one {# medalla hasta llegar al club del {clubRank}%!} "
-"other {# medallas hasta llegar al club del\n"
-"{clubRank}%!}}"
+"other {# medallas hasta llegar al club del {clubRank}%!}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
@@ -181,8 +179,7 @@ msgid ""
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medalla conseguida} "
-"other {<0>\n"
-"{achieved}</0>/<1>#</1> medallas conseguidas}}"
+"other {<0>{achieved}</0>/<1>#</1> medallas conseguidas}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -261,7 +258,7 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr "#<0/> Mundial"
+msgstr "#<0/> Global"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
@@ -277,7 +274,7 @@ msgstr "<0/> comentó en una medalla"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr "<0/> ha comentado una versión en el Archivo"
+msgstr "<0/> comentó en una versión en el Archivo"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
@@ -303,7 +300,7 @@ msgstr "<0>#{countryRank}</0> País"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr "<0>#{globalRank}</0> Mundial"
+msgstr "<0>#{globalRank}</0> Global"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
@@ -311,7 +308,7 @@ msgstr "<0>#{stdevCountry}</0> País"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr "<0>#{stdevGlobal}</0> Mundial"
+msgstr "<0>#{stdevGlobal}</0> Global"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
@@ -319,7 +316,7 @@ msgstr "<0>#{totalCountry}</0> País"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr "<0>#{totalGlobal}</0> Mundial"
+msgstr "<0>#{totalGlobal}</0> Global"
 
 #: views/retro_achiever.php:6
 msgid ""
@@ -369,11 +366,11 @@ msgstr "Añadir otro"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr "Añadir beatmap"
+msgstr "Añadir mapa"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr "Añadir Beatmap"
+msgstr "Añadir Mapa"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
@@ -383,16 +380,16 @@ msgstr "Añadir en {tipDate}"
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
-"Añade a alguien a Osekai - ¡tardarán entre 1-5 días en aparecer en las "
+"Añade a alguien a Osekai - ¡tardará entre 1 y 5 días en aparecer en las "
 "clasificaciones!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr "Añadir un punto en la línea de tiempo"
+msgstr "Añadir evento a la cronología"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr "Beatmap añadido!"
+msgstr "¡Mapa añadido!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
@@ -899,15 +896,15 @@ msgstr ""
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Encontrar un perfil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Encontrando la opción ideal para ti..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Encontrando tus medallas menos favoritas..."
 
 #: views/badges.php:69
 msgid "first achieved <0>2 years ago</0>"
