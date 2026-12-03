@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 15:36+0000\n"
+"PO-Revision-Date: 2026-12-03 17:36+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -208,15 +208,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# час} other {# часы}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr ""
+msgstr "{value} точности"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
-msgstr ""
+msgstr "{value} уровней"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid ""
@@ -224,6 +224,9 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {архивируем <0>#</0> версию osu! с {oldestYear} "
+"до наших дней} other {архивируем <0>#</0> версии osu! с {oldestYear} до "
+"наших дней}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -239,63 +242,65 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> прокомментировал(а) медаль"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> прокомментировал(а) версию в Архиве"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> оставил(а) комментарий в вашем профиле"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> ответил(а) на комментарий"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:68
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> ответил(а) на ваш комментарий"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage}%</0> игроков"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> Ранг по стране"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> Ранг по миру"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{stdevCountry}</0> Ранг по стране"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{stdevGlobal}</0> Ранг по миру"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{totalCountry}</0> Ранг по стране"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> Ранг по миру"
 
 #: views/retro_achiever.php:6
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
+"Список всех медалей, необходимых для получения медали \"Retro Achiever\" в "
+"Discord-сервере osu! Medal Hunters!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "от A до Z"
 
 #: views/profiles.php:142
 msgid "About"
@@ -303,15 +308,15 @@ msgstr ""
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "Аккаунт"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "Точность"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "Получено {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:356
 msgid "Achieved at {achievedAt}"
@@ -321,52 +326,54 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "Добавить"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "Добавить игрока"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "Добавить ещё"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "Добавить карту"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "Добавить Карту"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Добавить на {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
+"Добавьте кого-нибудь на Osekai - чтобы они отображались в рейтинге, "
+"потребуется от 1 до 5 дней!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Добавить точку таймлайна"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Добавить карту!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Добавить игрока в рейтинг"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Совет"
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
-msgstr ""
+msgstr "также известен(на) как {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
@@ -375,13 +382,15 @@ msgstr ""
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: views/profiles_home.php:21
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Глубокий анализ вашего профиля osu!, с медалями, таймлайном, целями и прочим "
+"- теперь на INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -422,20 +431,20 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:41
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Уверены, что хотите удалить этот пост?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:101
 msgid "around {number}"
-msgstr ""
+msgstr "около {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "арт от {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "На вершине."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
@@ -473,15 +482,15 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
-msgstr ""
+msgstr "URL карты"
 
 #: views/medals.php:172
 msgid "Beatmaps"
-msgstr ""
+msgstr "Карты"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "В лучшем случае ваши данные обновят <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -552,11 +561,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Смотрим ваши лучшие скоры..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Смотрим ваши худшие скоры..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -619,7 +628,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Продолжить"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
@@ -643,23 +652,23 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "Страна"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "Страна <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Ранг по стране"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Создать баннер"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Создать Баннер"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -756,7 +765,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "загрузки"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
@@ -772,7 +781,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Изменить точку таймлайна"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -828,7 +837,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Любимая Медаль"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
@@ -844,11 +853,11 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Фильтр"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Найти Профиль"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Finding the best match for you..."
@@ -864,7 +873,7 @@ msgstr ""
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Первым получил(а)"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
@@ -884,7 +893,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Режим"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -950,7 +959,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Поставил свой первый 727пп плей!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -993,7 +1002,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Насколько это было важно для вас?"
 
 #: views/home.php:189
 msgid "How to help"
@@ -1020,6 +1029,9 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Если вы хотите помочь проекту, зайдите на репозиторий на Github: <0>https://"
+"github.com/osekai/inex</0> или на Discord-сервер для разработчиков: <1>"
+"discord.gg/zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1036,7 +1048,7 @@ msgstr ""
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Видимо, вы наткнулись на страницу, которой не существует!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1044,23 +1056,23 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Присоединился к Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Присоединился к osu!"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "Перейти на скриншот"
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "язык"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "Язык"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
@@ -1118,7 +1130,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Уровень"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
@@ -1135,7 +1147,7 @@ msgstr ""
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "загрузка"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
@@ -1159,7 +1171,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Войдите для рекоммендаций по медалям!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
@@ -1187,11 +1199,11 @@ msgstr ""
 
 #: templates/page.php:199
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Войти через osu!"
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "Выйти"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -1205,12 +1217,12 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:83
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "создана {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Мапперы"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
@@ -1246,11 +1258,11 @@ msgstr ""
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "История Медалей"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Название Медали"
 
 #: views/medals.php:237
 msgid "Medal Owners"
@@ -1279,7 +1291,7 @@ msgstr ""
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Медали для Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
@@ -1404,23 +1416,23 @@ msgstr ""
 
 #: templates/page.php:123
 msgid "notifications"
-msgstr ""
+msgstr "уведомления"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "Уведомления"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "о нет, этой страницы не существует!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "О нет! Мы не смогли найти то, что вы искали!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "ОК"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
@@ -1510,15 +1522,15 @@ msgstr ""
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "Решения osu! медалей"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Наши рекомендации для вас"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Наша Команда"
 
 #: views/home.php:25
 msgid ""
@@ -1526,6 +1538,9 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"За годы предыдущая версия Osekai, также известная как \"Eclipse\", стала "
+"громоздкой и неподдерживаемой, и тогда мы решили, что переделать её того "
+"стоило!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -1595,7 +1610,7 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Предыдущая страница"
 
 #: php/Data/Home/Member.php:72
 msgid "Previously: {role}"
@@ -1640,15 +1655,15 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Рейтинговые очки"
 
 #: views/404.php:47
 msgid "rankings"
-msgstr ""
+msgstr "рейтинги"
 
 #: views/rankings.php:60
 msgid "Rankings"
-msgstr ""
+msgstr "Рейтинги"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
@@ -2036,7 +2051,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:197
 msgid "This translation is still in progress"
-msgstr ""
+msgstr "Этот перевод ещё в процессе"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
@@ -2107,7 +2122,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Неизвестный игрок"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2139,20 +2154,20 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Имя игрока"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Имя игрока или ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "игроки"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Игроки"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
@@ -2208,7 +2223,7 @@ msgstr ""
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Посмотреть в osu!"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2242,12 +2257,17 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Мы отслеживаем примерно 80 тысяч игроков, поэтому ранги от #{rankCutoff} "
+"неточные"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Мы постепенно обновляем данные osu! для всех, начиная с лучших игроков. "
+"Здесь показывается, когда ваша очередь. Изменения могут появиться и через "
+"несколько часов."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid ""
@@ -2380,7 +2400,7 @@ msgstr "У вас пока нет этой медали."
 
 #: frontend/src/js/ui/notifications.js:199
 msgid "You have no notifications!"
-msgstr "Здесь пока тихо"
+msgstr "Здесь пока тихо!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
@@ -2432,11 +2452,11 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr "Профиль"
+msgstr "Ваш профиль"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr "Профиль"
+msgstr "Ваш Профиль"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
