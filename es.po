@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 21:36+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1100,7 +1100,7 @@ msgstr "Información enviada con los informes de errores"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "¡Parece que te has topado con una página que no existe!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1237,11 +1237,11 @@ msgstr "¡Inicia sesión para ver si tienes esta medalla!"
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Inicia sesión para aportar una versión"
 
 #: views/archive.php:57
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "Inicia sesión para aportar versiones"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
@@ -1418,7 +1418,7 @@ msgstr "Ninguna medalla coincide con la búsqueda"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Sin medallas obtenidas"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
@@ -2203,7 +2203,7 @@ msgstr "El usuario ya existe"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "ID del usuario"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
