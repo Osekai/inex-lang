@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 11:36+0000\n"
+"PO-Revision-Date: 2026-12-03 13:36+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1136,11 +1136,11 @@ msgstr "Clasificaciones"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr "Deja un comentario"
+msgstr "Escribe un comentario"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Escribe una respuesta"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1148,12 +1148,14 @@ msgstr ""
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "¿Qué tal si volvemos al inicio...? O a otra aplicación. Tú decides:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
+"Volvamos al camino correcto. A continuación, te recomendamos algunas de "
+"nuestras páginas."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
@@ -1168,12 +1170,16 @@ msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"¡No tires la toalla todavía! Echa un vistazo a algunas de nuestras páginas "
+"recomendadas a continuación."
 
 #: views/404.php:29
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"No pasa nada... Echa un vistazo a otras de nuestras páginas. Tal vez podamos "
+"encontrar lo que buscas."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1191,11 +1197,11 @@ msgstr "Cargar Más"
 
 #: frontend/src/js/ui/notifications.js:208
 msgid "load more?"
-msgstr ""
+msgstr "¿cargar más?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "cargando"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
@@ -1207,7 +1213,7 @@ msgstr ""
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "Cargando..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:20
 msgid "Log in"
@@ -1239,7 +1245,7 @@ msgstr "Inicia sesión para Filtrar"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Inicia sesión para usar esta función"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
@@ -1339,11 +1345,11 @@ msgstr ""
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Medallas requeridas para Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Medallas por obtener"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
@@ -1387,11 +1393,11 @@ msgstr "Nombre"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "Da igual"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "¡Nuevas medallas han llegado!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
@@ -1400,11 +1406,11 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Página siguiente"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Ninguna medalla coincide con la búsqueda"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
@@ -1412,19 +1418,19 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "¡Aún no hay medallas!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:65
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Aún no hay recomendaciones"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Sin resultados"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Ningún usuario encontrado"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
@@ -1432,7 +1438,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:368
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Nadie en Osekai tiene aún esta medalla. ¡Vuelve más tarde!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1445,11 +1451,11 @@ msgstr "Normal"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "No es miembro de Osekai"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "No hay suficientes medallas para mostrar recomendaciones"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
@@ -1462,7 +1468,7 @@ msgstr "Nota (opcional)"
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Aún no hay nada aquí"
 
 #: templates/page.php:123
 msgid "notifications"
@@ -1470,7 +1476,7 @@ msgstr "notificaciones"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "Notificaciones"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
@@ -1482,7 +1488,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "VALE"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
@@ -1526,7 +1532,7 @@ msgstr ""
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "o haz clic aquí para subir"
 
 #: views/medals.php:248
 msgid ""
@@ -1548,7 +1554,7 @@ msgstr ""
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX es la nueva generación de Osekai. Descubre más"
 
 #: views/licences.php:80
 msgid ""
@@ -1572,7 +1578,7 @@ msgstr ""
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "Soluciones de medallas de osu!"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1595,7 +1601,7 @@ msgstr "Rendimiento"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Escoge una medalla favorita"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -1603,11 +1609,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Escoge tu medalla favorita"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Comentario fijado"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "Planning your medal getaway"
@@ -1619,7 +1625,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "tiempo de juego"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
@@ -1637,7 +1643,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "Por favor, asegúrate de que la URL sea correcta"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
@@ -1657,7 +1663,7 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Página anterior"
 
 #: php/Data/Home/Member.php:72
 msgid "Previously: {role}"
@@ -1665,11 +1671,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "Prioridad"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Política de privacidad"
 
 #: templates/page.php:108
 msgid "process state"
@@ -1677,11 +1683,11 @@ msgstr ""
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Perfil"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
-msgstr ""
+msgstr "Enlaces del perfil"
 
 #: views/404.php:48
 msgid "profiles"
@@ -1689,20 +1695,20 @@ msgstr "perfiles"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr ""
+msgstr "Inicio de perfiles"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "Clasificación"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr ""
+msgstr "mapas ranked"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Puntuación clasificada"
 
 #: views/404.php:47
 msgid "rankings"
@@ -1710,7 +1716,7 @@ msgstr "clasificaciones"
 
 #: views/rankings.php:60
 msgid "Rankings"
-msgstr ""
+msgstr "Clasificaciones"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
@@ -1719,11 +1725,11 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "Medalla más rara"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "Medallas más raras"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
@@ -1792,15 +1798,15 @@ msgstr "Repeticiones"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
-msgstr ""
+msgstr "repeticiones vistas"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Respuestas"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Responder"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:150
@@ -1813,7 +1819,7 @@ msgstr "Reportar el comentario de {reportedUsername}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:154
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "Reportar {songTitle}"
 
 #: templates/page.php:148
 msgid "report a bug"
@@ -1829,7 +1835,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Reportar errores"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
@@ -1837,13 +1843,13 @@ msgstr ""
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "Reintentar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Guardar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
@@ -1851,11 +1857,11 @@ msgstr "¡Se ha guardado tu cartel!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "¡Guardando cambios!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:225
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Capturas de pantalla {screenshotNumber}"
 
 #: views/archive.php:50 views/medals.php:32
 msgid "search"
@@ -1883,11 +1889,11 @@ msgstr "Enviar"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "Enviando reporte de error"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "Enviando feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
@@ -1905,7 +1911,7 @@ msgstr "Ajustes"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Mostrar todo"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -1949,7 +1955,7 @@ msgstr ""
 
 #: views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Personal"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
@@ -2003,7 +2009,7 @@ msgstr "Suscriptores"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Sugerencias / Feedback"
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
@@ -2024,7 +2030,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "¡Gracias por tu feedback!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:162
@@ -2033,7 +2039,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "¡Gracias! Le echaremos un vistazo pronto."
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2057,7 +2063,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
@@ -2098,11 +2104,11 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:197
 msgid "This translation is still in progress"
-msgstr ""
+msgstr "Esta traducción sigue en progreso"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Este usuario no existe"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
@@ -2118,7 +2124,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Hoy"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
@@ -2127,11 +2133,11 @@ msgstr "Total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "precisión total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "nivel total"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
@@ -2142,7 +2148,7 @@ msgstr "pp total"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Escribe aquí..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
@@ -2157,7 +2163,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Desconocido"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
@@ -2165,15 +2171,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "País desconocido"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Usuario desconocido"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Sin clasificar"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
@@ -2181,15 +2187,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "Usuario {userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "El usuario ya existe"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
@@ -2197,15 +2203,15 @@ msgstr ""
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Usuario no encontrado"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Nombre de usuario"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Nombre de usuario o ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2250,7 +2256,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "usando tema {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
@@ -2258,11 +2264,11 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "versiones archivadas"
 
 #: views/archive.php:206 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 #: views/badges.php:4
 msgid "view (almost) all of osu!'s badges"
@@ -2270,11 +2276,11 @@ msgstr ""
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Ver en osu!"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "¡Ver esta versión!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
@@ -2357,16 +2363,16 @@ msgstr ""
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "¡Bienvenido de nuevo a Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Bienvenido a"
 
 #: views/archive.php:91
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Bienvenido a <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
@@ -2378,7 +2384,7 @@ msgstr "¡Bienvenido al nuevo Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "¿Qué son los objetivos?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2386,7 +2392,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "¿Qué ha pasado?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
@@ -2394,11 +2400,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "¿Cuál es el problema?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "¿Cuál es tu idea?"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
@@ -2478,7 +2484,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr ""
+msgstr "No estás en la cola."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
