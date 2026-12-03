@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 05:36+0000\n"
+"PO-Revision-Date: 2026-12-03 15:36+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -741,7 +741,7 @@ msgstr "Hapus"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr "Hapus tujuan"
+msgstr "Hapus goal"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -749,7 +749,7 @@ msgstr "Hapus banner ini?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr "Hapus tujuan ini?"
+msgstr "Hapus goal ini?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -972,9 +972,9 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
-"Tujuan adalah cara untuk melihat apa yang sedang kamu upayakan di osu!, "
-"mulai dari jumlah medali dan pp hingga lencana serta peringkat. Pilih jenis "
-"tujuan, tetapkan target, lalu tekan tombol tambah; kami akan terus "
+"Tujuan (Goals) adalah cara untuk melihat apa yang sedang kamu upayakan di "
+"osu!, mulai dari jumlah medali dan pp hingga lencana serta peringkat. Pilih "
+"jenis tujuan, tetapkan target, lalu tekan tombol tambah; kami akan terus "
 "memperbarui progresmu dan menandainya sebagai selesai saat kamu mencapainya!"
 
 #: views/archive.php:55
@@ -2443,7 +2443,7 @@ msgstr "Selamat datang di Osekai terbaru!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr "Apa itu goals?"
+msgstr "Apa itu tujuan (goals)?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2552,7 +2552,7 @@ msgstr "Kamu tidak berada di dalam antrian."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr "Tujuan {goalValue} {typeName} akan dihapus selamanya."
+msgstr "Goal {goalValue} {typeName} akan dihapus selamanya."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
