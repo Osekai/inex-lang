@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 04:03+0000\n"
+"PO-Revision-Date: 2026-12-03 04:19+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -37,8 +37,8 @@ msgstr "{badgeCount, plural, one {# insignia} other {# insignias}}"
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
-"{bannerName} desaparecerá para siempre, y cualquiera de sus enlaces dejarán "
-"de funcionar."
+"{bannerName} desaparecerá para siempre, y todos sus enlaces dejarán de "
+"funcionar."
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -820,7 +820,7 @@ msgstr "Editar"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr "Editar evento de la línea temporal"
+msgstr "Editar evento de la cronología"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
