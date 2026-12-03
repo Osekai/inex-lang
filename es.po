@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 02:26+0000\n"
+"PO-Revision-Date: 2026-12-03 03:20+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -587,20 +587,24 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"¡Echa un vistazo a Osekai Profiles! Incluye estadísticas, medallas, "
+"objetivos, cronologías y mucho más para todos los usuarios de osu!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"¡Echa un vistazo al perfil de {username} en Osekai! ¡Incluye estadísticas, "
+"medallas, objetivos, cronología y mucho más!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Comprobando tus mejores rangos..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Comprobando tus peores rangos..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
