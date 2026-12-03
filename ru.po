@@ -1,16 +1,22 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-03 09:36+0000\n"
+"Last-Translator: spbeast <etbeast177@gmail.com>\n"
+"Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
+">\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "в профиле {titlePossessive}"
 
 #: views/badges.php:12
 msgid ", +{count} more"
@@ -18,11 +24,11 @@ msgstr ""
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(текст лицензии не найден)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(в день релиза!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
