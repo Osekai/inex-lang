@@ -1,11 +1,16 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"Language-Team: Spanish (Mexico) <http://weblate.untone.uk/projects/"
+"osekai-inex/web/es_MX/>\n"
 "Language: es_MX\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
@@ -554,7 +559,7 @@ msgstr ""
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Aplicaciones Clásicas/Eclipse"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
@@ -601,7 +606,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Completado <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -1022,7 +1027,7 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
 #: frontend/src/js/utils/timeago.js:155
 msgid "in {duration}"
-msgstr ""
+msgstr "en {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
