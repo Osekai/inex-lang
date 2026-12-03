@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 05:36+0000\n"
+"PO-Revision-Date: 2026-12-03 06:24+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -265,10 +265,9 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> Land"
 
 #: frontend/src/js/views/profiles.js:339
-#, fuzzy
 msgid "<0>#{globalRank}</0> Global"
 msgstr "<0>#{globalRank}</0> Global"
 
@@ -277,7 +276,6 @@ msgid "<0>#{stdevCountry}</0> Country"
 msgstr "<0>#{stdevCountry}</0> Land"
 
 #: frontend/src/js/views/profiles.js:273
-#, fuzzy
 msgid "<0>#{stdevGlobal}</0> Global"
 msgstr "<0>#{stdevGlobal}</0> Global"
 
@@ -286,7 +284,6 @@ msgid "<0>#{totalCountry}</0> Country"
 msgstr "<0>#{totalCountry}</0> Land"
 
 #: frontend/src/js/views/profiles.js:287
-#, fuzzy
 msgid "<0>#{totalGlobal}</0> Global"
 msgstr "<0>#{totalGlobal}</0> Global"
 
@@ -306,11 +303,11 @@ msgstr ""
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "Konto"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "Träffsäkerhet"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
@@ -324,7 +321,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "Lägg till"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
@@ -332,15 +329,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "Lägg till en till"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "Lägg till beatmap"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "Lägg till Beatmap"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
@@ -369,7 +366,7 @@ msgstr ""
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
-msgstr ""
+msgstr "även känd som {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
@@ -430,7 +427,7 @@ msgstr ""
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:101
 msgid "around {number}"
-msgstr ""
+msgstr "ungefär {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
@@ -480,7 +477,7 @@ msgstr ""
 
 #: views/medals.php:172
 msgid "Beatmaps"
-msgstr ""
+msgstr "Beatmaps"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
@@ -496,11 +493,11 @@ msgstr ""
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "Kan inte hitta den medaljen!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr ""
+msgstr "Kan inte hitta den versionen!"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -521,15 +518,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "Kategori"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "Byt favorit medalj"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Byt tema"
 
 #: views/archive.php:188
 msgid "Changelog"
@@ -594,7 +591,7 @@ msgstr ""
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "Kommentarer"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
@@ -606,11 +603,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Avklarad"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Avklarad <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -618,7 +615,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "Kontakta Oss"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
@@ -634,11 +631,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Kopiera"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Kopiera Länk"
 
 #: views/home.php:142
 msgid "Core Contributors"
@@ -646,15 +643,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "Land"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "Land <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Nationell Rank"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -909,11 +906,11 @@ msgstr ""
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Global <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Global Rank"
 
 #: views/profiles.php:158
 msgid "Goals"
@@ -1536,7 +1533,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Välj en favorit medalj"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -1544,7 +1541,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Välj din favorit medalj"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
@@ -1560,11 +1557,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "speltid"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Speltid"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
@@ -1598,7 +1595,7 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Förra sidan"
 
 #: php/Data/Home/Member.php:72
 msgid "Previously: {role}"
@@ -1618,15 +1615,15 @@ msgstr ""
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
-msgstr ""
+msgstr "Profil länkar"
 
 #: views/404.php:48
 msgid "profiles"
-msgstr ""
+msgstr "profiler"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
@@ -1634,12 +1631,12 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "Rank"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr ""
+msgstr "ranked maps"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
@@ -1655,7 +1652,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "Sällsyntast först"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
@@ -1688,7 +1685,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr ""
+msgstr "Reach <0>#{value}</0> Global Rank"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
@@ -2106,7 +2103,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "Ukänt land"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
