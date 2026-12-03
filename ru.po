@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"PO-Revision-Date: 2026-12-03 23:36+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -32,12 +32,15 @@ msgstr "(в день релиза!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr "{badgeCount, plural, one {# значок} other {# значка}}"
+msgstr ""
+"{badgeCount, plural, one {# значок} few {# значка} many {# значков} other {# "
+"значков}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"Баннер {bannerName} будет удалён, и все ссылки на него перестанут работать."
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -46,12 +49,17 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Earn <0>#</0> Значок} few {Earn <0>#</0> Значка} many {"
+"Earn <0>#</0> Значков} other {Earn <0>#</0> Значков}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Получить <0>#</0> SS Ранк} few {Получить <0>#</0> SS "
+"Ранка} many {Получить <0>#</0> SS Ранков} other {Получить <0>#</0> SS "
+"Ранков}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -87,6 +95,8 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 msgstr ""
+"{lovedCount, plural, one {# loved карта} few {# loved карты} many {# loved "
+"карт} other {# loved карт}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:205
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
@@ -102,23 +112,24 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
-"{medalCount, plural, one {<0># медаль</0> ({percentage}%)} other {<0># "
+"{medalCount, plural, one {<0># медаль</0> ({percentage}%)} few {<0># медали</"
+"0> ({percentage}%)} many {<0># медалей</0> ({percentage}%)} other {<0># "
 "медалей</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
-"{medalCount, plural, one {<0>#</0> новая медаль} two {<0>#</0> новых медали} "
-"other {<0>#</0> новых медалей}}"
+"{medalCount, plural, one {<0>#</0> новая медаль} few {<0>#</0> новых медали} "
+"many {<0>#</0> новых медалей} other {<0>#</0> новых медалей}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · есть у {percentage}% игроков"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · получена {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:501
 msgid "{medalName} video"
@@ -156,6 +167,8 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
 msgstr ""
+"{rankedCount, plural, one {# ranked карта} few {# ranked карты} many {# "
+"ranked карт} other {# ranked карт}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
@@ -168,9 +181,9 @@ msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
-"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> медаль получена} two "
-"{<0>{achieved}</0>/<1>#</1> медали получено} few {<0>{achieved}</0>/<1>#</1> "
-"медали получено} other {<0>{achieved}</0>/<1>#</1> медалей получено}}"
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> медаль получена} few "
+"{<0>{achieved}</0>/<1>#</1> медали получено} many {<0>{achieved}</0>/<1>#</"
+"1> медалей получено} other {<0>{achieved}</0>/<1>#</1> медалей получено}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -183,6 +196,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
 msgstr ""
+"{stdevHours, plural, one {# час} few {# часа} many {# часов} other {# часов}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
@@ -193,8 +207,8 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# игрок (+{earnedCount})} other {# игрока (+\n"
-"{earnedCount})}}"
+"{userCount, plural, one {# игрок (+{earnedCount})} other {# игрока "
+"(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -206,9 +220,9 @@ msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
-"{userCount, plural, one {<0>{percentage}%</0> игроков · # игрок} two "
-"{<0>{percentage}%</0> игроков · # игрока} other {<0>{percentage}%</0> "
-"игроков · # игроков}}"
+"{userCount, plural, one {<0>{percentage}%</0> игроков · # игрок} few "
+"{<0>{percentage}%</0> игроков · # игрока} many {<0>{percentage}%</0> игроков "
+"· # игроков} other {<0>{percentage}%</0> игроков · # игроков}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:335
@@ -222,12 +236,15 @@ msgid ""
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
 "{userCount, plural, one {Этот список содержит <0>{maxAdoption}</0> из <1>#</"
-"1> игрока с этой медалью.} other {Этот список содержит <0> {maxAdoption}</0> "
-"из <1>#</1> игроков с этой медалью.}}"
+"1> игрока с этой медалью.} few {Этот список содержит <0>{maxAdoption}</0> из "
+"<1>#</1> игрока с этой медалью.} many {Этот список содержит "
+"<0>{maxAdoption}</0> из <1>#</1> игроков с этой медалью.} other {Этот список "
+"содержит <0> {maxAdoption}</0> из <1>#</1> игроков с этой медалью.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr "{value, plural, one {# час} other {# часы}}"
+msgstr ""
+"{value, plural, one {# час} few {# часа} many {# часов} other {# часов}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
@@ -396,7 +413,7 @@ msgstr "также известен(на) как {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "Также мне можно написать на почту: archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
@@ -517,7 +534,7 @@ msgstr ""
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "Баги?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
@@ -546,7 +563,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "Категория"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -637,7 +654,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Выполнено <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -830,7 +847,7 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr "Изучить рейтинги osu!"
+msgstr "Изучить рейтинги"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
@@ -1042,7 +1059,7 @@ msgstr "Насколько это было важно для вас?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Как помочь"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1058,6 +1075,8 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Если вы обнаружили баги, пожалуйста, сообщите о них в нашем репозитории на "
+"GitHub: <0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1284,7 +1303,7 @@ msgstr ""
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "медаль"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
@@ -1333,7 +1352,7 @@ msgstr "Медали для Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Недостигнутые медали"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
@@ -1354,7 +1373,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Самые частые"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
@@ -1474,7 +1493,7 @@ msgstr "ОК"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Сначала старые"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
@@ -1549,6 +1568,8 @@ msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai построен на множестве open source проектов. Спасибо всем, кто над "
+"ними работает!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1585,8 +1606,8 @@ msgid ""
 "the effort!"
 msgstr ""
 "За годы предыдущая версия Osekai, также известная как \"Eclipse\", стала "
-"громоздкой и неподдерживаемой, и тогда мы решили, что переделать её того "
-"стоило!"
+"громоздкой и неподдерживаемой, и тогда мы решили, что переделать её стоит "
+"того!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -1618,7 +1639,7 @@ msgstr "Количество игроков"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr "Время игры"
+msgstr "время игры"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
@@ -1699,11 +1720,11 @@ msgstr "Ранг"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr "Ranked карты"
+msgstr "Ранкнутые (Ranked) карты"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr "Рейтинговые очки"
+msgstr "Рейтинговых очков"
 
 #: views/404.php:47
 msgid "rankings"
@@ -1715,7 +1736,7 @@ msgstr "Рейтинги"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "Самые редкие"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
@@ -1740,7 +1761,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "Достигнуть <0>{value}</0>{typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
@@ -2055,6 +2076,8 @@ msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Самый простой способ - присоединиться к <0>Discord серверу Osekai</0> или "
+"написать мне (Tanza) прямо через Discord: @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2119,7 +2142,7 @@ msgstr "Таймлайн"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Сегодня"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
@@ -2194,7 +2217,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "ID игрока"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
@@ -2251,7 +2274,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "используя тему {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
@@ -2442,7 +2465,7 @@ msgid ""
 "accuracy!"
 msgstr ""
 "Это можно использовать для добавления новых значков в раздел Значки или "
-"повысить точность данных!"
+"чтобы повысить точность данных!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
