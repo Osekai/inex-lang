@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 01:36+0000\n"
+"PO-Revision-Date: 2026-12-03 02:26+0000\n"
 "Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
@@ -31,7 +31,7 @@ msgstr "(在发布时！)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr "个主页徽章"
+msgstr "{badgeCount, plural, one {# 个主页徽章} other {# 个主页徽章}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -44,8 +44,8 @@ msgstr "{count, plural, one {# 名玩家} other {# 名玩家}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
-msgstr ""
-"{count, plural, one {获得 <0>#</0> 枚奖牌} other {获得 <0>#</0> 枚奖牌}}"
+msgstr "{count, plural, one {获得 <0>#</0> 枚主页徽章} other {获得 <0>#</0> "
+"枚主页徽章}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -88,7 +88,9 @@ msgstr ""
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr "张社区喜爱 (Loved) 谱面"
+msgstr ""
+"{lovedCount, plural, one {# 张社区喜爱 (Loved) 谱面} other {# 张社区喜爱 "
+"(Loved) 谱面}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:205
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
@@ -97,18 +99,20 @@ msgstr ""
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr "个成就"
+msgstr "{medalCount, plural, one {# 项成就} other {# 项成就}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
-msgstr "<0># 项成就</0> ({percentage}%)"
+msgstr ""
+"{medalCount, plural, one {<0># 项成就</0> ({percentage}%)} other {<0># "
+"项成就</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {<0>#</0> 项新成就} other {<0>#</0> 项新成就}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
@@ -133,10 +137,12 @@ msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {还需 <0>#</0> 项成就 <1/> <2/>} other {还需 <0>#</"
+"0> 项成就 <1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
-msgstr ""
+msgstr "还需 {medalsToGoText} 项 <0/>"
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
@@ -162,8 +168,8 @@ msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
-"{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {已"
-"达成成就 <0>{achieved}</0>/<1>#</1>}}"
+"{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {"
+"已达成成就 <0>{achieved}</0>/<1>#</1>}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -190,7 +196,7 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, one {# 用户} other {# 用户}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
@@ -239,7 +245,7 @@ msgstr "成就达成率"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/> 达成率"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
@@ -265,7 +271,7 @@ msgstr "<0/> 回复了你的评论"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "用户占比 <0>{percentage}%</0>"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
@@ -277,7 +283,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr "国家/地区排名 <0>#{stdevCountry}</0>"
+msgstr "地区排名 <0>#{stdevCountry}</0>"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
@@ -285,7 +291,7 @@ msgstr "全球排名 <0>#{stdevGlobal}</0>"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr "<0>#{totalCountry}</0> 地区排名"
+msgstr "地区排名 <0>#{totalCountry}</0>"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
@@ -315,7 +321,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "达成于 {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:356
 msgid "Achieved at {achievedAt}"
@@ -345,7 +351,7 @@ msgstr "添加谱面"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr "添加于 {tipDate}"
+msgstr "在 {tipDate} 添加"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -393,7 +399,7 @@ msgstr ""
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "存档"
 
 #: views/archive.php:53
 msgid "Archive Home"
@@ -455,7 +461,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr "奖牌"
+msgstr "主页徽章"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
@@ -469,11 +475,11 @@ msgstr "横幅"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "点赞谱面推荐"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "谱面推荐"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -655,7 +661,7 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr "国家/地区排名"
+msgstr "地区排名"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -676,7 +682,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
@@ -888,7 +894,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "游戏模式"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -954,7 +960,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "第一次获得 727pp！"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -993,7 +999,7 @@ msgstr "高"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "主页"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
@@ -1095,7 +1101,7 @@ msgstr ""
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "让我们回到主页……或者其他地方，你来决定："
 
 #: views/404.php:30
 msgid ""
@@ -1104,7 +1110,7 @@ msgstr ""
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "让我们重回正轨！"
 
 #: views/404.php:21
 msgid "let's get you back on track."
@@ -1114,7 +1120,7 @@ msgstr ""
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
-msgstr ""
+msgstr "先别放弃希望。从下面的推荐页面中选一个吧。"
 
 #: views/404.php:29
 msgid ""
@@ -1241,7 +1247,7 @@ msgstr ""
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "成就"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
@@ -1253,7 +1259,7 @@ msgstr ""
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "成就历史"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
@@ -1265,7 +1271,7 @@ msgstr ""
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "成就"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1290,7 +1296,7 @@ msgstr ""
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "待达成成就"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
@@ -1311,7 +1317,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "最常见的在前"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
@@ -1323,16 +1329,16 @@ msgstr ""
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "最多查看"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "没事了"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
@@ -1341,7 +1347,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "新的在前"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
@@ -1419,11 +1425,11 @@ msgstr "通知"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "棍母"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "正在探寻未知领域！"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
@@ -1463,11 +1469,11 @@ msgstr ""
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "糟了！什么也没有！"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "哎呀，没有这个页面 >W<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
@@ -1544,7 +1550,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "选择一个最喜欢的成就"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -1634,10 +1640,8 @@ msgid "Profile links"
 msgstr "个人资料链接"
 
 #: views/404.php:48
-#, fuzzy
-#| msgid "Your profile"
 msgid "profiles"
-msgstr "你的个人资料"
+msgstr "资料"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
@@ -1658,7 +1662,7 @@ msgstr "计分成绩总分"
 
 #: views/404.php:47
 msgid "rankings"
-msgstr ""
+msgstr "排行榜"
 
 #: views/rankings.php:60
 msgid "Rankings"
@@ -1666,20 +1670,20 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "最稀有的在前"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "最稀有的成就"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "最稀有的成就"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "稀有度"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
@@ -1687,7 +1691,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr ""
+msgstr "达成 <0>{value}%</0> 的成就"
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
@@ -1695,15 +1699,15 @@ msgstr "达到 <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr ""
+msgstr "达到地区排名 <0>#{value}</0>"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr ""
+msgstr "达到全球排名 <0>#{value}</0>"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
-msgstr ""
+msgstr "达到 <0>{value}</0> 级"
 
 #: views/archive.php:117
 msgid "Recently Added"
@@ -1795,7 +1799,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
@@ -1861,7 +1865,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "向别人展示你最骄傲的成就"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
@@ -2336,7 +2340,7 @@ msgstr "你预期会发生什么？（选填）"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "发生了什么？"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
@@ -2360,7 +2364,7 @@ msgstr "当访问玩家链接时打开哪个"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "我们在哪儿？"
 
 #: views/404.php:13
 msgid "where've you ended up?"
