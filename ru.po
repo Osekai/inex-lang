@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 09:36+0000\n"
+"PO-Revision-Date: 2026-12-03 11:36+0000\n"
 "Last-Translator: spbeast <etbeast177@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -69,7 +69,7 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
 msgid "{duration} ago"
-msgstr ""
+msgstr "{duration} назад"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -77,7 +77,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} получено"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
@@ -2372,45 +2372,47 @@ msgstr ""
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
-msgstr ""
+msgstr "В вашей хронологии пока нет записей, нажмите, чтоб добавить!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "У вас пока нет этой медали."
 
 #: frontend/src/js/ui/notifications.js:199
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Здесь пока тихо"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Медаль получена!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"В баннере «{bannerName}» есть несохраненные изменения. При открытии другого "
+"баннера они будут потеряны."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "Здесь пока пусто — нажмите «Изменить», чтобы рассказать о себе!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Войдите в аккаунт для просмотра рейтинговой таблицы!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "похоже, вы заблудились!"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Ваша позиция в очереди: {position}."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Вы не стоите в очереди."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2418,11 +2420,11 @@ msgstr ""
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "У вашего аккаунта сейчас нет прав для этого действия."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Раздел «О себе» должен содержать не более {maxLength} символов"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Your medal date awaits..."
@@ -2430,20 +2432,20 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr ""
+msgstr "Профиль"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Профиль"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Профиль в osu!"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Фото Профиля"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "от Z до A"
