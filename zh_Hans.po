@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 02:26+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"PO-Revision-Date: 2026-12-03 02:56+0000\n"
+"Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -31,7 +31,7 @@ msgstr "(在发布时！)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr "{badgeCount, plural, one {# 个主页徽章} other {# 个主页徽章}}"
+msgstr "{badgeCount, plural, other {# 个主页徽章}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -62,11 +62,11 @@ msgstr ""
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, other {# 天}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, other {# 次下载}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
@@ -181,7 +181,7 @@ msgstr "{replyCount, plural, one {# 条回复} other {# 条回复}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{stdevHours, plural, other {# 小时}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
@@ -249,19 +249,19 @@ msgstr "<0/> 达成率"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> 评论了成就"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> 评论了存档版本"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> 评论了你的资料"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> 回复了评论"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
@@ -391,11 +391,11 @@ msgstr "名人堂"
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
-msgstr ""
+msgstr "深度分析你的 osu! 资料，成就、时间线、目标等等——都在 INEX！"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "我们还应该知道什么？（可选）"
 
 #: views/404.php:49
 msgid "archive"
@@ -403,31 +403,31 @@ msgstr "存档"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr ""
+msgstr "存档首页"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
-msgstr ""
+msgstr "存档者："
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "由 {archiverName} 存档"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
-msgstr ""
+msgstr "由 <0/> 存档"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "未知存档者"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "存档者"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "保存从 2007 年至今的 osu! 版本"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:41
@@ -437,7 +437,7 @@ msgstr "你确定要删除这篇帖子吗？"
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:101
 msgid "around {number}"
-msgstr ""
+msgstr "约 {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
@@ -495,7 +495,7 @@ msgstr "最好的情况下，处理时间<0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "问题报告已发送！"
 
 #: views/home.php:192
 msgid "Bugs?"
@@ -507,7 +507,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr ""
+msgstr "找不到版本！"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -552,13 +552,15 @@ msgstr ""
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
-msgstr ""
+msgstr "试试 Osekai Profiles！有统计数据、成就、目标、时间线，还有更多，所有 osu! "
+"用户都可以！"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
-msgstr ""
+msgstr "看看 {username} 的 Osekai Profiles "
+"页面！有统计数据、成就、目标、时间线，还有更多！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your best scores..."
@@ -596,7 +598,7 @@ msgstr ""
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "即将推出！"
 
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
@@ -722,59 +724,59 @@ msgstr "删除此目标？"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "删除该时间线节点？"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:44
 msgid "Deleting"
-msgstr ""
+msgstr "正在删除"
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "放弃"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "放弃更改？"
 
 #: views/404.php:28
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
-msgstr ""
+msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "完成"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "下载"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "从 Osekai 服务器下载"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "下载链接"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "次下载"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "拖拽图片至此处"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "松开上传？"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -782,11 +784,11 @@ msgstr "编辑"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "编辑时间线节点"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "发送问题报告时出错"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
@@ -846,7 +848,7 @@ msgstr "请求功能 / 其他反馈"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "反馈已发送！"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -854,7 +856,7 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "过滤"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -898,7 +900,7 @@ msgstr "游戏模式"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "拿到 60 个成就，我们会给你点惊喜！"
 
 #: views/home.php:61
 msgid ""
@@ -936,27 +938,27 @@ msgstr ""
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "发现没存档的版本？发给我们吧！"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "有 osu! 旧版本？"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
-msgstr ""
+msgstr "发现我们没有的 osu! 版本？发条链接，我们会看。拜托尽量添加你所知的来源信息！"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
-msgstr ""
+msgstr "对新功能、UI 改善有想法，或者只是想问个好？我们都很乐意听！"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "了解"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
@@ -990,7 +992,7 @@ msgstr "嗨！想联系我们吗？"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "隐藏已获取"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1011,12 +1013,12 @@ msgstr "如何提供帮助"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "你的 {readableType} 使用体验如何？"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
+msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
 #: views/home.php:193
 msgid ""
@@ -1036,7 +1038,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "重要"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
 #: frontend/src/js/utils/timeago.js:155
@@ -1049,11 +1051,11 @@ msgstr ""
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "你似乎碰上了不存在的页面！"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "它将会永远消失。"
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
@@ -1065,7 +1067,7 @@ msgstr "加入 osu! 于"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "跳转到截图"
 
 #: templates/page.php:94
 msgid "language"
@@ -1126,7 +1128,7 @@ msgstr "先别放弃希望。从下面的推荐页面中选一个吧。"
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
-msgstr ""
+msgstr "别急。看看下面这些页面，说不定能找到你想要的东西。"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1140,11 +1142,11 @@ msgstr "许可协议"
 
 #: frontend/src/js/views/medals/MedalsUI.js:373
 msgid "Load More"
-msgstr ""
+msgstr "加载更多"
 
 #: frontend/src/js/ui/notifications.js:208
 msgid "load more?"
-msgstr ""
+msgstr "加载更多？"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
@@ -1164,43 +1166,43 @@ msgstr "加载中..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:20
 msgid "Log in"
-msgstr ""
+msgstr "登录"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "登录"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "登录以获得成就推荐！"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "登录以查看你有没有该成就！"
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "登录以提交版本"
 
 #: views/archive.php:57
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "登录以提交版本"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "登录以使用过滤功能"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "登录以使用该功能"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "登录以查看 & 编辑你的资料"
 
 #: templates/page.php:199
 msgid "Log in with osu!"
-msgstr ""
+msgstr "用 osu! 登录"
 
 #: templates/page.php:196
 msgid "Log Out"
@@ -1223,15 +1225,15 @@ msgstr "谱师：{mapperName}"
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "谱师"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "谱面集"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "标为已获得"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Matching Hexagons..."
@@ -1305,7 +1307,7 @@ msgstr "中"
 
 #: views/archive.php:197
 msgid "Mirrors"
-msgstr ""
+msgstr "镜像站"
 
 #: views/home.php:162
 msgid "Moderators"
@@ -1313,7 +1315,7 @@ msgstr "版主"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "更多信息"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
@@ -1342,7 +1344,7 @@ msgstr "没事了"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "新成就都在这！"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
@@ -1351,7 +1353,7 @@ msgstr "新的在前"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "下一页"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1363,23 +1365,23 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "还没有成就！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:65
 msgid "No recommendations yet"
-msgstr ""
+msgstr "暂无推荐"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "未找到结果"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "未找到用户"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
-msgstr ""
+msgstr "还没有版本！"
 
 #: frontend/src/js/views/medals/MedalsUI.js:368
 msgid "Nobody on Osekai has this medal yet, check back later!"
@@ -1396,24 +1398,24 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "不是 Osekai 成员"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "成就不足，暂无法显示推荐"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "未登录"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "备注（可选）"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "这里还什么都没有"
 
 #: templates/page.php:123
 msgid "notifications"
@@ -1433,7 +1435,7 @@ msgstr "正在探寻未知领域！"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "好"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
@@ -1457,15 +1459,15 @@ msgstr ""
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "不好，似乎哪里走错了！"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "不好，页面不存在！"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "哦不，走错路了！"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
@@ -1477,7 +1479,7 @@ msgstr "哎呀，没有这个页面 >W<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "或者点击这里上传"
 
 #: views/medals.php:248
 msgid ""
@@ -1501,17 +1503,17 @@ msgstr "Osekai 自 2019 "
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX 是 Osekai 的下一代版本。了解更多"
 
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
-msgstr ""
+msgstr "Osekai 使用了很多开源软件。感谢这些软件的每位开发者！"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Ranking · osu! 最好的备选排名"
 
 #: views/rankings_home.php:14
 msgid ""
@@ -1546,7 +1548,7 @@ msgstr "近年来，旧版 Osekai（也叫 "
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "表现分"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
