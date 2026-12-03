@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 02:56+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -58,7 +58,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
-msgstr ""
+msgstr "{days, plural, one {(发布后 # 天)} other {(发布后 # 天)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
@@ -2104,7 +2104,7 @@ msgstr ""
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "呃……死胡同"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
