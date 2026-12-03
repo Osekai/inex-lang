@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 02:56+0000\n"
-"Last-Translator: CloneWith <clonewith@qq.com>\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -457,7 +457,7 @@ msgstr "返回"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "回到横幅"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
@@ -1584,7 +1584,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "请尽可能详细描述此 Bug"
 
 #: views/rankings_home.php:30
 msgid ""
@@ -1795,7 +1795,7 @@ msgstr ""
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "重试"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
@@ -1805,7 +1805,7 @@ msgstr "保存"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "已保存你的横幅！"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
@@ -1837,7 +1837,7 @@ msgstr "搜索你的成就..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "发送"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
@@ -1851,7 +1851,7 @@ msgstr ""
 msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
-msgstr ""
+msgstr "发送报告将包含你的浏览器、系统和设备信息。"
 
 #: templates/page.php:120
 msgid "settings"
@@ -1891,7 +1891,7 @@ msgstr ""
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "抱歉，需要启用 Javascript 才能访问此页面！"
 
 #: frontend/src/js/elements/comments-section.js:436
 msgid "sort by <0>{sortName}</0>"
@@ -1945,7 +1945,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:129
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "由 <0/> 提交"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
@@ -1969,7 +1969,7 @@ msgstr "建议 / 报告异常"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "系统错误"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
@@ -1977,7 +1977,7 @@ msgstr "目标"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "文本"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
@@ -2001,7 +2001,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "我们还会同时发送的信息："
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
