@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 11:36+0000\n"
+"PO-Revision-Date: 2026-12-03 13:36+0000\n"
 "Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
@@ -131,8 +131,8 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
-"{medalsToGo, plural, one {你还需要再达成 # 项成就才能达到 {clubRank}% 进度！}"
-" other {你还需要再达成 # 项成就才能达到 {clubRank}% 进度！}}"
+"{medalsToGo, plural, one {你还需要再达成 # 项成就以到达 {clubRank}% Club！} "
+"other {你还需要再达成 # 项成就以到达 {clubRank}% Club！}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
@@ -163,8 +163,9 @@ msgstr "{rankedCount, plural, one {# 张上架谱面} other {# 张上架谱面}}
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
-msgstr "{releaseCount, plural, one {没有获得成就，# 批新成就出炉} other "
-"{没有获得成就，# 批新成就出炉}}"
+msgstr ""
+"{releaseCount, plural, one {没有获得成就，但有 # 批新成就出炉} other "
+"{没有获得成就，但有 # 批新成就出炉}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -222,8 +223,8 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
-"{userCount, plural, one {列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> "
-"位用户。} other {列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位用户。}}"
+"{userCount, plural, one {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> "
+"位用户。} other {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位用户。}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
@@ -602,7 +603,7 @@ msgstr "关闭"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr "进度"
+msgstr "Club"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -671,7 +672,7 @@ msgstr "国家/地区"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr "国家/地区 <0/>"
+msgstr "地区排名 <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
@@ -930,7 +931,7 @@ msgstr "为 {readableType} 提供反馈"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr "全球 <0/>"
+msgstr "全球排名 <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
@@ -947,7 +948,7 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
-"Goals 是用于跟踪 osu! "
+"“目标”是用于跟踪 osu! "
 "进展的一种方式，从成就数量与表现分，到徽章与排名。选一个目标类型、设定目标、"
 "点击“添加”，我们就会持续更新你的进度，直到你达成目标、将其标为完成！"
 
@@ -1759,7 +1760,7 @@ msgstr "移除"
 
 #: templates/page.php:228 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr "{time} 内渲染 / 应用版本 {revision}"
+msgstr "用时 {time} 渲染 / 应用版本 {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -2041,7 +2042,7 @@ msgstr "发送问题报告时出错了。请稍后再试。"
 
 #: frontend/src/js/views/medals/MedalsUI.js:71
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr "这张谱面提交于 {submittedAgo}。它可能已经失效了！"
+msgstr "这张谱面提交于{submittedAgo}。它可能已经失效了！"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:41
@@ -2281,7 +2282,7 @@ msgstr "如果我们需要更多信息，或者有了新进展，我们会用 "
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
-msgstr "我们仅追踪8万名玩家，因此 #{rankCutoff} 后的数据并不准确"
+msgstr "我们仅追踪约8万名玩家，因此 #{rankCutoff} 后的数据并不准确"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
@@ -2382,7 +2383,7 @@ msgstr "点击资料时该跳转到？"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
-msgstr "当访问玩家链接时打开哪个"
+msgstr "在哪里访问玩家链接"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
