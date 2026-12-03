@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 07:36+0000\n"
+"PO-Revision-Date: 2026-12-03 11:36+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1022,6 +1022,8 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Ayúdanos a mantener viva la historia de osu!. ¡Si tienes una versión que aún "
+"no tengamos, compártela con nosotros!"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
@@ -1029,7 +1031,7 @@ msgstr "Ayudanos a hacer Osekai mejor"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "¡Hola! ¿Quieres contactarnos?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1038,7 +1040,7 @@ msgstr "Esconder obtenidas"
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Alto"
 
 #: views/404.php:44
 msgid "home"
@@ -1054,18 +1056,20 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "¿Cómo fue tu experiencia al usar {readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
+msgstr "Estoy intentando descifrar dónde estás, pero no tengo ni idea..."
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"¡Si encuentras errores, por favor, repórtalos en nuestro repositorio de "
+"GitHub: <0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1073,10 +1077,13 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Si te interesa colaborar, por favor, echa un vistazo a nuestro repositorio "
+"de GitHub: <0>https://github.com/osekai/inex</0> o únete a nuestro Discord "
+"de desarollo: <1>discord.gg/zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Importante"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
 #: frontend/src/js/utils/timeago.js:155
@@ -1085,7 +1092,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Información enviada con los informes de errores"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
@@ -1093,27 +1100,27 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "No habrá vuelta atrás."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Se unió a Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Se unió a osu!"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "Ir a una captura de pantalla"
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "idioma"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
@@ -1129,7 +1136,7 @@ msgstr "Clasificaciones"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Deja un comentario"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
