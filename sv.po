@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 15:36+0000\n"
+"PO-Revision-Date: 2026-12-03 17:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -431,7 +431,7 @@ msgstr "ungefär {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "ritad av {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
@@ -469,7 +469,7 @@ msgstr ""
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "Beatmap Förslag"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -876,7 +876,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Följ oss!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Fun awaits!"
@@ -1036,7 +1036,7 @@ msgstr ""
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Det verkar som att du har snubblat in på en sida som inte finns!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1044,11 +1044,11 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Gick med i Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Gick med i osu!"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
@@ -1093,7 +1093,7 @@ msgstr ""
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
-msgstr ""
+msgstr "Med förslagen nedan kan du ta dig tillbaka."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
@@ -1108,6 +1108,8 @@ msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Men det ska nog ordna sig. Ta en tit på förslagen nedan för att hitta rätt "
+"igen."
 
 #: views/404.php:29
 msgid ""
@@ -1191,12 +1193,13 @@ msgstr ""
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "Logga Ut"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
+#, fuzzy
 msgid "loved maps"
-msgstr ""
+msgstr "loved maps"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
@@ -1205,12 +1208,12 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:83
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "skapad av {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mappare"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
@@ -1266,7 +1269,7 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Medaljer"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
@@ -1797,7 +1800,7 @@ msgstr ""
 
 #: views/archive.php:50 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "sök"
 
 #: views/rankings.php:77
 msgid "Search"
@@ -2061,11 +2064,11 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "total träffsäkerhet"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
@@ -2076,7 +2079,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "total pp"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2308,7 +2311,7 @@ msgstr ""
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Välkommen till nya Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
@@ -2344,11 +2347,11 @@ msgstr ""
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "vart har vi hamnat nu då?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "Vart har vi hamnat nu?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
@@ -2402,7 +2405,7 @@ msgstr ""
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "det ser ut som att vi tappat bort oss!"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
@@ -2430,19 +2433,19 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr ""
+msgstr "Din profil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Din Profil"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Din profil på osu!"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Din Profilbild"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
