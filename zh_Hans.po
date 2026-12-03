@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 09:36+0000\n"
-"Last-Translator: A-pigeon <3173134021@qq.com>\n"
+"PO-Revision-Date: 2026-12-03 11:36+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -176,7 +176,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
-msgstr "{replayCount, plural, one {看过 # 次回放} other {看过 # 次回放}}"
+msgstr "{replayCount, plural, one {被观看 # 次回放} other {被观看 # 次回放}}"
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
@@ -989,7 +989,7 @@ msgstr "分组"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr "由"
+msgstr "持有"
 
 #: views/archive.php:102
 msgid ""
@@ -1767,7 +1767,7 @@ msgstr "回放次数"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
-msgstr "看过的回放"
+msgstr "回放被观看次数"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
