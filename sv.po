@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 23:36+0000\n"
+"PO-Revision-Date: 2026-12-04 01:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1420,7 +1420,7 @@ msgstr ""
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Åh nej! Vi kunde inte hitta vad du letade efter!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
@@ -1448,7 +1448,7 @@ msgstr ""
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Hoppsan, ser ut som att vi svängde fel någonstans!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
@@ -1742,16 +1742,16 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Svara"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:150
 msgid "Report"
-msgstr ""
+msgstr "Raportera"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "Reportera {reportedUsername}s kommentar"
 
 #: frontend/src/js/views/medals/MedalsUI.js:154
 msgid "Report {songTitle}"
