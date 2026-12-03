@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 13:36+0000\n"
+"PO-Revision-Date: 2026-12-03 17:36+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1761,7 +1761,7 @@ msgstr ""
 
 #: views/archive.php:117
 msgid "Recently Added"
-msgstr ""
+msgstr "Añadido recientemente"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
