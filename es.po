@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 05:36+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1564,11 +1564,11 @@ msgstr ""
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Nuestras recomendaciones para ti"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Nuestro equipo"
 
 #: views/home.php:25
 msgid ""
