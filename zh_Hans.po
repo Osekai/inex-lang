@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 01:36+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -103,7 +103,7 @@ msgstr "个成就"
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
-msgstr ""
+msgstr "<0># 项成就</0> ({percentage}%)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -231,11 +231,11 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "全球排名 #<0/>"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "成就达成率"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
@@ -277,11 +277,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "国家/地区排名 <0>#{stdevCountry}</0>"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "全球排名 <0>#{stdevGlobal}</0>"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
@@ -289,7 +289,7 @@ msgstr "<0>#{totalCountry}</0> 地区排名"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr "<0>#{totalGlobal}</0> 全球排名"
+msgstr "全球排名 <0>#{totalGlobal}</0>"
 
 #: views/retro_achiever.php:6
 msgid ""
@@ -307,7 +307,7 @@ msgstr "关于"
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "账户"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
@@ -325,7 +325,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "添加"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
@@ -370,7 +370,7 @@ msgstr ""
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
-msgstr ""
+msgstr "也叫 {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
@@ -379,7 +379,7 @@ msgstr ""
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "名人堂"
 
 #: views/profiles_home.php:21
 msgid ""
@@ -461,11 +461,11 @@ msgstr "奖牌"
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr "奖牌"
+msgstr "主页徽章"
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr ""
+msgstr "横幅"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
@@ -493,7 +493,7 @@ msgstr ""
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "遇到异常？"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
@@ -599,7 +599,7 @@ msgstr "评论"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "社区方针"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
@@ -611,7 +611,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "<0>{time}</0> 完成"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -772,7 +772,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "编辑"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
@@ -802,29 +802,29 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "探索 osu! 排行榜"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "探索我们的 osu! 版本存档，从 2007 年至今！"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "探索快照"
 
 #: views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
-msgstr ""
+msgstr "一站式寻找攻略，写评论，以及为每项成就推荐谱面！"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "探索 osu! 主页徽章"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "探索成就"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
@@ -836,7 +836,7 @@ msgstr ""
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "请求功能 / 其他反馈"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
@@ -914,7 +914,7 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "全球排名"
 
 #: views/profiles.php:158
 msgid "Goals"
@@ -976,7 +976,7 @@ msgstr ""
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "帮助我们让 Osekai 变得更好"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1001,7 +1001,7 @@ msgstr "对于你的重要性？"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "如何提供帮助"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1016,7 +1016,8 @@ msgstr ""
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
-msgstr ""
+msgstr "如果你遇到任何异常，请在 <0>https://github.com/osekai/inex/issues</0> "
+"向我们报告！"
 
 #: views/home.php:191
 msgid ""
@@ -1124,12 +1125,12 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "等级"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "许可协议"
 
 #: frontend/src/js/views/medals/MedalsUI.js:373
 msgid "Load More"
@@ -1272,7 +1273,7 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "成就"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
@@ -1302,7 +1303,7 @@ msgstr ""
 
 #: views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "版主"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
@@ -1410,11 +1411,11 @@ msgstr ""
 
 #: templates/page.php:123
 msgid "notifications"
-msgstr ""
+msgstr "通知"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "通知"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
@@ -1481,14 +1482,16 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr "Osekai 贡献者"
+msgstr "Osekai 贡献"
 
 #: views/home.php:139
 msgid ""
 "Osekai has been in constant development since 2019, and has had lots of "
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
-msgstr ""
+msgstr "Osekai 自 2019 "
+"年起持续开发，有许多技术精湛的人为之付出多年！我们会尝试在这里列出所有参与贡"
+"献的人。"
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1531,7 +1534,9 @@ msgid ""
 "Over the years, the previous version of Osekai, known as \"Eclipse\", grew "
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
-msgstr ""
+msgstr "近年来，旧版 Osekai（也叫 "
+"Eclipse）的规模逐渐扩大且愈发难以维护。在此情况下，我们认为很有必要重写整个网"
+"站。"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -1614,19 +1619,19 @@ msgstr ""
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "隐私政策"
 
 #: templates/page.php:108
 msgid "process state"
-msgstr ""
+msgstr "处理状态"
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "资料"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
-msgstr ""
+msgstr "个人资料链接"
 
 #: views/404.php:48
 #, fuzzy
@@ -1649,7 +1654,7 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "计分成绩总分"
 
 #: views/404.php:47
 msgid "rankings"
@@ -1686,7 +1691,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "达到 <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
@@ -1731,7 +1736,7 @@ msgstr ""
 
 #: templates/page.php:228 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr ""
+msgstr "{time} 内渲染 / 应用版本 {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -1768,7 +1773,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:117
 msgid "Report a bug"
-msgstr ""
+msgstr "报告异常"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
@@ -1776,7 +1781,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "报告异常"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
@@ -1844,7 +1849,7 @@ msgstr ""
 
 #: templates/page.php:120
 msgid "settings"
-msgstr ""
+msgstr "设置"
 
 #: templates/page.php:36 templates/page.php:158
 msgid "Settings"
@@ -1888,7 +1893,7 @@ msgstr "按 <0>{sortName}</0> 排序"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "源代码"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
@@ -1896,7 +1901,7 @@ msgstr "stable 版本差异"
 
 #: views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "工作人员"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
@@ -1919,7 +1924,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr "开始于 <0>{time}</0>"
+msgstr "<0>{time}</0> 开始"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -1954,7 +1959,7 @@ msgstr ""
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "建议 / 报告异常"
 
 #: views/system_error.php:3
 msgid "System Error"
@@ -2061,11 +2066,11 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "时间线"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
@@ -2270,13 +2275,13 @@ msgstr ""
 msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
-msgstr ""
+msgstr "我们一直在寻找新的网站贡献者，也总是期待新的点子！"
 
 #: views/home.php:26
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
-msgstr ""
+msgstr "我们希望能尽快让快照部分上线，但是现在做得还不够好……一段时间之后就能见面！"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
@@ -2294,7 +2299,7 @@ msgstr ""
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
-msgstr ""
+msgstr "我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部分！"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2453,7 +2458,7 @@ msgstr "你的 osu! 个人资料"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
-msgstr "你的个人主页图片"
+msgstr "你的个人资料图片"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
