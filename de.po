@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 01:36+0000\n"
+"PO-Revision-Date: 2026-12-03 23:36+0000\n"
 "Last-Translator: AndiTafel <andittafel@gmail.com>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -1242,7 +1242,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Beatmapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
