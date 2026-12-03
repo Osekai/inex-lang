@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 04:19+0000\n"
-"Last-Translator: CloneWith <clonewith@qq.com>\n"
+"PO-Revision-Date: 2026-12-03 09:36+0000\n"
+"Last-Translator: A-pigeon <3173134021@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -286,11 +286,11 @@ msgstr "用户占比 <0>{percentage}%</0>"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr "<0>#{countryRank}</0> 国家/地区"
+msgstr "地区排名 <0>#{countryRank}</0>"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr "<0>#{globalRank}</0> 全球"
+msgstr "全球排名 <0>#{globalRank}</0>"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
@@ -503,7 +503,7 @@ msgstr "谱面"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr "最好的情况下，处理时间<0/>"
+msgstr "最好的情况下，处理将在<0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -2141,7 +2141,7 @@ msgstr "未知后端错误，请联系支持人员"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr "未知国家/地区"
+msgstr "未知地区"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
@@ -2398,7 +2398,7 @@ msgstr "前面的区域，以后再来探索吧！"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
-msgstr "最坏的情况下，处理时间<0/>"
+msgstr "最坏的情况下，处理将在<0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
