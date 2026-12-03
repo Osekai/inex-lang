@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 04:03+0000\n"
-"Last-Translator: CloneWith <clonewith@qq.com>\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -131,6 +131,8 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {你还需要再达成 # 项成就才能达到 {clubRank}% 进度！}"
+" other {你还需要再达成 # 项成就才能达到 {clubRank}% 进度！}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
@@ -185,7 +187,7 @@ msgstr "{stdevHours, plural, other {# 小时}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# 名关注者} other {# 名关注者}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:324
 msgid ""
@@ -448,7 +450,7 @@ msgstr "约 {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "由 {artist} 绘制"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
@@ -618,7 +620,7 @@ msgstr "社区方针"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "紧凑"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
@@ -1276,7 +1278,7 @@ msgstr "成就名"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "成就获得者"
 
 #: views/404.php:45
 msgid "medals"
@@ -1401,7 +1403,7 @@ msgstr "无"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "普通"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
@@ -1446,7 +1448,7 @@ msgstr "好"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "旧的在前"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
@@ -1569,7 +1571,7 @@ msgstr "选一个我们精选的页面！"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "选取你最爱的成就"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
@@ -1589,7 +1591,7 @@ msgstr "游玩时长"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "游玩时长"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
@@ -1747,7 +1749,7 @@ msgstr "发布于 {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "移除"
 
 #: templates/page.php:228 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
@@ -1755,7 +1757,7 @@ msgstr "{time} 内渲染 / 应用版本 {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
-msgstr ""
+msgstr "回放次数"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
@@ -1966,7 +1968,7 @@ msgstr "位订阅者"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "关注者数量"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
@@ -2091,7 +2093,7 @@ msgstr "今天"
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "总计"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
