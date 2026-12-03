@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 05:36+0000\n"
+"PO-Revision-Date: 2026-12-03 06:24+0000\n"
 "Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1002,7 +1002,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Gráfico"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
@@ -1166,12 +1166,12 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Nivel"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Licencias"
 
 #: frontend/src/js/views/medals/MedalsUI.js:373
 msgid "Load More"
@@ -1611,7 +1611,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Tiempo de juego"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
@@ -1717,7 +1717,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Rareza"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
@@ -1778,7 +1778,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
-msgstr ""
+msgstr "Repeticiones"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
@@ -1853,7 +1853,7 @@ msgstr ""
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Buscar"
 
 #: views/badges.php:34
 msgid "Search Badges"
@@ -1989,7 +1989,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Suscriptores"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
@@ -2113,7 +2113,7 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
@@ -2128,7 +2128,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "pp total"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
