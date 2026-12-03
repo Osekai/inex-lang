@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-03 06:24+0000\n"
-"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -892,7 +892,7 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filtrar"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -912,7 +912,7 @@ msgstr ""
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Primera persona en obtenerla"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
@@ -954,7 +954,7 @@ msgstr "Proveer feedback sobre {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Global <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
@@ -974,17 +974,20 @@ msgstr ""
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "¿Tienes una versión que nosotros no tenemos? ¡Envíanosla!"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "¿Tienes una versión antigua de osu!?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"¿Tienes una versión de osu! que aún no tenemos? Envíanos el enlace y le "
+"echaremos un vistazo. ¡Por favor, incluye tanta información como puedas "
+"sobre su procedencia!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
@@ -998,7 +1001,7 @@ msgstr "Entendido"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "¡Conseguí mi primera puntuación de 727pp!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1028,7 +1031,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Esconder obtenidas"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1266,7 +1269,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Marcar obtenidas"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Matching Hexagons..."
@@ -2277,6 +2280,8 @@ msgstr ""
 #: frontend/src/js/views/medals/MedalsUI.js:330
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
+"Todavía no conocemos a nadie que haya obtenido esta medalla. ¡Vuelve más "
+"tarde!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
