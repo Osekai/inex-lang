@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"PO-Revision-Date: 2026-12-03 23:36+0000\n"
 "Last-Translator: axeuskie <axesly@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
@@ -209,7 +209,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# heure} other {# heures}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
@@ -240,29 +240,29 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> a commenté sur une médaille"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> a commenté sur une version dans Archive"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> a commenté sur votre profil"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> a répondu à un commentaire"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:68
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> a répondu à votre commentaire"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage}%</0> des utilisateurs"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
@@ -293,10 +293,12 @@ msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
+"Une liste de chaque médaille est nécessaire pour la médaille "
+"\"Retro Achiever\" sur le serveur Discord osu! Medal Hunters !"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "A à Z"
 
 #: views/profiles.php:142
 msgid "About"
@@ -304,15 +306,15 @@ msgstr ""
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "Compte"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "Précision"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "Obtenue le {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:356
 msgid "Achieved at {achievedAt}"
@@ -322,23 +324,23 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "Ajouter"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "Ajouter un utilisateur"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "Ajouter un autre"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "Ajouter une beatmap"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "Ajouter une beatmap"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
@@ -355,19 +357,19 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Beatmap ajoutée !"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Utilisateur ajouté au classement"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Conseil"
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
-msgstr ""
+msgstr "alias {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
@@ -376,7 +378,7 @@ msgstr ""
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: views/profiles_home.php:21
 msgid ""
@@ -1868,19 +1870,19 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Note de solution"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "Désolé, Javascript est nécessaire pour voir cette page !"
 
 #: frontend/src/js/elements/comments-section.js:436
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "trié par <0>{sortName}</0>"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "Code source"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
@@ -1888,26 +1890,26 @@ msgstr ""
 
 #: views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Équipe"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "précision écart-typé"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "niveau écart-typé"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "pp écart-typé"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Écart-type"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -1918,31 +1920,31 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:55
 #: views/archive.php:57
 msgid "Submit"
-msgstr ""
+msgstr "Envoyer"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:104
 msgid "Submit a version"
-msgstr ""
+msgstr "Envoyer une version"
 
 #: frontend/src/js/views/medals/MedalsUI.js:129
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Envoyé par <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "En cours d'envoi"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "abonnés"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Abonnés"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Suggestion / Retour"
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
@@ -1950,20 +1952,20 @@ msgstr ""
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Erreur système"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Cible"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Texte"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Merci pour votre retour !"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:162
@@ -1979,10 +1981,12 @@ msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"le meilleur endroit pour trouver des classements osu! alternatifs pour les "
+"médailles, maps classées et plus encore !"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Les informations suivantes sont envoyées :"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
@@ -1996,11 +2000,13 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Thème"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
+"Une erreur est survenue lors de l'envoi de votre signalement de bug. "
+"Veuillez réessayer plus tard."
 
 #: frontend/src/js/views/medals/MedalsUI.js:71
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
