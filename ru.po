@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 11:36+0000\n"
-"Last-Translator: spbeast <etbeast177@gmail.com>\n"
+"PO-Revision-Date: 2026-12-03 15:36+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -20,7 +20,7 @@ msgstr "в профиле {titlePossessive}"
 
 #: views/badges.php:12
 msgid ", +{count} more"
-msgstr ""
+msgstr "и ещё {count}"
 
 #: views/licences.php:53
 msgid "(license text not found)"
@@ -73,7 +73,7 @@ msgstr "{duration} назад"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} и ещё {otherCount}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
@@ -118,7 +118,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:501
 msgid "{medalName} video"
-msgstr ""
+msgstr "Видео для {medalName}"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
@@ -231,7 +231,7 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% Медалей"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
