@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 03:20+0000\n"
+"PO-Revision-Date: 2026-12-03 04:03+0000\n"
 "Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
@@ -83,7 +83,7 @@ msgstr "已获得 {got}/{total}"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# 小时} other {# 小时}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
@@ -94,7 +94,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:205
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# 张谱面} other {# 张谱面}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
@@ -146,16 +146,16 @@ msgstr "还需 {medalsToGoText} 项 <0/>"
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
-msgstr ""
+msgstr "{mins, plural, one {# 分钟} other {# 分钟}}"
 
 #: frontend/src/js/views/badges.js:237
 msgid "{playerCount, plural, one {# player} other {# players}}"
-msgstr ""
+msgstr "{playerCount, plural, one {# 位玩家} other {# 位玩家}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# 张上架谱面} other {# 张上架谱面}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
@@ -173,7 +173,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
-msgstr ""
+msgstr "{replayCount, plural, one {看过 # 次回放} other {看过 # 次回放}}"
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
@@ -192,6 +192,8 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# 位用户 (+{earnedCount})} other {# 位用户 "
+"(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -203,11 +205,13 @@ msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage}%</0> 的用户 · # 位用户} other "
+"{<0>{percentage}%</0> 的用户 · # 位用户}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:335
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
-msgstr ""
+msgstr "{userCount, plural, one {<0>#</0> 位用户} other {<0>#</0> 位用户}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:339
 msgid ""
@@ -218,7 +222,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# 小时} other {# 小时}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
@@ -234,6 +238,8 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! "
+"版本} other {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! 版本}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -275,11 +281,11 @@ msgstr "用户占比 <0>{percentage}%</0>"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> 国家/地区"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> 全球"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
@@ -301,7 +307,8 @@ msgstr "全球排名 <0>#{totalGlobal}</0>"
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
-msgstr ""
+msgstr "要获得 osu! Medal Hunters Discord 服务器的“Retro "
+"Achiever”奖牌，所需的所有成就！"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
@@ -368,11 +375,11 @@ msgstr "已添加谱面！"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "已添加用户至排行榜"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "建议"
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
@@ -445,11 +452,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "你已登上巅峰。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
-msgstr ""
+msgstr "自动更新"
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
@@ -499,11 +506,11 @@ msgstr "问题报告已发送！"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr "遇到异常？"
+msgstr "遇到问题？"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "找不到成就！"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
@@ -546,7 +553,7 @@ msgstr "更新日志"
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
-msgstr ""
+msgstr "看看全 osu! 的所有主页徽章，以及拥有它们的玩家与获得时间！"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -594,7 +601,7 @@ msgstr "进度"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "列"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
@@ -615,7 +622,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "已完成"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
@@ -659,7 +666,7 @@ msgstr "国家/地区"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "国家/地区 <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
@@ -792,7 +799,7 @@ msgstr "发送问题报告时出错"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "所有成就均已获得！"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
@@ -840,7 +847,7 @@ msgstr "额外信息"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "最喜爱成就"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
@@ -868,7 +875,7 @@ msgstr "正在为你匹配最佳结果..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "寻找你最不喜欢的成就..."
 
 #: views/badges.php:69
 msgid "first achieved <0>2 years ago</0>"
@@ -880,7 +887,7 @@ msgstr "首位达成者"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "首次颁发于 {awardedDate}"
 
 #: views/badges.php:16
 msgid "First awarded {date}"
@@ -892,7 +899,7 @@ msgstr "关注我们！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Fun awaits!"
-msgstr ""
+msgstr "好戏还在前头！"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
@@ -906,7 +913,7 @@ msgstr "拿到 60 个成就，我们会给你点惊喜！"
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
-msgstr ""
+msgstr "深入了解您的 osu! 个人资料，通过时间轴梳理过往经历，并制定未来目标！"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
@@ -966,21 +973,21 @@ msgstr "第一次获得 727pp！"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "图表"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "分组"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "由"
 
 #: views/archive.php:102
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
-msgstr ""
+msgstr "请帮助我们延续 osu! 的历史。如果你有我们尚未收录的版本，请发送给我们！"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
@@ -1024,7 +1031,7 @@ msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
-msgstr "如果你遇到任何异常，请在 <0>https://github.com/osekai/inex/issues</0> "
+msgstr "如果你遇到任何问题，请在 <0>https://github.com/osekai/inex/issues</0> "
 "向我们报告！"
 
 #: views/home.php:191
@@ -1043,7 +1050,7 @@ msgstr "重要"
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
 #: frontend/src/js/utils/timeago.js:155
 msgid "in {duration}"
-msgstr ""
+msgstr "{duration} 后"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
@@ -1099,7 +1106,7 @@ msgstr "留下一条回复"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Legacy 捐赠者"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
@@ -1241,11 +1248,11 @@ msgstr ""
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "大小上限 <0>{maxSize}MB</0> | 文件上限 {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "也许你想去这些地方？"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1253,7 +1260,7 @@ msgstr "成就"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "成就"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1265,7 +1272,7 @@ msgstr "成就历史"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "成就名"
 
 #: views/medals.php:237
 msgid "Medal Owners"
@@ -1285,16 +1292,16 @@ msgstr "成就"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "按稀有度的成就排名"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "达成这些成就以获得"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Retro Achiever 所需成就"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
@@ -1323,7 +1330,7 @@ msgstr "最常见的在前"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
-msgstr ""
+msgstr "最多下载"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1361,7 +1368,7 @@ msgstr "没有匹配搜索结果的成就"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "未获得成就"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
@@ -1443,19 +1450,19 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "最老版本"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "在 {title}"
 
 #: frontend/src/js/ui/notifications.js:68
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "在 {title} 存档"
 
 #: views/archive.php:122
 msgid "On This Day"
-msgstr ""
+msgstr "今日存档"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
@@ -1558,7 +1565,7 @@ msgstr "选择一个最喜欢的成就"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "选一个我们精选的页面！"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
@@ -1578,7 +1585,7 @@ msgstr "玩家数量"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "游玩时长"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
@@ -1613,7 +1620,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "上一个存档版本：{previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
@@ -1621,11 +1628,11 @@ msgstr "上一页"
 
 #: php/Data/Home/Member.php:72
 msgid "Previously: {role}"
-msgstr ""
+msgstr "前 {role}"
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "优先级"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
@@ -1649,16 +1656,16 @@ msgstr "资料"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr ""
+msgstr "Profiles 首页"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "排名"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr ""
+msgstr "已上架谱面"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
@@ -1670,7 +1677,7 @@ msgstr "排行榜"
 
 #: views/rankings.php:60
 msgid "Rankings"
-msgstr ""
+msgstr "排行"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
@@ -1715,11 +1722,11 @@ msgstr "达到 <0>{value}</0> 级"
 
 #: views/archive.php:117
 msgid "Recently Added"
-msgstr ""
+msgstr "最近添加"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
-msgstr ""
+msgstr "最近查看"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
@@ -1752,7 +1759,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
-msgstr ""
+msgstr "看过的回放"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
@@ -1773,7 +1780,7 @@ msgstr "举报 {reportedUsername} 的评论"
 
 #: frontend/src/js/views/medals/MedalsUI.js:154
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "举报 {songTitle}"
 
 #: templates/page.php:148
 msgid "report a bug"
@@ -1913,22 +1920,22 @@ msgstr "工作人员"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "标准差准确率"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "标准差等级"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "标准差 pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "标准差"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -1951,11 +1958,11 @@ msgstr "由 <0/> 提交"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "提交中"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "位订阅者"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
@@ -2055,7 +2062,7 @@ msgstr "有点难..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "该玩家未参与此排名"
 
 #: frontend/src/js/layout/navbar.js:197
 msgid "This translation is still in progress"
@@ -2088,18 +2095,18 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "标准差准确率"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "总等级"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "总 pp"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2134,7 +2141,7 @@ msgstr "未知用户"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "无排名"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
@@ -2170,44 +2177,44 @@ msgstr "用户名或 ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "用户持有"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "用户"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "按准确率排名 - 总计与标准差！"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "按主页徽章数排名"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "按成就数排名！"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "按等级排名 - 总计与标准差！"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "按谱面集排名"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "按表现分排名 - 总计与标准差！"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "按看过的回放数排名"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "按订阅者排名"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
@@ -2363,7 +2370,7 @@ msgstr "你的想法？"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "点击资料时该跳转到？"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
@@ -2453,7 +2460,7 @@ msgstr "个人简介最长 {maxLength} 字符"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "等着和成就约会..."
 
 #: templates/page.php:193
 msgid "Your profile"
