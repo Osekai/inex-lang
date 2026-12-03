@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 07:36+0000\n"
+"PO-Revision-Date: 2026-12-03 15:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1801,7 +1801,7 @@ msgstr ""
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Sök"
 
 #: views/badges.php:34
 msgid "Search Badges"
@@ -1835,15 +1835,15 @@ msgstr ""
 
 #: templates/page.php:120
 msgid "settings"
-msgstr ""
+msgstr "inställningar"
 
 #: templates/page.php:36 templates/page.php:158
 msgid "Settings"
-msgstr ""
+msgstr "Inställningar"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Visa Alla"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2188,7 +2188,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "använder tema {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
