@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 17:36+0000\n"
+"PO-Revision-Date: 2026-12-03 19:36+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -125,6 +125,8 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {# медаль осталась до {clubRank}% клуба!} other {# "
+"медалей осталось до {clubRank}% клуба!}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
@@ -205,6 +207,9 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Этот список содержит <0>{maxAdoption}</0> из <1>#</"
+"1> игрока с этой медалью.} other {Этот список содержит <0> {maxAdoption}</0> "
+"из <1>#</1> игроков с этой медалью.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
@@ -932,6 +937,10 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Цели - это способ отслеживать свой прогресс в osu!, от количества медалей и "
+"pp до значков и ранга. Выберите тип цели, поставьте значение и нажмите "
+"\"добавить\", и мы будем обновлять ваш прогресс и пометим её завершённой, "
+"когда вы её достигнете!"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
@@ -946,12 +955,17 @@ msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"У вас есть версия osu!, которой у нас нет? Дайте нам ссылку и мы посмотрим "
+"на неё. Пожалуйста, укажите как можно больше информации о ней, включая то, "
+"откуда версия была взята!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"У вас есть идеи для новых функций или улучшения интерфейса, или же вы просто "
+"хотите передать нам привет? Мы рады услышать вас!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1126,6 +1140,8 @@ msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"Давайте не расстраиваться. Проверьте страницы ниже и посмотрите, есть ли у "
+"нас то, что вы ищете."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1484,6 +1500,9 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Мы можем отслеживать данные лишь ограниченного числа игроков, иначе время на "
+"обработку улетит в небеса. Из-за этого мы не можем показать каждого игрока с "
+"медалью."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
@@ -1495,6 +1514,9 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai был в постоянной разработке с 2019 года, и над ним работало множество "
+"невероятных людей! Мы попытались задокументировать всех, кто был к нему "
+"причастен."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -2286,6 +2308,8 @@ msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Мы надеемся в ближайшее время запустить Снапшоты, но не хотим делать это на "
+"скорую руку, поэтому придется еще немного подождать!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
