@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 23:36+0000\n"
+"PO-Revision-Date: 2026-12-04 10:36+0000\n"
 "Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1280,7 +1280,7 @@ msgstr "mapeado por {mapperName}"
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mappers"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
@@ -1324,7 +1324,7 @@ msgstr "Nombre de la medalla"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Poseedores de la medalla"
 
 #: views/404.php:45
 msgid "medals"
@@ -1345,7 +1345,7 @@ msgstr "medallas clasificadas por rareza"
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Medallas necesarias para"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
@@ -1369,10 +1369,8 @@ msgid "Moderators"
 msgstr "Moderadores"
 
 #: frontend/src/js/utils/requests.js:102
-#, fuzzy
-#| msgid "Extra Info"
 msgid "More Info"
-msgstr "Información adicional"
+msgstr "Más información"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
