@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:37+0000\n"
+"PO-Revision-Date: 2026-12-04 17:05+0000\n"
 "Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
@@ -694,19 +694,19 @@ msgstr "Par défaut"
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Supprimer"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Supprimer l'objectif"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Supprimer cette bannière ?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Supprimer cet objectif ?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -715,7 +715,7 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "En cours de suppression"
 
 #: views/archive.php:181
 msgid "Description"
@@ -742,31 +742,31 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Télécharger"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Télécharger depuis les serveurs d'Osekai"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Lien de téléchargement"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "téléchargements"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Faites glisser l'image ici"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Déposer pour téléverser ?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Éditer"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
@@ -774,19 +774,19 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Une erreur est survenue pendant l'envoi du signalement de bug"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Chaque médaille obtenue !"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "Expérimental"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Explorer INEX"
 
 #: views/home.php:44
 msgid ""
@@ -814,11 +814,11 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Explorer les badges d'osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Explorer les médailles"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
@@ -826,7 +826,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Médaille favorite"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
@@ -834,7 +834,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Retour envoyé !"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -842,15 +842,15 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filtrer"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Chercher un profil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Nous cherchons le meilleur choix pour vous..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
@@ -862,7 +862,7 @@ msgstr ""
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Déverouillée en premier par"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
@@ -874,7 +874,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Suivez nous !"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -896,11 +896,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Donner un retour"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Donner un retour sur {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
@@ -908,11 +908,11 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Rang global"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Objectifs"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -921,20 +921,28 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Les objectifs sont une manière de garder un suivi sur ce que vous travaillez "
+"sur osu!, du nombre de médailles et pp aux badges et rang. Choisissez un "
+"type d'objectif, mettez une cible et cliquez sur ajouter, et nous mettrons "
+"votre progression à jour et le marquerons comme complété lorsque vous "
+"l'aurez fait !"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Vous avez une version qu'on a pas ? Envoyez-la nous !"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Vous avez une ancienne version d'osu! ?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Vous avez une ancienne version d'osu! que nous n'avons pas encore ? Envoyez "
+"nous un lien et nous y jetterons un coup d'oeil. Merci d'inclure le plus "
+"d'informations possible sur son origine !"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
@@ -944,11 +952,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "J'ai compris"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "J'ai eu mon premier 727pp play !"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -967,10 +975,12 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Aidez nous à garder l'historique osu! en vie. Si vous avez une version qu'on "
+"a pas encore, envoyez-la nous !"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Aidez-nous à améliorer Osekai"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -983,11 +993,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Élevé"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "accueil"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
@@ -995,7 +1005,7 @@ msgstr ""
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Comment contribuer"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
