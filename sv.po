@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 01:36+0000\n"
+"PO-Revision-Date: 2026-12-04 08:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1408,11 +1408,11 @@ msgstr ""
 
 #: templates/page.php:123
 msgid "notifications"
-msgstr ""
+msgstr "notifikationer"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "Notifikationer"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
@@ -1821,7 +1821,7 @@ msgstr ""
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "Skicka"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
