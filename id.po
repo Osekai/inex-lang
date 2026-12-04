@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 15:36+0000\n"
-"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 19:36+0000\n"
+"Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -22,7 +22,7 @@ msgstr "(teks lisensi tidak ditemukan)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr "(pas hari rilis!)"
+msgstr "(tepat pada hari rilis!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
@@ -32,8 +32,8 @@ msgstr "{badgeCount, plural, one {# lencana} other {# lencana}}"
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
-"{bannerName} akan menghilang selamanya dan semua hal yang tertaut akan "
-"berhenti berfungsi."
+"{bannerName} akan hilang untuk selama-lamanya, dan semua tautan ke situs ini "
+"akan berhenti berfungsi."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -1402,7 +1402,7 @@ msgstr "Medali-medali baru ada disini!"
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr "Paling terbaru terlebih dahulu"
+msgstr "Terbaru terlebih dulu"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
@@ -1492,7 +1492,7 @@ msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr "Paling lama terlebih dahulu"
+msgstr "Terlama terlebih dulu"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
@@ -2440,7 +2440,7 @@ msgstr "Selamat datang di Goals"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr "Selamat datang di Osekai terbaru!"
+msgstr "Selamat datang di Osekai yang baru!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
