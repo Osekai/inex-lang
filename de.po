@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 01:36+0000\n"
+"PO-Revision-Date: 2026-12-04 03:36+0000\n"
 "Last-Translator: AndiTafel <andittafel@gmail.com>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -565,8 +565,8 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
-"Sieh dir die Osekai-Profile an! Mit Statistiken, Medaillen, Zielen, "
-"Zeitleiste und mehr, für jeden einzelnen osu!-Spieler!"
+"Sieh dir Osekai-Profiles an! Mit Statistiken, Medaillen, Zielen, Zeitleiste "
+"und mehr, für jeden einzelnen osu!-Spieler!"
 
 #: views/profiles.php:22
 msgid ""
@@ -1002,7 +1002,7 @@ msgstr ""
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Hilf uns, Osekai zu verbessern"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1043,6 +1043,8 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Falls du Fehler findest, melde sie bitte in unserem GitHub-Repository unter "
+"<0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1050,6 +1052,9 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Falls du mithelfen möchtest, sieh dir bitte das GitHub-Repository unter "
+"<0>https://github.com/osekai/inex</0> an oder tritt unserem Entwicklungs-"
+"Discord unter <1>discord.gg/zJY3W5smpU</1> bei"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1074,7 +1079,7 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Osekai beigetreten"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
@@ -1401,6 +1406,8 @@ msgstr ""
 #: frontend/src/js/views/medals/MedalsUI.js:368
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr ""
+"Niemand auf Osekai besitzt diese Medaille bisher, schau später nochmal "
+"vorbei!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1413,7 +1420,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Kein Osekai-Mitglied"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Not enough medals to show recommendations"
@@ -1505,7 +1512,7 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Osekai-Beiträge"
 
 #: views/home.php:139
 msgid ""
@@ -1516,7 +1523,7 @@ msgstr ""
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX ist die nächste Generation von Osekai. Mehr erfahren"
 
 #: views/licences.php:80
 msgid ""
@@ -1526,7 +1533,7 @@ msgstr ""
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai-Rankings • Die besten alternativen Ranglisten für osu!"
 
 #: views/rankings_home.php:14
 msgid ""
@@ -2010,6 +2017,8 @@ msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"der beste Ort mit alternativen Ranglisten für Medaillen, Ranked Beatmaps und "
+"mehr!"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
@@ -2017,7 +2026,7 @@ msgstr ""
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "Die quelloffene Software, mit der Osekai erstellt wurde"
 
 #: views/contact.php:5
 msgid ""
@@ -2204,7 +2213,7 @@ msgstr ""
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "Benutzer nach Beatmapsets sortiert"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
@@ -2319,11 +2328,11 @@ msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Willkommen zurück bei Osekai-Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Willkommen zurück bei Osekai-Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
