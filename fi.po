@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"PO-Revision-Date: 2026-12-04 08:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -15,35 +15,37 @@ msgstr ""
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr "{title}n profiilissa"
+msgstr "{title}:n profiilissa"
 
 #: views/badges.php:12
 msgid ", +{count} more"
-msgstr ",+{count} muuta"
+msgstr ", +{count} muuta"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(lisenssitekstiä ei löydy)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(julkaisupäivänä!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# merkki} other {# merkkejä}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "{bannerName} will be gone for good, and any links to it will stop working."
-msgstr ""
+msgstr "{bannerName} on lähdössä, jolloin sen linkit lakkaavat toimimasta."
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# pelaaja} other {# pelaajaa}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Ansaitse <0>#</0> Merkki} other {Ansaitse <0>#</0> "
+"Merkkiä}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -65,7 +67,7 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
 msgid "{duration} ago"
-msgstr ""
+msgstr "{duration} sitten"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -73,11 +75,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} ansaittu"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# tunti} other {# tuntia}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
