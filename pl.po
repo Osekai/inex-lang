@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 19:36+0000\n"
-"Last-Translator: axermnok <miyobit@gmail.com>\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -38,6 +38,8 @@ msgstr ""
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr ""
+"{count, plural, one {# gracz} few {# gracze} many {# graczy} other {# "
+"gracza}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -56,7 +58,7 @@ msgstr ""
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
