@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:02+0000\n"
+"PO-Revision-Date: 2026-12-04 20:38+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -41,17 +41,14 @@ msgstr "{count, plural, one {#プレイヤー} other {#プレイヤー}}: {users
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
-msgstr ""
-"{count, plural, one {バッジを <0>#</0>つ獲得} other {バッジを <0>#</0>つ獲"
-"得}}"
+msgstr "{count, plural, one {バッジを<0>#</0>個獲得} other {バッジを<0>#</0>個獲得}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
-msgstr ""
-"{count, plural, one {SS Rankを<0>#</0>つ獲得} other {SS Rankを<0>#</0>つ獲"
-"得}}"
+msgstr "{count, plural, one {SS Rankを<0>#</0>個獲得} other {SS "
+"Rankを<0>#</0>個獲得}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -579,11 +576,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr "最高スコアを確認中…"
+msgstr "最高スコアを確認中..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr "最低スコアを確認中…"
+msgstr "最低スコアを確認中..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -884,11 +881,11 @@ msgstr "プロフィールを探す"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr "あなたにおすすめのものを探しています…"
+msgstr "あなたにおすすめのものを探しています..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr "あなたの最も苦手なメダルを探しています…"
+msgstr "あなたの最も苦手なメダルを探しています..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
@@ -1049,8 +1046,7 @@ msgstr "{readableType}の使いやすさはいかがでしたか？"
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
-"どこに迷い込んだのか、一生懸命探しているのですが、さっぱり分かりません…"
+msgstr "どこに迷い込んだのか、一生懸命探しているのですが、さっぱり分かりません..."
 
 #: views/home.php:193
 msgid ""
@@ -1137,7 +1133,7 @@ msgstr "支援者"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr "ホームに戻りましょう…それとも別の機能へ？お好きな方をどうぞ。"
+msgstr "ホームに戻りましょう...それとも別の機能へ？お好きな方をどうぞ。"
 
 #: views/404.php:30
 msgid ""
@@ -1273,7 +1269,7 @@ msgstr "獲得済みをマーク"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr "ぴったりの六角形を探しています…"
+msgstr "ぴったりの六角形を探しています..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
@@ -2113,7 +2109,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr "どれにしようかな…"
+msgstr "どれにしようかな..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
@@ -2228,7 +2224,7 @@ msgstr "ユーザー名"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr "ユーザーネームまたはID"
+msgstr "ユーザー名またはID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2536,7 +2532,7 @@ msgstr "自己紹介は最大{maxLength}文字まで入力できます"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr "運命のメダルがあなたを待っています…"
+msgstr "運命のメダルがあなたを待っています..."
 
 #: templates/page.php:193
 msgid "Your profile"
