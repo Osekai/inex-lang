@@ -473,7 +473,7 @@ msgstr "Automatisch geüpdatet"
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "Terug"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
