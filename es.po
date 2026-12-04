@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 17:05+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 18:02+0000\n"
+"Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -104,8 +104,8 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
-"{medalCount, plural, one {<0># medalla</0> ({percentage}%)} other {<0># "
-"medallas</0> ({percentage}%)}}"
+"{medalCount, plural, one {<0># medalla</0> ({percentage} %)} other {<0># "
+"medallas</0> ({percentage} %)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -116,7 +116,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr "{medalName} · {percentage}% de los usuarios tienen esta medalla"
+msgstr "{medalName} · {percentage} % de los usuarios tienen esta medalla"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -131,8 +131,8 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
-"{medalsToGo, plural, one {# medalla hasta llegar al club del {clubRank}%!} "
-"other {# medallas hasta llegar al club del {clubRank}%!}}"
+"{medalsToGo, plural, one {¡# medalla hasta llegar al club del {clubRank} %!} "
+"other {¡# medallas hasta llegar al club del {clubRank} %!}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
@@ -211,8 +211,8 @@ msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
-"{userCount, plural, one {<0>{percentage}%</0> de los usuarios · # user} "
-"other {<0>{percentage}%</0> de los usuarios · # users}}"
+"{userCount, plural, one {<0>{percentage} %</0> de los usuarios · # usuario} "
+"other {<0>{percentage} %</0> de los usuarios · # usuarios}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
@@ -253,15 +253,15 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr "#<0/> Global"
+msgstr "#<0/> global"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr "% Medallas"
+msgstr "% medallas"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr "<0/> Conseguido"
+msgstr "<0/> conseguidas"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
@@ -287,39 +287,39 @@ msgstr "<0/> respondió a tu comentario"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr "<0>{percentage}%</0> de los usuarios"
+msgstr "<0>{percentage} %</0> de los usuarios"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr "<0>#{countryRank}</0> País"
+msgstr "<0>#{countryRank}</0> país"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr "<0>#{globalRank}</0> Global"
+msgstr "<0>#{globalRank}</0> global"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr "<0>#{stdevCountry}</0> País"
+msgstr "<0>#{stdevCountry}</0> país"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr "<0>#{stdevGlobal}</0> Global"
+msgstr "<0>#{stdevGlobal}</0> global"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr "<0>#{totalCountry}</0> País"
+msgstr "<0>#{totalCountry}</0> país"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr "<0>#{totalGlobal}</0> Global"
+msgstr "<0>#{totalGlobal}</0> global"
 
 #: views/retro_achiever.php:6
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
-"¡Una lista con todas las medallas necesarias para conseguir la medalla de "
-"\"Retro Achiever\" en el servidor de Discord de osu! Medal Hunters!"
+"¡Una lista con todas las medallas necesarias para conseguir la medalla de «"
+"Retro Achiever» en el servidor de Discord de osu! Medal Hunters!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
@@ -339,11 +339,11 @@ msgstr "Precisión"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr "Conseguido en el {obtainedDate}"
+msgstr "Conseguida el {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
-msgstr "Conseguido a las {achievedAt}"
+msgstr "Conseguida a las {achievedAt}"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
@@ -361,11 +361,11 @@ msgstr "Añadir otro"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr "Añadir mapa"
+msgstr "Añadir un mapa"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr "Añadir Mapa"
+msgstr "Añadir un mapa"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
