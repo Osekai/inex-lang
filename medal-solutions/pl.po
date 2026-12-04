@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-04 17:05+0000\n"
+"PO-Revision-Date: 2026-12-05 00:36+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
@@ -363,7 +363,7 @@ msgstr ""
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any ranked mania map with 100 combo or more."
-msgstr "Przejdź jakąkolwiek mapę manii mając co najmniej 100 komba."
+msgstr "Przejdź jakąkolwiek rankingową mapę manii mając co najmniej 100 komba."
 
 #. Rising Star
 msgctxt "medal 55"
