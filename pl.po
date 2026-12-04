@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 12:36+0000\n"
+"PO-Revision-Date: 2026-12-04 15:34+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -38,6 +38,7 @@ msgstr "{badgeCount, plural, one {# odznaka} other {# odznaki}}"
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"{bannerName} zniknie na dobre, a wszystkie linki do niego przestaną działać."
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
