@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:14+0000\n"
-"Last-Translator: qnn <srygloo@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 19:36+0000\n"
+"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -86,11 +86,11 @@ msgstr "{hours, plural, one {# heure} other {# heures}}"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# map loved} other {# maps loved}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# map} other {# maps}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
@@ -146,7 +146,7 @@ msgstr "{medalsToGoText} avant <0/>"
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
-msgstr ""
+msgstr "{mins, plural, one {# minute} other {# minutes}}"
 
 #: frontend/src/js/views/badges.js:237
 msgid "{playerCount, plural, one {# player} other {# players}}"
@@ -155,7 +155,7 @@ msgstr "{playerCount, plural, one {# joueur} other {# joueurs}}"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# map ranked} other {# maps ranked}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
@@ -231,11 +231,11 @@ msgstr "{value, plural, one {# heure} other {# heures}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr ""
+msgstr "{value} de précision"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
-msgstr ""
+msgstr "niveau {value}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid ""
@@ -246,7 +246,7 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "#<0/> Global"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
@@ -288,15 +288,15 @@ msgstr "<0>#{countryRank}</0> Pays"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> Global"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{stdevCountry}</0> Pays"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{stdevGlobal}</0> Global"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
@@ -304,7 +304,7 @@ msgstr "<0>#{totalCountry}</0> Pays"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> Global"
 
 #: views/retro_achiever.php:6
 msgid ""
@@ -405,38 +405,40 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Un apercu en détail de votre profil osu!, avec les médailles, la "
+"chronologie, les objectifs et bien plus encore - disponible sur INEX !"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Autre chose à ajouter ? (optionnel)"
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "archive"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr ""
+msgstr "Accueil d'Archive"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
-msgstr ""
+msgstr "archivé par"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "archivé par {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
-msgstr ""
+msgstr "archivé par <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "archiveur inconnu"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "archiveurs"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
@@ -492,7 +494,7 @@ msgstr ""
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "Suggestions de beatmap"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -821,7 +823,7 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Explorer les classements d'osu!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
@@ -829,13 +831,15 @@ msgstr ""
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Explorer les Snapshots"
 
 #: views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Explorez les solutions, laissez des commentaires et suggérez des beatmaps "
+"sur chaque médaille d'osu!, dans un seul et même endroit !"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
@@ -1057,10 +1061,14 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Si vous souhaitez contribuer, veuillez consulter le dépôt GitHub à "
+"<0>https://github.com/osekai/inex</0> ou rejoignez le Discord développement "
+"à <1>discord.gg/zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
+#, fuzzy
 msgid "Important"
-msgstr ""
+msgstr "Important"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
@@ -1081,11 +1089,11 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "A rejoint Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "A rejoint osu!"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
@@ -1146,7 +1154,7 @@ msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
-"Ne perdons pas espoir tout de suite. Jettez un coup d'oeil à certaines de "
+"Ne perdons pas espoir tout de suite ! Jettez un coup d'oeil à certaines de "
 "nos pages en dessous."
 
 #: views/404.php:29
@@ -1520,7 +1528,7 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Contributions Osekai"
 
 #: views/home.php:139
 msgid ""
@@ -1571,10 +1579,13 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Au fil des années, l'ancienne version d'Osekai, aussi connue sous le nom "
+"\"Eclipse\", a beaucoup trop grandi et est devenu impossible à maintenir, et "
+"dans un tel état qu'il était préférable de faire une réécriture totale !"
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Performance"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
@@ -1598,7 +1609,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Nombre de joueurs"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
@@ -1606,7 +1617,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Temps de jeu"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
@@ -1652,7 +1663,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Politique de confidentialité"
 
 #: templates/page.php:108
 msgid "process state"
@@ -1812,7 +1823,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Signaler des bugs"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
@@ -1880,7 +1891,7 @@ msgstr ""
 
 #: templates/page.php:120
 msgid "settings"
-msgstr ""
+msgstr "paramètres"
 
 #: templates/page.php:36 templates/page.php:158
 msgid "Settings"
@@ -2328,6 +2339,8 @@ msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Nous espérons ramener Snapshots bientôt, mais nous voulons le faire "
+"proprement donc cela prendra un peu de temps !"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
@@ -2355,7 +2368,7 @@ msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Bon retour sur Osekai Medals, {name} !"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
@@ -2376,7 +2389,7 @@ msgstr ""
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Bienvenue sur le nouveau Osekai !"
 
 #: views/profiles.php:159
 msgid "What are goals?"
@@ -2463,6 +2476,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr ""
+"Vous n'avez pas encore écrit de bio, cliquez sur éditer pour en ajouter une!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
@@ -2514,4 +2528,4 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "Z à A"
