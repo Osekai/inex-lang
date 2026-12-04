@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:37+0000\n"
+"PO-Revision-Date: 2026-12-04 17:05+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -125,29 +125,33 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {# מדליה אחת אד שתיהיה במועדון {clubRank}% מועדון!} "
+"other {# מדליות אד שתיהיה במועדון {clubRank}%}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> מדליה אחת אד ש- <1/> <2/>} other {<0>#</"
+"0> מדליות אד ש- <1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
-msgstr ""
+msgstr "{medalsToGoText} אד ש- <0/>"
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
-msgstr ""
+msgstr "{mins, plural, one {# דקה} other {# דקות}}"
 
 #: frontend/src/js/views/badges.js:237
 msgid "{playerCount, plural, one {# player} other {# players}}"
-msgstr ""
+msgstr "{playerCount, plural, one {# שחקן} other {# שחקנים}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# מפה מדורגת} other {# מפות מדורגות}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
