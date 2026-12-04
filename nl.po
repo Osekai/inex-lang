@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 21:36+0000\n"
+"PO-Revision-Date: 2026-12-04 15:34+0000\n"
 "Last-Translator: Finnley Veraart <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -200,97 +200,105 @@ msgstr ""
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:335
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
-msgstr ""
+msgstr "{userCount, plural, one {<0>#</0> speler} other {<0>#</0> spelers}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:339
 msgid "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of <1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Deze lijst heeft <0>{maxAdoption}</0> van de <1>#</"
+"1> gebruikers die deze medaille heeft.} other {Deze lijst heeft "
+"<0>{maxAdoption}</0> van de <1>#</1> gebruikers die deze medaille heeft.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# uur} other {# uren}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr ""
+msgstr "{value} nauwkeurigheid"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
+#, fuzzy
 msgid "{value} level"
-msgstr ""
+msgstr "{value} level"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid "{versionCount, plural, one {archiving <0>#</0> osu! version from {oldestYear} to now} other {archiving <0>#</0> osu! versions from {oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {archiveert <0>#</0> osu! versie van {oldestYear} "
+"naar nu} other {archiveert <0>#</0> osu! versies van {oldestYear} naar nu}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "#<0/> Globaal"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% Medailles"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/> Behaald"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> heeft gereageerd op een medaille"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> heeft gereageerd op een versie op Archive"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> heeft gereageerd op jouw profiel"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> antwoordde op een reactie"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:68
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> reageerde op jouw reactie"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage}%</0> van gebruikers"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> Land"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> Globaal"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{stdevCountry}</0> Land"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{stdevGlobal}</0> Globaal"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{totalCountry}</0> Land"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> Globaal"
 
 #: views/retro_achiever.php:6
 msgid "A list of every medal required for the \"Retro Achiever\" medal on the osu! Medal Hunters Discord server!"
 msgstr ""
+"Een lijst van elke medaille nodig voor de \"Retro Achiever\" medaille op de "
+"osu! Medal Hunters Discord server!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "A naar Z"
 
 #: views/profiles.php:142
 msgid "About"
