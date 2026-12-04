@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 15:34+0000\n"
+"PO-Revision-Date: 2026-12-04 15:53+0000\n"
 "Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(Không tìm thấy văn bản giấy phép)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
@@ -421,7 +421,7 @@ msgstr ""
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "khoảng {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
@@ -848,7 +848,7 @@ msgstr "Bộ lọc"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr "Tìm hồ sơ"
+msgstr "Tìm trang cá nhân"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Finding the best match for you..."
@@ -895,6 +895,8 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Xem thông tin chi tiết trang cá nhân osu! của bạn, nhìn lại dòng thời gian "
+"và tạo những mục tiêu mới!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
@@ -981,7 +983,7 @@ msgstr ""
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Giúp chúng mình phát triển Osekai"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1006,7 +1008,7 @@ msgstr ""
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Cách để giúp"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1022,6 +1024,8 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Nếu bạn tìm thấy bất kỳ lỗi gì, xin hãy báo cáo trên trang github của chúng "
+"tôi tại <0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1029,6 +1033,9 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Nếu bạn muốn đóng góp, hãy xem trang github tại <0>https://github.com/osekai/"
+"inex</0> hoặc tham gia discord của chúng mình tại <1>discord.gg/"
+"zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1065,11 +1072,11 @@ msgstr ""
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "ngôn ngữ"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "Ngôn ngữ"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
@@ -1532,7 +1539,7 @@ msgstr ""
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Đội của chúng tôi"
 
 #: views/home.php:25
 msgid ""
@@ -1540,6 +1547,9 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Trong những năm vừa qua, phiên bản trước đó của Osekai, được biết đến là "
+"\"Eclipse\", đã trở nên quá lớn vượt tầm kiểm soát. Trong tình trạng ấy, "
+"chúng mình cảm thấy việc sửa lại hoàn toàn là rất đáng công sức!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -1773,7 +1783,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:117
 msgid "Report a bug"
-msgstr ""
+msgstr "Báo cáo lỗi"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
@@ -1853,7 +1863,7 @@ msgstr ""
 
 #: templates/page.php:36 templates/page.php:158
 msgid "Settings"
-msgstr ""
+msgstr "Cài đặt"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
@@ -2050,7 +2060,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:197
 msgid "This translation is still in progress"
-msgstr ""
+msgstr "Phiên bản dịch này vẫn đang được thực hiện"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
@@ -2230,7 +2240,7 @@ msgstr ""
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Khám phá các trang cá nhân!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
@@ -2274,12 +2284,16 @@ msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Chúng mình luôn tìm kiếm những ai muốn đóng góp cho trang web, và chúng mình "
+"cũng luôn tìm kiếm những ý tưởng mới mẻ để cải thiện!"
 
 #: views/home.php:26
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Chúng mình đang mong nâng cấp Snapshots luôn, nhưng chúng mình không muốn "
+"làm một cách cẩu thả, nên chúng ta phải đợi một lúc nữa!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
@@ -2298,6 +2312,8 @@ msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Chúng tôi đang viết lại tất cả mọi thứ trên trang web từ đùa, và hiện tại "
+"bản viết lại bao gồm Huy Chương, Bảng Xếp Hạng và Huy Hiệu!"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
