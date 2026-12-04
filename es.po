@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 18:02+0000\n"
-"Last-Translator: Agatem <agaatem@gmail.com>\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1478,7 +1478,7 @@ msgstr "Notificaciones"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "¡Vaya! Esa página no existe."
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
