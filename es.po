@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:37+0000\n"
+"PO-Revision-Date: 2026-12-04 17:05+0000\n"
 "Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -2171,6 +2171,8 @@ msgstr "Desconocido"
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
 msgstr ""
+"Error desconocido del backend; por favor, ponte en contacto con el servicio "
+"de soporte"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
@@ -2231,11 +2233,11 @@ msgstr ""
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "usuarios clasificados por insignias"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "¡usuarios clasificados según la cantidad de medallas que tienen!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
@@ -2243,7 +2245,7 @@ msgstr ""
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "usuarios clasificados por mapsets"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
@@ -2251,11 +2253,11 @@ msgstr ""
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "usuarios clasificados por repeticiones vistas"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "usuarios clasificados por suscriptores"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
@@ -2263,7 +2265,7 @@ msgstr "usando tema {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Versión (ej. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
@@ -2275,7 +2277,7 @@ msgstr "Vídeo"
 
 #: views/badges.php:4
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "ve (casi) todas las insignias de osu!"
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
@@ -2287,11 +2289,11 @@ msgstr "¡Ver esta versión!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "¡Visita los perfiles!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "También registramos qué usuario reportó el fallo."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
@@ -2304,12 +2306,17 @@ msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"¡Puede que nos intentemos contactar a través de Discord, e-mail, u otros "
+"métodos si necesitamos más información o tenemos novedades sobre este "
+"problema!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"¡Puede que nos intentemos contactar a través de Discord, e-mail, u otros "
+"métodos si necesitamos más información o tenemos novedades sobre esto!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
