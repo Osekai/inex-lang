@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-04 19:36+0000\n"
+"PO-Revision-Date: 2026-12-04 20:38+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ja/>\n"
@@ -1026,88 +1026,99 @@ msgctxt "medal 119"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
-"<b>のみ </b>でパスする。"
+msgstr ""
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Perseverance
 msgctxt "medal 132"
@@ -1140,7 +1151,7 @@ msgstr ""
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods specified."
-msgstr "指定されたmodのみを用いて、任意のマップをパスする。"
+msgstr "指定されたmodのみを使用して、任意のマップをパスする。"
 
 #. To The Core
 msgctxt "medal 137"
@@ -1152,19 +1163,20 @@ msgstr ""
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods specified."
-msgstr ""
+msgstr "指定されたmodを使用して、任意のマップをPFCする。"
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods specified."
-msgstr "指定されたmodを用いて、任意のマップをパスする。"
+msgstr "指定されたmodを使用して、任意のマップをパスする。"
 
 #. Reckless Abandon
 msgctxt "medal 140"
 msgid ""
 "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> "
 "after mods."
-msgstr ""
+msgstr "指定されたmodを使用して、任意のマップ（mod適応後<star-rating>3+</star-"
+"rating>）をPFCする。"
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1183,7 +1195,8 @@ msgctxt "medal 142"
 msgid ""
 "PFC any map, using the mods specified, that is <star-rating>4+</star-rating> "
 "<b>after</b> mods."
-msgstr ""
+msgstr "指定されたmodを使用して、任意のマップ（mod適応<b>後</b><star-rating>4+</star-"
+"rating>）をPFCする。"
 
 #. Up For The Challenge
 msgctxt "medal 143"
@@ -1193,7 +1206,7 @@ msgstr ""
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods specified."
-msgstr "指定されたmodを用いて、任意のマップをパスする。"
+msgstr "指定されたmodを使用して、任意のマップをパスする。"
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1224,7 +1237,7 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods specified."
-msgstr "指定されたmodを用いて、任意のマップをPFCする。"
+msgstr "指定されたmodを使用して、任意のマップをPFCする。"
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
@@ -1236,7 +1249,8 @@ msgctxt "medal 149"
 msgid ""
 "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> "
 "after mods."
-msgstr ""
+msgstr "指定されたmodを使用して、任意のマップ（mod適応後<star-rating>3+</star-"
+"rating>）をPFCする。"
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
@@ -1248,7 +1262,8 @@ msgctxt "medal 151"
 msgid ""
 "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> "
 "<b>after</b> mods."
-msgstr ""
+msgstr "指定されたmodを使用して、任意のマップ（mod適応<b>後</b><star-rating>3+</star-"
+"rating>）をPFCする。"
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1258,6 +1273,9 @@ msgid ""
 "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
 "note>"
 msgstr ""
+"指定されたmodを使用して、任意のマップ（mod適応後の長さが30秒以下）をPFCする。"
+"\n"
+"<br><solution-note advice>DT/NCは使用可能です。</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1266,7 +1284,7 @@ msgid ""
 "<br><solution-note advice>Difficulty reduction mods, including NF, are "
 "allowed.</solution-note>"
 msgstr ""
-"指定されたmodを用いて、<i>LeaF - Evanescent</i>をパスする。\n"
+"指定されたmodを使用して、<i>LeaF - Evanescent</i>をパスする。\n"
 "<solution-note advice>NFを含む難易度低下modは使用可能です。</solution-note>"
 
 #. Realtor Extraordinaire
@@ -1277,6 +1295,9 @@ msgid ""
 "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
 "note>"
 msgstr ""
+"指定されたmodを用いて、<i>cYsmix - House With "
+"Legs</i>の任意の難易度をPFCする。\n"
+"<br><solution-note advice>DT/NCは使用可能です。</solution-note>"
 
 #. Realität
 msgctxt "medal 155"
@@ -1293,7 +1314,7 @@ msgctxt "medal 157"
 msgid ""
 "Pass any map, using the mods specified, that is <star-rating>3+</star-"
 "rating> after mods."
-msgstr "指定されたmodsを用いて、任意のマップ（mod適応後 <star-rating>3以上</star-"
+msgstr "指定されたmodを使用して、任意のマップ（mod適応後 <star-rating>3+</star-"
 "rating>）をパスする。"
 
 #. Infinitesimal
@@ -1319,6 +1340,9 @@ msgid ""
 "<br><solution-note advice>DT and NC can be used interchangeably.</solution-"
 "note>"
 msgstr ""
+"指定されたmodを使用して、任意のマップ（mod適応後<star-rating>4+</star-"
+"rating>）をパスする。\n"
+"<br><solution-note advice>DT/NCは使用可能です。</solution-note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1400,7 +1424,7 @@ msgstr ""
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with <=65% accuracy, using the mod specified."
-msgstr "指定されたmodを用いて、任意のマップを65%以下の精度でパスする。"
+msgstr "指定されたmodを使用して、任意のマップを65%以下の精度でパスする。"
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1466,7 +1490,7 @@ msgctxt "medal 194"
 msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "specified."
-msgstr "指定されたmodの\"いずれか\"を用いて、<i>LukHash - "
+msgstr "指定されたmodの\"いずれか\"を使用して、<i>LukHash - "
 "GLITCH</i>の任意の難易度をパスする。"
 
 #. Mirage
@@ -1530,7 +1554,8 @@ msgctxt "medal 205"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "任意ゲームモードの、ビートマップパック内のすべてのビートマップをプレイする。"
+"複数のmodを使用しても構いません。"
 
 #. Culprate
 msgctxt "medal 206"
@@ -1545,7 +1570,8 @@ msgctxt "medal 207"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "任意ゲームモードの、ビートマップパック内のすべてのビートマップをプレイする。"
+"複数のmodを使用しても構いません。"
 
 #. HyuN
 msgctxt "medal 208"
@@ -1560,14 +1586,16 @@ msgctxt "medal 209"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "任意ゲームモードの、ビートマップパック内のすべてのビートマップをプレイする。"
+"複数のmodを使用しても構いません。"
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "任意ゲームモードの、ビートマップパック内のすべてのビートマップをプレイする。"
+"複数のmodを使用しても構いません。"
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
@@ -1592,19 +1620,21 @@ msgctxt "medal 215"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "任意ゲームモードの、ビートマップパック内のすべてのビートマップをプレイする。"
+"複数のmodを使用しても構いません。"
 
 #. Inundate
 msgctxt "medal 216"
 msgid ""
 "Pass <i>tieff - Waterflow</i> with with 85%+ accuracy, using the mod "
 "specified."
-msgstr "指定されたmodを用いて、<i>tieff - Waterflow</i>を85%以上の精度でパスする。"
+msgstr "指定されたmodを使用して、<i>tieff - Waterflow</i>を85%以上の精度でパスする。"
 
 #. Not Bluffing
 msgctxt "medal 217"
 msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods specified."
-msgstr ""
+msgstr "指定されたmodを使用して、<i>onumi - ARROGANCE [Hard]"
+"</i>またはそれより上の難易度をPFCする。"
 
 #. Eureka!
 msgctxt "medal 218"
@@ -1648,7 +1678,7 @@ msgctxt "medal 223"
 msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80% accuracy or higher, "
 "using the mods specified."
-msgstr "指定されたmodを用いて、<i>The Flashbulb - DIDJ PVC [EX III]"
+msgstr "指定されたmodを使用して、<i>The Flashbulb - DIDJ PVC [EX III]"
 "</i>を80%以上の精度でパスする。"
 
 #. AHAHAHAHA
@@ -2145,7 +2175,7 @@ msgctxt "medal 278"
 msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod specified."
-msgstr "指定されたmodを用いて、val0108が作成した<i>Lily - Scarlet "
+msgstr "指定されたmodを使用して、val0108が作成した<i>Lily - Scarlet "
 "Rose</i>を92%以上の精度でパスする。"
 
 #. Not Again
