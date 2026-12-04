@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 23:36+0000\n"
+"PO-Revision-Date: 2026-12-04 12:36+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -16,7 +16,7 @@ msgstr ""
 #. js-lingui-explicit-id
 #: frontend/src/js/ui/notifications.js:66
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "na profilu {titlePossessive}"
 
 #: views/badges.php:12
 msgid ", +{count} more"
@@ -24,7 +24,7 @@ msgstr ", +{count} więcej"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(tekst licencji nie został znaleziony)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
@@ -492,7 +492,7 @@ msgstr ""
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "Błędy?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
@@ -642,15 +642,15 @@ msgstr ""
 
 #: views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Główni kontrybutorzy"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "Państwo"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "Państwo <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
@@ -801,15 +801,15 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Przeglądaj ranking osu!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Przeglądaj nasze archiwum wersji osu! od 2007 aż do teraz!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Przeglądaj migawki"
 
 #: views/home.php:36
 msgid ""
@@ -821,11 +821,11 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Przeglądaj odznaki osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Przeglądaj medale"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
@@ -1089,7 +1089,7 @@ msgstr "Dodaj odpowiedź"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Starzy donatorzy"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
@@ -1301,11 +1301,11 @@ msgstr ""
 
 #: views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderatorzy"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Więcej informacji"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
@@ -1488,6 +1488,9 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai jest nieustannie rozwijany od 2019 roku; na przestrzeni lat pracowało "
+"nad nim mnóstwo wspaniałych osób! Staraliśmy się tutaj wymienić wszystkich, "
+"którzy wnieśli swój wkład w ten projekt."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1892,7 +1895,7 @@ msgstr ""
 
 #: views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Obsługa"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
@@ -2221,7 +2224,7 @@ msgstr ""
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Odwiedź profile!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
