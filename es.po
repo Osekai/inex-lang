@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 22:36+0000\n"
-"Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1308,7 +1308,7 @@ msgstr "Medalla"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr "Adquicisión de la medalla"
+msgstr "Adquisición de la medalla"
 
 #: views/profiles.php:220
 msgid "Medal History"
@@ -1557,6 +1557,9 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai se ha mantenido en constante desarrollo desde 2019. ¡Muchas personas "
+"increíbles han trabajado en él a lo largo de los años! Por eso mismo, hemos "
+"intentado incluir aquí a todos los que han colaborado en el proyecto."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1567,6 +1570,8 @@ msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai se basa en numerosos proyectos de software de código abierto. ¡"
+"Gracias a todos los que trabajan en ellos!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1600,6 +1605,9 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"A lo largo de los años, el crecimiento de la versión anterior de Osekai, "
+"conocida como «Eclipse», hizo que su mantenimiento fuera cada vez más "
+"complicado. ¡Por eso, consideramos que valía la pena rehacerla!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -1747,7 +1755,7 @@ msgstr "Enlace sin formato"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr ""
+msgstr "Obtener el <0>{value}%</0> de todas las medallas"
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
@@ -1755,11 +1763,11 @@ msgstr "Alcanza <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr ""
+msgstr "Alcanzar el puesto <0>#{value}</0> en la clasificación nacional"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr ""
+msgstr "Alcanzar el puesto <0>#{value}</0> en la clasificación global"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
