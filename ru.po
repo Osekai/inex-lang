@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 08:36+0000\n"
+"PO-Revision-Date: 2026-12-04 18:02+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -568,7 +568,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Изменить тему"
 
 #: views/archive.php:188
 msgid "Changelog"
@@ -1148,7 +1148,7 @@ msgstr ""
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr "Донатеры"
+msgstr "Старые Донатеры"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
