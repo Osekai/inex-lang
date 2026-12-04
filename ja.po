@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 12:36+0000\n"
+"PO-Revision-Date: 2026-12-04 17:05+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -381,7 +381,7 @@ msgstr "ビートマップを追加しました！"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr "ユーザーをランキングに追加する"
+msgstr "ユーザーをランキングに追加しました"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
@@ -393,7 +393,7 @@ msgstr "別名：{names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr "もしくは archie@untone.uk までメールを送って下さい"
+msgstr "もしくは archie@untone.uk までメールを送ってください"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
@@ -416,7 +416,7 @@ msgstr "アーカイブ"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr "Archiveのトップページ"
+msgstr "Archiveのホーム"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
@@ -662,7 +662,7 @@ msgstr "コピー"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr "コピーリンク"
+msgstr "リンクをコピー"
 
 #: views/home.php:142
 msgid "Core Contributors"
@@ -896,7 +896,7 @@ msgstr "最初の授与日：<0>2年前</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr "最初の達成者"
+msgstr "最初の獲得者"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
@@ -1218,7 +1218,7 @@ msgstr "ログインして、このメダルを持っているか確認しまし
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
-msgstr "ログインするとバージョンを送信できます"
+msgstr "ログインするとバージョンを提供できます"
 
 #: views/archive.php:57
 msgid "Log in to submit versions"
@@ -1638,9 +1638,8 @@ msgstr "バグについて詳細に説明してください"
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
-msgstr ""
-"多数のユーザーを追加するスパム行為は行わないで下さい！多数のユーザーを追加す"
-"る必要がある場合はご連絡ください！"
+msgstr "多数のユーザーを追加するスパム行為は行わないでください！多数のユーザーを追加"
+"する必要がある場合はご連絡ください！"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
@@ -1650,17 +1649,15 @@ msgstr "URLが正しいことを確認してください"
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
-msgstr ""
-"フィードバックを送りたいページの箇所を選択してください！選択できない場合は"
-"「なし」を選択して詳細を記入して下さい！"
+msgstr "フィードバックを送りたいページの箇所を選択してください！選択できない場合は「"
+"なし」を選択して詳細を記入してください！"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
-msgstr ""
-"バグを報告したいページの箇所を選択してください！選択できない場合は「なし」を"
-"選択して詳細を記入して下さい。"
+msgstr "バグを報告したいページの箇所を選択してください！選択できない場合は「なし」を"
+"選択して詳細を記入してください。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
@@ -1700,7 +1697,7 @@ msgstr "プロフィール"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr "Profilesホーム"
+msgstr "Profilesのホーム"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
@@ -1918,7 +1915,7 @@ msgstr "設定"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr "全て表示"
+msgstr "すべて表示"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2004,7 +2001,7 @@ msgstr "投稿者：<0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr "投稿中"
+msgstr "送信中"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
@@ -2133,7 +2130,7 @@ msgstr "このユーザーはまだ目標を追加していません。"
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr "このユーザーはまだタイムラインを追加していません。"
+msgstr "このユーザーはまだタイムラインに何も追加していません。"
 
 #: views/profiles.php:151
 msgid "Timeline"
@@ -2224,7 +2221,7 @@ msgstr "ユーザーが見つかりませんでした"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr "ユーザーネーム"
+msgstr "ユーザー名"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
@@ -2289,7 +2286,7 @@ msgstr "ビデオ"
 
 #: views/badges.php:4
 msgid "view (almost) all of osu!'s badges"
-msgstr "osu!の（ほぼ）全てのバッジを見る"
+msgstr "osu!の（ほぼ）すべてのバッジを見る"
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
@@ -2416,7 +2413,7 @@ msgstr "新しいOsekaiへようこそ！"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr "目標は何ですか？"
+msgstr "目標とは？"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2444,7 +2441,7 @@ msgstr "プロフィールをクリックした際の移動先"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
-msgstr "プレーヤーリンクをクリックした際の移動先"
+msgstr "プレイヤーのリンクをクリックした際の移動先"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2503,7 +2500,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr "まだプロフィールがありません。編集から追加してみましょう！"
+msgstr "まだ自己紹介がありません。編集から追加してみましょう！"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
