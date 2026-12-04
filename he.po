@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:14+0000\n"
+"PO-Revision-Date: 2026-12-04 16:20+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -66,19 +66,19 @@ msgstr "{downloads, plural, one {# להוריד} other {# הורדות}}"
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr ""
+msgstr "לפניי {duration}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} יותר"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} הושג"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# שעה} other {# שעות}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
