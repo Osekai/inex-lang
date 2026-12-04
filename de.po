@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 03:36+0000\n"
+"PO-Revision-Date: 2026-12-04 18:02+0000\n"
 "Last-Translator: AndiTafel <andittafel@gmail.com>\n"
-"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/"
-">\n"
+"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
+"\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1054,12 +1054,12 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Wichtig"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "in {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
@@ -1087,31 +1087,31 @@ msgstr ""
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "Sprache"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "Sprache"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
-msgstr ""
+msgstr "Zuletzt verarbeitet"
 
 #: frontend/src/js/layout/navbar.js:152
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Zuletzt <0/> verarbeitet"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Rangliste"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Hinterlasse einen Kommentar"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Hinterlasse eine Antwort"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1149,80 +1149,80 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Level"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Lizenzen"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Mehr laden"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "mehr laden?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "wird geladen"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Editor wird geladen"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Editor wird geladen..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "Wird geladen..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Anmelden"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Anmelden"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Melde dich an, um Medaillenempfehlungen zu erhalten!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Melde dich an, um zu sehen, ob du diese Medaille besitzt!"
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Melde dich an, um eine Version einzureichen"
 
 #: views/archive.php:57
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "Melde dich an, um Versionen einzureichen"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Melde dich an, um Filter zu verwenden"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Melde dich an, um diese Funktion zu verwenden"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Melde dich an, um dein Profil anzusehen und zu bearbeiten"
 
 #: templates/page.php:199
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Mit osu! anmelden"
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "Abmelden"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -1232,7 +1232,7 @@ msgstr "Loved Beatmaps"
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Niedrig"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1241,7 +1241,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mapper"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
@@ -1461,7 +1461,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "älteste Version"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1486,23 +1486,23 @@ msgstr ""
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "Ups, diese Seite existiert nicht!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "Ups, falscher Ort!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "Ups! Das existiert nicht!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "Hoppla, diese Seite existiert nicht >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "oder klicke hier, um hochzuladen"
 
 #: views/medals.php:248
 msgid ""
@@ -1985,19 +1985,19 @@ msgstr ""
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "Vorschläge / Fehler"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Systemfehler"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Ziel"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
