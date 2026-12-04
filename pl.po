@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:02+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 19:36+0000\n"
+"Last-Translator: axermnok <miyobit@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -65,7 +65,7 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr ""
+msgstr "{duration}temu"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -218,7 +218,7 @@ msgstr "{value} celności"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
-msgstr ""
+msgstr "{value}poziom"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid ""
@@ -253,13 +253,13 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> odpowiedział na komentarz"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> odpowiedział na twój komentarz"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
@@ -305,7 +305,7 @@ msgstr ""
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "Konto"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
@@ -313,7 +313,7 @@ msgstr "Celność"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "Osiągnięto{obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
@@ -327,7 +327,7 @@ msgstr "Dodaj"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "Dodaj użytkownika"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
@@ -1142,11 +1142,11 @@ msgstr "Licencje"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Pokaż więcej"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "pokaż więcej?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
@@ -2413,7 +2413,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Nie masz jeszcze tego medalu."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
@@ -2421,7 +2421,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Masz ten medal!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
@@ -2439,15 +2439,15 @@ msgstr ""
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "wydajesz się na zagubionego!"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Jesteś {position} w kolejce."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Nie jesteś w kolejce."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2475,7 +2475,7 @@ msgstr "Twój profil"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Twój profil na osu!"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
