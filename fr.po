@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 18:02+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -14,19 +14,19 @@ msgstr ""
 
 #: views/badges.php:15
 msgid ", +{count} more"
-msgstr ""
+msgstr ", +{count} de plus"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(texte de licence introuvable)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(le jour de sa sortie !)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# badge} other {# badges}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
