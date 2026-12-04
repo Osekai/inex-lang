@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 15:55+0000\n"
+"PO-Revision-Date: 2026-12-04 15:57+0000\n"
 "Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -69,11 +69,11 @@ msgstr "{duration} trước"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} huy chương khác"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} đã nhận được"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
