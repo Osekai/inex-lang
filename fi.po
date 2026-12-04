@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 12:36+0000\n"
+"PO-Revision-Date: 2026-12-04 15:34+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -51,18 +51,21 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Saa <0>#</> SS-rank} other {Saa <0>#</0> SS-rankkia}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# päivä julkaisupäivän jälkeen)} other {(# päivää "
+"julkaisun jälkeen)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# päivä} other {# päivää}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# lataus} other {# latausta}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
 #: frontend/src/js/utils/timeago.js:160
@@ -71,7 +74,7 @@ msgstr "{duration} sitten"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} lisää"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
@@ -98,6 +101,8 @@ msgstr "{medalCount, plural, one {# mitali} other {# mitalia}}"
 #: frontend/src/js/views/profiles.js:345
 msgid "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># mitali</0> ({percentage}%)} other {<0># "
+"mitalia</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
