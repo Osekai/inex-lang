@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:03+0000\n"
-"Last-Translator: Finnley Veraart <finnleyveraart@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 16:07+0000\n"
+"Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
 "Language: nl\n"
@@ -560,13 +560,15 @@ msgstr "Verander thema"
 
 #: views/archive.php:188
 msgid "Changelog"
-msgstr ""
+msgstr "Wijzigingslogboek"
 
 #: views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
+"Kijk naar elke badge van heel osu!, en ook welke spelers die badge hebben, "
+"en wanneer ze die kregen!"
 
 #: views/profiles_home.php:11
 msgid ""
