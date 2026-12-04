@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:02+0000\n"
+"PO-Revision-Date: 2026-12-04 18:14+0000\n"
 "Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Catalan <http://weblate.untone.uk/projects/osekai-inex/web/ca/"
 ">\n"
@@ -219,7 +219,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
-msgstr "{userCount, plural, one {<0>#</0> usuario} other {<0>#</0> usuarios}}"
+msgstr "{userCount, plural, one {<0>#</0> usuari} other {<0>#</0> usuaris}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
@@ -271,7 +271,7 @@ msgstr "<0/> ha comentat en una medalla"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr "<0/> ha comentat en una versió de l'Arxiu"
+msgstr "<0/> ha comentat en una versió de l'arxiu"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
@@ -337,7 +337,7 @@ msgstr "Compte"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr "Presició"
+msgstr "Precisió"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
@@ -414,104 +414,104 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
-"Una anàlisi detallat al teu perfil d'osu!, amb medalles, linía de temps, "
-"metas i més - ara en INEX!"
+"Una anàlisi detallat al teu perfil d'osu!, amb medalles, línia de temps, "
+"metes i més - ara en INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Hi ha res més que hàgim de saber? (opcional)"
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "arxiu"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr ""
+msgstr "Inici de l'arxiu"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
-msgstr ""
+msgstr "arxivat per"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "arxivat per {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
-msgstr ""
+msgstr "arxivat per <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "arxivador desconegut"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "arxivadors"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "arxivant versions d'osu! des del 2007 fins ara"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Estàs segur que vols suprimir aquesta publicació?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "unes {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "art de {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "En la part superior."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
-msgstr ""
+msgstr "Actualitzat automàticament"
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "Enrere"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "Tornar als bàners"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr ""
+msgstr "insígnies"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr ""
+msgstr "Insígnies"
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr ""
+msgstr "Bàners"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "Vots a favor de suggeriments de mapes"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "Suggeriments de mapes"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
-msgstr ""
+msgstr "URL del mapa"
 
 #: views/medals.php:172
 msgid "Beatmaps"
-msgstr ""
+msgstr "Mapes"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
