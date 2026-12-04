@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
+"PO-Revision-Date: 2026-12-04 22:36+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -590,127 +590,127 @@ msgstr "אפליקציות קלאסיק/אקליפס"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "לחוץ פה בשביל לרעות איזה מיידה נישלך."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "סגור"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "סגור"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "מועדון"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "עמודה"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "בקרוב!"
 
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "הערות"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "כללי הקהילה"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "קומפקטי"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "הושלם"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "הושלם ב- <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "אישור"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "צור קשר"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "אמשך"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "קישור הבאנר הועתק!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "הועתק!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "להעתיק"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "להעתיק את הקישור"
 
 #: views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "תורמים מרכזיים"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "מדינה"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "מדינה <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "דרגה מדינית"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "צור באנר"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "יצירת באנר"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "קריטי"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "נבחר כעת"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "תאריך"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "תאריך הוסגה"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "תאריך פרסום"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "רגיל"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -722,40 +722,40 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "למחוק"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "למחוק מטרה"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "למחוק את הבנר הזה?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "למחוק את המטרה הזוהת?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "למחוק את הנקודה על ציר הזמן?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "מוחקים"
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "תאור"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "להשליך"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "להשליך כל השינויים?"
 
 #: views/404.php:28
 msgid ""
