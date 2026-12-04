@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 02:26+0000\n"
+"PO-Revision-Date: 2026-12-04 15:34+0000\n"
 "Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -488,7 +488,7 @@ msgstr ""
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "Có lỗi ư?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
@@ -536,6 +536,8 @@ msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
+"Xem qua tất cả các huy hiệu trên osu!, bao gồm cả ai đã đạt được huy hiệu đó "
+"và khi nào!"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -559,7 +561,7 @@ msgstr ""
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Các ứng dụng ở phiên bản Classic/Eclipse"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
@@ -747,11 +749,11 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Tải từ các servers của Osekai"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Download link"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
@@ -759,41 +761,43 @@ msgstr ""
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Kéo và thả ảnh vào đây"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Kéo và thả tại đây để tải lên?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Chỉnh sửa"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Chỉnh sửa mốc thời gian"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Lỗi khi gửi báo cáo lỗi"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Đã đạt được tất cả huy chương!"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "Đang thử nghiệm"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Khám phá INEX"
 
 #: views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Khám phá các bản xếp hạng người chơi dựa trên huy chương, mapping, all-mode "
+"pp và nhiều hơn nữa"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
@@ -825,23 +829,23 @@ msgstr "Khám phá các Huy chương"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Thông tin thêm"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Huy chương yêu thích"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Gửi yêu cầu / Nhận xét khác"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Nhận xét đã được gửi!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Ít người nhận được nhất"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -865,7 +869,7 @@ msgstr "lần đầu được trao vào <0>2 years ago</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr "Lần đầu được đạt bởi"
+msgstr "Lần đầu đạt được bởi"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
