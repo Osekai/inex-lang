@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
+"PO-Revision-Date: 2026-12-04 22:36+0000\n"
 "Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1374,7 +1374,7 @@ msgstr "Más comunes primero"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Con más descargas"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
