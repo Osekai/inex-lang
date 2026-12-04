@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 19:36+0000\n"
+"PO-Revision-Date: 2026-12-04 20:38+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -310,213 +310,215 @@ msgid ""
 "Medal Hunters Discord server!"
 msgstr ""
 "רשימה של כל מדליות בשביל לכבל \"Retro Achiever\" מדליה בדיסקורד סרבר של Osu! "
-"Medal Hunters"
+"Medal Hunters!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "א אד ת"
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "על"
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "חשבון"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "דִיוּק"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "הוסג {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "הושג ב-{achievedAt}"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "להושיף"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "להושיף משתמש"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "להושיף אוד אחד/ת"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "להושיף מפה"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "להושיף מפה"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "להושיף ב-{tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
-msgstr ""
+msgstr "הושף מישהוא ל-Osekai - זה יכך 1-5 ימים אד שזה יופיע בדֵרוּג!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "הוספת נקודה בציר הזמן"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "מפה הושפה!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "משתמש הושף לדרוג"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "עצה"
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
-msgstr ""
+msgstr "ידוע גם כמו {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "באופן אחר, את/ה יכול לשלוח לי מייל ל- archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "בוגר/ת"
 
 #: views/profiles_home.php:21
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"מבט מעמיק על פרופיל ה-אוסו! שלך/ה, עם מדליות, ציר זמן, מטרות ויותר - אחשיו "
+"ב-INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "יש אוד מהשהוא שאנחנו צריחים לדעת? (אופציונלי)"
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "ארכיב"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr ""
+msgstr "דף הבית של הארכיון"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
-msgstr ""
+msgstr "ארכוב על-ידי"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "ארכוב על-ידי {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
-msgstr ""
+msgstr "ארכוב על-ידי <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "ארכיב לא ידוע"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "ארכיונאים"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "ארבוב אוסו! גריסה מ-2007 אד אחשיו"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "את/ה בתוח/ה שאת/ה רוצא/ה למחוק את הפוסט הזה?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "סביב {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "ציור של {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "בחלק העליון."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
-msgstr ""
+msgstr "מְעוּדכָּן אוטומטית"
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "אחורה"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "אחורה לבנרים"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr ""
+msgstr "תגים"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr ""
+msgstr "תגים"
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr ""
+msgstr "בנרים"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "הצבעות בעד להצעות למפות"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "להצעות מפות"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
-msgstr ""
+msgstr "כתובת URL של מפה"
 
 #: views/medals.php:172
 msgid "Beatmaps"
-msgstr ""
+msgstr "מפות"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "במצב הטוב את/ה תעבור תהליך באוד <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "תלונה על באגים השלכה!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "באגים?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "לא יכול למצוע את המדליה הזו!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr ""
+msgstr "לא יכול למצוע את הדריסה הזו!"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -533,53 +535,58 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr ""
+msgstr "ביטול"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "סוג"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "לשנות מדליה אהובב"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "לשנות נושה"
 
 #: views/archive.php:188
 msgid "Changelog"
-msgstr ""
+msgstr "כל השינוים"
 
 #: views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
+"תבדוק/י כל הטגים של אוסו!, יחד עם שעלה לאיזו שחקנים יש אותם ומתיי הם קיבלו "
+"אותם!"
 
 #: views/profiles_home.php:11
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"תבדוק/י את Osekai Profiles! כולל נתונים, מדליות, מטרות, ציריי זמן ויותר אל "
+"כל משתמש אוסו!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"תבדוק את Osekai פרופיל של {username}! כולל נתונים, מטרות, ציריי זמן ואוד!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "בודקים את הסקור הסי שלך/ה..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "בודקים את הסקור גָרוּעַ בִּיוֹתֵר שלך/ה..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "אפליקציות קלאסיק/אקליפס"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
