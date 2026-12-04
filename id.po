@@ -12,11 +12,6 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#. js-lingui-explicit-id
-#: frontend/src/js/ui/notifications.js:66
-msgid "on {titlePossessive} profile"
-msgstr "di profil {titlePossessive}"
-
 #: views/badges.php:12
 msgid ", +{count} more"
 msgstr ", +{count} lainnya"
@@ -73,8 +68,8 @@ msgstr "{days, plural, one {# hari} other {# hari}}"
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr "{downloads, plural, one {# unduhan} other {# unduhan}}"
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
-#: frontend/src/js/utils/timeago.js:160
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
+#: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
 msgstr "{duration} yang lalu"
 
@@ -284,7 +279,7 @@ msgstr "<0/> membalas sebuah komentar"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
 msgstr "<0/> membalas komentarmu"
 
@@ -403,7 +398,8 @@ msgstr "dikenal juga sebagai {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr "Alternatifnya, kamu bisa mengirim email padaku melalui archie@untone.uk"
+msgstr ""
+"Alternatifnya, kamu bisa mengirim email padaku melalui archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
@@ -460,7 +456,7 @@ msgid "Are you sure you want to delete this post?"
 msgstr "Apa kamu yakin ingin menghapus postingan ini?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
-#: frontend/src/js/utils/timeago.js:101
+#: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
 msgstr "sekitar {number}"
 
@@ -1091,8 +1087,8 @@ msgstr ""
 msgid "Important"
 msgstr "Penting"
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
-#: frontend/src/js/utils/timeago.js:155
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
+#: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
 msgstr "dalam {duration}"
 
@@ -1201,7 +1197,7 @@ msgstr "Lisensi"
 msgid "Load More"
 msgstr "Muat lebih banyak"
 
-#: frontend/src/js/ui/notifications.js:208
+#: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
 msgstr "muat lebih banyak?"
 
@@ -1506,9 +1502,14 @@ msgstr "versi terlama"
 msgid "on {title}"
 msgstr "pada {title}"
 
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
 msgstr "pada {title} di Arsip"
+
+#. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
+#: frontend/src/js/ui/notifications.js:65
+msgid "on {titlePossessive} profile"
+msgstr "di profil {titlePossessive}"
 
 #: views/archive.php:122
 msgid "On This Day"
@@ -2514,7 +2515,7 @@ msgstr ""
 msgid "You don't have this medal yet."
 msgstr "Kamu belum memiliki medali ini."
 
-#: frontend/src/js/ui/notifications.js:199
+#: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
 msgstr "Kamu tidak memiliki notifikasi!"
 

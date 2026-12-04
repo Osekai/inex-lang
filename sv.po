@@ -12,11 +12,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#. js-lingui-explicit-id
-#: frontend/src/js/ui/notifications.js:66
-msgid "on {titlePossessive} profile"
-msgstr ""
-
 #: views/badges.php:12
 msgid ", +{count} more"
 msgstr ""
@@ -65,8 +60,8 @@ msgstr "{days, plural, one {# dag} other {# dagar}}"
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr "{downloads, plural, one {# nedladdning} other {# nedladdningar}}"
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
-#: frontend/src/js/utils/timeago.js:160
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
+#: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
 msgstr "{duration} sedan"
 
@@ -255,7 +250,7 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
 msgstr ""
 
@@ -425,7 +420,7 @@ msgid "Are you sure you want to delete this post?"
 msgstr ""
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
-#: frontend/src/js/utils/timeago.js:101
+#: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
 msgstr "ungefär {number}"
 
@@ -1026,8 +1021,8 @@ msgstr ""
 msgid "Important"
 msgstr ""
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
-#: frontend/src/js/utils/timeago.js:155
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
+#: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
 msgstr ""
 
@@ -1132,7 +1127,7 @@ msgstr ""
 msgid "Load More"
 msgstr ""
 
-#: frontend/src/js/ui/notifications.js:208
+#: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
 msgstr ""
 
@@ -1438,8 +1433,13 @@ msgstr ""
 msgid "on {title}"
 msgstr ""
 
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
+msgstr ""
+
+#. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
+#: frontend/src/js/ui/notifications.js:65
+msgid "on {titlePossessive} profile"
 msgstr ""
 
 #: views/archive.php:122
@@ -2382,7 +2382,7 @@ msgstr ""
 msgid "You don't have this medal yet."
 msgstr ""
 
-#: frontend/src/js/ui/notifications.js:199
+#: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
 msgstr ""
 

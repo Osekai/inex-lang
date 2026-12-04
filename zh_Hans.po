@@ -12,11 +12,6 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#. js-lingui-explicit-id
-#: frontend/src/js/ui/notifications.js:66
-msgid "on {titlePossessive} profile"
-msgstr "在 {titlePossessive} 的个人资料中"
-
 #: views/badges.php:12
 msgid ", +{count} more"
 msgstr "，还有 {count} 项"
@@ -44,8 +39,9 @@ msgstr "{count, plural, one {# 名玩家} other {# 名玩家}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
-msgstr "{count, plural, one {获得 <0>#</0> 枚主页徽章} other {获得 <0>#</0> "
-"枚主页徽章}}"
+msgstr ""
+"{count, plural, one {获得 <0>#</0> 枚主页徽章} other {获得 <0>#</0> 枚主页徽"
+"章}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -68,8 +64,8 @@ msgstr "{days, plural, other {# 天}}"
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr "{downloads, plural, other {# 次下载}}"
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
-#: frontend/src/js/utils/timeago.js:160
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
+#: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
 msgstr "{duration} 前"
 
@@ -106,13 +102,14 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
-"{medalCount, plural, one {<0># 项成就</0> ({percentage}%)} other {<0># "
-"项成就</0> ({percentage}%)}}"
+"{medalCount, plural, one {<0># 项成就</0> ({percentage}%)} other {<0># 项成就"
+"</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
-msgstr "{medalCount, plural, one {<0>#</0> 项新成就} other {<0>#</0> 项新成就}}"
+msgstr ""
+"{medalCount, plural, one {<0>#</0> 项新成就} other {<0>#</0> 项新成就}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
@@ -164,16 +161,16 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
-"{releaseCount, plural, one {没有获得成就，但有 # 批新成就出炉} other "
-"{没有获得成就，但有 # 批新成就出炉}}"
+"{releaseCount, plural, one {没有获得成就，但有 # 批新成就出炉} other {没有获"
+"得成就，但有 # 批新成就出炉}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
-"{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {"
-"已达成成就 <0>{achieved}</0>/<1>#</1>}}"
+"{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {已"
+"达成成就 <0>{achieved}</0>/<1>#</1>}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -196,8 +193,8 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# 位用户 (+{earnedCount})} other {# 位用户 "
-"(+{earnedCount})}}"
+"{userCount, plural, one {# 位用户 (+{earnedCount})} other {# 位用户 (+"
+"{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -223,8 +220,8 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
-"{userCount, plural, one {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> "
-"位用户。} other {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位用户。}}"
+"{userCount, plural, one {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位"
+"用户。} other {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位用户。}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
@@ -244,8 +241,8 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
-"{versionCount, plural, one {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! "
-"版本} other {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! 版本}}"
+"{versionCount, plural, one {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! 版"
+"本} other {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! 版本}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -277,7 +274,7 @@ msgstr "<0/> 回复了评论"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
 msgstr "<0/> 回复了你的评论"
 
@@ -313,8 +310,9 @@ msgstr "全球排名 <0>#{totalGlobal}</0>"
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
-msgstr "要获得 osu! Medal Hunters Discord 服务器的“Retro "
-"Achiever”奖牌，所需的所有成就！"
+msgstr ""
+"要获得 osu! Medal Hunters Discord 服务器的“Retro Achiever”奖牌，所需的所有成"
+"就！"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
@@ -448,7 +446,7 @@ msgid "Are you sure you want to delete this post?"
 msgstr "你确定要删除这篇帖子吗？"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
-#: frontend/src/js/utils/timeago.js:101
+#: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
 msgstr "约 {number}"
 
@@ -565,15 +563,17 @@ msgstr "看看全 osu! 的所有主页徽章，以及拥有它们的玩家与获
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
-msgstr "试试 Osekai Profiles！有统计数据、成就、目标、时间线，还有更多，所有 osu! "
-"用户都可以！"
+msgstr ""
+"试试 Osekai Profiles！有统计数据、成就、目标、时间线，还有更多，所有 osu! 用"
+"户都可以！"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
-msgstr "看看 {username} 的 Osekai Profiles "
-"页面！有统计数据、成就、目标、时间线，还有更多！"
+msgstr ""
+"看看 {username} 的 Osekai Profiles 页面！有统计数据、成就、目标、时间线，还有"
+"更多！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your best scores..."
@@ -948,9 +948,9 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
-"“目标”是用于跟踪 osu! "
-"进展的一种方式，从成就数量与表现分，到徽章与排名。选一个目标类型、设定目标、"
-"点击“添加”，我们就会持续更新你的进度，直到你达成目标、将其标为完成！"
+"“目标”是用于跟踪 osu! 进展的一种方式，从成就数量与表现分，到徽章与排名。选一"
+"个目标类型、设定目标、点击“添加”，我们就会持续更新你的进度，直到你达成目标、"
+"将其标为完成！"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
@@ -964,7 +964,8 @@ msgstr "有 osu! 旧版本？"
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
-msgstr "发现我们没有的 osu! 版本？发条链接，我们会看。拜托尽量添加你所知的来源信息！"
+msgstr ""
+"发现我们没有的 osu! 版本？发条链接，我们会看。拜托尽量添加你所知的来源信息！"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
@@ -1040,8 +1041,9 @@ msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
-msgstr "如果你遇到任何问题，请在 <0>https://github.com/osekai/inex/issues</0> "
-"向我们报告！"
+msgstr ""
+"如果你遇到任何问题，请在 <0>https://github.com/osekai/inex/issues</0> 向我们"
+"报告！"
 
 #: views/home.php:191
 msgid ""
@@ -1056,8 +1058,8 @@ msgstr ""
 msgid "Important"
 msgstr "重要"
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
-#: frontend/src/js/utils/timeago.js:155
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
+#: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
 msgstr "{duration} 后"
 
@@ -1160,7 +1162,7 @@ msgstr "许可协议"
 msgid "Load More"
 msgstr "加载更多"
 
-#: frontend/src/js/ui/notifications.js:208
+#: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
 msgstr "加载更多？"
 
@@ -1465,9 +1467,14 @@ msgstr "最老版本"
 msgid "on {title}"
 msgstr "在 {title}"
 
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
 msgstr "在 {title} 存档"
+
+#. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
+#: frontend/src/js/ui/notifications.js:65
+msgid "on {titlePossessive} profile"
+msgstr "在 {titlePossessive} 的个人资料中"
 
 #: views/archive.php:122
 msgid "On This Day"
@@ -1502,9 +1509,9 @@ msgid ""
 "Osekai can only track the data of so many users without processing times "
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
-msgstr "Osekai "
-"只能跟踪一定数量用户的数据，否则处理时间会急剧增加。因此，我们无法总是显示拥"
-"有成就的所有用户。"
+msgstr ""
+"Osekai 只能跟踪一定数量用户的数据，否则处理时间会急剧增加。因此，我们无法总是"
+"显示拥有成就的所有用户。"
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
@@ -1515,9 +1522,9 @@ msgid ""
 "Osekai has been in constant development since 2019, and has had lots of "
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
-msgstr "Osekai 自 2019 "
-"年起持续开发，有许多技术精湛的人为之付出多年！我们会尝试在这里列出所有参与贡"
-"献的人。"
+msgstr ""
+"Osekai 自 2019 年起持续开发，有许多技术精湛的人为之付出多年！我们会尝试在这里"
+"列出所有参与贡献的人。"
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1560,9 +1567,9 @@ msgid ""
 "Over the years, the previous version of Osekai, known as \"Eclipse\", grew "
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
-msgstr "近年来，旧版 Osekai（也叫 "
-"Eclipse）的规模逐渐扩大且愈发难以维护。在此情况下，我们认为很有必要重写整个网"
-"站。"
+msgstr ""
+"近年来，旧版 Osekai（也叫 Eclipse）的规模逐渐扩大且愈发难以维护。在此情况下，"
+"我们认为很有必要重写整个网站。"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -2029,8 +2036,9 @@ msgstr "Osekai 使用的开源软件"
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
-msgstr "最快的方法是加入 <0>Osekai Discord 服务器</0>，或者直接在 Discord "
-"上联系我（Tanza，@tanza3d）！"
+msgstr ""
+"最快的方法是加入 <0>Osekai Discord 服务器</0>，或者直接在 Discord 上联系我"
+"（Tanza，@tanza3d）！"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2269,15 +2277,17 @@ msgstr "我们暂未知晓有谁达成了这个成就，之后再来看吧！"
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
-msgstr "如果我们需要更多信息，或者问题有了新进展，我们会用 "
-"Discord、电子邮件或者其他方式联系你！"
+msgstr ""
+"如果我们需要更多信息，或者问题有了新进展，我们会用 Discord、电子邮件或者其他"
+"方式联系你！"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
-msgstr "如果我们需要更多信息，或者有了新进展，我们会用 "
-"Discord、电子邮件或者其他方式联系你！"
+msgstr ""
+"如果我们需要更多信息，或者有了新进展，我们会用 Discord、电子邮件或者其他方式"
+"联系你！"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
@@ -2308,7 +2318,8 @@ msgstr "我们一直在寻找新的网站贡献者，也总是期待新的点子
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
-msgstr "我们希望能尽快让快照部分上线，但是现在做得还不够好……一段时间之后就能见面！"
+msgstr ""
+"我们希望能尽快让快照部分上线，但是现在做得还不够好……一段时间之后就能见面！"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
@@ -2326,7 +2337,8 @@ msgstr "我们还在准备你的资料，若干功能可能还不可用，过几
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
-msgstr "我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部分！"
+msgstr ""
+"我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部分！"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2421,7 +2433,7 @@ msgstr "你的时间线上还什么都没有，点击任意位置来添加一条
 msgid "You don't have this medal yet."
 msgstr "你还没有获得这个成就。"
 
-#: frontend/src/js/ui/notifications.js:199
+#: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
 msgstr "还没有通知！"
 

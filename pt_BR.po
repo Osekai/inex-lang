@@ -3,19 +3,14 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-02 21:36+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
-"Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
-"osekai-inex/web/pt_BR/>\n"
+"Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/osekai-"
+"inex/web/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.11.4\n"
-
-#. js-lingui-explicit-id
-#: frontend/src/js/ui/notifications.js:66
-msgid "on {titlePossessive} profile"
-msgstr "no perfil de {title}"
 
 #: views/badges.php:12
 msgid ", +{count} more"
@@ -72,8 +67,8 @@ msgstr "{days, plural, one {# dia} other {# dias}}"
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr "{downloads, plural, one {# download} other {# downloads}}"
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past.
-#: frontend/src/js/utils/timeago.js:160
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
+#: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
 msgstr "há {duration}"
 
@@ -204,8 +199,8 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# usuário (+{earnedCount})} other {# usuários "
-"(+{earnedCount})}}"
+"{userCount, plural, one {# usuário (+{earnedCount})} other {# usuários (+"
+"{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -281,7 +276,7 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
 msgstr ""
 
@@ -451,7 +446,7 @@ msgid "Are you sure you want to delete this post?"
 msgstr ""
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
-#: frontend/src/js/utils/timeago.js:101
+#: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
 msgstr ""
 
@@ -1051,8 +1046,8 @@ msgstr ""
 msgid "Important"
 msgstr ""
 
-#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
-#: frontend/src/js/utils/timeago.js:155
+#. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
+#: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
 msgstr ""
 
@@ -1155,7 +1150,7 @@ msgstr ""
 msgid "Load More"
 msgstr ""
 
-#: frontend/src/js/ui/notifications.js:208
+#: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
 msgstr ""
 
@@ -1460,9 +1455,14 @@ msgstr ""
 msgid "on {title}"
 msgstr ""
 
-#: frontend/src/js/ui/notifications.js:68
+#: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
 msgstr ""
+
+#. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
+#: frontend/src/js/ui/notifications.js:65
+msgid "on {titlePossessive} profile"
+msgstr "no perfil de {title}"
 
 #: views/archive.php:122
 msgid "On This Day"
@@ -2404,7 +2404,7 @@ msgstr ""
 msgid "You don't have this medal yet."
 msgstr ""
 
-#: frontend/src/js/ui/notifications.js:199
+#: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
 msgstr ""
 
