@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 12:36+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1909,7 +1909,7 @@ msgstr "ajustes"
 
 #: templates/page.php:36 templates/page.php:158
 msgid "Settings"
-msgstr "Ajustes"
+msgstr "Opciones"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
