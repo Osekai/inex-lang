@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 15:53+0000\n"
+"PO-Revision-Date: 2026-12-04 15:55+0000\n"
 "Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -32,6 +32,8 @@ msgstr ""
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"{bannerName} sẽ biến mất mãi mãi, và bất kỳ liên kết nào dẫn đến nó sẽ ngừng "
+"hoạt động."
 
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
