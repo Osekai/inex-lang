@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:02+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 18:14+0000\n"
+"Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -42,8 +42,8 @@ msgstr "{count, plural, one {# jugador} other {# jugadores}}: {users}"
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
-"{count, plural, one {Ganar <0>#</0> Insignia} other {Ganar <0>#</0> "
-"Insignias}}"
+"{count, plural, one {Ganar <0>#</0> insignia} other {Ganar <0>#</0> "
+"insignias}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -269,7 +269,7 @@ msgstr "<0/> comentó en una medalla"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr "<0/> comentó en una versión en el Archivo"
+msgstr "<0/> comentó en una versión en el archivo"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
@@ -427,7 +427,7 @@ msgstr "archivo"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr "Inicio del Archivo"
+msgstr "Inicio del archivo"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
@@ -465,7 +465,7 @@ msgstr "alrededor de {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr "arte por {artist}"
+msgstr "arte de {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
@@ -473,7 +473,7 @@ msgstr "En la parte superior."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
-msgstr "Actualizado Automáticamente"
+msgstr "Actualizado automáticamente"
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
@@ -481,7 +481,7 @@ msgstr "Atrás"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr "Volver a los carteles"
+msgstr "Volver a los banners"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
