@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
-"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 00:36+0000\n"
+"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -27,7 +27,9 @@ msgstr "(w dniu wydania!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr "{badgeCount, plural, one {# odznaka} other {# odznaki}}"
+msgstr ""
+"{badgeCount, plural, one {# odznaka} few {# odznaki} many {# odznak} other {#"
+" odznaki}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -69,7 +71,7 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr "{duration}temu"
+msgstr "{duration} temu"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -116,7 +118,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · Osiągnięto {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
@@ -170,7 +172,9 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
-msgstr "{replyCount, plural, one {# Odpowiedź} other {# Odpowiedzi}}"
+msgstr ""
+"{replyCount, plural, one {# Odpowiedź} few {# Odpowiedzi} many {# Odpowiedzi}"
+" other {# Odpowiedzi}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -185,8 +189,9 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# użytkownik (+{earnedCount})} other {# "
-"użytkowników (+{earnedCount})}}"
+"{userCount, plural, one {# użytkownik (+{earnedCount})} few {# użytkownikcy "
+"(+{earnedCount})} many {# użytkowników (+{earnedCount})} other {# "
+"użytkownika (+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -201,11 +206,13 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
+#, fuzzy
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
 "{userCount, plural, one {<0>#</0> użytkownik} other {<0>#</0> użytkowników}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
+#, fuzzy
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
@@ -225,7 +232,7 @@ msgstr "{value} celności"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
-msgstr "{value}poziom"
+msgstr "{value} poziom"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid ""
@@ -320,7 +327,7 @@ msgstr "Celność"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr "Osiągnięto{obtainedDate}"
+msgstr "Osiągnięto {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
@@ -356,6 +363,7 @@ msgstr ""
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
+"Dodaj kogoś do Osekai – osoba ta pojawi się w rankingach w ciągu 1–5 dni!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
@@ -472,7 +480,7 @@ msgstr "Odznaki"
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr ""
+msgstr "Banery"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
@@ -781,7 +789,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Edytuj"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
@@ -971,7 +979,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Wykres"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
@@ -1066,11 +1074,11 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Dołączył/a do Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Dołączył/a do osu!"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
@@ -1272,7 +1280,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Nazwa medalu"
 
 #: views/medals.php:237
 msgid "Medal Owners"
@@ -1360,7 +1368,7 @@ msgstr "Najnowsze najpierw"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Następna strona"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1536,6 +1544,8 @@ msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings to miejsce do znajdowania alternatywnych rankingów dla "
+"medali osu!, rankingowych map, i więcej!"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
@@ -1608,6 +1618,8 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Prosimy nie spamować wieloma użytkownikami! jeśli chcesz dodać wiele osób, "
+"skonkaktuj się z nami!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
@@ -1631,7 +1643,7 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Poprzednia strona"
 
 #: php/Data/Home/Member.php:72
 msgid "Previously: {role}"
@@ -1651,7 +1663,7 @@ msgstr "stan procesu"
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
@@ -1667,7 +1679,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "Miejsce"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -2099,26 +2111,26 @@ msgstr "Dziś"
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Łącznie"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr "całkowita celność"
+msgstr "łączna celność"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "łączny poziom"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "łączne pp"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Napisz tutaj..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
@@ -2181,7 +2193,7 @@ msgstr ""
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Nazwa użytkownika lub ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2411,6 +2423,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Możesz z tego korzystać, żeby dodać brakujących odznak, lub polepszyć "
+"dokładność danych!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
@@ -2474,11 +2488,11 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr ""
+msgstr "Twój profil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr "Twój profil"
+msgstr "Twój Profil"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
