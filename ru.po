@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 23:36+0000\n"
+"PO-Revision-Date: 2026-12-04 08:36+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -45,6 +45,8 @@ msgstr ""
 #: views/badges.php:17
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr ""
+"{count, plural, one {# игрок} few {# игрока} many {# игроков} other {# "
+"игроков}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -340,7 +342,7 @@ msgstr "от A до Z"
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "Обо мне"
 
 #: views/profiles.php:99
 msgid "Account"
@@ -625,7 +627,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Клуб"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -646,11 +648,11 @@ msgstr "Правила сообщества"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Компактный"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Выполнено"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
@@ -743,7 +745,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Удалить"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
@@ -786,7 +788,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Готово"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
@@ -815,7 +817,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Изменить"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
@@ -1448,7 +1450,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Обычный"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
@@ -1865,7 +1867,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Сохранить"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
@@ -2401,7 +2403,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Добро пожаловать в Цели"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2409,7 +2411,7 @@ msgstr "Добро пожаловать в новый Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Что такое цели?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
