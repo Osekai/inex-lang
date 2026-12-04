@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 06:36+0000\n"
+"PO-Revision-Date: 2026-12-04 08:36+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -72,7 +72,7 @@ msgstr "{duration}前"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + 他{otherCount}つ"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
@@ -94,7 +94,7 @@ msgstr "{mapsCount, plural, one {# map} other {# maps}}"
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr "{medalCount, plural, one {# medal} other {# medals}}"
+msgstr "{medalCount, plural, one {# メダル} other {# メダル}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
@@ -131,6 +131,8 @@ msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<1/> <2/>まであとメダル<0>#</0>個 } other {<1/> <2/"
+">まであとメダル<0>#</0>個}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
@@ -154,12 +156,17 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one "
+"{メダルの新規追加が#回ありましたが、メダルの獲得はありませんでした} other "
+"{メダルの新規追加が#回ありましたが、メダルの獲得はありませんでした}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1>メダル獲得済み} other "
+"{<0>{achieved}</0>/<1>#</1>メダル獲得済み}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -234,15 +241,15 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "世界ランキング#<0/>"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "メダル獲得率"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/>獲得済み"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
@@ -272,7 +279,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "国別ランキング<0>#{countryRank}</0>"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
@@ -318,7 +325,7 @@ msgstr "精度"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "獲得日：{obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:356
 msgid "Achieved at {achievedAt}"
@@ -348,7 +355,7 @@ msgstr "ビートマップを追加する"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "{tipDate}に追加"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -357,7 +364,7 @@ msgstr "追加してからランキングに反映されるまで1〜5日かか�
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "タイムラインポイントを追加"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -434,7 +441,7 @@ msgstr "この投稿を削除してもよろしいですか？"
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:101
 msgid "around {number}"
-msgstr ""
+msgstr "約{number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
@@ -472,11 +479,11 @@ msgstr "バナー"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "ビートマップの提案への高評価数"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "ビートマップの提案数"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -533,7 +540,7 @@ msgstr "お気に入りのメダルを変更する"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "テーマを変更する"
 
 #: views/archive.php:188
 msgid "Changelog"
@@ -543,7 +550,7 @@ msgstr ""
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
-msgstr "osu!の全バッジと、その獲得者や獲得日時を確認できます！"
+msgstr "osu!の全バッジとその獲得者や獲得日時を確認できます！"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -567,7 +574,7 @@ msgstr "最低スコアを確認中…"
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr "旧サイト（Eclipse）の機能"
+msgstr "旧サイトEclipseの機能"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
@@ -675,11 +682,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "現在選択中"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "日付"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
@@ -819,8 +826,8 @@ msgstr "スナップショットを詳しく見る"
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
-msgstr "osu!の全メダルの獲得方法を網羅！コメントの投稿やビートマップの共有も行えます"
-"！"
+msgstr "osu!の全メダルについて、獲得方法の確認やコメントの投稿、おすすめのビートマッ"
+"プの提案ができます！"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
@@ -932,6 +939,9 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"osu!での目標を設定し、達成までの進捗を確認しましょう！メダル獲得数やpp、バッ"
+"ジ、ランキング順位などから目標の種類を選び、目標値を設定してください。進捗は"
+"自動的に更新され、目標に到達すると達成済みになります！"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
@@ -959,7 +969,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "初の727ppを達成！"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1389,7 +1399,7 @@ msgstr "Osekaiではまだ誰もこのメダルを獲得していません。ま
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "なし"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
@@ -1490,7 +1500,7 @@ msgstr "処理時間の増加を抑えるため、Osekaiが追跡できるユー
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Osekaiへの貢献"
 
 #: views/home.php:139
 msgid ""
@@ -1601,13 +1611,15 @@ msgstr ""
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
-msgstr ""
+msgstr "フィードバックを送りたいページの箇所を選択してください！選択できない場合は「"
+"なし」を選択して詳細を記入して下さい！"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
-msgstr ""
+msgstr "バグを報告したいページの箇所を選択してください！選択できない場合は「なし」を"
+"選択して詳細を記入して下さい。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
@@ -1660,7 +1672,7 @@ msgstr "rankedマップ数"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Rankedスコア"
 
 #: views/404.php:47
 msgid "rankings"
@@ -1801,7 +1813,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
@@ -1973,7 +1985,7 @@ msgstr "システムエラー"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "目標"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
@@ -2015,7 +2027,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "テーマ"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
@@ -2077,7 +2089,7 @@ msgstr "タイムライン"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "今日"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
@@ -2209,7 +2221,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "{themeName}のテーマを使用"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
@@ -2229,7 +2241,7 @@ msgstr ""
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "osu!で見る"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2347,7 +2359,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "どんな出来事がありましたか？"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
