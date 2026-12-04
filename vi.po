@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:07+0000\n"
+"PO-Revision-Date: 2026-12-04 16:09+0000\n"
 "Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -253,7 +253,7 @@ msgstr "<0/> đã trả lời một bình luận"
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> đã trả lời bình luận của bạn"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
