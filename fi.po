@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
+"PO-Revision-Date: 2026-12-04 22:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -371,18 +371,19 @@ msgstr "Lisätty {tipDate}"
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
+"Lisää joku Osekaihin - he ilmaantuvat sijoituksiin n. 1-5 päivän kuluttua !"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Lisää aikajanapiste"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Rytmikartta lisätty!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Käyttäjä lisätty sijoituksiin"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
@@ -390,7 +391,7 @@ msgstr ""
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
-msgstr ""
+msgstr "tunnetaan myös nimellä {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
@@ -399,7 +400,7 @@ msgstr ""
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: views/profiles_home.php:21
 msgid ""
@@ -413,7 +414,7 @@ msgstr ""
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "arkisto"
 
 #: views/archive.php:53
 msgid "Archive Home"
@@ -1543,11 +1544,11 @@ msgstr ""
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Suosituksemme"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Tiimimme"
 
 #: views/home.php:25
 msgid ""
@@ -1555,6 +1556,9 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Vuosien kuluessa, Osekain vanha versio joka tunnettiin \"Eclipse\"nä kasvoi "
+"liian suureksi ja sen ylläpidosta tuli lähes mahdotonta, joten päätimme "
+"kirjoittaa koko sivun uudelleen!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -2249,17 +2253,20 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Tallennamme myös sen, kuka ilmiantoi bugin."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
-msgstr ""
+msgstr "Kukaan ei ole vielä saanut tätä mitalia, tarkista uudelleen myöhemmin!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
+#, fuzzy
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Saatamme yrittää viestiä Discordin, e-mailin tai muiden keinojen avulla, jos "
+"tarvitsemme lisää tietoa, tai"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
@@ -2271,6 +2278,8 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Seuraamme vain noin 80 tuhatta pelaajaa, joten sijoitukset #{rankCutoff} "
+"jälkeen eivät ole tarkkoja"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
@@ -2325,7 +2334,7 @@ msgstr "Tervetuloa takaisin Osekai Medalssiin!"
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr "Tervetuloa"
+msgstr "Tervetuloa:"
 
 #: views/archive.php:91
 msgid "Welcome to <0/>"
@@ -2404,7 +2413,7 @@ msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
-"Sinulla ei ole vielä mitään aikajanassasi, paina haluamaasi kohtaa siitä "
+"Sinulla ei ole vielä mitään aikajanallasi, paina haluamaasi kohtaa siitä "
 "lisätäksesi jotain!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
