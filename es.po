@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 10:36+0000\n"
+"PO-Revision-Date: 2026-12-04 12:36+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -520,7 +520,7 @@ msgstr "Mapas"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "En el mejor de los casos, tus datos se procesarán <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -1445,7 +1445,7 @@ msgstr "Nadie en Osekai tiene aún esta medalla. ¡Vuelve más tarde!"
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr "Ninguno"
+msgstr "Ninguna"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
@@ -2378,7 +2378,7 @@ msgstr "Bienvenido a <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Bienvenido a Objetivos"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
