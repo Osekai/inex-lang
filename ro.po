@@ -13,7 +13,7 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: views/badges.php:12
+#: views/badges.php:15
 msgid ", +{count} more"
 msgstr ", + încă {count}"
 
@@ -35,7 +35,7 @@ msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
 
-#: views/badges.php:17
+#: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr ""
 
@@ -575,7 +575,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:52
+#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
 msgstr ""
 
@@ -861,7 +861,7 @@ msgstr ""
 msgid "Finding your least favourite medals..."
 msgstr ""
 
-#: views/badges.php:69
+#: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
 msgstr ""
 
@@ -873,7 +873,7 @@ msgstr ""
 msgid "first awarded {awardedDate}"
 msgstr ""
 
-#: views/badges.php:16
+#: views/badges.php:19
 msgid "First awarded {date}"
 msgstr ""
 
@@ -1811,7 +1811,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: views/badges.php:34
+#: views/badges.php:37
 msgid "Search Badges"
 msgstr ""
 
@@ -2159,7 +2159,7 @@ msgstr ""
 msgid "users"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
+#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
 msgstr ""
@@ -2212,7 +2212,7 @@ msgstr ""
 msgid "Video"
 msgstr ""
 
-#: views/badges.php:4
+#: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 

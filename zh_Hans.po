@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: views/badges.php:12
+#: views/badges.php:15
 msgid ", +{count} more"
 msgstr "，还有 {count} 项"
 
@@ -33,7 +33,7 @@ msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr "{bannerName} 将会彻底消失，且任何指向它的链接都将失效。"
 
-#: views/badges.php:17
+#: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# 名玩家} other {# 名玩家}}: {users}"
 
@@ -597,7 +597,7 @@ msgstr "关闭"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:52
+#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
 msgstr "关闭"
 
@@ -883,7 +883,7 @@ msgstr "正在为你匹配最佳结果..."
 msgid "Finding your least favourite medals..."
 msgstr "寻找你最不喜欢的成就..."
 
-#: views/badges.php:69
+#: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
 msgstr "首位达成于 <0>2 年前</0>"
 
@@ -895,7 +895,7 @@ msgstr "首位达成者"
 msgid "first awarded {awardedDate}"
 msgstr "首次颁发于 {awardedDate}"
 
-#: views/badges.php:16
+#: views/badges.php:19
 msgid "First awarded {date}"
 msgstr "首次获得日期：{date}"
 
@@ -1848,7 +1848,7 @@ msgstr "搜索"
 msgid "Search"
 msgstr "搜索"
 
-#: views/badges.php:34
+#: views/badges.php:37
 msgid "Search Badges"
 msgstr "搜索奖牌"
 
@@ -2196,7 +2196,7 @@ msgstr "用户名或 ID"
 msgid "users"
 msgstr "用户持有"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
+#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
 msgstr "用户"
@@ -2249,7 +2249,7 @@ msgstr "个归档版本"
 msgid "Video"
 msgstr "视频"
 
-#: views/badges.php:4
+#: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
 msgstr "查看 osu! 的（几乎）所有主页徽章"
 

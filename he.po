@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 17:05+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
-"Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
-"\n"
+"Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/"
+">\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,7 +13,7 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: views/badges.php:12
+#: views/badges.php:15
 msgid ", +{count} more"
 msgstr ", +{count} יותר"
 
@@ -34,7 +34,7 @@ msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr "{bannerName} ייעלם לתמיד וכל קישור אליו יפסיק לפעול."
 
-#: views/badges.php:17
+#: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# שחקן} other {# שחקנים}}: {users}"
 
@@ -576,7 +576,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:52
+#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
 msgstr ""
 
@@ -862,7 +862,7 @@ msgstr ""
 msgid "Finding your least favourite medals..."
 msgstr ""
 
-#: views/badges.php:69
+#: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
 msgstr ""
 
@@ -874,7 +874,7 @@ msgstr ""
 msgid "first awarded {awardedDate}"
 msgstr ""
 
-#: views/badges.php:16
+#: views/badges.php:19
 msgid "First awarded {date}"
 msgstr ""
 
@@ -1812,7 +1812,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: views/badges.php:34
+#: views/badges.php:37
 msgid "Search Badges"
 msgstr ""
 
@@ -2158,7 +2158,7 @@ msgstr ""
 msgid "users"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
+#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
 msgstr ""
@@ -2211,7 +2211,7 @@ msgstr ""
 msgid "Video"
 msgstr ""
 
-#: views/badges.php:4
+#: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 

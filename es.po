@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: views/badges.php:12
+#: views/badges.php:15
 msgid ", +{count} more"
 msgstr ", +{count} más"
 
@@ -35,7 +35,7 @@ msgstr ""
 "{bannerName} desaparecerá para siempre, y todos sus enlaces dejarán de "
 "funcionar."
 
-#: views/badges.php:17
+#: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# jugador} other {# jugadores}}: {users}"
 
@@ -612,7 +612,7 @@ msgstr "cerrar"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:52
+#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
 msgstr "Cerrar"
 
@@ -905,7 +905,7 @@ msgstr "Encontrando la opción ideal para ti..."
 msgid "Finding your least favourite medals..."
 msgstr "Encontrando tus medallas menos favoritas..."
 
-#: views/badges.php:69
+#: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
 msgstr "logrado por primera vez <0>hace 2 años</0>"
 
@@ -917,7 +917,7 @@ msgstr "Primera persona en obtenerla"
 msgid "first awarded {awardedDate}"
 msgstr "concedido por primera vez {awardedDate}"
 
-#: views/badges.php:16
+#: views/badges.php:19
 msgid "First awarded {date}"
 msgstr ""
 
@@ -1874,7 +1874,7 @@ msgstr "buscar"
 msgid "Search"
 msgstr "Buscar"
 
-#: views/badges.php:34
+#: views/badges.php:37
 msgid "Search Badges"
 msgstr "Buscar Insignias"
 
@@ -2222,7 +2222,7 @@ msgstr "Nombre de usuario o ID"
 msgid "users"
 msgstr "jugadores"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
+#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
 msgstr "Usuarios"
@@ -2275,7 +2275,7 @@ msgstr "versiones archivadas"
 msgid "Video"
 msgstr "Vídeo"
 
-#: views/badges.php:4
+#: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
 msgstr "ve (casi) todas las insignias de osu!"
 

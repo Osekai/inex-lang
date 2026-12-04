@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: views/badges.php:12
+#: views/badges.php:15
 msgid ", +{count} more"
 msgstr ", +{count} lainnya"
 
@@ -35,7 +35,7 @@ msgstr ""
 "{bannerName} akan menghilang selamanya dan semua hal yang tertaut akan "
 "berhenti berfungsi."
 
-#: views/badges.php:17
+#: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# pemain} other {# players}}: {users}"
 
@@ -609,7 +609,7 @@ msgstr "tutup"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:52
+#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
 msgstr "Tutup"
 
@@ -901,7 +901,7 @@ msgstr "Mencari opsi yang paling cocok untukmu..."
 msgid "Finding your least favourite medals..."
 msgstr "Mencari medali yang paling tidak kamu sukai..."
 
-#: views/badges.php:69
+#: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
 msgstr "pertama kali diperoleh <0>2 years ago</0>"
 
@@ -913,7 +913,7 @@ msgstr "Diperoleh pertama kali oleh"
 msgid "first awarded {awardedDate}"
 msgstr "pertama diraih pada {awardedDate}"
 
-#: views/badges.php:16
+#: views/badges.php:19
 msgid "First awarded {date}"
 msgstr "Pertama diraih pada {date}"
 
@@ -1896,7 +1896,7 @@ msgstr "cari"
 msgid "Search"
 msgstr "Pencarian"
 
-#: views/badges.php:34
+#: views/badges.php:37
 msgid "Search Badges"
 msgstr "Cari Lencana"
 
@@ -2255,7 +2255,7 @@ msgstr "Username atau ID"
 msgid "users"
 msgstr "pengguna"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
+#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
 msgstr "Pengguna"
@@ -2308,7 +2308,7 @@ msgstr "versi yang diarsip"
 msgid "Video"
 msgstr "Video"
 
-#: views/badges.php:4
+#: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
 msgstr "lihat (hampir) semua lencana osu!"
 

@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: views/badges.php:12
+#: views/badges.php:15
 msgid ", +{count} more"
 msgstr ", +他{count}名"
 
@@ -35,7 +35,7 @@ msgstr ""
 "「{bannerName}」は完全に削除され、既存のリンクからもアクセスできなくなりま"
 "す。"
 
-#: views/badges.php:17
+#: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {#プレイヤー} other {#プレイヤー}}: {users}"
 
@@ -599,7 +599,7 @@ msgstr "閉じる"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:52
+#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
 msgstr "閉じる"
 
@@ -890,7 +890,7 @@ msgstr "あなたにおすすめのものを探しています…"
 msgid "Finding your least favourite medals..."
 msgstr "あなたの最も苦手なメダルを探しています…"
 
-#: views/badges.php:69
+#: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
 msgstr "最初の授与日：<0>2年前</0>"
 
@@ -902,7 +902,7 @@ msgstr "最初の獲得者"
 msgid "first awarded {awardedDate}"
 msgstr "最初の授与日：{awardedDate}"
 
-#: views/badges.php:16
+#: views/badges.php:19
 msgid "First awarded {date}"
 msgstr "最初の授与日： {date}"
 
@@ -1638,7 +1638,8 @@ msgstr "バグについて詳細に説明してください"
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
-msgstr "多数のユーザーを追加するスパム行為は行わないでください！多数のユーザーを追加"
+msgstr ""
+"多数のユーザーを追加するスパム行為は行わないでください！多数のユーザーを追加"
 "する必要がある場合はご連絡ください！"
 
 #: frontend/src/js/views/profiles.js:100
@@ -1649,14 +1650,16 @@ msgstr "URLが正しいことを確認してください"
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
-msgstr "フィードバックを送りたいページの箇所を選択してください！選択できない場合は「"
-"なし」を選択して詳細を記入してください！"
+msgstr ""
+"フィードバックを送りたいページの箇所を選択してください！選択できない場合は"
+"「なし」を選択して詳細を記入してください！"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
-msgstr "バグを報告したいページの箇所を選択してください！選択できない場合は「なし」を"
+msgstr ""
+"バグを報告したいページの箇所を選択してください！選択できない場合は「なし」を"
 "選択して詳細を記入してください。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
@@ -1873,7 +1876,7 @@ msgstr "検索"
 msgid "Search"
 msgstr "検索"
 
-#: views/badges.php:34
+#: views/badges.php:37
 msgid "Search Badges"
 msgstr "バッジ名で検索"
 
@@ -2231,7 +2234,7 @@ msgstr "ユーザーネームまたはID"
 msgid "users"
 msgstr "獲得数"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:74
+#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
 msgstr "ユーザー"
@@ -2284,7 +2287,7 @@ msgstr "アーカイブ済みバージョン数"
 msgid "Video"
 msgstr "ビデオ"
 
-#: views/badges.php:4
+#: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
 msgstr "osu!の（ほぼ）すべてのバッジを見る"
 
