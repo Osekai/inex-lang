@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:07+0000\n"
+"PO-Revision-Date: 2026-12-04 16:09+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -47,6 +47,7 @@ msgstr "{count, plural, one {זכה ב- <0>#</0> תג} other {זכה ב- <0>#</0
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {קיבל <0>#</0> דרגה SS} other {קיבל <0>#</0> דרגות SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
