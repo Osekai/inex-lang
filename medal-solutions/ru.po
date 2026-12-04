@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
-"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 22:36+0000\n"
+"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
 "Language: ru\n"
@@ -15,7 +15,7 @@ msgstr ""
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Получите как минимум 500 комбо на любой карте с любыми модами."
 
 #. 750 Combo
 msgctxt "medal 3"
