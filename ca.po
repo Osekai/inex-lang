@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:14+0000\n"
+"PO-Revision-Date: 2026-12-04 19:36+0000\n"
 "Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Catalan <http://weblate.untone.uk/projects/osekai-inex/web/ca/"
 ">\n"
@@ -104,8 +104,8 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
-"{medalCount, plural, one {<0># medalla</0> ({percentage} %)} other {<0># "
-"medalles</0> ({percentage} %)}}"
+"{medalCount, plural, one {<0># medalla</0> ({percentage} %)} other {<0># "
+"medalles</0> ({percentage} %)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -116,7 +116,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr "{medalName} · {percentage} % dels usuaris tenen aquesta medalla"
+msgstr "{medalName} · {percentage} % dels usuaris tenen aquesta medalla"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -132,7 +132,7 @@ msgid ""
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
 "{medalsToGo, plural, one {Et falta # medalla per entrar al club del "
-"{clubRank} %!} other {Et falten # medalles per entrar al club del {clubRank} "
+"{clubRank} %!} other {Et falten # medalles per entrar al club del {clubRank} "
 "%!}}"
 
 #: frontend/src/js/views/profiles.js:424
@@ -213,8 +213,8 @@ msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
-"{userCount, plural, one {<0>{percentage} %</0> dels usuaris · # usuari} "
-"other {<0>{percentage} %</0> dels usuaris · # usuaris}}"
+"{userCount, plural, one {<0>{percentage} %</0> dels usuaris · # usuari} "
+"other {<0>{percentage} %</0> dels usuaris · # usuaris}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
@@ -289,7 +289,7 @@ msgstr "<0/> ha respost al teu comentari"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr "<0>{percentage} %</0> dels usuaris"
+msgstr "<0>{percentage} %</0> dels usuaris"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
@@ -515,23 +515,23 @@ msgstr "Mapes"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "En el millor dels casos, les teves dades es processaran <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "Informe d'error enviat!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "Errors?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "No podem trobar aquesta medalla!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr ""
+msgstr "No podem trobar aquesta versió!"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -548,19 +548,19 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel·lar"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "Categoria"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "Canviar la medalla preferida"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Canviar tema"
 
 #: views/archive.php:188
 msgid "Changelog"
