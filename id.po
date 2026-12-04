@@ -90,7 +90,7 @@ msgstr "{hours, plural, one {# jam} other {# jam}}"
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 msgstr "{lovedCount, plural, one {# map loved} other {# map loved}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:205
+#: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
 msgstr "{mapsCount, plural, one {# map} other {# map}}"
 
@@ -121,7 +121,7 @@ msgstr "{medalName} · {percentage}% pengguna memiliki ini"
 msgid "{medalName} · achieved {obtainedDate}"
 msgstr "{medalName} · telah diperoleh pada {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:501
+#: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
 msgstr "video {medalName}"
 
@@ -191,7 +191,7 @@ msgstr "{stdevHours, plural, one {# jam} other {# jam}}"
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr "{subscriberCount, plural, one {# pengikut} other {# pengikut}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:324
+#: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
@@ -213,11 +213,11 @@ msgstr ""
 "other {<0>{percentage}%</0> dari pengguna · # pengguna}}"
 
 #: frontend/src/js/views/badges.js:55
-#: frontend/src/js/views/medals/MedalsUI.js:335
+#: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr "{userCount, plural, one {<0>#</0> pengguna} other {<0>#</0> pengguna}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:339
+#: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
@@ -339,7 +339,7 @@ msgstr "Akurasi"
 msgid "Achieved {obtainedDate}"
 msgstr "Diperoleh pada {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:356
+#: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
 msgstr "Dicapai pada {achievedAt}"
 
@@ -451,7 +451,7 @@ msgid "archiving osu! versions from 2007 to now"
 msgstr "mengarsipkan versi-versi osu! dari 2007 hingga saat ini"
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
 msgstr "Apa kamu yakin ingin menghapus postingan ini?"
 
@@ -536,7 +536,7 @@ msgstr "Tidak dapat menemukan versi tersebut!"
 #: frontend/src/js/layout/bug-reporter.js:319
 #: frontend/src/js/ui/reportOverlay.js:18
 #: frontend/src/js/views/archive/ArchiveSubmit.js:52
-#: frontend/src/js/views/medals/MedalsUI.js:57
+#: frontend/src/js/views/medals/MedalsUI.js:56
 #: frontend/src/js/views/profiles/Banners.js:127
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:365
 #: frontend/src/js/views/profiles/Bio.js:76
@@ -587,11 +587,11 @@ msgstr ""
 "Jelajahi halaman Osekai Profiles untuk {username}! Dilengkapi dengan "
 "statistik, medali, tujuan, linimasa, dan lainnya!"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
 msgstr "Memeriksa skor terbaikmu..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
 msgstr "Memeriksa skor terburukmu..."
 
@@ -725,8 +725,8 @@ msgstr "Standar"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
-#: frontend/src/js/views/medals/MedalsUI.js:42
-#: frontend/src/js/views/medals/MedalsUI.js:141
+#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:140
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:82
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:361
 #: frontend/src/js/views/profiles/Goals.js:341
@@ -752,7 +752,7 @@ msgid "Delete this timeline point?"
 msgstr "Hapus titik linimasa ini?"
 
 #: frontend/src/js/elements/comments-section.js:216
-#: frontend/src/js/views/medals/MedalsUI.js:44
+#: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
 msgstr "Sedang menghapus"
 
@@ -893,11 +893,11 @@ msgstr "Filter"
 msgid "Find a Profile"
 msgstr "Temukan profil"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
 msgstr "Mencari opsi yang paling cocok untukmu..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
 msgstr "Mencari medali yang paling tidak kamu sukai..."
 
@@ -921,7 +921,7 @@ msgstr "Pertama diraih pada {date}"
 msgid "Follow us!"
 msgstr "Ikuti kami!"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
 msgstr "Keseruan menanti!"
 
@@ -929,7 +929,7 @@ msgstr "Keseruan menanti!"
 msgid "Gamemode"
 msgstr "Mode Game"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "Raih 60 medali terlebih dahulu, baru kami tunjukkan!"
 
@@ -1193,7 +1193,7 @@ msgstr "Level"
 msgid "Licences"
 msgstr "Lisensi"
 
-#: frontend/src/js/views/medals/MedalsUI.js:373
+#: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
 msgstr "Muat lebih banyak"
 
@@ -1217,7 +1217,7 @@ msgstr "Memuat editor..."
 msgid "Loading..."
 msgstr "Memuat..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:20
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
 msgstr "Login"
 
@@ -1225,7 +1225,7 @@ msgstr "Login"
 msgid "Log In"
 msgstr "Login"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
 msgstr "Login untuk mendapatkan rekomendasi medali!"
 
@@ -1271,7 +1271,7 @@ msgstr "map loved"
 msgid "Low"
 msgstr "Rendah"
 
-#: frontend/src/js/views/medals/MedalsUI.js:83
+#: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
 msgstr "dipetakan oleh {mapperName}"
 
@@ -1288,7 +1288,7 @@ msgstr "Mapset"
 msgid "Mark Achieved"
 msgstr "Tandai Sudah Tercapai"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
 msgstr "Mencari Heksagon..."
 
@@ -1420,7 +1420,7 @@ msgstr "Tidak ada medali yang didapatkan"
 msgid "No medals yet!"
 msgstr "Belum ada medali!"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:65
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
 msgstr "Belum ada rekomendasi"
 
@@ -1436,7 +1436,7 @@ msgstr "Tidak ada pengguna ditemukan"
 msgid "No versions here yet!"
 msgstr "Belum ada versi-versi disini!"
 
-#: frontend/src/js/views/medals/MedalsUI.js:368
+#: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr "Belum ada yang memiliki medali ini di Osekai, periksa kembali nanti!"
 
@@ -1453,7 +1453,7 @@ msgstr "Normal"
 msgid "Not an Osekai member"
 msgstr "Bukan anggota Osekai"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
 msgstr "Kurang cukup medali untuk menampilkan rekomendasi"
 
@@ -1633,7 +1633,7 @@ msgstr "Pilih medali favoritmu"
 msgid "Pinned Comment"
 msgstr "Komentar yang disematkan"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
 msgstr "Menyusun rencana perjalanan medalimu"
 
@@ -1834,7 +1834,7 @@ msgid "Reply"
 msgstr "Balas"
 
 #: frontend/src/js/elements/comments-section.js:191
-#: frontend/src/js/views/medals/MedalsUI.js:150
+#: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
 msgstr "Lapor"
 
@@ -1842,7 +1842,7 @@ msgstr "Lapor"
 msgid "Report {reportedUsername}'s comment"
 msgstr "Laporkan komentar {reportedUsername}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:154
+#: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
 msgstr "Laporkan {songTitle}"
 
@@ -1968,7 +1968,7 @@ msgstr "Catatan Solusi"
 msgid "Sorry, Javascript is required to view this page!"
 msgstr "Maaf, halaman ini memerlukan Javascript untuk dilihat!"
 
-#: frontend/src/js/elements/comments-section.js:436
+#: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
 msgstr "Urutkan berdasarkan <0>{sortName}</0>"
 
@@ -2018,7 +2018,7 @@ msgstr "Kirim"
 msgid "Submit a version"
 msgstr "Kirimkan versi"
 
-#: frontend/src/js/views/medals/MedalsUI.js:129
+#: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
 msgstr "Dikirim oleh <0/>"
 
@@ -2060,7 +2060,7 @@ msgid "Thank you for your feedback!"
 msgstr "Terima kasih atas masukanmu!"
 
 #: frontend/src/js/elements/comments-section.js:207
-#: frontend/src/js/views/medals/MedalsUI.js:162
+#: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
 msgstr "Terima kasih atas laporannya! Kami akan segera memeriksanya!"
 
@@ -2101,14 +2101,14 @@ msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
 "Terdapat kesalahan saat mengirim laporan bug. Mohon coba beberapa saat lagi."
 
-#: frontend/src/js/views/medals/MedalsUI.js:71
+#: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
 "Beatmap ini telah diunggah {submittedAgo}. Mungkin saja beatmap ini tidak "
 "berfungsi lagi!"
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
 msgstr "Ini tidak bisa dibatalkan!"
 
@@ -2132,7 +2132,7 @@ msgstr ""
 "Informasi ini dikirimkan untuk membantu kami melakukan debug dan memperbaiki "
 "bug. Ini tidak mencakup informasi pribadi apapun."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:45
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
 msgstr "Susah sekali yah..."
 
@@ -2196,7 +2196,7 @@ msgstr "Waduh, sepertinya kita mentok di sini!"
 msgid "uh oh, you seem to be lost!"
 msgstr "waduh, kamu sepertinya tersesat!"
 
-#: frontend/src/js/views/medals/MedalsUI.js:490
+#: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
@@ -2328,7 +2328,7 @@ msgstr "Kunjungi profil!"
 msgid "We also record which user reported the bug."
 msgstr "Kami juga mencatat pengguna yang telah melaporkan bug."
 
-#: frontend/src/js/views/medals/MedalsUI.js:330
+#: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
 "Kami tidak mengetahui siapapun yang memperolah medali ini, periksa lagi "
@@ -2368,7 +2368,7 @@ msgstr ""
 "pemain terbaik terlebih dahulu. Ini muncul saat data milikmu adalah yang "
 "selanjutnya. Perubahan bisa memakan waktu beberapa jam untuk muncul."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
@@ -2563,7 +2563,7 @@ msgstr "Akunmu saat ini tidak diizinkan melakukan tindakan ini."
 msgid "Your bio can be at most {maxLength} characters"
 msgstr "Bio-mu dapat ditulis sebanyak {maxLength} karakter"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
 msgstr "Momen penerimaan medalimu sudah menanti..."
 

@@ -88,7 +88,7 @@ msgstr ""
 "{lovedCount, plural, one {# 张社区喜爱 (Loved) 谱面} other {# 张社区喜爱 "
 "(Loved) 谱面}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:205
+#: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
 msgstr "{mapsCount, plural, one {# 张谱面} other {# 张谱面}}"
 
@@ -119,7 +119,7 @@ msgstr "{medalName} · {percentage}% 的用户拥有此成就"
 msgid "{medalName} · achieved {obtainedDate}"
 msgstr "{medalName} · 达成于 {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:501
+#: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
 msgstr "{medalName} 视频"
 
@@ -188,7 +188,7 @@ msgstr "{stdevHours, plural, other {# 小时}}"
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr "{subscriberCount, plural, one {# 名关注者} other {# 名关注者}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:324
+#: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
@@ -210,11 +210,11 @@ msgstr ""
 "{<0>{percentage}%</0> 的用户 · # 位用户}}"
 
 #: frontend/src/js/views/badges.js:55
-#: frontend/src/js/views/medals/MedalsUI.js:335
+#: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr "{userCount, plural, one {<0>#</0> 位用户} other {<0>#</0> 位用户}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:339
+#: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
@@ -334,7 +334,7 @@ msgstr "准确率"
 msgid "Achieved {obtainedDate}"
 msgstr "达成于 {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:356
+#: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
 msgstr "在 {achievedAt} 达成"
 
@@ -441,7 +441,7 @@ msgid "archiving osu! versions from 2007 to now"
 msgstr "保存从 2007 年至今的 osu! 版本"
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
 msgstr "你确定要删除这篇帖子吗？"
 
@@ -526,7 +526,7 @@ msgstr "找不到版本！"
 #: frontend/src/js/layout/bug-reporter.js:319
 #: frontend/src/js/ui/reportOverlay.js:18
 #: frontend/src/js/views/archive/ArchiveSubmit.js:52
-#: frontend/src/js/views/medals/MedalsUI.js:57
+#: frontend/src/js/views/medals/MedalsUI.js:56
 #: frontend/src/js/views/profiles/Banners.js:127
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:365
 #: frontend/src/js/views/profiles/Bio.js:76
@@ -575,11 +575,11 @@ msgstr ""
 "看看 {username} 的 Osekai Profiles 页面！有统计数据、成就、目标、时间线，还有"
 "更多！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
 msgstr "正在查看你的最佳成绩..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
 msgstr "正在查看你的最差成绩..."
 
@@ -713,8 +713,8 @@ msgstr "默认"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
-#: frontend/src/js/views/medals/MedalsUI.js:42
-#: frontend/src/js/views/medals/MedalsUI.js:141
+#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:140
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:82
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:361
 #: frontend/src/js/views/profiles/Goals.js:341
@@ -740,7 +740,7 @@ msgid "Delete this timeline point?"
 msgstr "删除该时间线节点？"
 
 #: frontend/src/js/elements/comments-section.js:216
-#: frontend/src/js/views/medals/MedalsUI.js:44
+#: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
 msgstr "正在删除"
 
@@ -875,11 +875,11 @@ msgstr "过滤"
 msgid "Find a Profile"
 msgstr "查找个人资料"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
 msgstr "正在为你匹配最佳结果..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
 msgstr "寻找你最不喜欢的成就..."
 
@@ -903,7 +903,7 @@ msgstr "首次获得日期：{date}"
 msgid "Follow us!"
 msgstr "关注我们！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
 msgstr "好戏还在前头！"
 
@@ -911,7 +911,7 @@ msgstr "好戏还在前头！"
 msgid "Gamemode"
 msgstr "游戏模式"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "拿到 60 个成就，我们会给你点惊喜！"
 
@@ -1158,7 +1158,7 @@ msgstr "等级"
 msgid "Licences"
 msgstr "许可协议"
 
-#: frontend/src/js/views/medals/MedalsUI.js:373
+#: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
 msgstr "加载更多"
 
@@ -1182,7 +1182,7 @@ msgstr "正在加载编辑器..."
 msgid "Loading..."
 msgstr "加载中..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:20
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
 msgstr "登录"
 
@@ -1190,7 +1190,7 @@ msgstr "登录"
 msgid "Log In"
 msgstr "登录"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
 msgstr "登录以获得成就推荐！"
 
@@ -1236,7 +1236,7 @@ msgstr "社区喜爱谱面"
 msgid "Low"
 msgstr "低"
 
-#: frontend/src/js/views/medals/MedalsUI.js:83
+#: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
 msgstr "谱师：{mapperName}"
 
@@ -1253,7 +1253,7 @@ msgstr "谱面集"
 msgid "Mark Achieved"
 msgstr "标注已获取"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
 msgstr "正在匹配六边形..."
 
@@ -1385,7 +1385,7 @@ msgstr "未获得成就"
 msgid "No medals yet!"
 msgstr "还没有成就！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:65
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
 msgstr "暂无推荐"
 
@@ -1401,7 +1401,7 @@ msgstr "未找到用户"
 msgid "No versions here yet!"
 msgstr "还没有版本！"
 
-#: frontend/src/js/views/medals/MedalsUI.js:368
+#: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr "Osekai 目前还无人获得此成就，之后再来看吧！"
 
@@ -1418,7 +1418,7 @@ msgstr "普通"
 msgid "Not an Osekai member"
 msgstr "不是 Osekai 成员"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
 msgstr "成就不足，暂无法显示推荐"
 
@@ -1591,7 +1591,7 @@ msgstr "选取你最爱的成就"
 msgid "Pinned Comment"
 msgstr "置顶评论"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
 msgstr "正在规划夺牌路线"
 
@@ -1786,7 +1786,7 @@ msgid "Reply"
 msgstr "回复"
 
 #: frontend/src/js/elements/comments-section.js:191
-#: frontend/src/js/views/medals/MedalsUI.js:150
+#: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
 msgstr "举报"
 
@@ -1794,7 +1794,7 @@ msgstr "举报"
 msgid "Report {reportedUsername}'s comment"
 msgstr "举报 {reportedUsername} 的评论"
 
-#: frontend/src/js/views/medals/MedalsUI.js:154
+#: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
 msgstr "举报 {songTitle}"
 
@@ -1918,7 +1918,7 @@ msgstr "方案备注"
 msgid "Sorry, Javascript is required to view this page!"
 msgstr "抱歉，需要启用 Javascript 才能访问此页面！"
 
-#: frontend/src/js/elements/comments-section.js:436
+#: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
 msgstr "按 <0>{sortName}</0> 排序"
 
@@ -1968,7 +1968,7 @@ msgstr "提交"
 msgid "Submit a version"
 msgstr "提交版本"
 
-#: frontend/src/js/views/medals/MedalsUI.js:129
+#: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
 msgstr "由 <0/> 提交"
 
@@ -2010,7 +2010,7 @@ msgid "Thank you for your feedback!"
 msgstr "感谢你的反馈！"
 
 #: frontend/src/js/elements/comments-section.js:207
-#: frontend/src/js/views/medals/MedalsUI.js:162
+#: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
 msgstr "感谢举报！我们会很快调查！"
 
@@ -2048,12 +2048,12 @@ msgstr "主题"
 msgid "There was an error sending your bug report. Please try again later."
 msgstr "发送问题报告时出错了。请稍后再试。"
 
-#: frontend/src/js/views/medals/MedalsUI.js:71
+#: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr "这张谱面提交于{submittedAgo}。它可能已经失效了！"
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
 msgstr "该操作不可撤销！"
 
@@ -2073,7 +2073,7 @@ msgid ""
 "any personal information."
 msgstr "这项信息用来帮助我们调试并修复问题。其中不包含任何个人信息。"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:45
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
 msgstr "有点难..."
 
@@ -2137,7 +2137,7 @@ msgstr "呃……死胡同"
 msgid "uh oh, you seem to be lost!"
 msgstr "呃呃，你似乎迷路了！"
 
-#: frontend/src/js/views/medals/MedalsUI.js:490
+#: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
@@ -2269,7 +2269,7 @@ msgstr "查看个人资料！"
 msgid "We also record which user reported the bug."
 msgstr "同时我们会记录报告此 Bug 的用户是谁。"
 
-#: frontend/src/js/views/medals/MedalsUI.js:330
+#: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr "我们暂未知晓有谁达成了这个成就，之后再来看吧！"
 
@@ -2302,7 +2302,7 @@ msgstr ""
 "我们会逐步刷新每个人的 osu! 数据，并优先处理顶尖玩家。这里会显示下一次轮到你"
 "的时间，变更可能要花上数小时才会生效。"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
@@ -2479,7 +2479,7 @@ msgstr "你的账户暂时无法进行这项操作。"
 msgid "Your bio can be at most {maxLength} characters"
 msgstr "个人简介最长 {maxLength} 字符"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
 msgstr "等着和成就约会..."
 

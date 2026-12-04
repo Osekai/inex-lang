@@ -88,7 +88,7 @@ msgstr "{hours, plural, one {#時間} other {#時間}}"
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 msgstr "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:205
+#: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
 msgstr "{mapsCount, plural, one {# map} other {# maps}}"
 
@@ -118,7 +118,7 @@ msgstr "{medalName} · ユーザーの{percentage}%が獲得済み"
 msgid "{medalName} · achieved {obtainedDate}"
 msgstr "{medalName} · 獲得日：{obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:501
+#: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
 msgstr "{medalName}のビデオ"
 
@@ -188,7 +188,7 @@ msgstr "{stdevHours, plural, one {#時間} other {#時間}}"
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr "{subscriberCount, plural, one {#人} other {#人}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:324
+#: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
@@ -210,11 +210,11 @@ msgstr ""
 "{ユーザーの<0>{percentage}%</0>が獲得 · #人}}"
 
 #: frontend/src/js/views/badges.js:55
-#: frontend/src/js/views/medals/MedalsUI.js:335
+#: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr "{userCount, plural, one {<0>#</0>ユーザー} other {<0>#</0>ユーザー}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:339
+#: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
@@ -336,7 +336,7 @@ msgstr "精度"
 msgid "Achieved {obtainedDate}"
 msgstr "獲得日：{obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:356
+#: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
 msgstr "獲得日時: {achievedAt}"
 
@@ -443,7 +443,7 @@ msgid "archiving osu! versions from 2007 to now"
 msgstr "2007年から現在までのosu!のバージョンをアーカイブしています"
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
 msgstr "この投稿を削除してもよろしいですか？"
 
@@ -528,7 +528,7 @@ msgstr "バージョンが見つかりません！"
 #: frontend/src/js/layout/bug-reporter.js:319
 #: frontend/src/js/ui/reportOverlay.js:18
 #: frontend/src/js/views/archive/ArchiveSubmit.js:52
-#: frontend/src/js/views/medals/MedalsUI.js:57
+#: frontend/src/js/views/medals/MedalsUI.js:56
 #: frontend/src/js/views/profiles/Banners.js:127
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:365
 #: frontend/src/js/views/profiles/Bio.js:76
@@ -577,11 +577,11 @@ msgstr ""
 "{username}さんのOsekai Profilesページをチェックしましょう！統計、メダル、目"
 "標、タイムラインなどを確認できます！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
 msgstr "最高スコアを確認中…"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
 msgstr "最低スコアを確認中…"
 
@@ -715,8 +715,8 @@ msgstr "デフォルト"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
-#: frontend/src/js/views/medals/MedalsUI.js:42
-#: frontend/src/js/views/medals/MedalsUI.js:141
+#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:140
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:82
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:361
 #: frontend/src/js/views/profiles/Goals.js:341
@@ -742,7 +742,7 @@ msgid "Delete this timeline point?"
 msgstr "このタイムラインポイントを削除しますか？"
 
 #: frontend/src/js/elements/comments-section.js:216
-#: frontend/src/js/views/medals/MedalsUI.js:44
+#: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
 msgstr "削除中"
 
@@ -882,11 +882,11 @@ msgstr "フィルター"
 msgid "Find a Profile"
 msgstr "プロフィールを探す"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
 msgstr "あなたにおすすめのものを探しています…"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
 msgstr "あなたの最も苦手なメダルを探しています…"
 
@@ -910,7 +910,7 @@ msgstr "最初の授与日： {date}"
 msgid "Follow us!"
 msgstr "公式SNS"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
 msgstr "楽しみはすぐそこに！"
 
@@ -918,7 +918,7 @@ msgstr "楽しみはすぐそこに！"
 msgid "Gamemode"
 msgstr "ゲームモード"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "メダルを60個獲得すると、おすすめのメダルが表示されます！"
 
@@ -1176,7 +1176,7 @@ msgstr "レベル"
 msgid "Licences"
 msgstr "ライセンス"
 
-#: frontend/src/js/views/medals/MedalsUI.js:373
+#: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
 msgstr "さらに表示"
 
@@ -1200,7 +1200,7 @@ msgstr "エディターを読み込み中..."
 msgid "Loading..."
 msgstr "読み込み中..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:20
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
 msgstr "ログイン"
 
@@ -1208,7 +1208,7 @@ msgstr "ログイン"
 msgid "Log In"
 msgstr "ログイン"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
 msgstr "ログインしてあなたにおすすめのメダルを見つけましょう！"
 
@@ -1254,7 +1254,7 @@ msgstr "lovedマップ数"
 msgid "Low"
 msgstr "低い"
 
-#: frontend/src/js/views/medals/MedalsUI.js:83
+#: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
 msgstr "作者：{mapperName}"
 
@@ -1271,7 +1271,7 @@ msgstr "マップセット数"
 msgid "Mark Achieved"
 msgstr "獲得済みをマーク"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
 msgstr "ぴったりの六角形を探しています…"
 
@@ -1403,7 +1403,7 @@ msgstr "まだメダルを獲得していません"
 msgid "No medals yet!"
 msgstr "まだメダルを獲得していません！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:65
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
 msgstr "おすすめのメダルはまだありません"
 
@@ -1419,7 +1419,7 @@ msgstr "ユーザーは見つかりませんでした"
 msgid "No versions here yet!"
 msgstr "まだバージョンがありません！"
 
-#: frontend/src/js/views/medals/MedalsUI.js:368
+#: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr ""
 "Osekaiではまだ誰もこのメダルを獲得していません。また後で見に来てください！"
@@ -1437,7 +1437,7 @@ msgstr "標準"
 msgid "Not an Osekai member"
 msgstr "Osekaiのメンバーではありません"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
 msgstr "おすすめを表示するには、まだメダルが足りません"
 
@@ -1614,7 +1614,7 @@ msgstr "お気に入りのメダルを選ぶ"
 msgid "Pinned Comment"
 msgstr "ピン留めされたコメント"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
 msgstr "次に狙うメダルを考えています"
 
@@ -1814,7 +1814,7 @@ msgid "Reply"
 msgstr "返信"
 
 #: frontend/src/js/elements/comments-section.js:191
-#: frontend/src/js/views/medals/MedalsUI.js:150
+#: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
 msgstr "報告"
 
@@ -1822,7 +1822,7 @@ msgstr "報告"
 msgid "Report {reportedUsername}'s comment"
 msgstr "{reportedUsername}のコメントを報告する"
 
-#: frontend/src/js/views/medals/MedalsUI.js:154
+#: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
 msgstr "{songTitle}を報告"
 
@@ -1948,7 +1948,7 @@ msgstr "獲得のヒント"
 msgid "Sorry, Javascript is required to view this page!"
 msgstr "申し訳ありませんが、このページを表示するにはJavaScriptが必要です！"
 
-#: frontend/src/js/elements/comments-section.js:436
+#: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
 msgstr "<0>{sortName}</0>でソートする"
 
@@ -1998,7 +1998,7 @@ msgstr "送信"
 msgid "Submit a version"
 msgstr "バージョンを提供"
 
-#: frontend/src/js/views/medals/MedalsUI.js:129
+#: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
 msgstr "投稿者：<0/>"
 
@@ -2040,7 +2040,7 @@ msgid "Thank you for your feedback!"
 msgstr "フィードバックをお寄せいただきありがとうございます！"
 
 #: frontend/src/js/elements/comments-section.js:207
-#: frontend/src/js/views/medals/MedalsUI.js:162
+#: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
 msgstr "ご報告ありがとうございます！近日中に確認致します！"
 
@@ -2080,14 +2080,14 @@ msgstr "テーマ"
 msgid "There was an error sending your bug report. Please try again later."
 msgstr "バグ報告の送信中にエラーが発生しました。後でもう一度お試しください。"
 
-#: frontend/src/js/views/medals/MedalsUI.js:71
+#: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
 "このビートマップは{submittedAgo}に投稿されたものです。現在はメダルを獲得でき"
 "ない可能性があります！"
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
 msgstr "この操作は取り消せません！"
 
@@ -2111,7 +2111,7 @@ msgstr ""
 "この情報はデバッグおよび不具合の修正に役立てるために送信されます。個人情報は"
 "一切含まれません。"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:45
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
 msgstr "どれにしようかな…"
 
@@ -2175,7 +2175,7 @@ msgstr "おっと、行き止まりみたいです！"
 msgid "uh oh, you seem to be lost!"
 msgstr "おっと、迷子になってしまったみたいですね！"
 
-#: frontend/src/js/views/medals/MedalsUI.js:490
+#: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
@@ -2307,7 +2307,7 @@ msgstr "プロフィールを詳しく見る！"
 msgid "We also record which user reported the bug."
 msgstr "また、どのユーザーがバグを報告したのかも記録します。"
 
-#: frontend/src/js/views/medals/MedalsUI.js:330
+#: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
 "このメダルを獲得したユーザーはまだ確認できていません。また後で見に来てくださ"
@@ -2344,7 +2344,7 @@ msgstr ""
 "上位プレイヤーを優先的に、osu!の全ユーザーのデータを順次更新しています。あな"
 "たの更新時間はこちらで確認できます。変更には数時間かかる場合があります。"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
@@ -2533,7 +2533,7 @@ msgstr "現在、あなたのアカウントではこの操作を行うことが
 msgid "Your bio can be at most {maxLength} characters"
 msgstr "自己紹介は最大{maxLength}文字まで入力できます"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
 msgstr "運命のメダルがあなたを待っています…"
 

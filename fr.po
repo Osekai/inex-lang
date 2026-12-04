@@ -82,7 +82,7 @@ msgstr ""
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:205
+#: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
 msgstr ""
 
@@ -110,7 +110,7 @@ msgstr ""
 msgid "{medalName} · achieved {obtainedDate}"
 msgstr "{medalName} · obtenue {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:501
+#: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
 msgstr ""
 
@@ -173,7 +173,7 @@ msgstr ""
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:324
+#: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
@@ -191,11 +191,11 @@ msgid ""
 msgstr ""
 
 #: frontend/src/js/views/badges.js:55
-#: frontend/src/js/views/medals/MedalsUI.js:335
+#: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:339
+#: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
@@ -311,7 +311,7 @@ msgstr "Précision"
 msgid "Achieved {obtainedDate}"
 msgstr "Obtenue le {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:356
+#: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
 msgstr ""
 
@@ -418,7 +418,7 @@ msgid "archiving osu! versions from 2007 to now"
 msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
 msgstr ""
 
@@ -503,7 +503,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:319
 #: frontend/src/js/ui/reportOverlay.js:18
 #: frontend/src/js/views/archive/ArchiveSubmit.js:52
-#: frontend/src/js/views/medals/MedalsUI.js:57
+#: frontend/src/js/views/medals/MedalsUI.js:56
 #: frontend/src/js/views/profiles/Banners.js:127
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:365
 #: frontend/src/js/views/profiles/Bio.js:76
@@ -548,11 +548,11 @@ msgid ""
 "goals, timeline, and more!"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
 msgstr ""
 
@@ -686,8 +686,8 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
-#: frontend/src/js/views/medals/MedalsUI.js:42
-#: frontend/src/js/views/medals/MedalsUI.js:141
+#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:140
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:82
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:361
 #: frontend/src/js/views/profiles/Goals.js:341
@@ -713,7 +713,7 @@ msgid "Delete this timeline point?"
 msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:216
-#: frontend/src/js/views/medals/MedalsUI.js:44
+#: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
 msgstr ""
 
@@ -848,11 +848,11 @@ msgstr ""
 msgid "Find a Profile"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
 msgstr ""
 
@@ -876,7 +876,7 @@ msgstr ""
 msgid "Follow us!"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
 msgstr ""
 
@@ -884,7 +884,7 @@ msgstr ""
 msgid "Gamemode"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:28
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
 
@@ -1123,7 +1123,7 @@ msgstr ""
 msgid "Licences"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:373
+#: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
 msgstr ""
 
@@ -1147,7 +1147,7 @@ msgstr ""
 msgid "Loading..."
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:20
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
 msgstr ""
 
@@ -1155,7 +1155,7 @@ msgstr ""
 msgid "Log In"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
 msgstr ""
 
@@ -1201,7 +1201,7 @@ msgstr ""
 msgid "Low"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:83
+#: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
 msgstr ""
 
@@ -1218,7 +1218,7 @@ msgstr ""
 msgid "Mark Achieved"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
 msgstr ""
 
@@ -1350,7 +1350,7 @@ msgstr ""
 msgid "No medals yet!"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:65
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
 msgstr ""
 
@@ -1366,7 +1366,7 @@ msgstr ""
 msgid "No versions here yet!"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:368
+#: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr ""
 
@@ -1383,7 +1383,7 @@ msgstr ""
 msgid "Not an Osekai member"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
 msgstr ""
 
@@ -1550,7 +1550,7 @@ msgstr ""
 msgid "Pinned Comment"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
 msgstr ""
 
@@ -1744,7 +1744,7 @@ msgid "Reply"
 msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:191
-#: frontend/src/js/views/medals/MedalsUI.js:150
+#: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
 msgstr ""
 
@@ -1752,7 +1752,7 @@ msgstr ""
 msgid "Report {reportedUsername}'s comment"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:154
+#: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
 msgstr ""
 
@@ -1876,7 +1876,7 @@ msgstr "Note de solution"
 msgid "Sorry, Javascript is required to view this page!"
 msgstr "Désolé, Javascript est nécessaire pour voir cette page !"
 
-#: frontend/src/js/elements/comments-section.js:436
+#: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
 msgstr "trié par <0>{sortName}</0>"
 
@@ -1926,7 +1926,7 @@ msgstr "Envoyer"
 msgid "Submit a version"
 msgstr "Envoyer une version"
 
-#: frontend/src/js/views/medals/MedalsUI.js:129
+#: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
 msgstr "Envoyé par <0/>"
 
@@ -1968,7 +1968,7 @@ msgid "Thank you for your feedback!"
 msgstr "Merci pour votre retour !"
 
 #: frontend/src/js/elements/comments-section.js:207
-#: frontend/src/js/views/medals/MedalsUI.js:162
+#: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
 msgstr ""
 
@@ -2008,13 +2008,13 @@ msgstr ""
 "Une erreur est survenue lors de l'envoi de votre signalement de bug. "
 "Veuillez réessayer plus tard."
 
-#: frontend/src/js/views/medals/MedalsUI.js:71
+#: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
 "Cette beatmap a été envoyée {submittedAgo}. Cela pourrait ne plus marcher !"
 
 #: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:41
+#: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
 msgstr ""
 
@@ -2037,7 +2037,7 @@ msgstr ""
 "Cette information est envoyée pour nous aider à débugger et corriger des "
 "bugs. Elle ne contient pas d'informations personnelles."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:45
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
 msgstr "C'est difficile..."
 
@@ -2101,7 +2101,7 @@ msgstr ""
 msgid "uh oh, you seem to be lost!"
 msgstr ""
 
-#: frontend/src/js/views/medals/MedalsUI.js:490
+#: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
@@ -2233,7 +2233,7 @@ msgstr ""
 msgid "We also record which user reported the bug."
 msgstr "Nous pouvons également enregistrer quel utilisateur a signalé le bug."
 
-#: frontend/src/js/views/medals/MedalsUI.js:330
+#: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
 
@@ -2265,7 +2265,7 @@ msgstr ""
 "priorisant les meilleurs joueurs. Ceci montre lorsque ce sera votre tour. "
 "Les changements peuvent prendre plusieurs heures à apparaître."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
@@ -2450,7 +2450,7 @@ msgstr ""
 msgid "Your bio can be at most {maxLength} characters"
 msgstr ""
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
+#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
 msgstr ""
 
