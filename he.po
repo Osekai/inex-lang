@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:02+0000\n"
+"PO-Revision-Date: 2026-12-04 18:14+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -227,7 +227,7 @@ msgstr "{value, plural, one {# שעה} other {#שעות}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr ""
+msgstr "{value} דיוק"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
