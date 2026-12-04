@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 16:11+0000\n"
+"PO-Revision-Date: 2026-12-04 16:14+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -57,11 +57,11 @@ msgstr ""
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# יום} other {# ימים}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# להוריד} other {# הורדות}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
