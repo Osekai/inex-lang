@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 18:14+0000\n"
-"Last-Translator: Agatem <agaatem@gmail.com>\n"
+"Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -499,7 +499,7 @@ msgstr "Carteles"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "Votos positivos a sugerencias de beatmaps"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
