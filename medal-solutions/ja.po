@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-04 18:14+0000\n"
+"PO-Revision-Date: 2026-12-04 19:36+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ja/>\n"
@@ -42,7 +42,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
-"「Video Game Pack vol. "
+"ビートマップパック「Video Game Pack vol. "
 "1」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -52,7 +52,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
-"「Rhythm Game Pack vol. "
+"ビートマップパック「Rhythm Game Pack vol. "
 "1」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -65,7 +65,7 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-"
 "luv-my-computer-friends.gif\">"
 msgstr ""
-"「Internet! Pack vol. "
+"ビートマップパック「Internet! Pack vol. "
 "1」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。\n"
 "\n"
@@ -77,7 +77,8 @@ msgctxt "medal 10"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 1\" uwu. You can use any mods including NF."
-msgstr "「Anime Pack vol. "
+msgstr ""
+"ビートマップパック「Anime Pack vol. "
 "1」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -87,7 +88,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
-"「Video Game Pack vol. "
+"ビートマップパック「Video Game Pack vol. "
 "2」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -96,7 +97,8 @@ msgctxt "medal 12"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<. You can use any mods including NF."
-msgstr "「Anime Pack vol. "
+msgstr ""
+"ビートマップパック「Anime Pack vol. "
 "2」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -105,8 +107,8 @@ msgctxt "medal 13"
 msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
-msgstr "20,000回フルーツをキャッチする。osu!のウェブサイトにあるプロフィールページか"
-"ら、これまでにキャッチしたフルーツの数を確認できます。"
+msgstr "20,000回フルーツをキャッチする。osu!ウェブサイトにあるプロフィールでこれまで"
+"の合計ヒット数を確認できます。"
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -117,7 +119,7 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
-"「Video Game Pack vol. "
+"ビートマップパック「Video Game Pack vol. "
 "3」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。\n"
 "<br><br>\n"
@@ -145,7 +147,7 @@ msgid ""
 msgstr ""
 "100,000点以上のスコアでDランクを獲得し、その後同じマップで24時間以内にAやそれ"
 "以上のランクを達成する。\n"
-"<solution-note advice>難易度低下modは使用可能です。.</solution-note>"
+"<solution-note advice>難易度低下modは使用可能です。</solution-note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -166,7 +168,8 @@ msgctxt "medal 18"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
-msgstr "「Internet! Pack vol. "
+msgstr ""
+"ビートマップパック「Internet! Pack vol. "
 "2」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -176,7 +179,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
-"「Rhythm Game Pack vol. "
+"ビートマップパック「Rhythm Game Pack vol. "
 "2」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -209,24 +212,24 @@ msgctxt "medal 23"
 msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
-msgstr "200,000回フルーツをキャッチする。osu!のウェブサイトにあるプロフィールページか"
-"ら、これまでにキャッチしたフルーツの数を確認できます。"
+msgstr "200,000回フルーツをキャッチする。osu!ウェブサイトにあるプロフィールでこれまで"
+"の合計ヒット数を確認できます。"
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
 msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
-msgstr ""
-"2,000,000回フルーツをキャッチする。osu!のウェブサイトにあるプロフィールページ"
-"から、これまでにキャッチしたフルーツの数を確認できます。"
+msgstr "2,000,000回フルーツをキャッチする。osu!ウェブサイトにあるプロフィールでこれま"
+"での合計ヒット数を確認できます。"
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 3\" ^_^. You can use any mods including NF."
-msgstr "「Anime Pack vol. "
+msgstr ""
+"ビートマップパック「Anime Pack vol. "
 "3」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -236,7 +239,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 3\". You can use any mods including NF."
 msgstr ""
-"「Rhythm Game Pack vol. "
+"ビートマップパック「Rhythm Game Pack vol. "
 "3」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -245,7 +248,8 @@ msgctxt "medal 27"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 3\" XD. You can use any mods including NF."
-msgstr "「Internet! Pack vol. "
+msgstr ""
+"ビートマップパック「Internet! Pack vol. "
 "3」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -254,35 +258,40 @@ msgctxt "medal 28"
 msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
-msgstr ""
+msgstr "プレイ回数50,000回を達成する。osu!のウェブサイトにあるプロフィールページから"
+"、これまでのプレイ回数を確認できます。"
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
 msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
-msgstr ""
+msgstr "30,000回ドラムをヒットする。osu!ウェブサイトにあるプロフィールでこれまでの合"
+"計ヒット数を確認できます。"
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
 msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
-msgstr ""
+msgstr "300,000回ドラムをヒットする。osu!ウェブサイトにあるプロフィールでこれまでの合"
+"計ヒット数を確認できます。"
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
 msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
-msgstr ""
+msgstr "3,000,000回ドラムをヒットする。osu!ウェブサイトにあるプロフィールでこれまでの"
+"合計ヒット数を確認できます。"
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 4\" OwO. You can use any mods including NF."
-msgstr "「Anime Pack vol. "
+msgstr ""
+"ビートマップパック「Anime Pack vol. "
 "4」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -292,7 +301,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
-"「Rhythm Game Pack vol. "
+"ビートマップパック「Rhythm Game Pack vol. "
 "4」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -301,7 +310,8 @@ msgctxt "medal 36"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
-msgstr "「Internet! Pack vol. "
+msgstr ""
+"ビートマップパック「Internet! Pack vol. "
 "4」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -311,7 +321,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
-"「Video Game Pack vol. "
+"ビートマップパック「Video Game Pack vol. "
 "4」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
 "dが使用可能です。"
 
@@ -341,7 +351,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr ""
+msgstr "任意のマップを85%未満の精度でPFCする。"
 
 #. Jackpot
 msgctxt "medal 41"
@@ -355,7 +365,7 @@ msgstr ""
 #. Quick Draw
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any ranked or qualified map."
-msgstr ""
+msgstr "rankedまたはqualifiedの任意のマップで他の誰よりも先にスコアを送信する。"
 
 #. Obsessed
 msgctxt "medal 43"
@@ -389,46 +399,49 @@ msgctxt "medal 46"
 msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
-msgstr ""
+msgstr "40,000回鍵盤をヒットする。osu!ウェブサイトにあるプロフィールでこれまでの合計"
+"ヒット数を確認できます。"
 
 #. 400,000 Keys
 msgctxt "medal 47"
 msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
-msgstr ""
+msgstr "400,000回鍵盤をヒットする。osu!ウェブサイトにあるプロフィールでこれまでの合計"
+"ヒット数を確認できます。"
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
 msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
-msgstr ""
+msgstr "4,000,000回鍵盤をヒットする。osu!ウェブサイトにあるプロフィールでこれまでの合"
+"計ヒット数を確認できます。"
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "いずれかのゲームモードのppランキングで50,000位以内に到達する。"
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "いずれかのゲームモードのppランキングで10,000位以内に到達する。"
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "いずれかのゲームモードのppランキングで5,000位以内に到達する。"
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "いずれかのゲームモードのppランキングで1,000位以内に到達する。"
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "maniaモードの任意のrankedマップを最大コンボ100以上でパスする。"
 
 #. Rising Star
 msgctxt "medal 55"
@@ -1013,87 +1026,98 @@ msgctxt "medal 119"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
-msgstr ""
+msgstr "ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>でパスする。"
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "7分以上の任意のマップをパスする。"
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "7分以上の任意のマップをPFCする。"
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -1116,7 +1140,7 @@ msgstr ""
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods specified."
-msgstr ""
+msgstr "指定されたmodのみを用いて、任意のマップをパスする。"
 
 #. To The Core
 msgctxt "medal 137"
@@ -1133,7 +1157,7 @@ msgstr ""
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods specified."
-msgstr ""
+msgstr "指定されたmodを用いて、任意のマップをパスする。"
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -1169,7 +1193,7 @@ msgstr ""
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods specified."
-msgstr ""
+msgstr "指定されたmodを用いて、任意のマップをパスする。"
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1200,7 +1224,7 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods specified."
-msgstr ""
+msgstr "指定されたmodを用いて、任意のマップをPFCする。"
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
@@ -1217,7 +1241,7 @@ msgstr ""
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "<i>ginkiha - EOS</i>.の任意の難易度でPFCする。"
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1242,6 +1266,8 @@ msgid ""
 "<br><solution-note advice>Difficulty reduction mods, including NF, are "
 "allowed.</solution-note>"
 msgstr ""
+"指定されたmodを用いて、<i>LeaF - Evanescent</i>をパスする。\n"
+"<solution-note advice>NFを含む難易度低下modは使用可能です。</solution-note>"
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -1255,19 +1281,20 @@ msgstr ""
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "<i>LeaF - Evanescent</i>を90%以上の精度でパスする。"
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
-msgstr ""
+msgstr "<i>Traktion - The Near Distant Future</i>を85%以上の精度でパスする。"
 
 #. Meticulous
 msgctxt "medal 157"
 msgid ""
 "Pass any map, using the mods specified, that is <star-rating>3+</star-"
 "rating> after mods."
-msgstr ""
+msgstr "指定されたmodsを用いて、任意のマップ（mod適応後 <star-rating>3以上</star-"
+"rating>）をパスする。"
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1332,7 +1359,7 @@ msgstr ""
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
-msgstr ""
+msgstr "<i>Helblinde - The Solace of Oblivion</i>を70%以上の精度でパスする。"
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1373,14 +1400,15 @@ msgstr ""
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with <=65% accuracy, using the mod specified."
-msgstr ""
+msgstr "指定されたmodを用いて、任意のマップを65%以下の精度でパスする。"
 
 #. MOtOLOiD
 msgctxt "medal 179"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「MOtOLOiD」のすべてのビートマップの任意の難易度でスコアを"
+"取得する。NFを含むすべてのmodが使用可能です。"
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
@@ -1388,13 +1416,17 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack I\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Mappers Guild Pack "
+"I」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
+"dが使用可能です。"
 
 #. Cranky
 msgctxt "medal 189"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Cranky」のすべてのビートマップの任意の難易度でスコアを取"
+"得する。NFを含むすべてのmodが使用可能です。"
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
@@ -1402,6 +1434,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack II\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Mappers Guild Pack "
+"II」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのm"
+"odが使用可能です。"
 
 #. High Tea Music
 msgctxt "medal 191"
@@ -1409,11 +1444,14 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"High Tea "
 "Music\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「High Tea "
+"Music」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "<i>James Portland - Sky [Master]</i>でSSランクを獲得する。"
 
 #. B-Rave
 msgctxt "medal 193"
@@ -1428,7 +1466,8 @@ msgctxt "medal 194"
 msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "specified."
-msgstr ""
+msgstr "指定されたmodの\"いずれか\"を用いて、<i>LukHash - "
+"GLITCH</i>の任意の難易度をパスする。"
 
 #. Mirage
 msgctxt "medal 195"
@@ -1470,7 +1509,7 @@ msgstr ""
 #. Vantage
 msgctxt "medal 201"
 msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
-msgstr ""
+msgstr "<i>Culprate & Au5 - Impulse</i>を70%以上の精度でパスする。"
 
 #. Quick Maths
 msgctxt "medal 202"
@@ -1483,6 +1522,8 @@ msgctxt "medal 204"
 msgid ""
 "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 msgstr ""
+"<i>sakuraburst - cherry blossoms explode across the dying "
+"horizon</i>をパスする。"
 
 #. Summer 2018 Beatmap Spotlights
 msgctxt "medal 205"
@@ -1496,7 +1537,8 @@ msgctxt "medal 206"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Culprate\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Culprate」のすべてのビートマップの任意の難易度でスコアを"
+"取得する。NFを含むすべてのmodが使用可能です。"
 
 #. Fall 2018 Beatmap Spotlights
 msgctxt "medal 207"
@@ -1510,7 +1552,8 @@ msgctxt "medal 208"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"HyuN\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「HyuN」のすべてのビートマップの任意の難易度でスコアを取得"
+"する。NFを含むすべてのmodが使用可能です。"
 
 #. Winter 2019 Beatmap Spotlights
 msgctxt "medal 209"
@@ -1532,13 +1575,17 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Imperial "
 "Circus Dead Decadence\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Imperial Circus Dead "
+"Decadence」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むす"
+"べてのmodが使用可能です。"
 
 #. tieff
 msgctxt "medal 214"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"tieff\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「tieff」のすべてのビートマップの任意の難易度でスコアを取得"
+"する。NFを含むすべてのmodが使用可能です。"
 
 #. Summer 2019 Beatmap Spotlights
 msgctxt "medal 215"
@@ -1552,7 +1599,7 @@ msgctxt "medal 216"
 msgid ""
 "Pass <i>tieff - Waterflow</i> with with 85%+ accuracy, using the mod "
 "specified."
-msgstr ""
+msgstr "指定されたmodを用いて、<i>tieff - Waterflow</i>を85%以上の精度でパスする。"
 
 #. Not Bluffing
 msgctxt "medal 217"
@@ -1586,6 +1633,8 @@ msgid ""
 "Pass <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
 "200STEP'' Remix)</i> with 70%+ accuracy."
 msgstr ""
+"<i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
+"200STEP'' Remix)</i>を70%以上の精度でパスする。"
 
 #. Natural 20
 msgctxt "medal 222"
@@ -1599,7 +1648,8 @@ msgctxt "medal 223"
 msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80% accuracy or higher, "
 "using the mods specified."
-msgstr ""
+msgstr "指定されたmodを用いて、<i>The Flashbulb - DIDJ PVC [EX III]"
+"</i>を80%以上の精度でパスする。"
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -1618,6 +1668,9 @@ msgid ""
 "<br><solution-note advice>Difficulty reduction mods, including NF, are "
 "allowed.</solution-note>"
 msgstr ""
+"<i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin "
+"Sekai</i>を90%以上の精度でパスする。\n"
+"<solution-note advice>NFを含む難易度低下modは使用可能です。</solution-note>"
 
 #. Mappers' Guild Pack III
 msgctxt "medal 226"
@@ -1625,6 +1678,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack III\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Mappers Guild Pack "
+"III」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべての"
+"modが使用可能です。"
 
 #. Mappers' Guild Pack IV
 msgctxt "medal 227"
@@ -1632,6 +1688,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack IV\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Mappers Guild Pack "
+"IV」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのm"
+"odが使用可能です。"
 
 #. Autumn 2019 Beatmap Spotlights
 msgctxt "medal 228"
@@ -1645,14 +1704,17 @@ msgctxt "medal 229"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Afterparty\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Afterparty」のすべてのビートマップの任意の難易度でスコア"
+"を取得する。NFを含むすべてのmodが使用可能です。"
 
 #. Ben Briggs
 msgctxt "medal 230"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ben "
 "Briggs\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Ben "
+"Briggs」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべ"
+"てのmodが使用可能です。"
 
 #. Carpool Tunnel
 msgctxt "medal 231"
@@ -1660,20 +1722,25 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Carpool "
 "Tunnel\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Carpool "
+"Tunnel」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべ"
+"てのmodが使用可能です。"
 
 #. Creo
 msgctxt "medal 232"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Creo\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Creo」のすべてのビートマップの任意の難易度でスコアを取得"
+"する。NFを含むすべてのmodが使用可能です。"
 
 #. cYsmix
 msgctxt "medal 233"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"cYsmix\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「cYsmix」のすべてのビートマップの任意の難易度でスコアを取"
+"得する。NFを含むすべてのmodが使用可能です。"
 
 #. Fractal Dreamers
 msgctxt "medal 234"
@@ -1681,27 +1748,33 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Fractal "
 "Dreamers\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Fractal "
+"Dreamers」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むす"
+"べてのmodが使用可能です。"
 
 #. LukHash
 msgctxt "medal 235"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LukHash\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「LukHash」のすべてのビートマップの任意の難易度でスコアを取"
+"得する。NFを含むすべてのmodが使用可能です。"
 
 #. *namirin
 msgctxt "medal 236"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"*namirin\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「namirin」のすべてのビートマップの任意の難易度でスコアを取"
+"得する。NFを含むすべてのmodが使用可能です。"
 
 #. onumi
 msgctxt "medal 237"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"onumi\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「onumi」のすべてのビートマップの任意の難易度でスコアを取得"
+"する。NFを含むすべてのmodが使用可能です。"
 
 #. The Flashbulb
 msgctxt "medal 238"
@@ -1709,6 +1782,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"The "
 "Flashbulb\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「The "
+"Flashbulb」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むす"
+"べてのmodが使用可能です。"
 
 #. Undead Corporation
 msgctxt "medal 239"
@@ -1716,13 +1792,18 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Undead "
 "Corporation\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Undead "
+"Corporation」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含む"
+"すべてのmodが使用可能です。"
 
 #. Wisp X
 msgctxt "medal 240"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Wisp X\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Wisp "
+"X」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
+"dが使用可能です。"
 
 #. Winter 2020 Beatmap Spotlights
 msgctxt "medal 241"
@@ -1737,6 +1818,8 @@ msgid ""
 "Pass any ranked <star-rating>9</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>9</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Chosen
 msgctxt "medal 243"
@@ -1744,6 +1827,8 @@ msgid ""
 "PFC any ranked <star-rating>9</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>9</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Phantasm
 msgctxt "medal 244"
@@ -1751,6 +1836,8 @@ msgid ""
 "Pass any ranked <star-rating>10</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>10</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Unfathomable
 msgctxt "medal 245"
@@ -1758,6 +1845,8 @@ msgid ""
 "PFC any ranked <star-rating>10</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>10</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Camellia I
 msgctxt "medal 246"
@@ -1765,6 +1854,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Sets Pack\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Camellia Sets "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Camellia II
 msgctxt "medal 247"
@@ -1772,20 +1864,26 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Challenges Pack\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"ビートマップパック「Camellia Challenges "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。難易度低下modは"
+"使用出来ません！"
 
 #. Celldweller
 msgctxt "medal 248"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Celldweller\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Celldweller」のすべてのビートマップの任意の難易度でスコア"
+"を取得する。NFを含むすべてのmodが使用可能です。"
 
 #. Cranky II
 msgctxt "medal 249"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky "
 "II\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Cranky "
+"II」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのm"
+"odが使用可能です。"
 
 #. Cute Anime Girls
 msgctxt "medal 250"
@@ -1793,13 +1891,17 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cute Anime "
 "Girls\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Cute Anime "
+"Girls」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. ELFENSJoN
 msgctxt "medal 251"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"ELFENSJoN\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「ELFENSJoN」のすべてのビートマップの任意の難易度でスコアを"
+"取得する。NFを含むすべてのmodが使用可能です。"
 
 #. Hyper Potions
 msgctxt "medal 252"
@@ -1807,34 +1909,43 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Hyper "
 "Potions\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Hyper "
+"Potions」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべ"
+"てのmodが使用可能です。"
 
 #. Kola Kid
 msgctxt "medal 253"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Kola Kid\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Kola "
+"Kid」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべての"
+"modが使用可能です。"
 
 #. LeaF
 msgctxt "medal 254"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LeaF\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「LeaF」のすべてのビートマップの任意の難易度でスコアを取得"
+"する。NFを含むすべてのmodが使用可能です。"
 
 #. Panda Eyes
 msgctxt "medal 255"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Panda "
 "Eyes\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Panda "
+"Eyes」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. PUP
 msgctxt "medal 256"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"PUP\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「PUP」のすべてのビートマップの任意の難易度でスコアを取得す"
+"る。NFを含むすべてのmodが使用可能です。"
 
 #. Ricky Montgomery
 msgctxt "medal 257"
@@ -1842,41 +1953,50 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ricky "
 "Montgomery\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Ricky "
+"Montgomery」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含む"
+"すべてのmodが使用可能です。"
 
 #. Rin
 msgctxt "medal 258"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rin\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Rin」のすべてのビートマップの任意の難易度でスコアを取得す"
+"る。NFを含むすべてのmodが使用可能です。"
 
 #. S3RL
 msgctxt "medal 259"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"S3RL\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「S3RL」のすべてのビートマップの任意の難易度でスコアを取得"
+"する。NFを含むすべてのmodが使用可能です。"
 
 #. Sound Souler
 msgctxt "medal 260"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Sound "
 "Souler\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Sound "
+"Souler」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべ"
+"てのmodが使用可能です。"
 
 #. Teminite
 msgctxt "medal 261"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Teminite\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Teminite」のすべてのビートマップの任意の難易度でスコアを"
+"取得する。NFを含むすべてのmodが使用可能です。"
 
 #. VINXIS
 msgctxt "medal 262"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"VINXIS\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「VINXIS」のすべてのビートマップの任意の難易度でスコアを取"
+"得する。NFを含むすべてのmodが使用可能です。"
 
 #. Mappers' Guild Pack V
 msgctxt "medal 263"
@@ -1884,6 +2004,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack V\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Mappers Guild Pack "
+"V」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのmo"
+"dが使用可能です。"
 
 #. Mappers' Guild Pack VI
 msgctxt "medal 264"
@@ -1891,6 +2014,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack VI\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Mappers Guild Pack "
+"VI」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべてのm"
+"odが使用可能です。"
 
 #. Mappers' Guild Pack VII
 msgctxt "medal 265"
@@ -1898,6 +2024,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack VII\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"ビートマップパック「Mappers' Guild Pack "
+"VII」のすべてのビートマップの任意の難易度でスコアを取得する。難易度低下modは"
+"使用出来ません！"
 
 #. Mappers' Guild Pack VIII
 msgctxt "medal 266"
@@ -1906,6 +2035,9 @@ msgid ""
 "Guild Pack VIII\". Difficulty reducing mods are not allowed for this pack! "
 "uwu"
 msgstr ""
+"ビートマップパック「Mappers' Guild Pack "
+"VIII」のすべてのビートマップの任意の難易度でスコアを取得する。難易度低下modは"
+"使用出来ません！"
 
 #. Mappers' Guild Pack IX
 msgctxt "medal 267"
@@ -1913,6 +2045,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack IX\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"ビートマップパック「Mappers' Guild Pack "
+"IX」のすべてのビートマップの任意の難易度でスコアを取得する。難易度低下modは使"
+"用出来ません！"
 
 #. Ten To One
 msgctxt "medal 268"
@@ -2010,7 +2145,8 @@ msgctxt "medal 278"
 msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod specified."
-msgstr ""
+msgstr "指定されたmodを用いて、val0108が作成した<i>Lily - Scarlet "
+"Rose</i>を92%以上の精度でパスする。"
 
 #. Not Again
 msgctxt "medal 279"
@@ -2020,12 +2156,12 @@ msgstr ""
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
-msgstr ""
+msgstr "<i>Yooh - RPG [Divinity]</i>を92%以上の精度でパスする。"
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr ""
+msgstr "<i>meganeko - Feral [Veracious]</i>を98%以上の精度でパスする。"
 
 #. MUZZ Pack
 msgctxt "medal 284"
@@ -2064,13 +2200,18 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Vocaloid "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Vocaloid "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Maduk Pack
 msgctxt "medal 289"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Maduk "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Maduk "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Aitsuki Nakuru Pack
 msgctxt "medal 290"
@@ -2078,6 +2219,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Aitsuki "
 "Nakuru Pack\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Aitsuki Nakuru "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. 30,000,000 Drum Hits
 msgctxt "medal 291"
@@ -2088,20 +2232,27 @@ msgid ""
 "<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-"
 "bad.gif\">"
 msgstr ""
+"30,000,000回ドラムをヒットする。osu!ウェブサイトにあるプロフィールでこれまで"
+"の合計ヒット数を確認できます。\n"
+"\n"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\""
+">"
 
 #. Catch 20,000,000 fruits
 msgctxt "medal 292"
 msgid ""
 "Catch 20,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
-msgstr ""
+msgstr "20,000,000回フルーツをキャッチする。osu!ウェブサイトにあるプロフィールでこれ"
+"までの合計ヒット数を確認できます。"
 
 #. 40,000,000 Keys
 msgctxt "medal 293"
 msgid ""
 "Reach 40,000,000 key hits. Your profile on the osu! website will show you "
 "how many keys you have hit so far."
-msgstr ""
+msgstr "40,000,000回鍵盤をヒットする。osu!ウェブサイトにあるプロフィールでこれまでの"
+"合計ヒット数を確認できます。"
 
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
@@ -2113,14 +2264,18 @@ msgctxt "medal 295"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Omoi "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Omoi "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Chill Pack
 msgctxt "medal 296"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chill "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Chill "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Mortal Coils
 msgctxt "medal 297"
@@ -2241,6 +2396,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Winter "
+"2021」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Project Loved: Spring 2022
 msgctxt "medal 312"
@@ -2248,6 +2406,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2022\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Spring "
+"2022」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Project Loved: Summer 2022
 msgctxt "medal 313"
@@ -2288,6 +2449,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Winter "
+"2021」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Project Loved: Winter 2022
 msgctxt "medal 315"
@@ -2295,6 +2459,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Winter "
+"2021」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Project Loved: Spring 2023
 msgctxt "medal 316"
@@ -2302,6 +2469,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Winter "
+"2021」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Resurgence
 msgctxt "medal 317"
@@ -2349,11 +2519,14 @@ msgid ""
 "<solution-note important>Remember to enable storyboard and enjoy the "
 "experience!</solution-note>"
 msgstr ""
+"<i>KNOWER - Time Traveler</i>を75%以上の精度でパスする。\n"
+"<solution-note important>ストーリーボードを有効にするとより楽しめます"
+"！</solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
 msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
-msgstr ""
+msgstr "<i>aran - Graces of Heaven</i>を72%以上の精度でパスする。"
 
 #. Internment
 msgctxt "medal 323"
@@ -2399,6 +2572,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Winter "
+"2021」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Festive Fever
 msgctxt "medal 326"
@@ -2562,6 +2738,8 @@ msgid ""
 "Pass <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-Anu "
 "Remix)</i> with 95%+ accuracy."
 msgstr ""
+"<i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-Anu "
+"Remix)</i>を95%以上の精度でパスする。"
 
 #. Stargazer
 msgctxt "medal 344"
@@ -2629,11 +2807,15 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2024\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Best of "
+"2024」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Weather Reverie
 msgctxt "medal 351"
 msgid "Pass any difficulty of Xyris - Nefelibata with the Floating Fruits mod."
-msgstr ""
+msgstr "Floating Fruits modを使用して、「Xyris - "
+"Nefelibata」の任意の難易度をパスする。"
 
 #. Up To Eleven
 msgctxt "medal 352"
@@ -2709,20 +2891,27 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2025\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「Project Loved: Best of "
+"2025」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Chroma Pack
 msgctxt "medal 360"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chroma "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Chroma "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Mili Pack
 msgctxt "medal 361"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mili "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "ビートマップパック「Mili "
+"Pack」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. 4K Globetrotter
 msgctxt "medal 362"
@@ -2730,6 +2919,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"4K "
 "Globetrotter\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「4K "
+"Globetrotter」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含"
+"むすべてのmodが使用可能です。"
 
 #. 7K World Cup Anthology
 msgctxt "medal 363"
@@ -2737,8 +2929,11 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"7K World "
 "Cup Anthology\". You can use any mods including NF."
 msgstr ""
+"ビートマップパック「7K World Cup "
+"Anthology」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むす"
+"べてのmodが使用可能です。"
 
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
 msgid "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
-msgstr ""
+msgstr "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
