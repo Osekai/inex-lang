@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 20:38+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1296,7 +1296,7 @@ msgstr ""
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "¿tal vez querías ir a uno de los sitios de abajo?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1308,7 +1308,7 @@ msgstr "Medalla"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Adquicisión de la medalla"
 
 #: views/profiles.php:220
 msgid "Medal History"
@@ -1457,7 +1457,7 @@ msgstr "No hay suficientes medallas para mostrar recomendaciones"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "No has iniciado sesión"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
@@ -1543,6 +1543,9 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai solo puede rastrear los datos de un número limitado de jugadores sin "
+"que los tiempos de procesamiento se disparen. Debido a esto, no siempre "
+"podemos mostrar a todos los usuarios que tengan una medalla."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
