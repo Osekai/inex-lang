@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 19:36+0000\n"
-"Last-Translator: Agatem <agaatem@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 20:38+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1159,11 +1159,11 @@ msgstr ""
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "¡Retomemos el rumbo!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "Retomemos el rumbo."
 
 #: views/404.php:27
 msgid ""
