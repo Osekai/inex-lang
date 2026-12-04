@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 15:57+0000\n"
+"PO-Revision-Date: 2026-12-04 16:01+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -27,7 +27,7 @@ msgstr "(ביום ההשקה!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# תג} other {# תגים}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
