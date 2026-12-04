@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 10:36+0000\n"
+"PO-Revision-Date: 2026-12-04 12:36+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -934,7 +934,7 @@ msgstr "フィードバックを送る"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr "{readableType}に関するフィードバックを送る"
+msgstr "フィードバックを送る（対象：{readableType}）"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
@@ -965,23 +965,25 @@ msgstr "未収録のバージョンをお持ちですか？ぜひご提供くだ
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "古いバージョンのosu!をお持ちですか？"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
-msgstr ""
+msgstr "未収録のosu!のバージョンをお持ちの場合はリンクをご提供ください。入手元につい"
+"ても可能な限り詳しい情報を添えていただけると幸いです！"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
-msgstr ""
+msgstr "新機能の提案やUIの改善案、ちょっとした挨拶など、どんなメッセージでも歓迎して"
+"います！"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "わかりました"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
@@ -1003,7 +1005,8 @@ msgstr "獲得率"
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
-msgstr ""
+msgstr "osu!の歴史を残すために、ぜひご協力ください。未収録のバージョンをお持ちの方は"
+"、ぜひご提供ください！"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
@@ -1011,7 +1014,7 @@ msgstr "Osekaiをより良くするためにご協力ください"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "こんにちは！何かご用でしょうか？"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1024,11 +1027,11 @@ msgstr "高い"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "ホーム"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "どの程度の重要度ですか？"
 
 #: views/home.php:189
 msgid "How to help"
@@ -1036,12 +1039,12 @@ msgstr "ご協力ください"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "{readableType}の使いやすさはいかがでしたか？"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
+msgstr "どこに迷い込んだのか、一生懸命探しているのですが、さっぱり分かりません…"
 
 #: views/home.php:193
 msgid ""
@@ -1068,19 +1071,19 @@ msgstr "重要事項"
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future.
 #: frontend/src/js/utils/timeago.js:155
 msgid "in {duration}"
-msgstr ""
+msgstr "{duration}後"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "バグ報告とともに送信される情報"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "存在しないページに迷い込んでしまったようです！"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "この操作は元に戻せません。"
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
@@ -1092,15 +1095,15 @@ msgstr "osu!登録日"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "スクリーンショットへ移動"
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "言語"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "言語"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
@@ -1128,32 +1131,33 @@ msgstr "支援者"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "ホームに戻りましょう…それとも別の機能へ？お好きな方をどうぞ。"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
-msgstr ""
+msgstr "以下のおすすめページから、目的のページを探してみましょう。"
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "もう一度、目的のページを探してみましょう！"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "もう一度、目的のページを探してみましょう。"
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
-msgstr ""
+msgstr "まだ諦めるのは早いです！以下のおすすめページを探してみましょう。"
 
 #: views/404.php:29
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
-msgstr ""
+msgstr "気を落とさないでください。以下のページから、お探しの情報が見つかるかもしれま"
+"せん。"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1179,11 +1183,11 @@ msgstr "読み込み中"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "エディターを読み込み中"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "エディターを読み込み中..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
@@ -1203,15 +1207,15 @@ msgstr "ログインしてあなたにおすすめのメダルを見つけまし
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "ログインして、このメダルを持っているか確認しましょう！"
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "ログインするとバージョンを送信できます"
 
 #: views/archive.php:57
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "ログインするとバージョンを送信できます"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
@@ -1223,11 +1227,11 @@ msgstr "ログインするとこの機能を利用できます"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "ログインしてプロフィールを表示・編集する"
 
 #: templates/page.php:199
 msgid "Log in with osu!"
-msgstr ""
+msgstr "osu!でログイン"
 
 #: templates/page.php:196
 msgid "Log Out"
@@ -1245,7 +1249,7 @@ msgstr "低い"
 
 #: frontend/src/js/views/medals/MedalsUI.js:83
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "作者：{mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
@@ -1266,11 +1270,11 @@ msgstr "ぴったりの六角形を探しています…"
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "最大サイズ <0>{maxSize}MB</0> | 最大{maxFiles}ファイル"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "以下のページから、お探しの情報が見つかるかもしれません。"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1310,16 +1314,16 @@ msgstr "メダル"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "メダルの獲得率ランキング"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "獲得に必要なメダル"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "「Retro Achiever」の獲得に必要なメダル"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
@@ -1332,7 +1336,7 @@ msgstr "普通"
 
 #: views/archive.php:197
 msgid "Mirrors"
-msgstr ""
+msgstr "ミラー"
 
 #: views/home.php:162
 msgid "Moderators"
@@ -1340,7 +1344,7 @@ msgstr "モデレーター"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "詳細情報"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
@@ -1348,7 +1352,7 @@ msgstr "レア度の低い順"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
-msgstr ""
+msgstr "ダウンロード数上位"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1386,11 +1390,11 @@ msgstr "一致するメダルはありません"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "まだメダルを獲得していません"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "まだメダルを獲得していません！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:65
 msgid "No recommendations yet"
@@ -1402,11 +1406,11 @@ msgstr "見つかりませんでした"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "ユーザーは見つかりませんでした"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
-msgstr ""
+msgstr "まだバージョンがありません！"
 
 #: frontend/src/js/views/medals/MedalsUI.js:368
 msgid "Nobody on Osekai has this medal yet, check back later!"
@@ -1423,7 +1427,7 @@ msgstr "標準"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Osekaiのメンバーではありません"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Not enough medals to show recommendations"
@@ -1431,7 +1435,7 @@ msgstr "おすすめを表示するには、まだメダルが足りません"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "ログインしていません"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
@@ -1440,7 +1444,7 @@ msgstr "コメント（任意）"
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "ここにはまだ何もありません"
 
 #: templates/page.php:123
 msgid "notifications"
@@ -1452,15 +1456,15 @@ msgstr "通知"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "あらら、そのページは存在しません！"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "あらら！お探しのものが見つかりませんでした！"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
@@ -1468,43 +1472,43 @@ msgstr "古い順"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "最も古いバージョン"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "{title}にて"
 
 #: frontend/src/js/ui/notifications.js:68
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "アーカイブの{title}にて"
 
 #: views/archive.php:122
 msgid "On This Day"
-msgstr ""
+msgstr "今日は何の日？"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "おっと、どこかで道を間違えてしまったみたいです！"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "おっと、そのページは存在しません！"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "おっと、場所を間違えたようです！"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "おっと！それは存在しません！"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "おっと、このページは存在しません >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "または、こちらをクリックしてアップロード"
 
 #: views/medals.php:248
 msgid ""
@@ -1536,11 +1540,12 @@ msgstr "Osekai INEXは、新しく生まれ変わったOsekaiです。詳しく�
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
-msgstr ""
+msgstr "Osekaiは数多くのオープンソースソフトウェアを基盤として構築されています。これ"
+"らに携わっているすべての皆さんに感謝します！"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Rankings • osu!のもう一つのランキング"
 
 #: views/rankings_home.php:14
 msgid ""
@@ -1550,7 +1555,7 @@ msgstr "Osekaiランキングではメダル数やrankedマップ数などのラ
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}、{date}リリース"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
@@ -1582,7 +1587,7 @@ msgstr "お気に入りのメダルを選ぶ"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "以下のページから、お好きな場所へどうぞ！"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
@@ -1610,7 +1615,7 @@ msgstr "プレイ時間"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "バグについて詳細に説明してください"
 
 #: views/rankings_home.php:30
 msgid ""
@@ -1621,7 +1626,7 @@ msgstr "多数のユーザーを追加するスパム行為は行わないで下
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "URLが正しいことを確認してください"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
@@ -1639,19 +1644,19 @@ msgstr "バグを報告したいページの箇所を選択してください！
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "前のアーカイブ済みバージョン：{previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "前のページ"
 
 #: php/Data/Home/Member.php:72
 msgid "Previously: {role}"
-msgstr ""
+msgstr "以前のロール：{role}"
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "優先度"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
@@ -1675,7 +1680,7 @@ msgstr "プロフィール"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr ""
+msgstr "Profilesホーム"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
@@ -1717,7 +1722,7 @@ msgstr "獲得率"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
-msgstr ""
+msgstr "URLのみ"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
@@ -1741,7 +1746,7 @@ msgstr "レベル<0>{value}</0>に到達"
 
 #: views/archive.php:117
 msgid "Recently Added"
-msgstr ""
+msgstr "最近追加されたバージョン"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
@@ -1757,16 +1762,16 @@ msgstr "実装日"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
-msgstr ""
+msgstr "実装日"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:46
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "実装日：{releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "削除"
 
 #: templates/page.php:228 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
@@ -1786,7 +1791,7 @@ msgstr "返信数"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "返信"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:150
@@ -1811,7 +1816,7 @@ msgstr "バグを報告する"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "バグ報告（対象：{readableType}）"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
@@ -1819,11 +1824,11 @@ msgstr "バグを報告する"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
-msgstr ""
+msgstr "サーバー接続が必要"
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "リトライ"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
@@ -1833,15 +1838,15 @@ msgstr "保存"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "バナーを保存しました！"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "変更を保存中！"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:225
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "スクリーンショット{screenshotNumber}"
 
 #: views/archive.php:50 views/medals.php:32
 msgid "search"
@@ -1865,21 +1870,22 @@ msgstr "メダル名で検索..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "送信"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "バグ報告を送信中"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "フィードバックを送信しています"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
-msgstr ""
+msgstr "この報告を送信すると、お使いのブラウザ、OS、デバイスに関する情報も送信されま"
+"す。"
 
 #: templates/page.php:120
 msgid "settings"
@@ -1899,15 +1905,15 @@ msgstr "自慢のメダルを飾ろう"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "エラー詳細を表示"
 
 #: templates/page.php:48
 msgid "Skip to content"
-msgstr ""
+msgstr "コンテンツへ移動"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
-msgstr ""
+msgstr "少しペースを落としてください！リクエスト制限がかかっています。"
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
@@ -1919,7 +1925,7 @@ msgstr "獲得のヒント"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "申し訳ありませんが、このページを表示するにはJavaScriptが必要です！"
 
 #: frontend/src/js/elements/comments-section.js:436
 msgid "sort by <0>{sortName}</0>"
@@ -1939,22 +1945,22 @@ msgstr "スタッフ"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "標準偏差補正した合計精度"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "標準偏差補正した合計レベル"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "標準偏差補正した合計pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "標準偏差補正"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -1965,11 +1971,11 @@ msgstr "設定日：<0>{time}</0>"
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:55
 #: views/archive.php:57
 msgid "Submit"
-msgstr ""
+msgstr "送信"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:104
 msgid "Submit a version"
-msgstr ""
+msgstr "バージョンを提供"
 
 #: frontend/src/js/views/medals/MedalsUI.js:129
 msgid "Submitted by <0/>"
@@ -2005,12 +2011,12 @@ msgstr "目標"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "テキスト"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "フィードバックをお寄せいただきありがとうございます！"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:162
@@ -2019,27 +2025,30 @@ msgstr "ご報告ありがとうございます！近日中に確認致します
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "ありがとうございます！近日中に確認します。"
 
 #: views/rankings_home.php:6
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
-msgstr ""
+msgstr "メダル数やrankedマップ数など、osu!の様々なランキングを見つけるのに最適な場所"
+"です！"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "以下の情報が送信されます："
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "Osekaiで使用されているオープンソースソフトウェア"
 
 #: views/contact.php:5
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
-msgstr ""
+msgstr "<0>Osekai "
+"Discordサーバー</0>に参加するか、私（Tanza、@tanza3d）までお気軽にご連絡くだ"
+"さい！"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2047,7 +2056,7 @@ msgstr "テーマ"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
-msgstr ""
+msgstr "バグ報告の送信中にエラーが発生しました。後でもう一度お試しください。"
 
 #: frontend/src/js/views/medals/MedalsUI.js:71
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
@@ -2061,19 +2070,21 @@ msgstr "この操作は取り消せません！"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "このクライアントはプライベートサーバーへの接続が必要です。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
-msgstr ""
+msgstr "このクライアントは本来自動更新されますが、_staging "
+"ファイルの追加によって自動更新を無効化しています。"
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
-msgstr ""
+msgstr "この情報はデバッグおよび不具合の修正に役立てるために送信されます。個人情報は"
+"一切含まれません。"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:45
 msgid "This is hard..."
@@ -2081,7 +2092,7 @@ msgstr "どれにしようかな…"
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "このプレイヤーには順位がありません"
 
 #: frontend/src/js/layout/navbar.js:197
 msgid "This translation is still in progress"
@@ -2133,11 +2144,11 @@ msgstr "ここに入力してください..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "おっと、行き止まりみたいです！"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "おっと、迷子になってしまったみたいですね！"
 
 #: frontend/src/js/views/medals/MedalsUI.js:490
 #: frontend/src/js/views/profiles.js:238
@@ -2172,11 +2183,11 @@ msgstr "ユーザー"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "ユーザー{userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "このユーザーは登録済みです"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
@@ -2205,35 +2216,35 @@ msgstr "ユーザー"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "ユーザーの精度ランキング（合計値・標準偏差補正値）"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "ユーザーのバッジ数ランキング"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "ユーザーのメダル数ランキング"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "ユーザーのレベルランキング（合計値・標準偏差補正値）"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "ユーザーのマップセット数ランキング"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "ユーザーのppランキング（合計値・標準偏差補正値）"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "ユーザーのリプレイ再生回数ランキング"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "ユーザーのサブスクライブ者数ランキング"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
@@ -2245,7 +2256,7 @@ msgstr "バージョン（例：b20140127）"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "アーカイブ済みバージョン数"
 
 #: views/archive.php:206 views/medals.php:184
 msgid "Video"
@@ -2253,7 +2264,7 @@ msgstr "ビデオ"
 
 #: views/badges.php:4
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "osu!の（ほぼ）全てのバッジを見る"
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
@@ -2269,7 +2280,7 @@ msgstr "プロフィールを詳しく見る！"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr "どのユーザーがバグを報告したのかも記録します。"
+msgstr "また、どのユーザーがバグを報告したのかも記録します。"
 
 #: frontend/src/js/views/medals/MedalsUI.js:330
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
@@ -2372,11 +2383,11 @@ msgstr "新しいOsekaiへようこそ！"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "目標は何ですか？"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "本来どのような動作をするべきですか？（任意）"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
@@ -2384,19 +2395,19 @@ msgstr "どんな出来事がありましたか？"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "バグを再現するための手順を教えてください（任意）"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "どのような問題が発生しましたか？"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "ご意見をお聞かせください"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "プロフィールをクリックした際の移動先"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
@@ -2404,15 +2415,15 @@ msgstr "プレーヤーリンクをクリックした際の移動先"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "私たちは一体、どこまで来てしまったんだろう？"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "おや、ここはどこでしょう？"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "おっと、どこに迷い込んだのでしょう？"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
@@ -2420,7 +2431,7 @@ msgstr "最も遅い場合<0/>に更新されます"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "まずは何か書いてみてください！"
 
 #: views/rankings_home.php:22
 msgid ""
@@ -2445,13 +2456,14 @@ msgstr "通知はありません！"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "このメダルを獲得済みです！"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
-msgstr ""
+msgstr "{bannerName}に未保存の変更があります。別のバナーを開くと、これらの変更は失わ"
+"れます。"
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
@@ -2459,11 +2471,11 @@ msgstr "まだプロフィールがありません。編集から追加してみ
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "このランキングを見るには、ログインが必要です！"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "どうやら道に迷ってしまったようです！"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
@@ -2471,19 +2483,19 @@ msgstr "あなたはキューの#{position}番目です。"
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr ""
+msgstr "キューに登録されていません。"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "目標（{typeName}：{goalValue}）は削除すると復元できません。"
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "現在、あなたのアカウントではこの操作を行うことができません。"
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "自己紹介は最大{maxLength}文字まで入力できます"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Your medal date awaits..."
