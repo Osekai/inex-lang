@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 19:36+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -37,18 +37,19 @@ msgstr ""
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# joueur} other {# joueurs}} : {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Obtenir <0>#</0> Badge} other {Obtenir <0>#</0> Badges}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
-"{count, plural, one {Obtenez <0>#</0> note SS} other {Obtenez <0>#</0> notes "
+"{count, plural, one {Obtenir <0>#</0> note SS} other {Obtenir <0>#</0> notes "
 "SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
@@ -486,7 +487,7 @@ msgstr ""
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr ""
+msgstr "Bannières"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
@@ -676,7 +677,7 @@ msgstr "Pays <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Rang national"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -684,7 +685,7 @@ msgstr "Créer une bannière"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Créer une bannière"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -1567,11 +1568,11 @@ msgstr ""
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Nos recommandations pour vous"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Notre équipe"
 
 #: views/home.php:25
 msgid ""
@@ -1671,7 +1672,7 @@ msgstr ""
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
@@ -1696,7 +1697,7 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Score classé"
 
 #: views/404.php:47
 msgid "rankings"
@@ -1721,7 +1722,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Rareté"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
@@ -1903,7 +1904,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Faites briller celle dont vous êtes le plus fier"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
@@ -1966,7 +1967,7 @@ msgstr "Écart-type"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Commencé <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2372,7 +2373,7 @@ msgstr "Bon retour sur Osekai Medals, {name} !"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Bon retour sur Osekai Medals !"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
@@ -2448,6 +2449,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Vous pouvez utiliser ceci pour ajouter des badges manquants à Badges, ou "
+"améliorer la précision de notre data !"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
