@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-04 20:38+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -363,7 +363,7 @@ msgstr "Ajouter une beatmap"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Ajouter le {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -2449,14 +2449,16 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Vous pouvez utiliser ceci pour ajouter des badges manquants à Badges, ou "
-"améliorer la précision de notre data !"
+"Vous pouvez utiliser ceci pour ajouter des badges manquants à Badges ou "
+"améliorer la précision de nos données !"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Votre chronologie est encore vide. Cliquez où vous voulez le long de celle-"
+"ci pour ajouter un élément !"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
