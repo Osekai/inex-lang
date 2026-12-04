@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 17:05+0000\n"
+"PO-Revision-Date: 2026-12-04 18:02+0000\n"
 "Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -46,15 +46,19 @@ msgstr ""
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Obtenez <0>#</0> note SS} other {Obtenez <0>#</0> notes "
+"SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# jour après sa sortie)} other {(# jours après sa "
+"sortie)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# jour} other {# jours}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
@@ -67,15 +71,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} en plus"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} obtenues"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# heure} other {# heures}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
@@ -96,15 +100,19 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># médaille</0> ({percentage}%)} other {<0># "
+"médailles</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
+"{medalCount, plural, one {<0>#</0> nouvelle médaille} other {<0>#</0> "
+"nouvelles médailles}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · {percentage}% des utilisateurs l'ont"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -112,7 +120,7 @@ msgstr "{medalName} · obtenue {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
-msgstr ""
+msgstr "vidéo {medalName}"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
@@ -127,10 +135,12 @@ msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> médaille avant <1/> <2/>} other {<0>#</0> "
+"médailles avant <1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
-msgstr ""
+msgstr "{medalsToGoText} avant <0/>"
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
@@ -150,50 +160,61 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Pas de médailles obtenues, tandis que # nouveau "
+"lot est sorti} other {Pas de médailles obtenues, tandis que # nouveaux lots "
+"sont sortis}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> médaille "
+"déverouillée} other {<0>{achieved}</0>/<1>#</1> médailles déverouillées}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
 msgstr ""
+"{replayCount, plural, one {# replay visionné} other {# replays visionnés}}"
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
-msgstr ""
+msgstr "{replyCount, plural, one {# Réponse} other {# Réponses}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{stdevHours, plural, one {# heure} other {# heures}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# abonné} other {# abonnés}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# utilisateur (+{earnedCount})} other {# "
+"utilisateurs (+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, one {# utilisateur} other {# utilisateurs}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage}%</0> des utilisateurs · # "
+"utilisateur} other {<0>{percentage}%</0> des utilisateurs · # utilisateurs}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
+"{userCount, plural, one {<0>#</0> utilisateur} other {<0>#</0> utilisateurs}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
@@ -227,11 +248,11 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% Médailles"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/> déverouillé"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
@@ -261,7 +282,7 @@ msgstr "<0>{percentage}%</0> des utilisateurs"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> Pays"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
@@ -277,7 +298,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{totalCountry}</0> Pays"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
@@ -313,7 +334,7 @@ msgstr "Obtenue le {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "Déverouillé le {achievedAt}"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
@@ -345,6 +366,8 @@ msgstr ""
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
+"Ajouter quelqu'un à Osekai - cela prendra 1-5 jours pour apparaître dans les "
+"classements !"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
@@ -368,7 +391,7 @@ msgstr "alias {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "Sinon, vous pouvez envoyer un mail à archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
@@ -1015,12 +1038,16 @@ msgstr ""
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Je fais de mon mieux pour comprendre où vous êtes, mais j'en ai aucune "
+"idée..."
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Si vous trouvez des bugs, veuillez les signaler sur notre dépôt GitHub à "
+"<0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1036,15 +1063,15 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "dans {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Informations envoyées avec les signalements de bugs"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Il semblerait que vous êtes tombé sur une page qui n'existe pas !"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1064,31 +1091,31 @@ msgstr ""
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "langue"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "Langue"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
-msgstr ""
+msgstr "Dernier traitement"
 
 #: frontend/src/js/layout/navbar.js:152
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Dernier traitement <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Classement"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Laisser un commentaire"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Laisser une réponse"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1097,6 +1124,7 @@ msgstr ""
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
 msgstr ""
+"et si on revenait à l'accueil... ou à une autre application, votre choix:"
 
 #: views/404.php:30
 msgid ""
@@ -1116,6 +1144,8 @@ msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Ne perdons pas espoir tout de suite. Jettez un coup d'oeil à certaines de "
+"nos pages en dessous."
 
 #: views/404.php:29
 msgid ""
@@ -1126,7 +1156,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Niveau"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
@@ -1135,85 +1165,85 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Charger plus"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "charger plus ?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "en cours de chargement"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Éditeur en cours de chargement"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Éditeur en cours de chargement..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "En cours de chargement..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Se connecter"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Se connecter"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Connectez-vous pour avoir des recommendations de médailles !"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Connectez-vous pour voir si vous avez cette médaille !"
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Connectez-vous pour envoyer une version"
 
 #: views/archive.php:57
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "Connectez-vous pour envoyer des versions"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Connectez-vous pour utiliser les filtres"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Connectez-vous pour utiliser cette fonctionnalité"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Connectez-vous pour voir et éditer votre profil"
 
 #: templates/page.php:199
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Se connecter avec osu!"
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "Se déconnecter"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "maps loved"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Faible"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "mappée par {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
@@ -1242,11 +1272,11 @@ msgstr ""
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "médaille"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Médaille"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1254,19 +1284,19 @@ msgstr ""
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Historique de médailles"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Nom de la médaille"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Détenteurs de la médaille"
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "médailles"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1274,62 +1304,62 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Médailles"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "médailles classées par rareté"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Médailles nécessaires pour"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Médailles nécessaires pour Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Médailles pour accomplir"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Moyen"
 
 #: views/archive.php:197
 msgid "Mirrors"
-msgstr ""
+msgstr "Miroirs"
 
 #: views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Modérateurs"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Plus d'informations"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Les plus communs en premier"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Les plus téléchargées"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Le plus de joueurs en premier"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Les plus visionnés"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
@@ -1346,19 +1376,19 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Page suivante"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Aucune médaille correspond à cette recherche"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Pas de médailles obtenues"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Pas encore de médailles !"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
@@ -1366,11 +1396,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Aucun résultat trouvé"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Aucun utilisateur trouvé"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
@@ -1378,7 +1408,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Personne sur Osekai n'a encore cette médaille, revenez plus tard !"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1391,19 +1421,19 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Pas un membre Osekai"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Pas assez de médailles pour afficher des recommendations"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Non connecté"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Note (optionnel)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
@@ -1420,11 +1450,11 @@ msgstr ""
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "oh non, cette page n'existe pas!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Oh non ! Nous n'avons pas pu trouver ce que vous cherchiez !"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
@@ -1436,20 +1466,20 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "version la plus ancienne"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "sur {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "sur {title} dans Archive"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "sur le profil de {titlePossessive}"
 
 #: views/archive.php:122
 msgid "On This Day"
@@ -1461,23 +1491,23 @@ msgstr ""
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "oups, cette page n'existe pas !"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "oups, mauvais endroit !"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "oups ! ça n'existe pas !"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "oopsies, cette page n'existe pas >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "ou cliquez-ici pour téléverser"
 
 #: views/medals.php:248
 msgid ""
