@@ -1,0 +1,1914 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. 500 Combo
+msgctxt "medal 1"
+msgid "Get at least 500 Combo on any beatmap with any mods."
+msgstr ""
+
+#. 750 Combo
+msgctxt "medal 3"
+msgid "Get at least 750 Combo on any beatmap with any mods."
+msgstr ""
+
+#. 1,000 Combo
+msgctxt "medal 4"
+msgid "Get at least 1,000 Combo on any beatmap with any mods."
+msgstr ""
+
+#. 2,000 Combo
+msgctxt "medal 5"
+msgid "Get at least 2,000 Combo on any beatmap with any mods."
+msgstr ""
+
+#. Don't let the bunny distract you!
+msgctxt "medal 6"
+msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
+msgstr ""
+
+#. Video Game Pack vol.1
+msgctxt "medal 7"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 1\". You can use any mods including NF."
+msgstr ""
+
+#. Rhythm Game Pack vol.1
+msgctxt "medal 8"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 1\". You can use any mods including NF."
+msgstr ""
+
+#. Internet! Pack vol.1
+msgctxt "medal 9"
+msgid ""
+"Get a score on any difficulty of every map in the beatmap pack \"Internet! Pack vol. 1\" lmao. You can use any mods including NF.\r\n"
+"\r\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-luv-my-computer-friends.gif\">"
+msgstr ""
+
+#. Anime Pack vol.1
+msgctxt "medal 10"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 1\" uwu. You can use any mods including NF."
+msgstr ""
+
+#. Video Game Pack vol.2
+msgctxt "medal 11"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 2\". You can use any mods including NF."
+msgstr ""
+
+#. Anime Pack vol.2
+msgctxt "medal 12"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 2\" <...<. You can use any mods including NF."
+msgstr ""
+
+#. Catch 20,000 fruits
+msgctxt "medal 13"
+msgid "Catch 20,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
+msgstr ""
+
+#. Video Game Pack vol.3
+msgctxt "medal 14"
+msgid ""
+"Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 3\". You can use any mods including NF.\r\n"
+"<br><br>\r\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" width=\"250\">"
+msgstr ""
+
+#. S-Ranker
+msgctxt "medal 15"
+msgid ""
+"Get five S (or SS) ranks on different maps within 24 hours.\r\n"
+"<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are done when using HD or FL) also work.</solution-note>"
+msgstr ""
+
+#. Most Improved
+msgctxt "medal 16"
+msgid ""
+"Get a D rank with a score of over 100,000, then achieve an A rank or better on the same map within 24 hours of that play.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
+msgstr ""
+
+#. Non-stop Dancer
+msgctxt "medal 17"
+msgid ""
+" Pass <i>Yoko Ishida - paraparaMAX I</i> with over 3,000,000 score. \r\n"
+"<solution-note advice>No-Fail is <b>not</b> allowed.</solution-note>\r\n"
+"<solution-note>In lazer, you must pass with over 100,000 score in lazer scoring.</solution-note>"
+msgstr ""
+
+#. Internet! Pack vol.2
+msgctxt "medal 18"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Internet! Pack vol. 2\" roflcopter. You can use any mods including NF."
+msgstr ""
+
+#. Rhythm Game Pack vol.2
+msgctxt "medal 19"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 2\". You can use any mods including NF."
+msgstr ""
+
+#. 5,000 Plays
+msgctxt "medal 20"
+msgid "Reach 5,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
+msgstr ""
+
+#. 15,000 Plays
+msgctxt "medal 21"
+msgid "Reach 15,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
+msgstr ""
+
+#. 25,000 Plays
+msgctxt "medal 22"
+msgid "Reach 25,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
+msgstr ""
+
+#. Catch 200,000 fruits
+msgctxt "medal 23"
+msgid "Catch 200,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
+msgstr ""
+
+#. Catch 2,000,000 fruits
+msgctxt "medal 24"
+msgid "Catch 2,000,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
+msgstr ""
+
+#. Anime Pack vol.3
+msgctxt "medal 25"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 3\" ^_^. You can use any mods including NF."
+msgstr ""
+
+#. Rhythm Game Pack vol.3
+msgctxt "medal 26"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 3\". You can use any mods including NF."
+msgstr ""
+
+#. Internet! Pack vol.3
+msgctxt "medal 27"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Internet! Pack vol. 3\" XD. You can use any mods including NF."
+msgstr ""
+
+#. 50,000 Plays
+msgctxt "medal 28"
+msgid "Reach 50,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
+msgstr ""
+
+#. 30,000 Drum Hits
+msgctxt "medal 31"
+msgid "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how many drum hits you have so far."
+msgstr ""
+
+#. 300,000 Drum Hits
+msgctxt "medal 32"
+msgid "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how many drum hits you have so far."
+msgstr ""
+
+#. 3,000,000 Drum Hits
+msgctxt "medal 33"
+msgid "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you how many drum hits you have so far."
+msgstr ""
+
+#. Anime Pack vol.4
+msgctxt "medal 34"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 4\" OwO. You can use any mods including NF."
+msgstr ""
+
+#. Rhythm Game Pack vol.4
+msgctxt "medal 35"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 4\". You can use any mods including NF."
+msgstr ""
+
+#. Internet! Pack vol.4
+msgctxt "medal 36"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Internet! Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
+msgstr ""
+
+#. Video Game Pack vol.4
+msgctxt "medal 37"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 4\". You can use any mods including NF."
+msgstr ""
+
+#. Consolation Prize
+msgctxt "medal 38"
+msgid ""
+"Get a D rank on any map with a play that is above 100,000 score. <br>You cannot use any mods.\r\n"
+"<stable-difference>In osu! stable, you need to do the <a href=\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal beforehand.</stable-difference>"
+msgstr ""
+
+#. Challenge Accepted
+msgctxt "medal 39"
+msgid ""
+"Pass any approved map with an A rank or higher.\r\n"
+"<stable-difference>In osu! stable, you usually don't need to get an A rank, but this is only in certain situations, and we aren't sure why.</stable-difference>\r\n"
+"<stable-difference>If you encounter a situation where a score that should've got you the medal didn't, <a href=\"https://discord.com/channels/639515567233171476/1237885713979146362\">please join here</a> and show us so that we can potentially understand it better.</stable-difference>"
+msgstr ""
+
+#. Stumbler
+msgctxt "medal 40"
+msgid "PFC any map with less than 85% accuracy."
+msgstr ""
+
+#. Jackpot
+msgctxt "medal 41"
+msgid ""
+"Pass a map with a score above 100,000, where every digit of the score is identical (222,222 / 7,777,777 / 99,999,999 / etc).\r\n"
+"<solution-note>Difficulty reduction mods, including NF, are allowed.</solution-note>"
+msgstr ""
+
+#. Quick Draw
+msgctxt "medal 42"
+msgid "Be the first to submit a score on any ranked or qualified map."
+msgstr ""
+
+#. Obsessed
+msgctxt "medal 43"
+msgid ""
+"Retry a map 100 or more times and then pass it, all within 24 hours.\r\n"
+"<br><solution-note>Each 'retry' must have at least 10,000 score for it to count as a play.</solution-note>"
+msgstr ""
+
+#. Nonstop
+msgctxt "medal 44"
+msgid ""
+"PFC any map with a drain time of 8:41 or longer (before mods).\r\n"
+"<solution-note>Ensure you're checking the map's drain time, not the total runtime! You can view the drain time by hovering over the runtime on the beatmap page.\r\n"
+"<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
+msgstr ""
+
+#. Jack of All Trades
+msgctxt "medal 45"
+msgid ""
+"Reach over 5,000 playcount in each of the four gamemodes (Standard / Taiko / Mania / Catch the Beat).\r\n"
+"<br><solution-note>Your profile on the osu! website will show you how much playcount you have attained so far.</solution-note>"
+msgstr ""
+
+#. 40,000 Keys
+msgctxt "medal 46"
+msgid "Reach 40,000 key hits. Your profile on the osu! website will show you how many keys you have hit so far."
+msgstr ""
+
+#. 400,000 Keys
+msgctxt "medal 47"
+msgid "Reach 400,000 key hits. Your profile on the osu! website will show you how many keys you have hit so far."
+msgstr ""
+
+#. 4,000,000 Keys
+msgctxt "medal 48"
+msgid "Reach 4,000,000 key hits. Your profile on the osu! website will show you how many keys you have hit so far."
+msgstr ""
+
+#. I Can See The Top
+msgctxt "medal 50"
+msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
+msgstr ""
+
+#. The Gradual Rise
+msgctxt "medal 51"
+msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
+msgstr ""
+
+#. Scaling Up
+msgctxt "medal 52"
+msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
+msgstr ""
+
+#. Approaching The Summit
+msgctxt "medal 53"
+msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
+msgstr ""
+
+#. Twin Perspectives
+msgctxt "medal 54"
+msgid "Pass any ranked mania map with 100 combo or more."
+msgstr ""
+
+#. Rising Star
+msgctxt "medal 55"
+msgid "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Constellation Prize
+msgctxt "medal 56"
+msgid "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Building Confidence
+msgctxt "medal 57"
+msgid "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Insanity Approaches
+msgctxt "medal 58"
+msgid "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. These Clarion Skies
+msgctxt "medal 59"
+msgid "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Above and Beyond
+msgctxt "medal 60"
+msgid "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Supremacy
+msgctxt "medal 61"
+msgid "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Absolution
+msgctxt "medal 62"
+msgid "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Totality
+msgctxt "medal 63"
+msgid "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Business As Usual
+msgctxt "medal 64"
+msgid "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Building Steam
+msgctxt "medal 65"
+msgid "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Moving Forward
+msgctxt "medal 66"
+msgid "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Paradigm Shift
+msgctxt "medal 67"
+msgid "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Anguish Quelled
+msgctxt "medal 68"
+msgid "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Never Give Up
+msgctxt "medal 69"
+msgid "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Aberration
+msgctxt "medal 70"
+msgid "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. My First Don
+msgctxt "medal 71"
+msgid "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Katsu Katsu Katsu
+msgctxt "medal 72"
+msgid "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Not Even Trying
+msgctxt "medal 73"
+msgid "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Face Your Demons
+msgctxt "medal 74"
+msgid "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. The Demon Within
+msgctxt "medal 75"
+msgid "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Drumbreaker
+msgctxt "medal 76"
+msgid "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. The Godfather
+msgctxt "medal 77"
+msgid "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Rhythm Incarnate
+msgctxt "medal 78"
+msgid "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. A Slice Of Life
+msgctxt "medal 79"
+msgid ""
+"Pass any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods.\r\n"
+"<solution-note advice>dont fail</solution-note>"
+msgstr ""
+
+#. Dashing Ever Forward
+msgctxt "medal 80"
+msgid "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Zesty Disposition
+msgctxt "medal 81"
+msgid "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Hyperdash ON!
+msgctxt "medal 82"
+msgid "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. It's Raining Fruit
+msgctxt "medal 83"
+msgid "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Fruit Ninja
+msgctxt "medal 84"
+msgid "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Dreamcatcher
+msgctxt "medal 85"
+msgid "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Lord of the Catch
+msgctxt "medal 86"
+msgid "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. First Steps
+msgctxt "medal 87"
+msgid "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. No Normal Player
+msgctxt "medal 88"
+msgid "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Impulse Drive
+msgctxt "medal 89"
+msgid "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Hyperspeed
+msgctxt "medal 90"
+msgid "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Ever Onwards
+msgctxt "medal 91"
+msgid "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Another Surpassed
+msgctxt "medal 92"
+msgid "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Extra Credit
+msgctxt "medal 93"
+msgid "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Maniac
+msgctxt "medal 94"
+msgid "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Keeping Time
+msgctxt "medal 95"
+msgid "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. To Your Own Beat
+msgctxt "medal 96"
+msgid "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Big Drums
+msgctxt "medal 97"
+msgid "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Adversity Overcome
+msgctxt "medal 98"
+msgid "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Demonslayer
+msgctxt "medal 99"
+msgid "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Rhythm's Call
+msgctxt "medal 100"
+msgid "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Time Everlasting
+msgctxt "medal 101"
+msgid "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. The Drummer's Throne
+msgctxt "medal 102"
+msgid "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Sweet And Sour
+msgctxt "medal 103"
+msgid "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Reaching The Core
+msgctxt "medal 104"
+msgid "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Clean Platter
+msgctxt "medal 105"
+msgid "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Between The Rain
+msgctxt "medal 106"
+msgid "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Addicted
+msgctxt "medal 107"
+msgid "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Quickening
+msgctxt "medal 108"
+msgid "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Supersonic
+msgctxt "medal 109"
+msgid "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Dashing Scarlet
+msgctxt "medal 110"
+msgid "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Keystruck
+msgctxt "medal 111"
+msgid "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Keying In
+msgctxt "medal 112"
+msgid "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Hyperflow
+msgctxt "medal 113"
+msgid "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Breakthrough
+msgctxt "medal 114"
+msgid "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Everything Extra
+msgctxt "medal 115"
+msgid "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Level Breaker
+msgctxt "medal 116"
+msgid "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Step Up
+msgctxt "medal 117"
+msgid "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Behind The Veil
+msgctxt "medal 118"
+msgid "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Finality
+msgctxt "medal 119"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Perfectionist
+msgctxt "medal 120"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Rock Around The Clock
+msgctxt "medal 121"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Time And A Half
+msgctxt "medal 122"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Sweet Rave Party
+msgctxt "medal 123"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Blindsight
+msgctxt "medal 124"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Are You Afraid Of The Dark?
+msgctxt "medal 125"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Dial It Right Back
+msgctxt "medal 126"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Risk Averse
+msgctxt "medal 127"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Slowboat
+msgctxt "medal 128"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Burned Out
+msgctxt "medal 131"
+msgid "Pass any ranked, qualified, loved, or approved map using <b>only</b> the specified mod."
+msgstr ""
+
+#. Perseverance
+msgctxt "medal 132"
+msgid "Pass any map that is 7+ minutes long."
+msgstr ""
+
+#. Feel The Burn
+msgctxt "medal 133"
+msgid "PFC any map that is 7+ minutes long."
+msgstr ""
+
+#. Time Dilation
+msgctxt "medal 134"
+msgid ""
+"Pass any map that is 8 minutes or longer (after mods), using either of the specified mods.\r\n"
+"NF is not allowed, but all other difficulty reducing mods are.\r\n"
+"<solution-note advice>This means the map must be at least 12 minutes before DT/NC is applied.</solution-note>\r\n"
+"<solution-note>Make sure you are looking at the map's drain time and not the total runtime! You can see a map's drain time by hovering your mouse over the runtime on the map's beatmap page.</solution-note>"
+msgstr ""
+
+#. Just One Second
+msgctxt "medal 135"
+msgid "Pass any map with AR8.5+, using the mods specified."
+msgstr ""
+
+#. Afterimage
+msgctxt "medal 136"
+msgid "Pass any map, using only the mods specified."
+msgstr ""
+
+#. To The Core
+msgctxt "medal 137"
+msgid "Pass any map that contains 'Nightcore' in the title or artist name, using either of the mods specified."
+msgstr ""
+
+#. Prepared
+msgctxt "medal 138"
+msgid "PFC any map, using the mods specified."
+msgstr ""
+
+#. Eclipse
+msgctxt "medal 139"
+msgid "Pass any map, using the mods specified."
+msgstr ""
+
+#. Reckless Abandon
+msgctxt "medal 140"
+msgid "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> after mods."
+msgstr ""
+
+#. Tunnel Vision
+msgctxt "medal 141"
+msgid ""
+"Pass any ranked, loved, or approved map, using FL, without getting 200+ combo.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>\r\n"
+"<solution-note>For whatever map you decide to do this on, the sum of the number of circles, double the number of sliders, and triple the number of spinners must be at least 400. Only god knows why this is a requirement.</solution-note>"
+msgstr ""
+
+#. Behold No Deception
+msgctxt "medal 142"
+msgid "PFC any map, using the mods specified, that is <star-rating>4+</star-rating> <b>after</b> mods."
+msgstr ""
+
+#. Up For The Challenge
+msgctxt "medal 143"
+msgid "PFC a map with AR10+, OD10+ and HP10+."
+msgstr ""
+
+#. Lights Out
+msgctxt "medal 144"
+msgid "Pass any map, using the mods specified."
+msgstr ""
+
+#. Unstoppable
+msgctxt "medal 145"
+msgid ""
+"Pass any map, using DTHR, that is at least AR10, OD10, and HP10 with only HR, and at least 240BPM with DT.\r\n"
+"<solution-note advice><b>DT rate change IS ALLOWED</b> in osu!lazer, as long as the above criteria is met after the rate change is applied.</solution-note>\r\n"
+"<solution-note>The map in question must be at least AR7.2, OD7.2, HP7.2, and at least 160BPM before mods. You must use the mods specified; other mods such as HD are also allowed.</solution-note>"
+msgstr ""
+
+#. Is This Real Life?
+msgctxt "medal 146"
+msgid ""
+"PFC any map, using DTHR, that is at least AR10, OD10, and HP10 with only HR, and at least 240BPM with DT.\r\n"
+"<solution-note advice><b>DT rate change IS ALLOWED</b> in osu!lazer, as long as the above criteria is met after the rate change is applied.</solution-note>\r\n"
+"<solution-note>The map in question must be at least AR7.2, OD7.2, HP7.2, and at least 160BPM before mods. You must use the mods specified; other mods such as HD are also allowed.</solution-note>"
+msgstr ""
+
+#. Camera Shy
+msgctxt "medal 147"
+msgid "PFC any map, using the mods specified."
+msgstr ""
+
+#. The Sum Of All Fears
+msgctxt "medal 148"
+msgid "\"PFC\" any map, but miss on the very first or very last combo. "
+msgstr ""
+
+#. Dekasight
+msgctxt "medal 149"
+msgid "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> after mods."
+msgstr ""
+
+#. Hour Before The Dawn
+msgctxt "medal 150"
+msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
+msgstr ""
+
+#. Slow And Steady
+msgctxt "medal 151"
+msgid "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> <b>after</b> mods."
+msgstr ""
+
+#. No Time To Spare
+msgctxt "medal 152"
+msgid ""
+"PFC any map, using the mods specified, that is 30 seconds or shorter (after mods).\r\n"
+"<br><solution-note advice>DT and NC can be used interchangably.</solution-note>"
+msgstr ""
+
+#. Sognare
+msgctxt "medal 153"
+msgid ""
+"Pass <i>LeaF - Evanescent</i>, using the specified mods.\r\n"
+"<br><solution-note advice>Difficulty reduction mods, including NF, are allowed.</solution-note>"
+msgstr ""
+
+#. Realtor Extraordinaire
+msgctxt "medal 154"
+msgid ""
+"PFC any difficulty of <i>cYsmix - House With Legs</i>, using the mods specified. \r\n"
+"<br><solution-note advice>DT and NC can be used interchangably.</solution-note>"
+msgstr ""
+
+#. Realität
+msgctxt "medal 155"
+msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
+msgstr ""
+
+#. Our Mechanical Benefactors
+msgctxt "medal 156"
+msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
+msgstr ""
+
+#. Meticulous
+msgctxt "medal 157"
+msgid "Pass any map, using the mods specified, that is <star-rating>3+</star-rating> after mods."
+msgstr ""
+
+#. Infinitesimal
+msgctxt "medal 158"
+msgid ""
+"PFC any map, using the mods specified, that is CS7.8+ after mods.\r\n"
+"<solution-note advice>Using other mods (Like HDHR) is allowed.</solution-note>"
+msgstr ""
+
+#. Equilibrium
+msgctxt "medal 159"
+msgid "Set a play on any map that achieves an equal number of 300's, 100's, and 50's, with a minimum of 15 of each."
+msgstr ""
+
+#. Impeccable
+msgctxt "medal 160"
+msgid ""
+"Pass any map using the mods specified, that is <star-rating>4+</star-rating> after mods.\r\n"
+"<br><solution-note advice>DT and NC can be used interchangeably.</solution-note>"
+msgstr ""
+
+#. Elite
+msgctxt "medal 161"
+msgid ""
+"Get 1337 combo on any map that is at least 3.5*, AR8, and OD8 <b>BEFORE</b> mods, and has at least 1500 max combo.\r\n"
+"\r\n"
+"<solution-note>If you are playing taiko or mania, the map's AR is still a requirement; check Bathbot / osu!api or the map's .osu file to find the \"AR\" of the map you are trying to play.</solution-note>"
+msgstr ""
+
+#. 50/50
+msgctxt "medal 168"
+msgid "Get 50 x 50's on any map."
+msgstr ""
+
+#. Thrill of the Chase
+msgctxt "medal 170"
+msgid ""
+"PFC any difficulty of <i>cYsmix - Classic Pursuit</i> that is <star-rating>2.5</star-rating> or higher (after mods), using both of the mods specified. \r\n"
+"<solution-note>DT and NC are interchangable, and using other mods alongside DT/NC (e.x. HDSDDT, SDNCHR) is allowed.</solution-note>"
+msgstr ""
+
+#. The Girl in the Forest
+msgctxt "medal 171"
+msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
+msgstr ""
+
+#. You Can't Hide
+msgctxt "medal 172"
+msgid "PFC any <star-rating>4+</star-rating> map, using the mods specified."
+msgstr ""
+
+#. True Torment
+msgctxt "medal 173"
+msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
+msgstr ""
+
+#. The Firmament Moves
+msgctxt "medal 174"
+msgid ""
+"Pass any difficulty of <i>cYsmix - Moonlight Sonata</i>, using any combination of at least 3 of the 4 mods specified, that is <star-rating>3+</star-rating> after mods.\r\n"
+"<solution-note>You may do this on either mapset listed.</solution-note>\r\n"
+"<solution-note>In lazer, you must use all 4 mods.</solution-note>"
+msgstr ""
+
+#. Too Fast, Too Furious
+msgctxt "medal 175"
+msgid "Pass any difficulty of <i>cYsmix - Fright March</i>, with EITHER of the mods specified. HD can be used."
+msgstr ""
+
+#. Feelin' It
+msgctxt "medal 176"
+msgid ""
+"Set a score in which your max combo is a divisor of the map's BPM.\r\n"
+"<solution-note>For example, your combo can be the same as the BPM, or half of it, or 1/4, etc.</solution-note>\r\n"
+"<solution-note extra>This medal uses the <b>beatmapset</b> BPM as opposed to the BPM of the map itself. This means that, on very rare maps where the beatmapset BPM and the beatmap BPM are different, the medal may seem to not work.</solution-note>"
+msgstr ""
+
+#. Overconfident
+msgctxt "medal 177"
+msgid "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, HR, DT, NC, and/or FL)."
+msgstr ""
+
+#. Spooked
+msgctxt "medal 178"
+msgid "Pass any map with <=65% accuracy, using the mod specified."
+msgstr ""
+
+#. MOtOLOiD
+msgctxt "medal 179"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". You can use any mods including NF."
+msgstr ""
+
+#. Mappers' Guild Pack I
+msgctxt "medal 185"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers Guild Pack I\". You can use any mods including NF."
+msgstr ""
+
+#. Cranky
+msgctxt "medal 189"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". You can use any mods including NF."
+msgstr ""
+
+#. Mappers' Guild Pack II
+msgctxt "medal 190"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers Guild Pack II\". You can use any mods including NF."
+msgstr ""
+
+#. High Tea Music
+msgctxt "medal 191"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"High Tea Music\". You can use any mods including NF."
+msgstr ""
+
+#. Skylord
+msgctxt "medal 192"
+msgid "SS <i>James Portland - Sky [Master]</i>."
+msgstr ""
+
+#. B-Rave
+msgctxt "medal 193"
+msgid ""
+"Pass <i>Cranky - T&J</i> with 80%+ accuracy.\r\n"
+"<stable-difference>In osu! stable, you can use ranked key mods in the mania convert, unlike osu! lazer.</stable-difference>"
+msgstr ""
+
+#. Any%
+msgctxt "medal 194"
+msgid "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods specified."
+msgstr ""
+
+#. Mirage
+msgctxt "medal 195"
+msgid ""
+"PFC <i>Culprate - Relucent feat. ZES</i>.\n"
+"<stable-difference>In osu! stable, you can use ranked key mods in the mania convert, unlike osu! lazer.</stable-difference>"
+msgstr ""
+
+#. Under The Stars
+msgctxt "medal 196"
+msgid "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</i>, using the mods specified."
+msgstr ""
+
+#. Senseless
+msgctxt "medal 197"
+msgid "Pass any difficulty of <i>Gourski x Himmes - Silence</i>, using the mod specified, that is <star-rating>4+</star-rating> after mods."
+msgstr ""
+
+#. Aeon
+msgctxt "medal 199"
+msgid "PFC any map that was ranked <b>before or during</b> 2011, using the mods specified. The map must be at least <star-rating>4</star-rating> and at least 3 minutes long <b>after</b> mods."
+msgstr ""
+
+#. Upon The Wind
+msgctxt "medal 200"
+msgid "Pass any difficulty on <i>Cranky - Hanaarashi</i>, using the mod specified, that is <star-rating>4+</star-rating> after mods."
+msgstr ""
+
+#. Vantage
+msgctxt "medal 201"
+msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
+msgstr ""
+
+#. Quick Maths
+msgctxt "medal 202"
+msgid "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable<i>."
+msgstr ""
+
+#. Efflorescence
+msgctxt "medal 204"
+msgid "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
+msgstr ""
+
+#. Summer 2018 Beatmap Spotlights
+msgctxt "medal 205"
+msgid "Play all the beatmaps in the beatmap pack. Any mode and mod-combination works."
+msgstr ""
+
+#. Culprate
+msgctxt "medal 206"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Culprate\". You can use any mods including NF."
+msgstr ""
+
+#. Fall 2018 Beatmap Spotlights
+msgctxt "medal 207"
+msgid "Play all the beatmaps in the beatmap pack. Any mode and mod-combination works."
+msgstr ""
+
+#. HyuN
+msgctxt "medal 208"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"HyuN\". You can use any mods including NF."
+msgstr ""
+
+#. Winter 2019 Beatmap Spotlights
+msgctxt "medal 209"
+msgid "Play all the beatmaps in the beatmap pack. Any mode and mod-combination works."
+msgstr ""
+
+#. Spring 2019 Beatmap Spotlights
+msgctxt "medal 210"
+msgid "Play all the beatmaps in the beatmap pack. Any mode and mod-combination works."
+msgstr ""
+
+#. Imperial Circus Dead Decadence
+msgctxt "medal 213"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Imperial Circus Dead Decadence\". You can use any mods including NF."
+msgstr ""
+
+#. tieff
+msgctxt "medal 214"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"tieff\". You can use any mods including NF."
+msgstr ""
+
+#. Summer 2019 Beatmap Spotlights
+msgctxt "medal 215"
+msgid "Play all the beatmaps in the beatmap pack. Any mode and mod-combination works."
+msgstr ""
+
+#. Inundate
+msgctxt "medal 216"
+msgid "Pass <i>tieff - Waterflow</i> with with 85%+ accuracy, using the mod specified."
+msgstr ""
+
+#. Not Bluffing
+msgctxt "medal 217"
+msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods specified."
+msgstr ""
+
+#. Eureka!
+msgctxt "medal 218"
+msgid "PFC any difficulty on any map by song artist <i>The Flashbulb</i> that is <star-rating>4+</star-rating> after mods."
+msgstr ""
+
+#. Regicide
+msgctxt "medal 219"
+msgid "PFC any difficulty on <i>Cranky - Chandelier - King</i> that is <star-rating>4+</star-rating> after mods."
+msgstr ""
+
+#. Permadeath
+msgctxt "medal 220"
+msgid "Pass any difficulty on <i>antiPLUR - One Life Left to Live</i>, using either of the specified mods, that is <star-rating>4+</star-rating> after mods."
+msgstr ""
+
+#. The Future Is Now
+msgctxt "medal 221"
+msgid "Pass <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//200STEP'' Remix)</i> with 70%+ accuracy.\r\n"
+msgstr ""
+
+#. Natural 20
+msgctxt "medal 222"
+msgid "PFC any map that is <star-rating>5+</star-rating> after mods with a play in which your 300 count is a multiple of 20."
+msgstr ""
+
+#. Kaleidoscope
+msgctxt "medal 223"
+msgid "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80% accuracy or higher, using the mods specified."
+msgstr ""
+
+#. AHAHAHAHA
+msgctxt "medal 224"
+msgid ""
+"Pass one difficulty on each of the listed beatmaps.\r\n"
+"\r\n"
+"<solution-note important>This medal can only be achieved in Standard.</solution-note>"
+msgstr ""
+
+#. Valediction
+msgctxt "medal 225"
+msgid ""
+"Pass <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</i> with 90% accuracy or higher.\r\n"
+"<br><solution-note advice>Difficulty reduction mods, including NF, are allowed.</solution-note>"
+msgstr ""
+
+#. Mappers' Guild Pack III
+msgctxt "medal 226"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers Guild Pack III\". You can use any mods including NF."
+msgstr ""
+
+#. Mappers' Guild Pack IV
+msgctxt "medal 227"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers Guild Pack IV\". You can use any mods including NF."
+msgstr ""
+
+#. Autumn 2019 Beatmap Spotlights
+msgctxt "medal 228"
+msgid "Play all the beatmaps in the beatmap pack. Any mode and mod-combination works."
+msgstr ""
+
+#. Afterparty
+msgctxt "medal 229"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Afterparty\". You can use any mods including NF."
+msgstr ""
+
+#. Ben Briggs
+msgctxt "medal 230"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Ben Briggs\". You can use any mods including NF."
+msgstr ""
+
+#. Carpool Tunnel
+msgctxt "medal 231"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Carpool Tunnel\". You can use any mods including NF."
+msgstr ""
+
+#. Creo
+msgctxt "medal 232"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Creo\". You can use any mods including NF."
+msgstr ""
+
+#. cYsmix
+msgctxt "medal 233"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"cYsmix\". You can use any mods including NF."
+msgstr ""
+
+#. Fractal Dreamers
+msgctxt "medal 234"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Fractal Dreamers\". You can use any mods including NF."
+msgstr ""
+
+#. LukHash
+msgctxt "medal 235"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"LukHash\". You can use any mods including NF."
+msgstr ""
+
+#. *namirin
+msgctxt "medal 236"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"*namirin\". You can use any mods including NF."
+msgstr ""
+
+#. onumi
+msgctxt "medal 237"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"onumi\". You can use any mods including NF."
+msgstr ""
+
+#. The Flashbulb
+msgctxt "medal 238"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"The Flashbulb\". You can use any mods including NF."
+msgstr ""
+
+#. Undead Corporation
+msgctxt "medal 239"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Undead Corporation\". You can use any mods including NF."
+msgstr ""
+
+#. Wisp X
+msgctxt "medal 240"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Wisp X\". You can use any mods including NF."
+msgstr ""
+
+#. Winter 2020 Beatmap Spotlights
+msgctxt "medal 241"
+msgid "Play all the beatmaps in the beatmap pack. Any mode and mod-combination works."
+msgstr ""
+
+#. Event Horizon
+msgctxt "medal 242"
+msgid "Pass any ranked <star-rating>9</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Chosen
+msgctxt "medal 243"
+msgid "PFC any ranked <star-rating>9</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Phantasm
+msgctxt "medal 244"
+msgid "Pass any ranked <star-rating>10</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Unfathomable
+msgctxt "medal 245"
+msgid "PFC any ranked <star-rating>10</star-rating> map (calculated with mods) without using EZ/NF/HT mods."
+msgstr ""
+
+#. Camellia I
+msgctxt "medal 246"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Camellia Sets Pack\". You can use any mods including NF."
+msgstr ""
+
+#. Camellia II
+msgctxt "medal 247"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Camellia Challenges Pack\". Difficulty reducing mods are not allowed for this pack!"
+msgstr ""
+
+#. Celldweller
+msgctxt "medal 248"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Celldweller\". You can use any mods including NF."
+msgstr ""
+
+#. Cranky II
+msgctxt "medal 249"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Cranky II\". You can use any mods including NF."
+msgstr ""
+
+#. Cute Anime Girls
+msgctxt "medal 250"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Cute Anime Girls\". You can use any mods including NF."
+msgstr ""
+
+#. ELFENSJoN
+msgctxt "medal 251"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"ELFENSJoN\". You can use any mods including NF."
+msgstr ""
+
+#. Hyper Potions
+msgctxt "medal 252"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Hyper Potions\". You can use any mods including NF."
+msgstr ""
+
+#. Kola Kid
+msgctxt "medal 253"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Kola Kid\". You can use any mods including NF."
+msgstr ""
+
+#. LeaF
+msgctxt "medal 254"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"LeaF\". You can use any mods including NF."
+msgstr ""
+
+#. Panda Eyes
+msgctxt "medal 255"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Panda Eyes\". You can use any mods including NF."
+msgstr ""
+
+#. PUP
+msgctxt "medal 256"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"PUP\". You can use any mods including NF."
+msgstr ""
+
+#. Ricky Montgomery
+msgctxt "medal 257"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Ricky Montgomery\". You can use any mods including NF."
+msgstr ""
+
+#. Rin
+msgctxt "medal 258"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Rin\". You can use any mods including NF."
+msgstr ""
+
+#. S3RL
+msgctxt "medal 259"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"S3RL\". You can use any mods including NF."
+msgstr ""
+
+#. Sound Souler
+msgctxt "medal 260"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Sound Souler\". You can use any mods including NF."
+msgstr ""
+
+#. Teminite
+msgctxt "medal 261"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Teminite\". You can use any mods including NF."
+msgstr ""
+
+#. VINXIS
+msgctxt "medal 262"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"VINXIS\". You can use any mods including NF."
+msgstr ""
+
+#. Mappers' Guild Pack V
+msgctxt "medal 263"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers Guild Pack V\". You can use any mods including NF."
+msgstr ""
+
+#. Mappers' Guild Pack VI
+msgctxt "medal 264"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers Guild Pack VI\". You can use any mods including NF."
+msgstr ""
+
+#. Mappers' Guild Pack VII
+msgctxt "medal 265"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers' Guild Pack VII\". Difficulty reducing mods are not allowed for this pack!"
+msgstr ""
+
+#. Mappers' Guild Pack VIII
+msgctxt "medal 266"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers' Guild Pack VIII\". Difficulty reducing mods are not allowed for this pack! uwu"
+msgstr ""
+
+#. Mappers' Guild Pack IX
+msgctxt "medal 267"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mappers' Guild Pack IX\". Difficulty reducing mods are not allowed for this pack!"
+msgstr ""
+
+#. Ten To One
+msgctxt "medal 268"
+msgid ""
+"Pass a map that is 10 minutes or longer, then pass a map that is 1 minute or shorter.\r\n"
+"<br><solution-note advice>DT and NC are allowed, just make sure that the map is longer than 10 minutes before you apply mods.</solution-note>\r\n"
+"<solution-note>Ensure you're checking the map's drain time, not the total runtime! You can view the drain time by hovering over the runtime on the beatmap page.</solution-note>"
+msgstr ""
+
+#. Exquisite
+msgctxt "medal 269"
+msgid "PFC two different <star-rating>3+</star-rating> maps back to back, using either of the mods specified."
+msgstr ""
+
+#. Persistence Is Key
+msgctxt "medal 270"
+msgid ""
+"Fail any difficulty of <i>Thaehan - Never Give Up</i> <b>five times</b>, and then pass it.\r\n"
+"<br><solution-note advice>Difficulty reduction mods, including NF, are allowed.</solution-note>\r\n"
+"<solution-note advice>Each failed play must have at least 10,000 score for it to count as a play.</solution-note>"
+msgstr ""
+
+#. Mad Scientist
+msgctxt "medal 271"
+msgid ""
+"Pass every difficulty of <i>Thank You Scientist - Mr. Invisible</i>, using HD.\r\n"
+"<solution-note advice>Difficulty reduction mods, including No Fail (NF), are not allowed.</solution-note>"
+msgstr ""
+
+#. Tribulation
+msgctxt "medal 272"
+msgid ""
+"Pass any map that you have 100+ playcount on and have not passed yet.\r\n"
+"<solution-note>Due to some coding weirdness, if you go to a map you have over 100 playcount on, and play that difficulty in a converted gamemode (e.x. a standard map on taiko), it will count.</solution-note>"
+msgstr ""
+
+#. Right On Time
+msgctxt "medal 273"
+msgid ""
+"Submit a score on <i>Kola Kid - timer</i> on the first minute of any hour (ex: 5:00pm, 6:00pm).\r\n"
+"<solution-note advice>A DT play will need to be started in the first half of XX:59, and the play must be submitted within the first minute of the hour (XX:00).</solution-note>"
+msgstr ""
+
+#. Replica
+msgctxt "medal 274"
+msgid ""
+"Get the same accuracy on two different difficulties of <i>Zekk - Duplication.</i>\r\n"
+"<solution-note>Plays must be on same mapset and same gamemode, and this can only be done on the beatmaps specified.</solution-note>"
+msgstr ""
+
+#. All Good
+msgctxt "medal 275"
+msgid ""
+"Set two scores on a diff of <i>Carpool Tunnel - Better Now</i> where the second score has higher accuracy than the first or is an SS.\n"
+"<solution-note advice>Difficulty reduction mods are allowed. If you decide to use mods, you <b>must</b> use the same mods on both scores.</solution-note>\n"
+msgstr ""
+
+#. Dead Center
+msgctxt "medal 276"
+msgid "PFC any map that is <star-rating>3+</star-rating> after mods and has an equal amount of circles and sliders."
+msgstr ""
+
+#. In Memoriam
+msgctxt "medal 277"
+msgid "PFC any map, using the mods specified, that is <star-rating>4+</star-rating> after mods."
+msgstr ""
+
+#. Sanguine
+msgctxt "medal 278"
+msgid "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, using the mod specified."
+msgstr ""
+
+#. Not Again
+msgctxt "medal 279"
+msgid "Pass <i>ARForest - Regret.</i>  with 1x Miss and 99%+ accuracy."
+msgstr ""
+
+#. Final Boss
+msgctxt "medal 280"
+msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
+msgstr ""
+
+#. Beast Mode
+msgctxt "medal 281"
+msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
+msgstr ""
+
+#. MUZZ Pack
+msgctxt "medal 284"
+msgid "guess"
+msgstr ""
+
+#. Deliberation
+msgctxt "medal 285"
+msgid ""
+"PFC any ranked or loved map, with HT, that is <star-rating>6+</star-rating> after mods.\r\n"
+"<solution-note advice> Using additional mods (e.x. HTHR) is allowed.</solution-note>"
+msgstr ""
+
+#. Lightless
+msgctxt "medal 286"
+msgid ""
+"Pass <i>LeaF - MEPHISTO [Extra]</i>, using the specified mod.\r\n"
+"<solution-note>You can do this in any mode.</solution-note>\r\n"
+msgstr ""
+
+#. When You See It
+msgctxt "medal 287"
+msgid ""
+"Pass any map by song artist \"xi\" with X7.27% accuracy (97.27%, 87.27%, etc.).\r\n"
+"<solution-note important>There is also an artist named \"Xi\", with a capital X -- that is a different person and their maps do not count for this medal.</solution-note>"
+msgstr ""
+
+#. Vocaloid Pack
+msgctxt "medal 288"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Vocaloid Pack\". You can use any mods including NF."
+msgstr ""
+
+#. Maduk Pack
+msgctxt "medal 289"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Maduk Pack\". You can use any mods including NF."
+msgstr ""
+
+#. Aitsuki Nakuru Pack
+msgctxt "medal 290"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Aitsuki Nakuru Pack\". You can use any mods including NF."
+msgstr ""
+
+#. 30,000,000 Drum Hits
+msgctxt "medal 291"
+msgid ""
+"Reach 30,000,000 Drum Hits. Your profile on the osu! website will show you how many drum hits you have so far.\r\n"
+"\r\n"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\">"
+msgstr ""
+
+#. Catch 20,000,000 fruits
+msgctxt "medal 292"
+msgid "Catch 20,000,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
+msgstr ""
+
+#. 40,000,000 Keys
+msgctxt "medal 293"
+msgid "Reach 40,000,000 key hits. Your profile on the osu! website will show you how many keys you have hit so far."
+msgstr ""
+
+#. Ariabl'eyeS Pack
+msgctxt "medal 294"
+msgid "Don't guess"
+msgstr ""
+
+#. Omoi Pack
+msgctxt "medal 295"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Omoi Pack\". You can use any mods including NF."
+msgstr ""
+
+#. Chill Pack
+msgctxt "medal 296"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Chill Pack\". You can use any mods including NF."
+msgstr ""
+
+#. Mortal Coils
+msgctxt "medal 297"
+msgid "Pass any difficulty of the ranked mapsets of <i>Fleshgod Apocalypse - The Deceit</i> and <i>Fleshgod Apocalypse - The Violation</i>."
+msgstr ""
+
+#. Dark Familiarity
+msgctxt "medal 298"
+msgid "PFC <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]</i>, using the mods specified."
+msgstr ""
+
+#. Creator's Gambit
+msgctxt "medal 299"
+msgid ""
+"Pass a Ranked, Qualified or Loved map that you have published or made a Guest Difficulty yourself.\r\n"
+"\r\n"
+"<solution-note>The guest difficulty must have the mapper stated on the beatmap page.</solution-note>"
+msgstr ""
+
+#. Time Sink
+msgctxt "medal 300"
+msgid ""
+"Pass both AWP's 2009 and Camo's 2021 mapsets of Alestorm - Keelhauled in that order, back-to-back. \r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>\r\n"
+"<solution-note advice>You do not have to pass the AWPs mapset (as long as you have >10,000 score), but if you fail on Camos, you will have to restart the medal attempt from the beginning.</solution-note>"
+msgstr ""
+
+#. Unseen Heights
+msgctxt "medal 301"
+msgid ""
+"Pass any map that is 100*+ after mods. \r\n"
+"<solution-note advice>This medal is doable on converts, so long as the star rating of the convert is 100*+.</solution-note>"
+msgstr ""
+
+#. You're Here Forever
+msgctxt "medal 302"
+msgid ""
+"Pass any map in any gamemode after not having played that gamemode for 2 or more weeks.\r\n"
+"<solution-note>You must have over 2,500 playcount in the gamemode that you return to, otherwise it will not work.</solution-note>\r\n"
+"<solution-note>Make sure your submitted play is a pass (no restarts), otherwise the fail will count as a submitted play, and you will have to wait another 2 weeks.</solution-note>\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
+msgstr ""
+
+#. Hospitality
+msgctxt "medal 303"
+msgid ""
+"Play a guest difficulty of any mapper, then pass a different map by the same mapper.\r\n"
+"<solution-note>Using NF is not allowed.</solution-note>\r\n"
+"<solution-note advice>The second map you play can be any map, guest diff or host diff, but the first one must be specifically a guest difficulty.</solution-note>"
+msgstr ""
+
+#. True North
+msgctxt "medal 304"
+msgid ""
+"Play 10 maps in a row from the same mapper. All plays must be on different beatmap sets.\r\n"
+"<solution-note advice>Guest difficulties count for the person credited for mapping it, not for the host of the mapset.</solution-note>"
+msgstr ""
+
+#. Astronomic
+msgctxt "medal 305"
+msgid "PFC any difficulty of any map by the artist <i>II-L</i> that is <star-rating>6+</star-rating> after mods. \r\n"
+msgstr ""
+
+#. Superfan
+msgctxt "medal 306"
+msgid ""
+"Play 10 maps in a row from the same artist. All plays must be on different beatmap sets.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
+msgstr ""
+
+#. Iron Will
+msgctxt "medal 307"
+msgid "Pass all of the osu! World Cup Grand Finals custom tiebreaker maps from 2020 to 2022."
+msgstr ""
+
+#. USAO Pack
+msgctxt "medal 308"
+msgid "I once dated a girl for 2 years without telling her I played yugioh. It was so much hotter going to locals in secret with the boys than literally cheating on her which I also did (sorry patricia)"
+msgstr ""
+
+#. Drum & Bass Pack
+msgctxt "medal 310"
+msgid "<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', 'Comic Sans', cursive;\">:3</b>"
+msgstr ""
+
+#. Project Loved: Winter 2021
+msgctxt "medal 311"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Winter 2021\". You can use any mods including NF."
+msgstr ""
+
+#. Project Loved: Spring 2022
+msgctxt "medal 312"
+msgid ""
+"Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Spring 2022\". You can use any mods including NF.\r\n"
+"\r\n"
+"\r\n"
+msgstr ""
+
+#. Project Loved: Summer 2022
+msgctxt "medal 313"
+msgid ""
+"PICCOLO I NEED YOU TO LEND ME 500 DOLLARS RIGHT NOW<br>\r\n"
+"absolutely not<br>\r\n"
+"YOU WOULD DENY ME MY HAPPINESS ON MY OWN BIRTHDAY<br>\r\n"
+"it's not your birthday<br>\r\n"
+"I DESERVE THIS SKIN NONETHELESS<br>\r\n"
+"vegeta let's go on a mental walk together<br>\r\n"
+"OK<br>\r\n"
+"we're traveling back in time to halo 3. how did you get cosmetic pieces<br>\r\n"
+"BY ACHIEVING VARIOUS THINGS BY PLAYING THE GAME<br>\r\n"
+"and you didn't have to pay for it<br>\r\n"
+"YEP<br>\r\n"
+"now vegeta, if the hayabusa armor costed over five hundred dollars, would you buy it<br>\r\n"
+"ABSOLUTELY YES<br>\r\n"
+"are you fucking kidding me<br>\r\n"
+"PICCOLO IT'S THE COOLEST HELMET IN THE GAME WHAT ARE YOU TALKING ABOUT<br>\r\n"
+"five hundred dollars vegeta<br>\r\n"
+"YES 500 DOLLARS IM WILLING TO SPEND<br>\r\n"
+"almost ten times the cost of the original game<br>\r\n"
+"YES<br>\r\n"
+"i can't help you<br>\r\n"
+"PICCOLO GAMING ISN'T ABOUT WINNING OR LOSING. IT'S ABOUT BEING TOXIC AND REALLY RUINING SOMEONE ELSE'S DAY. THIS CAN BE ACHIEVED EASILY THROUGH THE USE OF A 500 DOLLAR SKIN<br>\r\n"
+"shut the fuck up<br>\r\n"
+"500 DOLLARS BUYS MY SILENCE PICCOLO<br>\r\n"
+"you are a thoughtless consumer<br>\r\n"
+"I LIKE NICE THINGS"
+msgstr ""
+
+#. Project Loved: Autumn 2022
+msgctxt "medal 314"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Winter 2021\". You can use any mods including NF."
+msgstr ""
+
+#. Project Loved: Winter 2022
+msgctxt "medal 315"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Winter 2021\". You can use any mods including NF."
+msgstr ""
+
+#. Project Loved: Spring 2023
+msgctxt "medal 316"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Winter 2021\". You can use any mods including NF."
+msgstr ""
+
+#. Resurgence
+msgctxt "medal 317"
+msgid ""
+"Play any map that contains the word \"ashes\" in the song title, then pass any difficulty of <i>Panda Eyes & Teminite - Immortal Flame (feat. Anna Yvette)</i>.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
+msgstr ""
+
+#. Clarity
+msgctxt "medal 318"
+msgid ""
+"Pass rrtyui's mapset of <i>Camellia vs Akira Complex - Reality Distortion</i>.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
+msgstr ""
+
+#. Autocreation
+msgctxt "medal 319"
+msgid ""
+"Pass any map in which the artist and the host of the mapset are the same person.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
+msgstr ""
+
+#. Star Power
+msgctxt "medal 320"
+msgid ""
+"SS any map without HR, then back to back, SS the any map with HR that is <star-rating>4+</star-rating> after mods. If you mess up at any point on the second map or retry the map partway through, you must restart the medal from the beginning.\r\n"
+"<solution-note>If you are trying to achieve this medal in Taiko, the map you play must have zero spinners or drumrolls.</solution-note>\r\n"
+"<solution-note>You may use any other difficulty increasing mods alongside NM/HR, but said mods must be present on both plays. For example, HD → HDHR works, but NM → HDHR does not.</solution-note>"
+msgstr ""
+
+#. Causality
+msgctxt "medal 321"
+msgid ""
+"Pass <i>KNOWER - Time Traveler</i> with 75%+ accuracy. \r\n"
+"<solution-note important>Remember to enable storyboard and enjoy the experience!</solution-note> "
+msgstr ""
+
+#. Abrogation
+msgctxt "medal 322"
+msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
+msgstr ""
+
+#. Internment
+msgctxt "medal 323"
+msgid ""
+"On any 'Insane' difficulty (4.0* - 5.29*) of <i>Frums - theyaremanycolors</i>, set three plays in a row that have combos equal to the R, G, and B values of the difficulty indicator (on the osu! website, at the time of the Medal's release) for the map you are playing. The possible combinations are as follows:\r\n"
+"\r\n"
+"<style>.ict th,td{padding:5px; border-bottom: 1px solid rgb(var(--accent));}.ict{border: 2px solid rgb(var(--accent)); background-color: rgb(var(--accentdark)); border-collapse: collapse;}</style><table class=\"ict\"><tr><th>Play</th><th>Combo (<a href=\"https://osu.ppy.sh/beatmapsets/1416051#osu/3022086\">vanchanicalinsane</a>)</th><th>Combo (<a href=\"https://osu.ppy.sh/beatmapsets/1533352#osu/4052455\">celinsane</a>)</th></tr><tr><td>1st</td><td>255x</td><td>243x</td></tr><tr><td>2nd</td><td>104x</td><td>76x</td></tr><tr><td>3rd</td><td>108x</td><td>133x</td></tr></table>\r\n"
+"You can find an explanation to the solution in the pinned comments to the right (below on mobile).\r\n"
+"<solution-note>Difficulty reduction mods and failing are both allowed for the first two plays, despite the category the medal is in.</solution-note>\r\n"
+"<solution-note important>You MUST get the scores back-to-back, and the third one must be a pass; if you overcombo at any point on the second or third play, fail the third play, or fail to reach the max combo requirement for the second or third score, you must restart the medal from the beginning.</solution-note>\r\n"
+"<solution-note extra>As of the October 2024 SR & PP rework, the RGB values on the website are now different from the solution. The solution has <b>not</b> changed, as the osu! team does not want medals that change their solution over time.</solution-note>"
+msgstr ""
+
+#. Anabasis
+msgctxt "medal 324"
+msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
+msgstr ""
+
+#. Project Loved: Summer 2023
+msgctxt "medal 325"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Winter 2021\". You can use any mods including NF."
+msgstr ""
+
+#. Festive Fever
+msgctxt "medal 326"
+msgid ""
+"During the December holiday season, pass one difficulty on each mapset of every osu! original christmas song.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>\r\n"
+"<solution-note important>Despite being listed as an all-mode medal, this medal is only achievable in Standard.</solution-note>\r\n"
+"<solution-note important>This medal is only achievable starting December 19 and ending around the end of the festive season.</solution-note>"
+msgstr ""
+
+#. Literal
+msgctxt "medal 327"
+msgid "Achieve a 1xMiss, 0x100 score on any difficulty of <i>BilliumMoto - 1xMISS</i>."
+msgstr ""
+
+#. Value Your Identity
+msgctxt "medal 328"
+msgid ""
+"Achieve a score on any map where your max combo is equal to the last 3 digits of your User ID.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>\r\n"
+"<solution-note>If your User ID ends in 000, you need to get a 1,000 combo score.</solution-note>"
+msgstr ""
+
+#. Banana Republic
+msgctxt "medal 329"
+msgid ""
+"Achieve an SS rank on any map, then set a new play with lower accuracy but a higher total score using the same mods for both scores. \r\n"
+"<br>Complete both scores back-to-back; if you make a mistake or retry the second play, you'll need to restart the medal attempt.\r\n"
+"<solution-note advice>This is only possible by outspinning your previous score by collecting more bananas. Be sure to collect as few bananas as possible during your first play.</solution-note>"
+msgstr ""
+
+#. Dexterity
+msgctxt "medal 331"
+msgid ""
+"Get a 95%+ play on two different difficulties, within a single mapset, that have different keycounts from each other (e.x. 4K and 7K).\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>\r\n"
+"<solution-note>Key mods are completely ignored in key count. For example, playing a map that says [5K] with the 4K mod enabled will count as 5K.</solution-note>\r\n"
+"<solution-note>If any convert map is used, the CS is used as the key count.</solution-note>\r\n"
+"<solution-note>If the CS of either difficulty is a decimal (e.x. 3.8), <b>different keycounts are not required.</i></b></solution-note>"
+msgstr ""
+
+#. Hybrid Hyperion
+msgctxt "medal 332"
+msgid ""
+"Set an A-rank (or higher) score on a non-convert <star-rating>4+</star-rating> difficulty in all 4 gamemodes within a hybrid set. <br>Each score must be your most recent play in its respective gamemode.\r\n"
+"<solution-note>For the first three plays, mods will not affect the SR the game is checking; for example, if your first play is a <star-rating>3</star-rating> map, and you put DT on to make it <star-rating>4+</star-rating>, it will still be considered <star-rating>3</star-rating> and will not work for this medal.</solution-note>\r\n"
+"<solution-note>A \"hybrid set\" is one beatmap that has difficulties ranked in all four gamemodes. Examples of this kind of map are listed on this page in the \"Beatmaps\" section.</solution-note>\r\n"
+msgstr ""
+
+#. Divination Break
+msgctxt "medal 333"
+msgid ""
+"\"PFC\" any <star-rating>5+</star-rating> of <i>Yooh - Ice Angel</i>, but miss on the very first or very last combo.\r\n"
+"<solution-note>It is not recommended to attempt this in osu! mania due to how PFCs work in the gamemode.</solution-note>"
+msgstr ""
+
+#. Unwilted
+msgctxt "medal 334"
+msgid ""
+"PFC any map that is <star-rating>4+</star-rating> after mods, <b>FIRST TRY</b>, with the following criteria:\r\n"
+"- You have already played this map before, and your top play on it is a PFC.\r\n"
+"- You have not beaten your top play on the map in at least one year.\r\n"
+"- You are using the same mod combo as your top play on the map.\r\n"
+"<solution-note>If you failed to beat the previous top scoring play, you can wait 24 hours for your previous score to clear from your 'Recent Plays', and attempt it again.</solution-note>"
+msgstr ""
+
+#. in love with a ghost
+msgctxt "medal 335"
+msgid ""
+"super secret ghost love comment section\r\n"
+"<comments-section dropdown=\"comments_dropdown\" section=\"Custom\" ref=\"12424\" aria-hidden=\"true\"></comments-section>"
+msgstr ""
+
+#. Daily Sprout
+msgctxt "medal 336"
+msgid "Achieve a 1-day streak in Daily Challenge."
+msgstr ""
+
+#. Weekly Sapling
+msgctxt "medal 337"
+msgid "Achieve a 7-day streak in Daily Challenge."
+msgstr ""
+
+#. Monthly Shrub
+msgctxt "medal 338"
+msgid "Achieve a 30-day streak in Daily Challenge."
+msgstr ""
+
+#. Gear Shift
+msgctxt "medal 339"
+msgid "Pass any ranked, qualified, loved, or approved map using any of the lazer mods below."
+msgstr ""
+
+#. Game Night
+msgctxt "medal 340"
+msgid "Complete a map with any Fun mod enabled."
+msgstr ""
+
+#. Deciduous Arborist
+msgctxt "medal 341"
+msgid "Achieve a 30-day streak (or higher) in Daily Challenge, break it, and then start a new streak."
+msgstr ""
+
+#. Pioneer
+msgctxt "medal 342"
+msgid ""
+"Pass the following maps consecutively, where your accuracy on the map ends in the corresponding digits:\r\n"
+"<!-- NOTE: this styling should really be applied site-wide but i don't want to deploy a change right now. I'll update it later.) !-->\r\n"
+"<div style=\"padding-left: 20px; padding-top: 5px;\">\r\n"
+"\r\n"
+"1. **II-L feat. amelie xoxo - THE EARTH** with *XX.12% accuracy*\r\n"
+"2. **Camellia - Exit This Earth's Atomosphere** with *XX.04% accuracy*\r\n"
+"3. **False Noise - Space Angel** with *XX.61% accuracy*\r\n"
+"\r\n"
+"</div>\r\n"
+"<br>\r\n"
+"These values correspond to the launch date of the VOSTOK-1 (12/04/1961) in DMY."
+msgstr ""
+
+#. Overcooked?
+msgctxt "medal 343"
+msgid "Pass <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-Anu Remix)</i> with 95%+ accuracy."
+msgstr ""
+
+#. Stargazer
+msgctxt "medal 344"
+msgid ""
+"PFC a different difficulty of <i>Tenchio - 3 day observer</i> every day for 3 days in a row.\r\n"
+"<solution-note important>The plays must be set more than 24h apart from each other to count as the \"next day\".</solution-note>"
+msgstr ""
+
+#. Candescence
+msgctxt "medal 345"
+msgid ""
+"Pass <i>Halozy - Kikoku Doukoku Jigokuraku</i> with 95%+ accuracy, using Strict Tracking.\r\n"
+"<solution-note advice>Toggling on \"<b>Snaking out sliders</b>\" under Ruleset settings may drastically help with the fast sliders.</solution-note>"
+msgstr ""
+
+#. By The Skin Of The Teeth
+msgctxt "medal 346"
+msgid ""
+"Set a play, using Accuracy Challenge, that is <b>exactly</b> the accuracy specified.\r\n"
+"<solution-note>For example, if you set Accuracy Challenge to 99%, you must get exactly 99.00% accuracy.</solution-note>"
+msgstr ""
+
+#. The Strongest Ice Fairy
+msgctxt "medal 347"
+msgid "PFC <i>UNDEAD CORPORATION - Frozen [Collab Advanced]</i> or higher with Freeze Frame."
+msgstr ""
+
+#. Infectious Enthusiasm
+msgctxt "medal 348"
+msgid ""
+"Play any map of any song by the artist <i>Infected Mushroom</i> in a multiplayer lobby with someone else who has this medal.\r\n"
+"<solution-note important><b style=\"font-size:30px;\">THIS IS AN RNG MEDAL.</b><br>Every attempt has roughly a 1 in 8 chance of getting the medal. If you do not get it on the first try, keep playing; it may take 20 attempts or more in rare cases (the record is 140).</solution-note>\r\n"
+"<solution-note>There is also a much smaller chance to get this medal in singleplayer by playing any Infected Mushroom map. We do not know the actual odds, but it is likely below 1/100.</solution-note>\r\n"
+"<solution-note>If you need help getting this medal, join the <a href=\"https://discord.gg/8qpNTs6\">osu! Medal Hunters Discord server</a> and use the following command in #hunt-general:\r\n"
+"<br><code>/request-mushroom-medal-help</code></solution-note>\r\n"
+"<img src=https://media1.tenor.com/m/gN8c7o0TlnQAAAAd/reddit-reddit-gold.gif>"
+msgstr ""
+
+#. Meticulous Mayhem
+msgctxt "medal 349"
+msgid ""
+"Pass any map with 15 or more mods enabled.\r\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
+msgstr ""
+
+#. Project Loved: Best of 2024
+msgctxt "medal 350"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Best of 2024\". You can use any mods including NF."
+msgstr ""
+
+#. Weather Reverie
+msgctxt "medal 351"
+msgid "Pass any difficulty of Xyris - Nefelibata with the Floating Fruits mod."
+msgstr ""
+
+#. Up To Eleven
+msgctxt "medal 352"
+msgid ""
+"Pass any map that is <star-rating>4+</star-rating> before mods with Difficulty Adjust and some attribute adjusted to >10.\r\n"
+"\r\n"
+"<solution-note>If you adjust multiple attributes, you cannot set any value to be lower than it originally was.</solution-note>\r\n"
+"<solution-note advice>Toggle Extended Limits in Difficulty Adjust settings to set attributes higher than 10.</solution-note>"
+msgstr ""
+
+#. Hotshot
+msgctxt "medal 353"
+msgid ""
+"Be the only FC in a multiplayer lobby that has at least 4 players.\r\n"
+"\r\n"
+"<solution-note>Map status doesn't matter, graveyard beatmaps will work too.</solution-note>\r\n"
+"\r\n"
+"<solution-note important>Make sure to wait on the results screen to see the scores! This medal is client-side, so your game must load this screen fully for the medal to be granted.</solution-note>"
+msgstr ""
+
+#. Cyclone
+msgctxt "medal 354"
+msgid "Reach 477 spins per minute on a spinner."
+msgstr ""
+
+#. Hamster Wheel
+msgctxt "medal 355"
+msgid ""
+"Spin your cursor around on any menu while holding left click until your arm falls off.\r\n"
+"<solution-note important> Make sure that \"Rotate Cursor when dragging\" is enabled in settings.</solution-note>"
+msgstr ""
+
+#. Courier Catapult
+msgctxt "medal 356"
+msgid "Drag and \"throw\" any notification to the left."
+msgstr ""
+
+#. Waning Memory
+msgctxt "medal 357"
+msgid ""
+"Pass any difficulty of <i>Sad Keyboard Guy & Gardens - Waking Shadows feat. eili</i>.\r\n"
+"\r\n"
+"<solution-note important>If you <strong>do not have</strong> the Fading Reflection medal, you cannot use reflecting mods (HR, MR).</solution-note>\r\n"
+"<solution-note important>If you <strong>have</strong> the Fading Reflection medal, you must use a reflecting mod (HR, MR).</solution-note>"
+msgstr ""
+
+#. Fading Reflection
+msgctxt "medal 358"
+msgid ""
+"Pass any difficulty of <i>Imy feat. Natsume Itsuki - Lies playing Truth</i>.\r\n"
+"\r\n"
+"<solution-note important>If you <strong>do not have</strong> the Waning Memory medal, you cannot use reflecting mods (HR, MR).</solution-note>\r\n"
+"<solution-note important>If you <strong>have</strong> the Waning Memory medal, you must use a reflecting mod (HR, MR).</solution-note>"
+msgstr ""
+
+#. Project Loved: Best of 2025
+msgctxt "medal 359"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Best of 2025\". You can use any mods including NF."
+msgstr ""
+
+#. Chroma Pack
+msgctxt "medal 360"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Chroma Pack\". You can use any mods including NF."
+msgstr ""
+
+#. Mili Pack
+msgctxt "medal 361"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"Mili Pack\". You can use any mods including NF."
+msgstr ""
+
+#. 4K Globetrotter
+msgctxt "medal 362"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"4K Globetrotter\". You can use any mods including NF."
+msgstr ""
+
+#. 7K World Cup Anthology
+msgctxt "medal 363"
+msgid "Get a score on any difficulty of every map in the beatmap pack \"7K World Cup Anthology\". You can use any mods including NF."
+msgstr ""
+
+#. Autumn 2026 Beatmap Spotlights
+msgctxt "medal 364"
+msgid "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
+msgstr ""
