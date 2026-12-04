@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 23:36+0000\n"
+"PO-Revision-Date: 2026-12-04 01:36+0000\n"
 "Last-Translator: AndiTafel <andittafel@gmail.com>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -158,7 +158,7 @@ msgstr "{playerCount, plural, one {# Spieler} other {# Spieler}}"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# Ranked Beatmap} other {# Ranked Beatmaps}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
@@ -841,6 +841,8 @@ msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Erkunde Lösungen, hinterlasse Kommentare und schlage Beatmaps zu jeder "
+"Medaille in osu! vor, alles an einem Ort!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
@@ -1224,7 +1226,7 @@ msgstr ""
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "Loved Beatmaps"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
@@ -1531,6 +1533,8 @@ msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai-Rankings ist ein Ort mit alternativen Ranglisten für osu!-Medaillen, "
+"Ranked Beatmaps und mehr!"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
@@ -1664,7 +1668,7 @@ msgstr ""
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr ""
+msgstr "Ranked Beatmaps"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
