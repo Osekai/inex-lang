@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-04 18:02+0000\n"
-"Last-Translator: RAiMEi_BOTTliUM <pettobotoruleiming@gmail.com>\n"
+"Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ja/>\n"
 "Language: ja\n"
@@ -14,22 +14,22 @@ msgstr ""
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
-msgstr "任意のビートマップ、modで500コンボ以上を達成する。"
+msgstr "任意のビートマップ、任意のmodで500コンボ以上を達成する。"
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
-msgstr "任意のビートマップ、modで750コンボ以上を達成する。"
+msgstr "任意のビートマップ、任意のmodで750コンボ以上を達成する。"
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
-msgstr "任意のビートマップ、modで1,000コンボ以上を達成する。"
+msgstr "任意のビートマップ、任意のmodで1,000コンボ以上を達成する。"
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
-msgstr "任意のビートマップ、modで2,000コンボ以上を達成する。"
+msgstr "任意のビートマップ、任意のmodで2,000コンボ以上を達成する。"
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
@@ -416,6 +416,8 @@ msgid ""
 "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -423,6 +425,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -430,6 +434,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -437,6 +443,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -444,6 +452,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -451,6 +461,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Supremacy
 msgctxt "medal 61"
@@ -458,6 +470,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Absolution
 msgctxt "medal 62"
@@ -465,6 +479,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Totality
 msgctxt "medal 63"
@@ -472,6 +488,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -479,6 +497,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Building Steam
 msgctxt "medal 65"
@@ -486,6 +506,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -493,6 +515,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -500,6 +524,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -507,6 +533,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -514,6 +542,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Aberration
 msgctxt "medal 70"
@@ -521,6 +551,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. My First Don
 msgctxt "medal 71"
@@ -528,6 +560,8 @@ msgid ""
 "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -535,6 +569,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -542,6 +578,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -549,6 +587,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -556,6 +596,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -563,6 +605,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. The Godfather
 msgctxt "medal 77"
@@ -570,6 +614,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -577,6 +623,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -585,6 +633,9 @@ msgid ""
 "without using EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをパスする。\n"
+"<solution-note advice>failしてはいけません</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -592,6 +643,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -599,6 +652,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -606,6 +661,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -613,6 +670,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -620,6 +679,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -627,6 +688,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -634,6 +697,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. First Steps
 msgctxt "medal 87"
@@ -641,6 +706,8 @@ msgid ""
 "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -648,6 +715,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -655,6 +724,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -662,6 +733,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -669,6 +742,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -676,6 +751,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -683,6 +760,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Maniac
 msgctxt "medal 94"
@@ -690,6 +769,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをパスする。"
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -697,6 +778,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -704,6 +787,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Big Drums
 msgctxt "medal 97"
@@ -711,6 +796,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -718,6 +805,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -725,6 +814,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -732,6 +823,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -739,6 +832,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -746,6 +841,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -753,6 +850,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -760,6 +859,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -767,6 +868,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -774,6 +877,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Addicted
 msgctxt "medal 107"
@@ -781,6 +886,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Quickening
 msgctxt "medal 108"
@@ -788,6 +895,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Supersonic
 msgctxt "medal 109"
@@ -795,6 +904,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -802,6 +913,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Keystruck
 msgctxt "medal 111"
@@ -809,6 +922,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>1</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Keying In
 msgctxt "medal 112"
@@ -816,6 +931,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>2</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -823,6 +940,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>3</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -830,6 +949,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>4</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -837,6 +958,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>5</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -844,6 +967,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>6</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Step Up
 msgctxt "medal 117"
@@ -851,6 +976,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>7</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -858,6 +985,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"EZ/NF/HT modsを使用せずに、任意の<star-rating>8</star-rating>（mod適用後）"
+"ranked mapをPFCする。"
 
 #. Finality
 msgctxt "medal 119"
@@ -2357,17 +2486,17 @@ msgstr ""
 #. Daily Sprout
 msgctxt "medal 336"
 msgid "Achieve a 1-day streak in Daily Challenge."
-msgstr ""
+msgstr "デイリーチャレンジで1日連続記録を達成する。"
 
 #. Weekly Sapling
 msgctxt "medal 337"
 msgid "Achieve a 7-day streak in Daily Challenge."
-msgstr ""
+msgstr "デイリーチャレンジで7日連続記録を達成する。"
 
 #. Monthly Shrub
 msgctxt "medal 338"
 msgid "Achieve a 30-day streak in Daily Challenge."
-msgstr ""
+msgstr "デイリーチャレンジで30日連続記録を達成する。"
 
 #. Gear Shift
 msgctxt "medal 339"
