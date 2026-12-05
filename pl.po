@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-05 13:36+0000\n"
-"Last-Translator: axermnok <miyobit@gmail.com>\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -488,7 +488,7 @@ msgstr ""
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "Sugestie Beatmap"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -628,7 +628,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Ukończono <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -1221,7 +1221,7 @@ msgstr ""
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "Wyloguj"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
