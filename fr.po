@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 05:01+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-05 05:25+0000\n"
+"Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -832,7 +832,7 @@ msgstr "Explorer les classements d'osu!"
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgstr ""
 "Explorez notre archive des versions d'osu!, datant de 2007 jusqu'à "
-"aujourd'hui!"
+"aujourd'hui !"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -856,7 +856,7 @@ msgstr "Explorer les médailles"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Info supplémentaire"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
@@ -1387,7 +1387,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Plus récents"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
@@ -1477,7 +1477,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Plus anciens"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
@@ -1795,36 +1795,36 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Réponses"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Répondre"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
-msgstr ""
+msgstr "Signaler"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "Signaler le commentaire de {reportedUsername}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "Signaler {songTitle}"
 
 #: templates/page.php:148
 msgid "report a bug"
-msgstr ""
+msgstr "signaler un bug"
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:117
 msgid "Report a bug"
-msgstr ""
+msgstr "Signaler un bug"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "Signaler un bug avec {readableType}"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
@@ -1842,7 +1842,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Sauvegarder"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
@@ -2513,7 +2513,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Votre bio peut contenir {maxLength} caractères au plus"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
@@ -2521,7 +2521,7 @@ msgstr ""
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr ""
+msgstr "Votre profil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
