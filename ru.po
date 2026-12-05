@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 20:36+0000\n"
-"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
+"PO-Revision-Date: 2026-12-05 21:48+0000\n"
+"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -483,7 +483,6 @@ msgid "archived by <0/>"
 msgstr "архивировано <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
-#, fuzzy
 msgid "archiver unknown"
 msgstr "архивист неизвестен"
 
@@ -2426,7 +2425,7 @@ msgid ""
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
 "Мы работали над переписыванием всего сайта с нуля, и сейчас новая версия "
-"поддерживает Медали, Рейтинги и Награды!"
+"поддерживает медали, рейтинги и награды!"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
