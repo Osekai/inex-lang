@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 01:16+0000\n"
-"Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 05:25+0000\n"
+"Last-Translator: Eto <mack.jpop@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -996,6 +996,9 @@ msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"¿Tienes ideas para una función que podría ir aquí, alguna sugerencia para "
+"mejorar la interfaz o simplemente quieres saludar? ¡Nos encantaría "
+"escucharte!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1144,7 +1147,7 @@ msgstr "Escribe una respuesta"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Donadores Históricos"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
@@ -1197,7 +1200,7 @@ msgstr "Cargar Más"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr "¿cargar más?"
+msgstr "¿Cargar más?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
@@ -1217,7 +1220,7 @@ msgstr "Cargando..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr "Iniciar sesión"
+msgstr "Iniciar Sesión"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
@@ -1280,7 +1283,7 @@ msgstr "Mappers"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Mapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
@@ -2392,7 +2395,7 @@ msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "¡Bienvenido(a) de vuelta a Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
