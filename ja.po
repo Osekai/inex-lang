@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
+"PO-Revision-Date: 2026-12-05 15:36+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -1489,7 +1489,7 @@ msgstr "アーカイブの{title}にて"
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr "{titlePossessive}のプロフィールにて"
+msgstr "{title}のプロフィールにて"
 
 #: views/archive.php:122
 msgid "On This Day"
