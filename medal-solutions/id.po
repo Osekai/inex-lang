@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 01:20+0000\n"
-"Last-Translator: Weblate Admin <archie@untone.uk>\n"
+"PO-Revision-Date: 2026-12-05 07:42+0000\n"
+"Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
 "Language: id\n"
@@ -48,7 +48,7 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
-"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
 "beatmap \"Video Game Pack vol. 1\". Kamu boleh menggunakan mod apa pun, "
 "termasuk NF."
 
@@ -58,6 +58,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Rhythm Game Pack vol. 1\". Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -68,6 +71,12 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-"
 "luv-my-computer-friends.gif\">"
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Internet! Pack vol. 1\" lmao. Kamu boleh menggunakan mod apa pun, "
+"termasuk NF.\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
@@ -75,6 +84,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Anime Pack vol. 1\" uwu. Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
@@ -82,6 +94,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Video Game Pack vol. 2\". Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
@@ -89,6 +104,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Anime Pack vol. 2\". <...<. Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
@@ -96,6 +114,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Tangkap 20.000 buah. Halaman profil kamu di situs web osu! akan menampilkan "
+"berapa banyak buah yang sudah kamu tangkap sejauh ini."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -106,6 +126,12 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Video Game Pack vol. 3\". Kamu boleh menggunakan mod apa pun, "
+"termasuk NF.\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -114,6 +140,10 @@ msgid ""
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"Dapatkan lima peringkat S (atau SS) pada map yang berbeda dalam waktu 24 jam."
+"\n"
+"<solution-note advice> Peringkat S Perak (S+) dan SS Perak (SS+), yang "
+"diperoleh pada saat menggunakan HD or FL, juga ikut dihitung.</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -122,6 +152,11 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Dapatkan peringkat D dengan skor di atas 100.000, lalu dapatkan peringkat A "
+"atau lebih baik pada map yang sama dalam rentang waktu 24 jam dari skor yang "
+"pertama.\n"
+"<solution-note advice>Mod-mod pengurang kesulitan boleh digunakan.</solution-"
+"note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -143,6 +178,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Internet! Pack vol. 1\" roflcopter. Kamu boleh menggunakan mod apa "
+"pun, termasuk NF."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -150,6 +188,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Rhythm Game Pack vol. 2\". Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. 5,000 Plays
 msgctxt "medal 20"
@@ -157,6 +198,8 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Capai tolok ukur 5.000 permainan. Halaman profil kamu di situs web osu! akan "
+"menampilkan berapa banyak jumlah permainan kamu sejauh ini."
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -164,6 +207,8 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Capai tolok ukur 15.000 permainan. Halaman profil kamu di situs web osu! "
+"akan menampilkan berapa banyak jumlah permainan kamu sejauh ini."
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -171,6 +216,8 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Capai tolok ukur 25.000 permainan. Halaman profil kamu di situs web osu! "
+"akan menampilkan berapa banyak jumlah permainan kamu sejauh ini."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -178,6 +225,8 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Tangkap 200.000 buah. Halaman profil kamu di situs web osu! akan menampilkan "
+"berapa banyak buah yang sudah kamu tangkap sejauh ini."
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
@@ -185,6 +234,8 @@ msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Tangkap 2.000.000 buah. Halaman profil kamu di situs web osu! akan "
+"menampilkan berapa banyak buah yang sudah kamu tangkap sejauh ini."
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
@@ -192,6 +243,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 3\" ^_^. You can use any mods including NF."
 msgstr ""
+"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"beatmap \"Anime Pack vol. 3\" ^_^. Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Rhythm Game Pack vol.3
 msgctxt "medal 26"
@@ -199,6 +253,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 3\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"beatmap \"Rhythm Game Pack vol. 3\". Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Internet! Pack vol.3
 msgctxt "medal 27"
@@ -206,6 +263,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 3\" XD. You can use any mods including NF."
 msgstr ""
+"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"beatmap \"Internet! Pack vol. 3\" XD. Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. 50,000 Plays
 msgctxt "medal 28"
@@ -213,6 +273,8 @@ msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Capai tolok ukur 50.000 permainan. Halaman profil kamu di situs web osu! "
+"akan menampilkan berapa banyak jumlah permainan kamu sejauh ini."
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -220,6 +282,8 @@ msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Tabuh drum sebanyak 30.000 kali. Halaman profil kamu di situs web osu! akan "
+"menampilkan berapa banyak drum yang kamu tabuh sejauh ini."
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
@@ -227,6 +291,8 @@ msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Tabuh drum sebanyak 300.000 kali. Halaman profil kamu di situs web osu! akan "
+"menampilkan berapa banyak drum yang kamu tabuh sejauh ini."
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
@@ -234,6 +300,8 @@ msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
 msgstr ""
+"Tabuh drum sebanyak 3.000.000 kali. Halaman profil kamu di situs web osu! "
+"akan menampilkan berapa banyak drum yang kamu tabuh sejauh ini."
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
@@ -241,6 +309,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 4\" OwO. You can use any mods including NF."
 msgstr ""
+"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"beatmap \"Anime Pack vol. 4\" OwO. Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Rhythm Game Pack vol.4
 msgctxt "medal 35"
@@ -248,6 +319,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"beatmap \"Rhythm Game Pack vol. 4\". Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Internet! Pack vol.4
 msgctxt "medal 36"
@@ -255,6 +329,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
 msgstr ""
+"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"beatmap \"Internet! Pack vol. 4\" Holy Guacamole. Kamu boleh menggunakan mod "
+"apa pun, termasuk NF."
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
@@ -262,6 +339,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
+"beatmap \"Video Game Pack vol. 4\". Kamu boleh menggunakan mod apa pun, "
+"termasuk NF."
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -272,6 +352,11 @@ msgid ""
 "osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal "
 "beforehand.</stable-difference>"
 msgstr ""
+"Dapatkan peringkat D pada map mana pun dengan skor di atas 100.000. <br>Kamu "
+"tidak boleh menggunakan mod apa pun.\n"
+"<stable-difference>Di osu! stable, kamu harus membuka medali <a href="
+"\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> "
+"terlebih dulu.</stable-difference>"
 
 #. Challenge Accepted
 msgctxt "medal 39"
@@ -289,7 +374,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr ""
+msgstr "PFC map mana pun dengan akurasi kurang dari 85%."
 
 #. Jackpot
 msgctxt "medal 41"
@@ -298,11 +383,16 @@ msgid ""
 "identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other difficulty "
 "reduction mods are allowed."
 msgstr ""
+"Tuntaskan map dengan skor di atas 100.000 yang semua digitnya sama persis ("
+"mis. 222.222 / 7.777.777 / 99.999.999). NF dan mod-mod pengurang kesulitan "
+"lainnya boleh digunakan."
 
 #. Quick Draw
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
 msgstr ""
+"Jadilah pemain pertama yang mengirimkan skor pada map Ranked atau Qualified "
+"mana pun."
 
 #. Obsessed
 msgctxt "medal 43"
@@ -1887,6 +1977,11 @@ msgid ""
 "<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-"
 "bad.gif\">"
 msgstr ""
+"Tabuh drum sebanyak 30.000.000 kali. Halaman profil kamu di situs web osu! "
+"akan menampilkan berapa banyak drum yang kamu tabuh sejauh ini..\n"
+"\n"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\""
+">"
 
 #. Catch 20,000,000 fruits
 msgctxt "medal 292"
@@ -2097,33 +2192,23 @@ msgstr ""
 "termasuk NF."
 
 #. Project Loved: Winter 2022
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 315"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2022\". You can use any mods including NF."
 msgstr ""
-"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Video Game Pack vol. 1\". Kamu boleh menggunakan mod apa pun, "
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Winter 2022\". Kamu boleh menggunakan mod apa pun, "
 "termasuk NF."
 
 #. Project Loved: Spring 2023
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 316"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2023\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Video Game Pack vol. 1\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Project Loved: Spring 2023\". Kamu boleh menggunakan mod apa pun, "
 "termasuk NF."
 
 #. Resurgence
@@ -2217,18 +2302,13 @@ msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 msgstr ""
 
 #. Project Loved: Summer 2023
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 325"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Summer 2023\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Video Game Pack vol. 1\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Project Loved: Summer 2023\". Kamu boleh menggunakan mod apa pun, "
 "termasuk NF."
 
 #. Festive Fever
