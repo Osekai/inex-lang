@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 05:45+0000\n"
+"PO-Revision-Date: 2026-12-05 05:47+0000\n"
 "Last-Translator: Eto <mack.jpop@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
@@ -170,6 +170,8 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Alcanza las 5,000 Plays. En tu perfil de la web de osu! podrás ver cuántas "
+"plays tienes hasta ahora."
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -177,6 +179,8 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Alcanza las 15,000 Plays. En tu perfil de la web de osu! podrás ver cuántas "
+"plays tienes hasta ahora."
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -184,6 +188,8 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Alcanza las 25.000 Plays. En tu perfil de la web de osu! podrás ver cuántas "
+"plays tienes hasta ahora."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -191,6 +197,8 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Atrapa 200.000 frutas. En tu perfil de la web de osu! podrás ver cuántas "
+"frutas has atrapado hasta ahora."
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
