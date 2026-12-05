@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 04:36+0000\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -46,17 +46,17 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
-"{count, plural, one {Earn <0>#</0> Значок} few {Earn <0>#</0> Значка} many "
-"{Earn <0>#</0> Значков} other {Earn <0>#</0> Значков}}"
+"{count, plural, one {Получить <0>#</0> награду} few {Получить <0>#</0> "
+"награды} many {Получить <0>#</0> наград} other {Получить <0>#</0> наград}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
-"{count, plural, one {Получить <0>#</0> SS Ранк} few {Получить <0>#</0> SS "
-"Ранка} many {Получить <0>#</0> SS Ранков} other {Получить <0>#</0> SS "
-"Ранков}}"
+"{count, plural, one {Получить <0>#</0> SS ранг} few {Получить <0>#</0> SS "
+"ранга} many {Получить <0>#</0> SS рангов} other {Получить <0>#</0> SS "
+"рангов}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -77,6 +77,7 @@ msgstr ""
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
+#, fuzzy
 msgid "{duration} ago"
 msgstr "{duration} назад"
 
@@ -1705,6 +1706,8 @@ msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"Пожалуйста, выберите раздел страницы, на котором вы столкнулись с проблемой! "
+"Если не можете, просто укажите «Ничего» и попытайтесь описать ошибку."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
