@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 06:55+0000\n"
-"Last-Translator: qnn <srygloo@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 11:36+0000\n"
+"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -225,6 +225,9 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Cette liste contient <0>{maxAdoption}</0> sur  "
+"<1>#</1> utilisateur qui a cette médaille.} other {Cette liste contient "
+"<0>{maxAdoption}</0> sur les <1>#</1> utilisateurs qui ont cette médaille.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
@@ -374,7 +377,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Ajouter un point dans la chronologie"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -457,7 +460,7 @@ msgstr ""
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "art réalisé par {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
@@ -507,7 +510,7 @@ msgstr "Beatmaps"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "Dans le meilleur cas vous serez traité <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -548,15 +551,15 @@ msgstr "Catégorie"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "Changer de médaille favorite"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Changer le thème"
 
 #: views/archive.php:188
 msgid "Changelog"
-msgstr ""
+msgstr "Journal des modifications"
 
 #: views/home.php:52
 msgid ""
@@ -569,12 +572,16 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Jetez un oeil à Osekai Profiles ! Proposant des statistiques, médailles, "
+"objectifs, chronologies, et bien plus encore pour chaque utilisateur osu!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Jetez un oeil à la page Osekai Profiles de {username}! Comprenant des "
+"statistiques, médailles, objectifs, chronologie et bien plus encore !"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
@@ -604,7 +611,7 @@ msgstr "Fermer"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Club"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -625,7 +632,7 @@ msgstr "Règles de la communauté"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Compact"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
@@ -633,7 +640,7 @@ msgstr "Complété"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Complété <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -706,7 +713,7 @@ msgstr "Date d'obtention"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Date de publication"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
@@ -1543,10 +1550,13 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai a toujours été en développement depuis 2019, et a connu beaucoup de "
+"personnes talentueuses travaillant dessus au fil des années ! Nous avons "
+"essayé de lister tout le monde qui a contribué ici."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX est la prochaine génération d'Osekai. En savoir plus"
 
 #: views/licences.php:80
 msgid ""
@@ -1556,17 +1566,19 @@ msgstr ""
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Rankings • Le meilleur classement alternatif pour osu!"
 
 #: views/rankings_home.php:14
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings est un endroit pour trouver des classements alternatifs pour "
+"les médailles osu!, les maps ranked, et bien plus encore !"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, sorti {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
@@ -1596,7 +1608,7 @@ msgstr "Performance"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Choisissez une médaille favorite"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -2123,7 +2135,7 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Chronologie"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
