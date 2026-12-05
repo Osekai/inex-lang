@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 13:36+0000\n"
-"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 15:36+0000\n"
+"Last-Translator: axermnok <miyobit@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -251,15 +251,15 @@ msgstr ""
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "Osiągnięto <0/>"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> skomentował medal"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> skomentował wersję w Archiwum"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
@@ -277,7 +277,7 @@ msgstr "<0/> odpowiedział na twój komentarz"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage}%</0> użytkowników"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
@@ -349,7 +349,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "Dodaj beatmapę"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
@@ -367,7 +367,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Dodaj punkt na osi czasu"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -375,7 +375,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Dodano użytkownika do rankingu"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
@@ -387,7 +387,7 @@ msgstr "Także znany/a jako {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "Ewentualnie, możesz mi też wysłać e-mail na archie@untone.uk"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
@@ -420,7 +420,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "zarchiwizowane przez {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
@@ -441,12 +441,12 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Czy na pewno chcesz usunąć ten wpis?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "około {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
@@ -541,7 +541,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "Zmień ulubiony medal"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
@@ -585,11 +585,11 @@ msgstr "Klasyczne/Aplikacje Eclipse"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Kliknij tutaj, aby sprawdzić, jakie informacje są przesyłane."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "zamknij"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
@@ -599,15 +599,15 @@ msgstr "Zamknij"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Klub"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Kolumna"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "Już wkrótce!"
 
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
@@ -624,7 +624,7 @@ msgstr "Kompaktowy"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Ukończono"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
@@ -632,7 +632,7 @@ msgstr "Ukończono <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Potwierdź"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
@@ -640,23 +640,23 @@ msgstr "Kontakt"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Kontynuuj"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "Skopiowano link do banera!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "skopiowano!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Kopiuj"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Skopiuj link"
 
 #: views/home.php:142
 msgid "Core Contributors"
@@ -664,15 +664,15 @@ msgstr "Główni kontrybutorzy"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr "Państwo"
+msgstr "Kraj"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr "Państwo <0/>"
+msgstr "Kraj <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Ranking krajowy"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -693,7 +693,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
@@ -701,11 +701,11 @@ msgstr "Data osiągnięcia"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Data opublikowania"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Domyślnie"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -717,23 +717,23 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Usuń"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Usuń cel"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Usunąć ten baner?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Usunąć ten cel?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Czy chcesz usunąć ten punkt na osi czasu?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
@@ -742,15 +742,15 @@ msgstr ""
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "Opis"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Odrzuć"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Czy chcesz odrzucić wprowadzone zmiany?"
 
 #: views/404.php:28
 msgid ""
@@ -765,11 +765,11 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Pobierz"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Pobierz z serwerów Osekai"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
@@ -1001,7 +1001,7 @@ msgstr ""
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Cześć! Chcesz się ze mną skontaktować?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1018,7 +1018,7 @@ msgstr "strona główna"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Jak bardzo jest to dla Ciebie ważne?"
 
 #: views/home.php:189
 msgid "How to help"
@@ -1026,7 +1026,7 @@ msgstr "Jak pomóc"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Jak były Twoje wrażenia z korzystania z {readableType}?"
 
 #: views/404.php:26
 msgid ""
@@ -1165,7 +1165,7 @@ msgstr "pokaż więcej?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "ładowanie"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
@@ -2040,6 +2040,9 @@ msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Najszybszym sposobem jest dołączenie do <0>serwera Osekai na Discordzie</0> "
+"lub skontaktowanie się ze mną (Tanza) bezpośrednio na Discordzie pod nickiem "
+"@tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2197,7 +2200,7 @@ msgstr "Nazwa użytkownika lub ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "użytkownicy"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
@@ -2258,7 +2261,7 @@ msgstr ""
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Wyświetl na osu!"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2292,6 +2295,8 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Śledzimy jedynie około 80 tys. graczy, więc pozycje poniżej #{rankCutoff} "
+"nie są dokładne"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
@@ -2356,7 +2361,7 @@ msgstr "Witamy w"
 
 #: views/archive.php:91
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Witamy w <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
@@ -2376,7 +2381,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Co się stało?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
@@ -2388,7 +2393,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Jaki masz pomysł?"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
@@ -2438,7 +2443,7 @@ msgstr "Nie masz jeszcze tego medalu."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Nie masz żadnych powiadomień!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
@@ -2456,7 +2461,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Aby wyświetlić ten ranking, musisz się zalogować!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
