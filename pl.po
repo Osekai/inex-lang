@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 09:36+0000\n"
-"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 13:36+0000\n"
+"Last-Translator: axermnok <miyobit@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -263,7 +263,7 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> skomentował Twój profil"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
