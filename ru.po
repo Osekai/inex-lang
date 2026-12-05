@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-05 01:16+0000\n"
-"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
+"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -62,14 +62,17 @@ msgstr ""
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# день после выхода)} many {(# дня после выхода)} other "
+"{(# дней после выхода)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# день} many {# дня} other {# дней}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr ""
+"{downloads, plural, one {# загрузка} many {# загрузки} other {# загрузок}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
@@ -86,7 +89,7 @@ msgstr "{got}/{total} получено"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# час} many {# часа} other {# часов}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
@@ -97,7 +100,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# карта} many {# карты} other {# карт}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
