@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 00:36+0000\n"
-"Last-Translator: Alfie <cosmoere@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
 "Language: fi\n"
@@ -447,7 +447,7 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Haluatko varmasti poistaa tämän postauksen?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
@@ -551,7 +551,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Vaihda teemaa"
 
 #: views/archive.php:188
 msgid "Changelog"
@@ -616,7 +616,7 @@ msgstr ""
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "Kommentit"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
@@ -1069,11 +1069,11 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Liittyi (Osekai)"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Liittyi (osu!)"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
@@ -2140,7 +2140,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Tuntematon Käyttäjä"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2152,7 +2152,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Käyttäjä"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
