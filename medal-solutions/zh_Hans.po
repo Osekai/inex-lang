@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-05 04:36+0000\n"
-"Last-Translator: CloneWith <clonewith@qq.com>\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/medal-solutions/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -14,22 +14,22 @@ msgstr ""
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "在任意谱面达到至少 500 连击，可以使用模组。"
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "在任意谱面达到至少 750 连击，可以使用模组。"
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "在任意谱面达到至少 1,000 连击，可以使用模组。"
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "在任意谱面达到至少 2,000 连击，可以使用模组。"
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
@@ -41,7 +41,8 @@ msgctxt "medal 7"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Video Game Pack vol. 1” 所有谱面的任意难度取得成绩，你可以使用包括 "
+"NF 在内的任意模组。"
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
@@ -1205,7 +1206,7 @@ msgstr ""
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "SS <i>James Portland - Sky [Master]</i>。"
 
 #. B-Rave
 msgctxt "medal 193"
@@ -1819,7 +1820,7 @@ msgstr ""
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
-msgstr ""
+msgstr "你猜"
 
 #. Deliberation
 msgctxt "medal 285"
@@ -2533,4 +2534,4 @@ msgstr ""
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
 msgid "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
-msgstr ""
+msgstr "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
