@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-04 19:36+0000\n"
-"Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 01:20+0000\n"
+"Last-Translator: Weblate Admin <archie@untone.uk>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
 "Language: id\n"
@@ -124,13 +124,6 @@ msgid ""
 msgstr ""
 
 #. Non-stop Dancer
-#, fuzzy
-#| msgctxt "medal 17"
-#| msgid ""
-#| "Pass <i>Yoko Ishida - paraparaMAX I</i> with over 3,000,000 score.\n"
-#| "<solution-note advice>No-Fail is <b>not</b> allowed.</solution-note>\n"
-#| "<solution-note>In lazer, you must pass with over 100,000 score in lazer "
-#| "scoring.</solution-note>"
 msgctxt "medal 17"
 msgid ""
 "Pass <i>Yoko Ishida - paraparaMAX I</i> with over 100,000 score.\n"
