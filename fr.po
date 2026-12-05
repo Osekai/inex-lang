@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 05:47+0000\n"
+"PO-Revision-Date: 2026-12-05 06:01+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
@@ -738,7 +738,7 @@ msgstr "Supprimer cet objectif ?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Supprimer cet élément chronologique ?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
@@ -747,7 +747,7 @@ msgstr "En cours de suppression"
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "Description"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
@@ -765,7 +765,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Accompli"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
@@ -1134,7 +1134,7 @@ msgstr "Laisser une réponse"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Anciens donateurs"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
@@ -1167,6 +1167,8 @@ msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"Essayons de ne pas trop nous en faire. Jetez un œil à nos autres pages ci-"
+"dessous et voyons si nous pouvons trouver ce que vous cherchez."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
