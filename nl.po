@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 15:36+0000\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -1164,13 +1164,15 @@ msgstr "laten we je terug op het goede spoor brengen!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "Laten we je terug op het goede pad sturen."
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Laten we nog niet opgeven. Neem een kijkje naar wat van onze pagina's "
+"beneden."
 
 #: views/404.php:29
 msgid ""
