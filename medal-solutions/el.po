@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"PO-Revision-Date: 2026-12-05 18:36+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -43,7 +43,7 @@ msgstr ""
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
-"Κάνε PFC οποιαδήποτε δυσκολία του <i>Chatmonchy - Make Up! Make Up!</i>."
+"Κάνε PFC σε οποιαδήποτε δυσκολία του <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -383,7 +383,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr "Κάνε PFC οποιοδήποτε beatmap με ακρίβεια μικρότερη από 85%."
+msgstr "Κάνε PFC σε οποιοδήποτε beatmap με ακρίβεια μικρότερη από 85%."
 
 #. Jackpot
 msgctxt "medal 41"
