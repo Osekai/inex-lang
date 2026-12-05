@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 04:45+0000\n"
+"PO-Revision-Date: 2026-12-05 05:25+0000\n"
 "Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/medal-solutions/zh_Hans/>\n"
@@ -114,6 +114,9 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"获得一次分数高于 100,000 的 D 评价，然后在此次游玩的 24 小时内，"
+"在同一张图上获得 A 及以上的评价。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -280,7 +283,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr ""
+msgstr "以不高于 85% 准确率完美全连（PFC）通过任意谱面。"
 
 #. Jackpot
 msgctxt "medal 41"
@@ -289,11 +292,13 @@ msgid ""
 "identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other difficulty "
 "reduction mods are allowed."
 msgstr ""
+"以 100,000 以上分数通过谱面，其中分数的每一位数字都相同（如 222,222 / "
+"7,777,777 / 99,999,999）。可以使用 NF 及其他降低难度的模组。"
 
 #. Quick Draw
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
-msgstr ""
+msgstr "在任意上架或过审谱面上第一个提交分数。"
 
 #. Obsessed
 msgctxt "medal 43"
@@ -302,6 +307,9 @@ msgid ""
 "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
 "count as a play.</solution-note>"
 msgstr ""
+"在 24 小时内重试一张谱面不少于 100 次，然后通过该谱面。\n"
+"<br><solution-note>每次“重试”得分必须不低于 10,000，才算做有效游玩"
+"。</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -350,83 +358,91 @@ msgstr ""
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "任意游戏模式的表现分排名达到 50,000 及以上。"
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "任意游戏模式的表现分排名达到 10,000 及以上。"
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "任意游戏模式的表现分排名达到 5,000 及以上。"
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "任意游戏模式的表现分排名达到 1,000 及以上。"
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "以 100 以上连击数通过任意上架的 mania 模式谱面。"
 
 #. Rising Star
 msgctxt "medal 55"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Constellation Prize
 msgctxt "medal 56"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Building Confidence
 msgctxt "medal 57"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Insanity Approaches
 msgctxt "medal 58"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. These Clarion Skies
 msgctxt "medal 59"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Above and Beyond
 msgctxt "medal 60"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Supremacy
 msgctxt "medal 61"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Absolution
 msgctxt "medal 62"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Totality
 msgctxt "medal 63"
@@ -434,6 +450,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -441,6 +459,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Building Steam
 msgctxt "medal 65"
@@ -448,6 +468,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -455,6 +477,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -462,6 +486,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -469,6 +495,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -476,6 +504,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Aberration
 msgctxt "medal 70"
@@ -483,62 +513,72 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. My First Don
 msgctxt "medal 71"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Not Even Trying
 msgctxt "medal 73"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Face Your Demons
 msgctxt "medal 74"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. The Demon Within
 msgctxt "medal 75"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Drumbreaker
 msgctxt "medal 76"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. The Godfather
 msgctxt "medal 77"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -547,111 +587,129 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。\n"
+"<solution-note advice>别失败了</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Zesty Disposition
 msgctxt "medal 81"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Hyperdash ON!
 msgctxt "medal 82"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. It's Raining Fruit
 msgctxt "medal 83"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Fruit Ninja
 msgctxt "medal 84"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Dreamcatcher
 msgctxt "medal 85"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Lord of the Catch
 msgctxt "medal 86"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. First Steps
 msgctxt "medal 87"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. No Normal Player
 msgctxt "medal 88"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Impulse Drive
 msgctxt "medal 89"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Hyperspeed
 msgctxt "medal 90"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Ever Onwards
 msgctxt "medal 91"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Another Surpassed
 msgctxt "medal 92"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Extra Credit
 msgctxt "medal 93"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Maniac
 msgctxt "medal 94"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -659,6 +717,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -666,6 +726,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Big Drums
 msgctxt "medal 97"
@@ -673,6 +735,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -680,6 +744,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -687,6 +753,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -694,6 +762,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -701,6 +771,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -708,6 +780,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -715,6 +789,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -722,6 +798,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -729,6 +807,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -736,6 +816,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Addicted
 msgctxt "medal 107"
@@ -743,6 +825,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Quickening
 msgctxt "medal 108"
@@ -750,6 +834,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Supersonic
 msgctxt "medal 109"
@@ -757,6 +843,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -764,6 +852,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Keystruck
 msgctxt "medal 111"
@@ -771,6 +861,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>1</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Keying In
 msgctxt "medal 112"
@@ -778,6 +870,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>2</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -785,6 +879,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>3</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -792,6 +888,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>4</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -799,6 +897,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>5</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -806,6 +906,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>6</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Step Up
 msgctxt "medal 117"
@@ -813,6 +915,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>7</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -820,72 +924,74 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>8</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Finality
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
-msgstr ""
+msgstr "<b>只</b>使用 SD 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
-msgstr ""
+msgstr "<b>只</b>使用 PF 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
-msgstr ""
+msgstr "<b>只</b>使用 HR 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
-msgstr ""
+msgstr "<b>只</b>使用 DT 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
-msgstr ""
+msgstr "<b>只</b>使用 NC 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
-msgstr ""
+msgstr "<b>只</b>使用 HD 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
-msgstr ""
+msgstr "<b>只</b>使用 FL 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
-msgstr ""
+msgstr "<b>只</b>使用 EZ 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
-msgstr ""
+msgstr "<b>只</b>使用 NF 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
-msgstr ""
+msgstr "<b>只</b>使用 HT 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
-msgstr ""
+msgstr "<b>只</b>使用 SO 通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Perseverance
 msgctxt "medal 132"
@@ -1004,7 +1110,7 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "使用以下模组完美全连（PFC）通过任意谱面。"
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
@@ -1107,7 +1213,7 @@ msgstr ""
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "在任意谱面中获得 50 个 50 判定。"
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1283,6 +1389,7 @@ msgctxt "medal 204"
 msgid ""
 "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 msgstr ""
+"通过 <i>sakuraburst - cherry blossoms explode across the dying horizon</i>。"
 
 #. Summer 2018 Beatmap Spotlights
 msgctxt "medal 205"
@@ -1350,7 +1457,7 @@ msgstr ""
 #. Inundate
 msgctxt "medal 216"
 msgid "Pass <i>tieff - Waterflow</i> with 85%+ accuracy, using the mod below."
-msgstr ""
+msgstr "使用下列模组，以 85%+ 准确率通过 <i>tieff - Waterflow</i>。"
 
 #. Not Bluffing
 msgctxt "medal 217"
@@ -1811,17 +1918,17 @@ msgstr ""
 #. Not Again
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i> with exactly 1 miss and 99%+ accuracy."
-msgstr ""
+msgstr "以刚好 1 个 Miss 及 99%+ 准确率通过 <i>ARForest - Regret.</i>。"
 
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
-msgstr ""
+msgstr "以 92%+ 准确率通过 <i>Yooh - RPG [Divinity]</i>。"
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr ""
+msgstr "以 98%+ 准确率通过 <i>meganeko - Feral [Veracious]</i>。"
 
 #. MUZZ Pack
 msgctxt "medal 284"
@@ -1902,7 +2009,7 @@ msgstr ""
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
 msgid "Don't guess"
-msgstr ""
+msgstr "别猜了"
 
 #. Omoi Pack
 msgctxt "medal 295"
@@ -2145,6 +2252,8 @@ msgid ""
 "<solution-note advice>Remember to enable storyboard and enjoy the experience!"
 "</solution-note>"
 msgstr ""
+"以 75%+ 准确率通过 <i>KNOWER - Time Traveler</i>。\n"
+"<solution-note advice>记得启用故事板体验一下！</solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
@@ -2302,36 +2411,36 @@ msgstr ""
 #. Daily Sprout
 msgctxt "medal 336"
 msgid "Achieve a 1-day streak in Daily Challenge."
-msgstr ""
+msgstr "完成一天每日挑战。"
 
 #. Weekly Sapling
 msgctxt "medal 337"
 msgid "Achieve a 7-day streak in Daily Challenge."
-msgstr ""
+msgstr "连续完成 7 天每日挑战。"
 
 #. Monthly Shrub
 msgctxt "medal 338"
 msgid "Achieve a 30-day streak in Daily Challenge."
-msgstr ""
+msgstr "连续完成 30 天每日挑战。"
 
 #. Gear Shift
 msgctxt "medal 339"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using any of the lazer "
 "mods below."
-msgstr ""
+msgstr "使用下列任意 lazer 模组通过任意上架/过审/社区喜爱/达标谱面。"
 
 #. Game Night
 msgctxt "medal 340"
 msgid "Complete a map with any Fun mod enabled."
-msgstr ""
+msgstr "使用任意娱乐 (Fun) 模组完成谱面。"
 
 #. Deciduous Arborist
 msgctxt "medal 341"
 msgid ""
 "Achieve a 30-day streak (or higher) in Daily Challenge, break it, and then "
 "start a new streak."
-msgstr ""
+msgstr "连续完成 30 天（及以上）的每日挑战，打破连续记录，然后重新开始。"
 
 #. Pioneer
 msgctxt "medal 342"
@@ -2458,11 +2567,19 @@ msgid ""
 "scores! This medal is client-side, so your game must load this screen fully "
 "for the medal to be granted.</solution-note>"
 msgstr ""
+"在不少于 4 位玩家的多人房间中，成为唯一全连（FC）的玩家。\n"
+"\n"
+"<solution-note>谱面状态无所谓，坟场 (Graveyard) 中的图也可以使用。 "
+"</solution-note>\n"
+"\n"
+"<solution-note "
+"important>一定要等到结算屏幕显示分数才行！该成就是客户端触发的，因此只有在游"
+"戏完全加载该屏幕后，才能获得这个成就。</solution-note>"
 
 #. Cyclone
 msgctxt "medal 354"
 msgid "Reach 477 spins per minute on a spinner."
-msgstr ""
+msgstr "在旋转转盘时转速达到 477 转/分。"
 
 #. Hamster Wheel
 msgctxt "medal 355"
@@ -2472,11 +2589,13 @@ msgid ""
 "<solution-note important>Make sure that \"Rotate Cursor when dragging\" is "
 "enabled in settings.</solution-note>"
 msgstr ""
+"在任意菜单中按住鼠标左键旋转光标，直到手臂累坏。\n"
+"<solution-note important>确认在设置中启用了“拖动时旋转光标”。</solution-note>"
 
 #. Courier Catapult
 msgctxt "medal 356"
 msgid "Drag and \"throw\" any notification to the left."
-msgstr ""
+msgstr "拖拽任意通知，并将其向左边“抛”出去。"
 
 #. Waning Memory
 msgctxt "medal 357"
