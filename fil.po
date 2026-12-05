@@ -1,23 +1,29 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-05 09:36+0000\n"
+"Last-Translator: paraliyzed_evo <paraliyzedevo@gmail.com>\n"
+"Language-Team: Filipino <http://weblate.untone.uk/projects/osekai-inex/web/"
+"fil/>\n"
 "Language: fil\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 "
+"|| n % 10 == 6 || n % 10 == 9);\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: views/badges.php:15
 msgid ", +{count} more"
-msgstr ""
+msgstr ", +{count} pa"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(hindi natagpuan ang teksto ng lisensya)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(sa araw ng paglabas!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
@@ -27,6 +33,8 @@ msgstr ""
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"{bannerName} tuluyan nang mawawala, at anumang link papunta rito ay hindi na "
+"gagana."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -58,15 +66,15 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr ""
+msgstr "{duration} ago"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} more"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} nakuha"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
@@ -99,15 +107,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · {percentage}% ng mga gumagamit ay mayroon nito"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · nakamit {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
-msgstr ""
+msgstr "{medalName} video"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
