@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 05:01+0000\n"
+"PO-Revision-Date: 2026-12-05 05:25+0000\n"
 "Last-Translator: Luong Xuan Phong <xuanphongofficial@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -188,18 +188,19 @@ msgstr "{userCount, plural, other {# người dùng (+{earnedCount})}}"
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, other {# người dùng}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, other {<0>{percentage}%</0> người dùng · # người dùng}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
-msgstr ""
+msgstr "{userCount, plural, other {<0>#</0> người dùng}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
