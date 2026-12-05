@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 06:01+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-05 06:55+0000\n"
+"Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -621,7 +621,7 @@ msgstr "Commentaires"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "Règles de la communauté"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
@@ -698,7 +698,7 @@ msgstr "Actuellement sélectionné"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
