@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:02+0000\n"
-"Last-Translator: AndiTafel <andittafel@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"Last-Translator: Kathrin Seibert <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
 "Language: de\n"
@@ -131,12 +131,16 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {# Medaille bis Du den {clubRank}% Club erreichst!} "
+"other {# Medaillen bis Du den {clubRank}% Club erreichst!}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> Medaille bis <1/> <2/>} other {<0>#</0> "
+"Medaillen bis <1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
@@ -161,6 +165,9 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Keine Medaillen erhalten, während # neue "
+"Medaille veröffentlicht wurde} other {Keine Medaillen erhalten, während # "
+"neue Medaillen veröffentlicht wurden}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -173,6 +180,8 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
 msgstr ""
+"{replayCount, plural, one {# angeschautes Replay} other {# angeschaute "
+"Replays}}"
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
@@ -184,29 +193,33 @@ msgstr "{stdevHours, plural, one {# Stunde} other {# Stunden}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# Abonnent} other {# Abonnenten}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# Benutzer(+{earnedCount})} other {# "
+"Benutzer(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, one {# Benutzer} other {# Benutzer}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage}%</0> aller Benutzer · # user} other "
+"{<0>{percentage}%</0> aller Benutzer · # users}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
-msgstr ""
+msgstr "{userCount, plural, one {<0>#</0> Benutzer} other {<0>#</0> Benutzer}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
@@ -214,10 +227,13 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Diese Liste enthält <0>{maxAdoption}</0> von <1>#</"
+"1> Benutzer, der diese Medaille besitzt.} other {Diese Liste enthält "
+"<0>{maxAdoption}</0> von <1>#</1> Benutzern, die diese Medaille besitzenl.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# Stunde} other {# Stunden}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
@@ -233,6 +249,9 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {Archivierung von einer <0>#</0> osu! Version "
+"seit {oldestYear} bis heute} other {Archivierung von <0>#</0> osu! Versionen "
+"seit {oldestYear} bis heute}}"
 
 #: views/profiles.php:57
 #, fuzzy
@@ -497,7 +516,7 @@ msgstr "Beatmaps"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "Im besten Fall wirst Du an Positiion <0/> bearbeitet"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -542,7 +561,7 @@ msgstr "Lieblingsmedaille ändern"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Thema ändern"
 
 #: views/archive.php:188
 msgid "Changelog"
@@ -553,8 +572,8 @@ msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
-"Sieh dir all Abzeichen in ganz osu! an, welche Spieler sie besitzen und wann "
-"sie sie erhalten haben!"
+"Sieh Dir alle Abzeichen in ganz osu! an, welche Spieler sie besitzen und "
+"wann sie sie erhalten haben!"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -582,7 +601,7 @@ msgstr "Deine schlechtesten Scores werden überprüft..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Klassisch/Eclipse Apps"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
@@ -600,7 +619,7 @@ msgstr "Schließen"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Club"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -698,11 +717,11 @@ msgstr "Datum"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Erreicht am"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Veröffentlicht am"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
@@ -758,6 +777,8 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Keine Sorge, wir sind für dich da. Entdecke untenstehend einige unserer "
+"beliebtesten Bereiche und finde zurück auf den richtigen Weg."
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -786,7 +807,7 @@ msgstr "Bild hierher ziehen"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Zum Hochladen ablegen?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -830,7 +851,7 @@ msgstr "Erkunde unser Archiv an osu!-Versionen, von 2007 bis heute!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Erkunde Snapshots"
 
 #: views/home.php:36
 msgid ""
@@ -842,15 +863,15 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Erkunde die Abzeichen von osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Erkunde die Medaillen"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Zusatzinformationen"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
@@ -858,89 +879,91 @@ msgstr "Lieblingsmedaille"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Feature-Anfragen / Sonstiges Feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Feedback gesendet!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Wenigste Spieler zuerst"
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filter"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Finde ein Profil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Wir suchen die beste Übereinstimmung für dich..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Wir suchen deine unbeliebtesten Medaillen..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "erstmals erreicht vor <0>2 Jahren</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Zuerst erreicht von"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "erstmals verliehen am {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Erstmals verliehen am {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Folge uns!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Spaß wartet auf dich!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Spielmodus"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "Sammle zuerst 60 Medaillen, dann können wir dir einige zeigen!"
 
 #: views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Erhalte vertiefende Einblicke in dein osu!-Profil, entdecke deinen Werdegang "
+"in einer Zeitleiste und setze dir Ziele für die Zukunft!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Gib Feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Gib Feedback zu {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Global"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Globaler Rang"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Ziele"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -949,30 +972,41 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Ziele helfen dir dabei, deinen Fortschritt in osu! im Blick zu behalten, von "
+"der Anzahl deiner Medaillen und pp bis zu Abzeichen und Rang. Wähle einen "
+"Ziel-Typ aus, lege einen Zielwert fest und klicke auf \"Hinzufügen\", wir "
+"halten deinen Fortschritt auf dem neuesten Stand und markieren dein Ziel als "
+"erreicht, sobald du es geschafft hast!"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Du hast eine Version die uns fehlt? Schick sie uns!"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Hast du eine alte osu!-Version?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Hast du eine osu!-Version die wir noch nicht haben? Schick uns einen Link "
+"und wir werfen einen Blick darauf. Gib bitte so viele Informationen wie "
+"möglich dazu an, woher die Version stammt!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"Hast du Ideen für neue Funktionen, Vorschläge zur Verbesserung der "
+"Benutzeroberfläche oder möchtest du einfach nur Hallo sagen? Wir freuen uns "
+"von dir zu hören!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Verstanden"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
