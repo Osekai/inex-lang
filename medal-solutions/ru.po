@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 01:16+0000\n"
-"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
-"Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/medal-"
-"solutions/ru/>\n"
+"PO-Revision-Date: 2026-12-05 01:20+0000\n"
+"Last-Translator: Weblate Admin <archie@untone.uk>\n"
+"Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -122,12 +122,6 @@ msgstr ""
 "width=\"250\">"
 
 #. S-Ranker
-#, fuzzy
-#| msgctxt "medal 15"
-#| msgid ""
-#| "Get five S (or SS) ranks on different maps within 24 hours.\n"
-#| "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
-#| "done when using HD or FL) also work.</solution-note>"
 msgctxt "medal 15"
 msgid ""
 "Get five S (or SS) ranks on different maps within 24 hours.\n"
@@ -150,13 +144,6 @@ msgstr ""
 "<solution-note advice>Облегчающие моды разрешены.</solution-note>"
 
 #. Non-stop Dancer
-#, fuzzy
-#| msgctxt "medal 17"
-#| msgid ""
-#| "Pass <i>Yoko Ishida - paraparaMAX I</i> with over 3,000,000 score.\n"
-#| "<solution-note advice>No-Fail is <b>not</b> allowed.</solution-note>\n"
-#| "<solution-note>In lazer, you must pass with over 100,000 score in lazer "
-#| "scoring.</solution-note>"
 msgctxt "medal 17"
 msgid ""
 "Pass <i>Yoko Ishida - paraparaMAX I</i> with over 100,000 score.\n"
@@ -348,18 +335,6 @@ msgstr ""
 "medal=Most%20Improved\">Most Improved</a>.</stable-difference>"
 
 #. Challenge Accepted
-#, fuzzy
-#| msgctxt "medal 39"
-#| msgid ""
-#| "Pass any approved map with an A rank or higher.\n"
-#| "<stable-difference>In osu! stable, you usually don't need to get an A "
-#| "rank, but this is only in certain situations, and we aren't sure why.</"
-#| "stable-difference>\n"
-#| "<stable-difference>If you encounter a situation where a score that "
-#| "should've got you the medal didn't, <a href=\"https://discord.com/"
-#| "channels/639515567233171476/1237885713979146362\">please join here</a> "
-#| "and show us so that we can potentially understand it better.</stable-"
-#| "difference>"
 msgctxt "medal 39"
 msgid ""
 "Pass any Approved map with an A rank or higher.\n"
@@ -375,10 +350,10 @@ msgstr ""
 "<stable-difference>В osu! stable обычно не требуется A ранг, но только в "
 "определённых ситуациях, и мы не совем уверены, почему.</stable-difference>\n"
 "<stable-difference>Если вы были уверены, что должны были получить медаль, но "
-"не получили, <a href=\"https://discord.com/channels/"
-"639515567233171476/1237885713979146362\">пожалуйста, зайдите сюда</a> и "
-"напишите об этом нам, чтобы мы могли изучить ситуацию и понять решение "
-"медали лучше.</stable-difference>"
+"не получили, <a href="
+"\"https://discord.com/channels/639515567233171476/1237885713979146362\""
+">пожалуйста, зайдите сюда</a> и напишите об этом нам, чтобы мы могли изучить "
+"ситуацию и понять решение медали лучше.</stable-difference>"
 
 #. Stumbler
 msgctxt "medal 40"
@@ -386,13 +361,6 @@ msgid "PFC any map with less than 85% accuracy."
 msgstr "Сделайте PFC на любой карте с точностью ниже 85%."
 
 #. Jackpot
-#, fuzzy
-#| msgctxt "medal 41"
-#| msgid ""
-#| "Pass a map with a score above 100,000, where every digit of the score is "
-#| "identical (222,222 / 7,777,777 / 99,999,999 / etc).\n"
-#| "<solution-note>Difficulty reduction mods, including NF, are allowed.</"
-#| "solution-note>"
 msgctxt "medal 41"
 msgid ""
 "Complete a map with a score above 100,000 where every digit of the score is "
@@ -404,9 +372,6 @@ msgstr ""
 "<solution-note>Облегчающие моды, включая NF, разрешены.</solution-note>"
 
 #. Quick Draw
-#, fuzzy
-#| msgctxt "medal 42"
-#| msgid "Be the first to submit a score on any ranked or qualified map."
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
 msgstr ""
@@ -501,19 +466,11 @@ msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr "Достигните ранга 1,000 по pp в любом режиме."
 
 #. Twin Perspectives
-#, fuzzy
-#| msgctxt "medal 54"
-#| msgid "Pass any ranked mania map with 100 combo or more."
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
 msgstr "Пассните любую карту в osu!mania с 100 комбо и выше."
 
 #. Rising Star
-#, fuzzy
-#| msgctxt "medal 55"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 55"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -523,11 +480,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Constellation Prize
-#, fuzzy
-#| msgctxt "medal 56"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 56"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -537,11 +489,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Building Confidence
-#, fuzzy
-#| msgctxt "medal 57"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 57"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -551,11 +498,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Insanity Approaches
-#, fuzzy
-#| msgctxt "medal 58"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 58"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -565,11 +507,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. These Clarion Skies
-#, fuzzy
-#| msgctxt "medal 59"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 59"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -579,11 +516,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Above and Beyond
-#, fuzzy
-#| msgctxt "medal 60"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 60"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -593,11 +525,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Supremacy
-#, fuzzy
-#| msgctxt "medal 61"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 61"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -607,11 +534,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Absolution
-#, fuzzy
-#| msgctxt "medal 62"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 62"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -621,123 +543,78 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Totality
-#, fuzzy
-#| msgctxt "medal 63"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 63"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Business As Usual
-#, fuzzy
-#| msgctxt "medal 64"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 64"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Building Steam
-#, fuzzy
-#| msgctxt "medal 65"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 65"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Moving Forward
-#, fuzzy
-#| msgctxt "medal 66"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 66"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Paradigm Shift
-#, fuzzy
-#| msgctxt "medal 67"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 67"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Anguish Quelled
-#, fuzzy
-#| msgctxt "medal 68"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 68"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Never Give Up
-#, fuzzy
-#| msgctxt "medal 69"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 69"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Aberration
-#, fuzzy
-#| msgctxt "medal 70"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 70"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. My First Don
-#, fuzzy
-#| msgctxt "medal 71"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 71"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -747,11 +624,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Katsu Katsu Katsu
-#, fuzzy
-#| msgctxt "medal 72"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 72"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -761,11 +633,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Not Even Trying
-#, fuzzy
-#| msgctxt "medal 73"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 73"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -775,11 +642,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Face Your Demons
-#, fuzzy
-#| msgctxt "medal 74"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 74"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -789,11 +651,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. The Demon Within
-#, fuzzy
-#| msgctxt "medal 75"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 75"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -803,11 +660,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Drumbreaker
-#, fuzzy
-#| msgctxt "medal 76"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 76"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -817,11 +669,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. The Godfather
-#, fuzzy
-#| msgctxt "medal 77"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 77"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -831,11 +678,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Rhythm Incarnate
-#, fuzzy
-#| msgctxt "medal 78"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 78"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -845,12 +687,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. A Slice Of Life
-#, fuzzy
-#| msgctxt "medal 79"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods.\n"
-#| "<solution-note advice>dont fail</solution-note>"
 msgctxt "medal 79"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -862,11 +698,6 @@ msgstr ""
 "<solution-note advice>не проиграйте</solution-note>"
 
 #. Dashing Ever Forward
-#, fuzzy
-#| msgctxt "medal 80"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 80"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -876,11 +707,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Zesty Disposition
-#, fuzzy
-#| msgctxt "medal 81"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 81"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -890,11 +716,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Hyperdash ON!
-#, fuzzy
-#| msgctxt "medal 82"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 82"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -904,11 +725,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. It's Raining Fruit
-#, fuzzy
-#| msgctxt "medal 83"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 83"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -918,11 +734,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Fruit Ninja
-#, fuzzy
-#| msgctxt "medal 84"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 84"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -932,11 +743,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Dreamcatcher
-#, fuzzy
-#| msgctxt "medal 85"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 85"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -946,11 +752,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Lord of the Catch
-#, fuzzy
-#| msgctxt "medal 86"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 86"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -960,11 +761,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. First Steps
-#, fuzzy
-#| msgctxt "medal 87"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 87"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -974,11 +770,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. No Normal Player
-#, fuzzy
-#| msgctxt "medal 88"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 88"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -988,11 +779,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Impulse Drive
-#, fuzzy
-#| msgctxt "medal 89"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 89"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -1002,11 +788,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Hyperspeed
-#, fuzzy
-#| msgctxt "medal 90"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 90"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -1016,11 +797,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Ever Onwards
-#, fuzzy
-#| msgctxt "medal 91"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 91"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -1030,11 +806,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Another Surpassed
-#, fuzzy
-#| msgctxt "medal 92"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 92"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -1044,11 +815,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Extra Credit
-#, fuzzy
-#| msgctxt "medal 93"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 93"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -1058,11 +824,6 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Maniac
-#, fuzzy
-#| msgctxt "medal 94"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 94"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -1072,347 +833,222 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Keeping Time
-#, fuzzy
-#| msgctxt "medal 95"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 95"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. To Your Own Beat
-#, fuzzy
-#| msgctxt "medal 96"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 96"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Big Drums
-#, fuzzy
-#| msgctxt "medal 97"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 97"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Adversity Overcome
-#, fuzzy
-#| msgctxt "medal 98"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 98"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Demonslayer
-#, fuzzy
-#| msgctxt "medal 99"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 99"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Rhythm's Call
-#, fuzzy
-#| msgctxt "medal 100"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 100"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Time Everlasting
-#, fuzzy
-#| msgctxt "medal 101"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 101"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. The Drummer's Throne
-#, fuzzy
-#| msgctxt "medal 102"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 102"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Sweet And Sour
-#, fuzzy
-#| msgctxt "medal 103"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 103"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Reaching The Core
-#, fuzzy
-#| msgctxt "medal 104"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 104"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Clean Platter
-#, fuzzy
-#| msgctxt "medal 105"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 105"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Between The Rain
-#, fuzzy
-#| msgctxt "medal 106"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 106"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Addicted
-#, fuzzy
-#| msgctxt "medal 107"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 107"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Quickening
-#, fuzzy
-#| msgctxt "medal 108"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 108"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Supersonic
-#, fuzzy
-#| msgctxt "medal 109"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 109"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Dashing Scarlet
-#, fuzzy
-#| msgctxt "medal 110"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 110"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Keystruck
-#, fuzzy
-#| msgctxt "medal 111"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 111"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Keying In
-#, fuzzy
-#| msgctxt "medal 112"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 112"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Hyperflow
-#, fuzzy
-#| msgctxt "medal 113"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 113"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Breakthrough
-#, fuzzy
-#| msgctxt "medal 114"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 114"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Everything Extra
-#, fuzzy
-#| msgctxt "medal 115"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 115"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Level Breaker
-#, fuzzy
-#| msgctxt "medal 116"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 116"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Step Up
-#, fuzzy
-#| msgctxt "medal 117"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 117"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Behind The Veil
-#, fuzzy
-#| msgctxt "medal 118"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 118"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Finality
-#, fuzzy
-#| msgctxt "medal 119"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
@@ -1421,11 +1057,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Perfectionist
-#, fuzzy
-#| msgctxt "medal 120"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
@@ -1434,11 +1065,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Rock Around The Clock
-#, fuzzy
-#| msgctxt "medal 121"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
@@ -1447,11 +1073,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Time And A Half
-#, fuzzy
-#| msgctxt "medal 122"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
@@ -1460,11 +1081,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Sweet Rave Party
-#, fuzzy
-#| msgctxt "medal 123"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
@@ -1473,11 +1089,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Blindsight
-#, fuzzy
-#| msgctxt "medal 124"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
@@ -1486,11 +1097,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Are You Afraid Of The Dark?
-#, fuzzy
-#| msgctxt "medal 125"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
@@ -1499,11 +1105,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Dial It Right Back
-#, fuzzy
-#| msgctxt "medal 126"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
@@ -1512,11 +1113,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Risk Averse
-#, fuzzy
-#| msgctxt "medal 127"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
@@ -1525,11 +1121,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Slowboat
-#, fuzzy
-#| msgctxt "medal 128"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
@@ -1538,11 +1129,6 @@ msgstr ""
 "используя <b>только</b> указанный мод."
 
 #. Burned Out
-#, fuzzy
-#| msgctxt "medal 131"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
@@ -1561,17 +1147,6 @@ msgid "PFC any map that is 7+ minutes long."
 msgstr "Сделайте PFC на карте длительностью 7+ минут."
 
 #. Time Dilation
-#, fuzzy
-#| msgctxt "medal 134"
-#| msgid ""
-#| "Pass any map that is 8 minutes or longer (after mods), using either of "
-#| "the specified mods.\n"
-#| "NF is not allowed, but all other difficulty reducing mods are.\n"
-#| "<solution-note advice>This means the map must be at least 12 minutes "
-#| "before DT/NC is applied.</solution-note>\n"
-#| "<solution-note>Make sure you are looking at the map's drain time and not "
-#| "the total runtime! You can see a map's drain time by hovering your mouse "
-#| "over the runtime on the map's beatmap page.</solution-note>"
 msgctxt "medal 134"
 msgid ""
 "Pass any map that is 8 minutes or longer (after mods), using either of the "
@@ -1586,34 +1161,23 @@ msgstr ""
 "Пассните любую карту на 8 минут и дольше (после модов), используя указанные "
 "моды.\n"
 "NF не разрешён, но остальные облегчающие моды использовать можно.\n"
-"<solution-note advice>Карта должна длится от 12 минут до применения DT/NC. </"
-"solution-note>\n"
+"<solution-note advice>Карта должна длится от 12 минут до применения DT/NC. "
+"</solution-note>\n"
 "<solution-note>Убедитесь, что смотрите на игровое время (drain time), а не "
 "всю длительность карты! Игровое время можно узнать, наведясь курсором на "
 "длительность карты на сайте.</solution-note>"
 
 #. Just One Second
-#, fuzzy
-#| msgctxt "medal 135"
-#| msgid "Pass any map with AR8.5+, using the mods specified."
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods below."
 msgstr "Пассните любую карту с AR8.5+, используя указанные моды."
 
 #. Afterimage
-#, fuzzy
-#| msgctxt "medal 136"
-#| msgid "Pass any map, using only the mods specified."
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
 msgstr "Пассните любую карту, используя только указанные моды."
 
 #. To The Core
-#, fuzzy
-#| msgctxt "medal 137"
-#| msgid ""
-#| "Pass any map that contains 'Nightcore' in the title or artist name, using "
-#| "either of the mods specified."
 msgctxt "medal 137"
 msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
@@ -1623,17 +1187,11 @@ msgstr ""
 "исполнителя, используя указанные моды."
 
 #. Prepared
-#, fuzzy
-#| msgctxt "medal 138"
-#| msgid "PFC any map, using the mods specified."
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
 msgstr "Сделайте PFC на любой карте, используя указанные моды."
 
 #. Eclipse
-#, fuzzy
-#| msgctxt "medal 139"
-#| msgid "Pass any map, using the mods specified."
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
 msgstr "Пассните любую карту, используя указанные моды."
@@ -1653,17 +1211,6 @@ msgstr ""
 "после модов, в которой количество нот и слайдеров одинаково."
 
 #. Tunnel Vision
-#, fuzzy
-#| msgctxt "medal 141"
-#| msgid ""
-#| "Pass any ranked, loved, or approved map, using FL, without getting 200+ "
-#| "combo.\n"
-#| "<solution-note advice>Difficulty reducing mods are allowed.</solution-"
-#| "note>\n"
-#| "<solution-note>For whatever map you decide to do this on, the sum of the "
-#| "number of circles, double the number of sliders, and triple the number of "
-#| "spinners must be at least 400. Only god knows why this is a requirement.</"
-#| "solution-note>"
 msgctxt "medal 141"
 msgid ""
 "Pass any Ranked, Loved, or Approved map, using FL, without getting 200+ "
@@ -1695,33 +1242,16 @@ msgstr ""
 "используя указанные моды."
 
 #. Up For The Challenge
-#, fuzzy
-#| msgctxt "medal 143"
-#| msgid "PFC a map with AR10+, OD10+ and HP10+."
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
 msgstr "Сделайте PFC на карте с AR10+, OD10+ и HP10+."
 
 #. Lights Out
-#, fuzzy
-#| msgctxt "medal 144"
-#| msgid "Pass any map, using the mods specified."
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
 msgstr "Пассните любую карту, используя указанные моды."
 
 #. Unstoppable
-#, fuzzy
-#| msgctxt "medal 145"
-#| msgid ""
-#| "Pass any map, using DTHR, that is at least AR10, OD10, and HP10 with only "
-#| "HR, and at least 240BPM with DT.\n"
-#| "<solution-note advice><b>DT rate change IS ALLOWED</b> in osu!lazer, as "
-#| "long as the above criteria is met after the rate change is applied.</"
-#| "solution-note>\n"
-#| "<solution-note>The map in question must be at least AR7.2, OD7.2, HP7.2, "
-#| "and at least 160BPM before mods. You must use the mods specified; other "
-#| "mods such as HD are also allowed.</solution-note>"
 msgctxt "medal 145"
 msgid ""
 "Pass any map, using DTHR, that is at least AR10, OD10, and HP10 with only "
@@ -1735,25 +1265,14 @@ msgid ""
 msgstr ""
 "Пассните любую карту с DTHR, на которой будет как минимум AR10, OD10 и HP10 "
 "только с HR, и как минимум 240BPM с DT.\n"
-"<solution-note advice><b>Изменение скорости через тонкую настройку в osu!"
-"lazer РАЗРЕШЕНО</b>, если вышеуказанные критерии будут соблюдены.</solution-"
-"note>\n"
+"<solution-note advice><b>Изменение скорости через тонкую настройку в "
+"osu!lazer РАЗРЕШЕНО</b>, если вышеуказанные критерии будут соблюдены"
+".</solution-note>\n"
 "<solution-note>Карта должна иметь минимум AR7.2, OD7.2, HP7.2, и минимум "
 "160BPM до модов. Указанные моды обязательны к использованию; другие моды, "
 "например HD, также разрешены.</solution-note>"
 
 #. Is This Real Life?
-#, fuzzy
-#| msgctxt "medal 146"
-#| msgid ""
-#| "PFC any map, using DTHR, that is at least AR10, OD10, and HP10 with only "
-#| "HR, and at least 240BPM with DT.\n"
-#| "<solution-note advice><b>DT rate change IS ALLOWED</b> in osu!lazer, as "
-#| "long as the above criteria is met after the rate change is applied.</"
-#| "solution-note>\n"
-#| "<solution-note>The map in question must be at least AR7.2, OD7.2, HP7.2, "
-#| "and at least 160BPM before mods. You must use the mods specified; other "
-#| "mods such as HD are also allowed.</solution-note>"
 msgctxt "medal 146"
 msgid ""
 "PFC any map, using DTHR, that is at least AR10, OD10, and HP10 with only HR, "
@@ -1767,17 +1286,14 @@ msgid ""
 msgstr ""
 "Сделайте PFC на любой карте с DTHR, на которой будет как минимум AR10, OD10 "
 "и HP10 только с HR, и как минимум 240BPM с DT.\n"
-"<solution-note advice><b>Изменение скорости через тонкую настройку в osu!"
-"lazer РАЗРЕШЕНО</b>, если вышеуказанные критерии будут соблюдены.</solution-"
-"note>\n"
+"<solution-note advice><b>Изменение скорости через тонкую настройку в "
+"osu!lazer РАЗРЕШЕНО</b>, если вышеуказанные критерии будут соблюдены"
+".</solution-note>\n"
 "<solution-note>Карта должна иметь минимум AR7.2, OD7.2, HP7.2, и минимум "
 "160BPM до модов. Указанные моды обязательны к использованию; другие моды, "
 "например HD, также разрешены.</solution-note>"
 
 #. Camera Shy
-#, fuzzy
-#| msgctxt "medal 147"
-#| msgid "PFC any map, using the mods specified."
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
 msgstr "Сделайте PFC на любой карте, используя указанные моды."
@@ -1823,13 +1339,6 @@ msgstr ""
 "после модов, в которой количество нот и слайдеров одинаково."
 
 #. No Time To Spare
-#, fuzzy
-#| msgctxt "medal 152"
-#| msgid ""
-#| "PFC any map, using the mods specified, that is 30 seconds or shorter "
-#| "(after mods).\n"
-#| "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
-#| "note>"
 msgctxt "medal 152"
 msgid ""
 "PFC any map that is 30 seconds or shorter (after mods), using the mods "
@@ -1841,12 +1350,6 @@ msgstr ""
 "<br><solution-note advice>DT и NC можно менять между собой.</solution-note>"
 
 #. Sognare
-#, fuzzy
-#| msgctxt "medal 153"
-#| msgid ""
-#| "Pass <i>LeaF - Evanescent</i>, using the specified mods.\n"
-#| "<br><solution-note advice>Difficulty reduction mods, including NF, are "
-#| "allowed.</solution-note>"
 msgctxt "medal 153"
 msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
@@ -1857,13 +1360,6 @@ msgstr ""
 "note>"
 
 #. Realtor Extraordinaire
-#, fuzzy
-#| msgctxt "medal 154"
-#| msgid ""
-#| "PFC any difficulty of <i>cYsmix - House With Legs</i>, using the mods "
-#| "specified.\n"
-#| "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
-#| "note>"
 msgctxt "medal 154"
 msgid ""
 "PFC any difficulty of <i>cYsmix - House With Legs</i>, using the mods "
@@ -1900,12 +1396,6 @@ msgstr ""
 "после модов, в которой количество нот и слайдеров одинаково."
 
 #. Infinitesimal
-#, fuzzy
-#| msgctxt "medal 158"
-#| msgid ""
-#| "PFC any map, using the mods specified, that is CS7.8+ after mods.\n"
-#| "<solution-note advice>Using other mods (Like HDHR) is allowed.</solution-"
-#| "note>"
 msgctxt "medal 158"
 msgid ""
 "PFC any map that is CS7.8+ (after mods), using the mods below.\n"
@@ -1926,13 +1416,6 @@ msgstr ""
 "одинаково, минимум по 15 на каждую оценку."
 
 #. Impeccable
-#, fuzzy
-#| msgctxt "medal 160"
-#| msgid ""
-#| "Pass any map using the mods specified, that is <star-rating>4+</star-"
-#| "rating> after mods.\n"
-#| "<br><solution-note advice>DT and NC can be used interchangeably.</"
-#| "solution-note>"
 msgctxt "medal 160"
 msgid ""
 "Pass any map that is <star-rating>4+</star-rating> (after mods), using the "
@@ -1966,14 +1449,6 @@ msgid "Get 50 x 50's on any map."
 msgstr "Получите 50 оценок \"50\" на любой карте."
 
 #. Thrill of the Chase
-#, fuzzy
-#| msgctxt "medal 170"
-#| msgid ""
-#| "PFC any difficulty of <i>cYsmix - Classic Pursuit</i> that is <star-"
-#| "rating>2.5</star-rating> or higher (after mods), using both of the mods "
-#| "specified.\n"
-#| "<solution-note>DT and NC are interchangable, and using other mods "
-#| "alongside DT/NC (e.x. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgctxt "medal 170"
 msgid ""
 "PFC any difficulty of <i>cYsmix - Classic Pursuit</i> that is <star-"
@@ -1994,9 +1469,6 @@ msgstr ""
 "Получите 151 максимального комбо и 95%+ точности на <i>S3RL - Pika Girl</i>."
 
 #. You Can't Hide
-#, fuzzy
-#| msgctxt "medal 172"
-#| msgid "PFC any <star-rating>4+</star-rating> map, using the mods specified."
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
@@ -2010,14 +1482,6 @@ msgstr ""
 "Пассните <i>Helblinde - The Solace of Oblivion</i> с точностью 70% и выше."
 
 #. The Firmament Moves
-#, fuzzy
-#| msgctxt "medal 174"
-#| msgid ""
-#| "Pass any difficulty of <i>cYsmix - Moonlight Sonata</i>, using any "
-#| "combination of at least 3 of the 4 mods specified, that is <star-"
-#| "rating>3+</star-rating> after mods.\n"
-#| "<solution-note>You may do this on either mapset listed.</solution-note>\n"
-#| "<solution-note>In lazer, you must use all 4 mods.</solution-note>"
 msgctxt "medal 174"
 msgid ""
 "Pass any difficulty of <i>cYsmix - Moonlight Sonata</i> that is <star-"
@@ -2026,19 +1490,14 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
-"Пассните любую сложность <i>cYsmix - Moonlight Sonata</i> с SR <star-"
-"rating>3+</star-rating>(после модов), используя минимум 3 из 4 указанных "
-"модов в любой комбинации.\n"
+"Пассните любую сложность <i>cYsmix - Moonlight Sonata</i> с SR <star-rating>3"
+"+</star-rating>(после модов), используя минимум 3 из 4 указанных модов в "
+"любой комбинации.\n"
 "<solution-note>Это можно сделать на любой указанной карте.</solution-note>\n"
 "<solution-note>В osu!lazer обязательно использовать все 4 мода.</solution-"
 "note>"
 
 #. Too Fast, Too Furious
-#, fuzzy
-#| msgctxt "medal 175"
-#| msgid ""
-#| "Pass any difficulty of <i>cYsmix - Fright March</i>, with EITHER of the "
-#| "mods specified. HD can be used."
 msgctxt "medal 175"
 msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
@@ -2076,9 +1535,6 @@ msgstr ""
 "HR, DT, NC, and/or FL)."
 
 #. Spooked
-#, fuzzy
-#| msgctxt "medal 178"
-#| msgid "Pass any map with <=65% accuracy, using the mod specified."
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
 msgstr "Пассните любую карту с <=65% точности, используя указанный мод."
@@ -2145,11 +1601,6 @@ msgstr ""
 "конвертированных картах, в отличие от osu!lazer.</stable-difference>"
 
 #. Any%
-#, fuzzy
-#| msgctxt "medal 194"
-#| msgid ""
-#| "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
-#| "specified."
 msgctxt "medal 194"
 msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
@@ -2170,11 +1621,6 @@ msgstr ""
 "конвертированных картах, в отличие от osu!lazer.</stable-difference>"
 
 #. Under The Stars
-#, fuzzy
-#| msgctxt "medal 196"
-#| msgid ""
-#| "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - "
-#| "Journey</i>, using the mods specified."
 msgctxt "medal 196"
 msgid ""
 "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</"
@@ -2184,11 +1630,6 @@ msgstr ""
 "Journey</i>, используя указанные моды."
 
 #. Senseless
-#, fuzzy
-#| msgctxt "medal 197"
-#| msgid ""
-#| "Pass any difficulty of <i>Gourski x Himmes - Silence</i>, using the mod "
-#| "specified, that is <star-rating>4+</star-rating> after mods."
 msgctxt "medal 197"
 msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i> that is <star-"
@@ -2199,12 +1640,6 @@ msgstr ""
 "модов."
 
 #. Aeon
-#, fuzzy
-#| msgctxt "medal 199"
-#| msgid ""
-#| "PFC any map that was ranked <b>before or during</b> 2011, using the mods "
-#| "specified. The map must be at least <star-rating>4</star-rating> and at "
-#| "least 3 minutes long <b>after</b> mods."
 msgctxt "medal 199"
 msgid ""
 "PFC any map ranked <b>before or during</b> 2011, using the mods below. The "
@@ -2217,11 +1652,6 @@ msgstr ""
 "<b>после</b> модов."
 
 #. Upon The Wind
-#, fuzzy
-#| msgctxt "medal 200"
-#| msgid ""
-#| "Pass any difficulty on <i>Cranky - Hanaarashi</i>, using the mod "
-#| "specified, that is <star-rating>4+</star-rating> after mods."
 msgctxt "medal 200"
 msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
@@ -2236,11 +1666,6 @@ msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
 msgstr "Пассните Pass <i>Culprate & Au5 - Impulse</i> с точностью 70% и выше."
 
 #. Quick Maths
-#, fuzzy
-#| msgctxt "medal 202"
-#| msgid ""
-#| "Get exactly 34 misses on any difficulty of <i>Function Phantom - "
-#| "Variable<i>."
 msgctxt "medal 202"
 msgid ""
 "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable</"
@@ -2328,11 +1753,6 @@ msgid ""
 msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Inundate
-#, fuzzy
-#| msgctxt "medal 216"
-#| msgid ""
-#| "Pass <i>tieff - Waterflow</i> with with 85%+ accuracy, using the mod "
-#| "specified."
 msgctxt "medal 216"
 msgid "Pass <i>tieff - Waterflow</i> with 85%+ accuracy, using the mod below."
 msgstr ""
@@ -2340,10 +1760,6 @@ msgstr ""
 "указанные моды."
 
 #. Not Bluffing
-#, fuzzy
-#| msgctxt "medal 217"
-#| msgid ""
-#| "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods specified."
 msgctxt "medal 217"
 msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods below."
 msgstr ""
@@ -2351,11 +1767,6 @@ msgstr ""
 "моды."
 
 #. Eureka!
-#, fuzzy
-#| msgctxt "medal 218"
-#| msgid ""
-#| "PFC any difficulty on any map by song artist <i>The Flashbulb</i> that is "
-#| "<star-rating>4+</star-rating> after mods."
 msgctxt "medal 218"
 msgid ""
 "PFC any map with song artist <i>The Flashbulb</i> that is <star-rating>4+</"
@@ -2365,11 +1776,6 @@ msgstr ""
 "i>. SR карты должен быть <star-rating>4+</star-rating> после модов."
 
 #. Regicide
-#, fuzzy
-#| msgctxt "medal 219"
-#| msgid ""
-#| "PFC any difficulty on <i>Cranky - Chandelier - King</i> that is <star-"
-#| "rating>4+</star-rating> after mods."
 msgctxt "medal 219"
 msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
@@ -2379,20 +1785,14 @@ msgstr ""
 "карты должен быть <star-rating>4+</star-rating> после модов."
 
 #. Permadeath
-#, fuzzy
-#| msgctxt "medal 220"
-#| msgid ""
-#| "Pass any difficulty on <i>antiPLUR - One Life Left to Live</i>, using "
-#| "either of the specified mods, that is <star-rating>4+</star-rating> after "
-#| "mods."
 msgctxt "medal 220"
 msgid ""
 "Pass any difficulty of <i>antiPLUR - One Life Left to Live</i> that is <star-"
 "rating>4+</star-rating> (after mods), using either of the mods below."
 msgstr ""
 "Пассните любую сложность (после модов) на <i>antiPLUR - One Life Left to "
-"Live</i>, используя указанные моды. SR карты должен составлять <star-"
-"rating>4+</star-rating> ."
+"Live</i>, используя указанные моды. SR карты должен составлять <star-rating>4"
+"+</star-rating> ."
 
 #. The Future Is Now
 msgctxt "medal 221"
@@ -2404,11 +1804,6 @@ msgstr ""
 "''PLANETARY//200STEP'' Remix)</i> с точностью 70% и выше."
 
 #. Natural 20
-#, fuzzy
-#| msgctxt "medal 222"
-#| msgid ""
-#| "PFC any map that is <star-rating>5+</star-rating> after mods with a play "
-#| "in which your 300 count is a multiple of 20."
 msgctxt "medal 222"
 msgid ""
 "PFC any map that is <star-rating>5+</star-rating> (after mods) with a play "
@@ -2418,11 +1813,6 @@ msgstr ""
 "после модов так, чтобы количество оценок 300 делилось на 20 без остатка."
 
 #. Kaleidoscope
-#, fuzzy
-#| msgctxt "medal 223"
-#| msgid ""
-#| "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80% accuracy or "
-#| "higher, using the mods specified."
 msgctxt "medal 223"
 msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80%+ accuracy, using the "
@@ -2445,13 +1835,6 @@ msgstr ""
 "solution-note>"
 
 #. Valediction
-#, fuzzy
-#| msgctxt "medal 225"
-#| msgid ""
-#| "Pass <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
-#| "i> with 90% accuracy or higher.\n"
-#| "<br><solution-note advice>Difficulty reduction mods, including NF, are "
-#| "allowed.</solution-note>"
 msgctxt "medal 225"
 msgid ""
 "Complete <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
@@ -2603,11 +1986,6 @@ msgid ""
 msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Event Horizon
-#, fuzzy
-#| msgctxt "medal 242"
-#| msgid ""
-#| "Pass any ranked <star-rating>9</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 242"
 msgid ""
 "Pass any Ranked <star-rating>9</star-rating> map (after mods) without using "
@@ -2617,25 +1995,15 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Chosen
-#, fuzzy
-#| msgctxt "medal 243"
-#| msgid ""
-#| "PFC any ranked <star-rating>9</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 243"
 msgid ""
 "PFC any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>9</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>9"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Phantasm
-#, fuzzy
-#| msgctxt "medal 244"
-#| msgid ""
-#| "Pass any ranked <star-rating>10</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 244"
 msgid ""
 "Pass any Ranked <star-rating>10</star-rating> map (after mods) without using "
@@ -2645,18 +2013,13 @@ msgstr ""
 "rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Unfathomable
-#, fuzzy
-#| msgctxt "medal 245"
-#| msgid ""
-#| "PFC any ranked <star-rating>10</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 245"
 msgid ""
 "PFC any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>10</"
-"star-rating> (с учётом модов), не используя моды EZ/NF/HT."
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>10"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Camellia I
 msgctxt "medal 246"
@@ -2877,11 +2240,6 @@ msgstr ""
 "длительность карты на сайте.</solution-note>"
 
 #. Exquisite
-#, fuzzy
-#| msgctxt "medal 269"
-#| msgid ""
-#| "PFC two different <star-rating>3+</star-rating> maps back to back, using "
-#| "either of the mods specified."
 msgctxt "medal 269"
 msgid ""
 "PFC two different <star-rating>3+</star-rating> maps back to back, using "
@@ -2921,13 +2279,6 @@ msgstr ""
 "solution-note>"
 
 #. Tribulation
-#, fuzzy
-#| msgctxt "medal 272"
-#| msgid ""
-#| "Pass any map that you have 100+ playcount on and have not passed yet.\n"
-#| "<solution-note>Due to some coding weirdness, if you go to a map you have "
-#| "over 100 playcount on, and play that difficulty in a converted gamemode "
-#| "(e.x. a standard map on taiko), it will count.</solution-note>"
 msgctxt "medal 272"
 msgid ""
 "Pass any map that you have 100+ playcount on and have not passed yet.\n"
@@ -2942,14 +2293,6 @@ msgstr ""
 "карту со Standard в Taiko), медаль засчитается.</solution-note>"
 
 #. Right On Time
-#, fuzzy
-#| msgctxt "medal 273"
-#| msgid ""
-#| "Submit a score on <i>Kola Kid - timer</i> on the first minute of any hour "
-#| "(ex: 5:00pm, 6:00pm).\n"
-#| "<solution-note advice>A DT play will need to be started in the first half "
-#| "of XX:59, and the play must be submitted within the first minute of the "
-#| "hour (XX:00).</solution-note>"
 msgctxt "medal 273"
 msgid ""
 "Submit a score on <i>Kola Kid - timer</i> on the first minute of any hour "
@@ -2964,13 +2307,6 @@ msgstr ""
 "плей должен закончиться в первую минуту часа (XX:00).</solution-note>"
 
 #. Replica
-#, fuzzy
-#| msgctxt "medal 274"
-#| msgid ""
-#| "Get the same accuracy on two different difficulties of <i>Zekk - "
-#| "Duplication.</i>\n"
-#| "<solution-note>Plays must be on same mapset and same gamemode, and this "
-#| "can only be done on the beatmaps specified.</solution-note>"
 msgctxt "medal 274"
 msgid ""
 "Get the same accuracy on two different difficulties of <i>Zekk - "
@@ -2999,11 +2335,6 @@ msgstr ""
 "скорах.</solution-note>"
 
 #. Dead Center
-#, fuzzy
-#| msgctxt "medal 276"
-#| msgid ""
-#| "PFC any map that is <star-rating>3+</star-rating> after mods and has an "
-#| "equal amount of circles and sliders."
 msgctxt "medal 276"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
@@ -3025,11 +2356,6 @@ msgstr ""
 "используя указанные моды."
 
 #. Sanguine
-#, fuzzy
-#| msgctxt "medal 278"
-#| msgid ""
-#| "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
-#| "using the mod specified."
 msgctxt "medal 278"
 msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
@@ -3039,9 +2365,6 @@ msgstr ""
 "используя указанный мод."
 
 #. Not Again
-#, fuzzy
-#| msgctxt "medal 279"
-#| msgid "Pass <i>ARForest - Regret.</i>  with 1x Miss and 99%+ accuracy."
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i> with exactly 1 miss and 99%+ accuracy."
 msgstr "Пассните <i>ARForest - Regret.</i> с одним промахом 99%+ точности."
@@ -3062,13 +2385,6 @@ msgid "guess"
 msgstr "угадай"
 
 #. Deliberation
-#, fuzzy
-#| msgctxt "medal 285"
-#| msgid ""
-#| "PFC any ranked or loved map, with HT, that is <star-rating>6+</star-"
-#| "rating> after mods.\n"
-#| "<solution-note advice> Using additional mods (e.x. HTHR) is allowed.</"
-#| "solution-note>"
 msgctxt "medal 285"
 msgid ""
 "PFC any Ranked or Loved map, with HT, that is <star-rating>6+</star-rating> "
@@ -3078,15 +2394,10 @@ msgid ""
 msgstr ""
 "Сделайте PFC на любой карте со статусом \"Ranked\" или \"Loved\", с модом "
 "HT, и сложностью карты <star-rating>6+</star-rating> после модов.\n"
-"<solution-note advice> Дополнительные моды (например, HTHR) разрешены.</"
-"solution-note>"
+"<solution-note advice> Дополнительные моды (например, HTHR) разрешены"
+".</solution-note>"
 
 #. Lightless
-#, fuzzy
-#| msgctxt "medal 286"
-#| msgid ""
-#| "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the specified mod.\n"
-#| "<solution-note>You can do this in any mode.</solution-note>"
 msgctxt "medal 286"
 msgid ""
 "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the mod below.\n"
@@ -3096,14 +2407,6 @@ msgstr ""
 "<solution-note>Это можно сделать в любом режиме.</solution-note>"
 
 #. When You See It
-#, fuzzy
-#| msgctxt "medal 287"
-#| msgid ""
-#| "Pass any map by song artist \"xi\" with X7.27% accuracy (97.27%, 87.27%, "
-#| "etc.).\n"
-#| "<solution-note important>There is also an artist named \"Xi\", with a "
-#| "capital X -- that is a different person and their maps do not count for "
-#| "this medal.</solution-note>"
 msgctxt "medal 287"
 msgid ""
 "Pass any map with song artist <i>xi</i> with X7.27% accuracy (e.g. 97.27%, "
@@ -3115,8 +2418,8 @@ msgstr ""
 "Пассните любую карту с песней исполнителя \"xi\" с X7.27% точностью (97.27%, "
 "87.27% и т.д.).\n"
 "<solution-note important>Также есть исполнитель \"Xi\" с заглавной X -- это "
-"другой человек и карты с этим исполнителем не считаются для этой медали.</"
-"solution-note>"
+"другой человек и карты с этим исполнителем не считаются для этой медали"
+".</solution-note>"
 
 #. Vocaloid Pack
 msgctxt "medal 288"
@@ -3202,11 +2505,6 @@ msgstr ""
 "Все моды, включая NF, разрешены."
 
 #. Mortal Coils
-#, fuzzy
-#| msgctxt "medal 297"
-#| msgid ""
-#| "Pass any difficulty of the ranked mapsets of <i>Fleshgod Apocalypse - The "
-#| "Deceit</i> and <i>Fleshgod Apocalypse - The Violation</i>."
 msgctxt "medal 297"
 msgid ""
 "Pass any difficulty of the Ranked mapsets of <i>Fleshgod Apocalypse - The "
@@ -3216,11 +2514,6 @@ msgstr ""
 "<i>Fleshgod Apocalypse - The Violation</i> со статусом Ranked."
 
 #. Dark Familiarity
-#, fuzzy
-#| msgctxt "medal 298"
-#| msgid ""
-#| "PFC <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]</"
-#| "i>, using the mods specified."
 msgctxt "medal 298"
 msgid ""
 "PFC <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]</i>, "
@@ -3230,14 +2523,6 @@ msgstr ""
 "[Lumiere]</i>, используя указанные моды."
 
 #. Creator's Gambit
-#, fuzzy
-#| msgctxt "medal 299"
-#| msgid ""
-#| "Pass a Ranked, Qualified or Loved map that you have published or made a "
-#| "Guest Difficulty yourself.\n"
-#| "\n"
-#| "<solution-note>The guest difficulty must have the mapper stated on the "
-#| "beatmap page.</solution-note>"
 msgctxt "medal 299"
 msgid ""
 "Pass a Ranked, Qualified, or Loved map that you mapped yourself, either as "
@@ -3249,20 +2534,10 @@ msgstr ""
 "Пассните карту со статусом Ranked, Qualified или Loved, которую вы выложили "
 "или на которой у вас есть гостевая сложность.\n"
 "\n"
-"<solution-note>На странице карты гостевая сложность должна указывать маппера."
-"</solution-note>"
+"<solution-note>На странице карты гостевая сложность должна указывать маппера"
+".</solution-note>"
 
 #. Time Sink
-#, fuzzy
-#| msgctxt "medal 300"
-#| msgid ""
-#| "Pass both AWP's 2009 and Camo's 2021 mapsets of Alestorm - Keelhauled in "
-#| "that order, back-to-back.\n"
-#| "<solution-note advice>Difficulty reducing mods are allowed.</solution-"
-#| "note>\n"
-#| "<solution-note advice>You do not have to pass the AWPs mapset (as long as "
-#| "you have >10,000 score), but if you fail on Camos, you will have to "
-#| "restart the medal attempt from the beginning.</solution-note>"
 msgctxt "medal 300"
 msgid ""
 "Pass both AWP's 2009 and Camo's 2021 mapsets of <i>Alestorm - Keelhauled</"
@@ -3280,12 +2555,6 @@ msgstr ""
 "с начала.</solution-note>"
 
 #. Unseen Heights
-#, fuzzy
-#| msgctxt "medal 301"
-#| msgid ""
-#| "Pass any map that is 100*+ after mods.\n"
-#| "<solution-note advice>This medal is doable on converts, so long as the "
-#| "star rating of the convert is 100*+.</solution-note>"
 msgctxt "medal 301"
 msgid ""
 "Pass any map that is <star-rating>100+</star-rating> (after mods).\n"
@@ -3348,11 +2617,6 @@ msgstr ""
 "замапал, не для хоста мапсета.</solution-note>"
 
 #. Astronomic
-#, fuzzy
-#| msgctxt "medal 305"
-#| msgid ""
-#| "PFC any difficulty of any map by the artist <i>II-L</i> that is <star-"
-#| "rating>6+</star-rating> after mods."
 msgctxt "medal 305"
 msgid ""
 "PFC any map with song artist <i>II-L</i> that is <star-rating>6+</star-"
@@ -3496,18 +2760,13 @@ msgstr ""
 "Spring 2022\". Все моды, включая NF, разрешены."
 
 #. Project Loved: Winter 2022
-#, fuzzy
-#| msgctxt "medal 315"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Project "
-#| "Loved: Winter 2021\". You can use any mods including NF."
 msgctxt "medal 315"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2022\". You can use any mods including NF."
 msgstr ""
-"Поставьте скор на каждой сложности каждой карты в паке карт \"Project Loved: "
-"Winter 2022\". Все моды, включая NF, разрешены."
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Winter 2022\". Все моды, включая NF, разрешены."
 
 #. Project Loved: Spring 2023
 #, fuzzy
@@ -3559,18 +2818,6 @@ msgstr ""
 "<solution-note advice>Облегчающие моды разрешены.</solution-note>"
 
 #. Star Power
-#, fuzzy
-#| msgctxt "medal 320"
-#| msgid ""
-#| "SS any map without HR, then back to back, SS the any map with HR that is "
-#| "<star-rating>4+</star-rating> after mods. If you mess up at any point on "
-#| "the second map or retry the map partway through, you must restart the "
-#| "medal from the beginning.\n"
-#| "<solution-note>If you are trying to achieve this medal in Taiko, the map "
-#| "you play must have zero spinners or drumrolls.</solution-note>\n"
-#| "<solution-note>You may use any other difficulty increasing mods alongside "
-#| "NM/HR, but said mods must be present on both plays. For example, HD → "
-#| "HDHR works, but NM → HDHR does not.</solution-note>"
 msgctxt "medal 320"
 msgid ""
 "SS any map without HR, then, back-to-back, SS any map with HR that is <star-"
@@ -3590,16 +2837,10 @@ msgstr ""
 "<solution-note>Если вы пытаетесь получить эту медаль через Taiko, на карте "
 "не должно быть спиннеров или драмроллов.</solution-note>\n"
 "<solution-note>Вы можете использовать другие усложняющие моды помимо NM/HR, "
-"но эти моды должны быть на обоих плеях. Например, HD → HDHR работает, но NM "
-"→ HDHR уже нет. </solution-note>"
+"но эти моды должны быть на обоих плеях. Например, HD → HDHR работает, но NM →"
+" HDHR уже нет. </solution-note>"
 
 #. Causality
-#, fuzzy
-#| msgctxt "medal 321"
-#| msgid ""
-#| "Pass <i>KNOWER - Time Traveler</i> with 75%+ accuracy.\n"
-#| "<solution-note important>Remember to enable storyboard and enjoy the "
-#| "experience!</solution-note>"
 msgctxt "medal 321"
 msgid ""
 "Pass <i>KNOWER - Time Traveler</i> with 75%+ accuracy.\n"
@@ -3682,18 +2923,13 @@ msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 msgstr "Пассните <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 
 #. Project Loved: Summer 2023
-#, fuzzy
-#| msgctxt "medal 325"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Project "
-#| "Loved: Winter 2021\". You can use any mods including NF."
 msgctxt "medal 325"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Summer 2023\". You can use any mods including NF."
 msgstr ""
-"Поставьте скор на каждой сложности каждой карты в паке карт \"Project Loved: "
-"Summer 2023\". Все моды, включая NF, разрешены."
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Summer 2023\". Все моды, включая NF, разрешены."
 
 #. Festive Fever
 msgctxt "medal 326"
@@ -3757,20 +2993,6 @@ msgstr ""
 "На первом скоре попробуйте собрать как можно меньше бананов.</solution-note>"
 
 #. Dexterity
-#, fuzzy
-#| msgctxt "medal 331"
-#| msgid ""
-#| "Get a 95%+ play on two different difficulties, within a single mapset, "
-#| "that have different keycounts from each other (e.x. 4K and 7K).\n"
-#| "<solution-note advice>Difficulty reducing mods are allowed.</solution-"
-#| "note>\n"
-#| "<solution-note>Key mods are completely ignored in key count. For example, "
-#| "playing a map that says [5K] with the 4K mod enabled will count as 5K.</"
-#| "solution-note>\n"
-#| "<solution-note>If any convert map is used, the CS is used as the key "
-#| "count.</solution-note>\n"
-#| "<solution-note>If the CS of either difficulty is a decimal (e.x. 3.8), "
-#| "<b>different keycounts are not required.</i></b></solution-note>"
 msgctxt "medal 331"
 msgid ""
 "Get a 95%+ play on two different difficulties, within a single mapset, that "
@@ -3822,13 +3044,6 @@ msgstr ""
 "\"Карты\".</solution-note>"
 
 #. Divination Break
-#, fuzzy
-#| msgctxt "medal 333"
-#| msgid ""
-#| "\"PFC\" any <star-rating>5+</star-rating> of <i>Yooh - Ice Angel</i>, but "
-#| "miss on the very first or very last combo.\n"
-#| "<solution-note>It is not recommended to attempt this in osu! mania due to "
-#| "how PFCs work in the gamemode.</solution-note>"
 msgctxt "medal 333"
 msgid ""
 "\"PFC\" any <star-rating>5+</star-rating> difficulty of <i>Yooh - Ice Angel</"
@@ -3842,18 +3057,6 @@ msgstr ""
 "за разницы механик для PFC в этом режиме.</solution-note>"
 
 #. Unwilted
-#, fuzzy
-#| msgctxt "medal 334"
-#| msgid ""
-#| "PFC any map that is <star-rating>4+</star-rating> after mods, <b>FIRST "
-#| "TRY</b>, with the following criteria:\n"
-#| "- You have already played this map before, and your top play on it is a "
-#| "PFC.\n"
-#| "- You have not beaten your top play on the map in at least one year.\n"
-#| "- You are using the same mod combo as your top play on the map.\n"
-#| "<solution-note>If you failed to beat the previous top scoring play, you "
-#| "can wait 24 hours for your previous score to clear from your 'Recent "
-#| "Plays', and attempt it again.</solution-note>"
 msgctxt "medal 334"
 msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), <b>FIRST "
@@ -3902,11 +3105,6 @@ msgid "Achieve a 30-day streak in Daily Challenge."
 msgstr "Достигните серии из 30 дней в Карте дня."
 
 #. Gear Shift
-#, fuzzy
-#| msgctxt "medal 339"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using any of the lazer "
-#| "mods below."
 msgctxt "medal 339"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using any of the lazer "
@@ -4019,24 +3217,6 @@ msgstr ""
 "выше с модом Freeze Frame."
 
 #. Infectious Enthusiasm
-#, fuzzy
-#| msgctxt "medal 348"
-#| msgid ""
-#| "Play any map of any song by the artist <i>Infected Mushroom</i> in a "
-#| "multiplayer lobby with someone else who has this medal.\n"
-#| "<solution-note important><b style=\"font-size:30px;\">THIS IS AN RNG "
-#| "MEDAL.</b><br>Every attempt has roughly a 1 in 8 chance of getting the "
-#| "medal. If you do not get it on the first try, keep playing; it may take "
-#| "20 attempts or more in rare cases (the record is 140).</solution-note>\n"
-#| "<solution-note>There is also a much smaller chance to get this medal in "
-#| "singleplayer by playing any Infected Mushroom map. We do not know the "
-#| "actual odds, but it is likely below 1/100.</solution-note>\n"
-#| "<solution-note>If you need help getting this medal, join the <a "
-#| "href=\"https://discord.gg/8qpNTs6\">osu! Medal Hunters Discord server</a> "
-#| "and use the following command in #hunt-general:\n"
-#| "<br><code>/request-mushroom-medal-help</code></solution-note>\n"
-#| "<img src=https://media1.tenor.com/m/gN8c7o0TlnQAAAAd/reddit-reddit-"
-#| "gold.gif>"
 msgctxt "medal 348"
 msgid ""
 "Play any map with song artist <i>Infected Mushroom</i> in a multiplayer "
@@ -4060,8 +3240,8 @@ msgstr ""
 "<solution-note important><b style=\"font-size:30px;\">ЭТА МЕДАЛЬ ПОЛУЧАЕТСЯ "
 "РАНДОМНО.</b><br>После каждой попытки шанс получения медали составляет "
 "примерно 1/8. Если вы не получили её сразу, продолжайте играть; в редких "
-"случаях медаль может появиться и с 20-й попытки (пока что рекорд - 140).</"
-"solution-note>\n"
+"случаях медаль может появиться и с 20-й попытки (пока что рекорд - 140"
+").</solution-note>\n"
 "<solution-note>Также есть гораздо меньший шанс получения этой медали, просто "
 "играя карты с песнями Infected Mushroom в одиночной игре. Мы не знаем каков "
 "шанс на это, но скорее всего, он составляет 1/100.</solution-note>\n"
@@ -4090,10 +3270,6 @@ msgstr ""
 "Best of 2024\". Все моды, включая NF, разрешены."
 
 #. Weather Reverie
-#, fuzzy
-#| msgctxt "medal 351"
-#| msgid ""
-#| "Pass any difficulty of Xyris - Nefelibata with the Floating Fruits mod."
 msgctxt "medal 351"
 msgid ""
 "Pass any difficulty of <i>Xyris - Nefelibata</i> with the Floating Fruits "
@@ -4101,16 +3277,6 @@ msgid ""
 msgstr "Пассните любую сложность Xyris - Nefelibata с модом Floating Fruits."
 
 #. Up To Eleven
-#, fuzzy
-#| msgctxt "medal 352"
-#| msgid ""
-#| "Pass any map that is <star-rating>4+</star-rating> before mods with "
-#| "Difficulty Adjust and some attribute adjusted to >10.\n"
-#| "\n"
-#| "<solution-note>If you adjust multiple attributes, you cannot set any "
-#| "value to be lower than it originally was.</solution-note>\n"
-#| "<solution-note advice>Toggle Extended Limits in Difficulty Adjust "
-#| "settings to set attributes higher than 10.</solution-note>"
 msgctxt "medal 352"
 msgid ""
 "Pass any map that is <star-rating>4+</star-rating> (before mods) with "
@@ -4130,17 +3296,6 @@ msgstr ""
 "Adjust, чтобы поставить значения параметров выше 10.</solution-note>"
 
 #. Hotshot
-#, fuzzy
-#| msgctxt "medal 353"
-#| msgid ""
-#| "Be the only FC in a multiplayer lobby that has at least 4 players.\n"
-#| "\n"
-#| "<solution-note>Map status doesn't matter, graveyard beatmaps will work "
-#| "too.</solution-note>\n"
-#| "\n"
-#| "<solution-note important>Make sure to wait on the results screen to see "
-#| "the scores! This medal is client-side, so your game must load this screen "
-#| "fully for the medal to be granted.</solution-note>"
 msgctxt "medal 353"
 msgid ""
 "Be the only FC in a multiplayer lobby that has at least 4 players.\n"
@@ -4155,8 +3310,8 @@ msgstr ""
 "Будьте единственным игроком с FC в лобби мультиплеера, в котором есть хотя "
 "бы 4 человека.\n"
 "\n"
-"<solution-note>Статус карты не важен, \"Graveyard\" тоже выдаёт медаль.</"
-"solution-note>\n"
+"<solution-note>Статус карты не важен, \"Graveyard\" тоже выдаёт медаль"
+".</solution-note>\n"
 "\n"
 "<solution-note important>Дождитесь экрана результатов! Данная медаль "
 "обрабатывается со стороны клиента, поэтому игра должна полностью загрузить "
@@ -4168,13 +3323,6 @@ msgid "Reach 477 spins per minute on a spinner."
 msgstr "Достигните 477 вращений в минуту на спиннере."
 
 #. Hamster Wheel
-#, fuzzy
-#| msgctxt "medal 355"
-#| msgid ""
-#| "Spin your cursor around on any menu while holding left click until your "
-#| "arm falls off.\n"
-#| "<solution-note important> Make sure that \"Rotate Cursor when dragging\" "
-#| "is enabled in settings.</solution-note>"
 msgctxt "medal 355"
 msgid ""
 "Spin your cursor around on any menu while holding left click until your arm "
@@ -4183,8 +3331,8 @@ msgid ""
 "enabled in settings.</solution-note>"
 msgstr ""
 "Крутите курсор в любом меню с зажатым ЛКМ пока рука не отвалится.\n"
-"<solution-note important>Убедитесь, что вы включили настройку \"Вращать "
-"курсор при перетаскивании\".</solution-note>"
+"<solution-note important>Убедитесь, что вы включили настройку "
+"\"Вращать курсор при перетаскивании\".</solution-note>"
 
 #. Courier Catapult
 msgctxt "medal 356"
