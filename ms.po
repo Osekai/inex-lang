@@ -1,23 +1,28 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"Last-Translator: NyuPenyu <nyupenyu01@gmail.com>\n"
+"Language-Team: Malay <http://weblate.untone.uk/projects/osekai-inex/web/ms/>"
+"\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: views/badges.php:15
 msgid ", +{count} more"
-msgstr ""
+msgstr "+{count} lagi"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(teks lesen tidak dijumpai)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(pada hari keluaran!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
