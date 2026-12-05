@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-05 21:48+0000\n"
-"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
+"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -295,7 +295,7 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr "#<0/> по миру"
+msgstr "#<0/> в мире"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
@@ -341,11 +341,11 @@ msgstr "<0>#{globalRank}</0> по миру"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr "<0>#{stdevCountry}</0> по стране"
+msgstr "<0>#{stdevCountry}</0> в стране"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr "<0>#{stdevGlobal}</0> по миру"
+msgstr "<0>#{stdevGlobal}</0> в мире"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
@@ -1927,7 +1927,7 @@ msgstr "Поиск"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr "Поиск Значков"
+msgstr "Найти награды"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
