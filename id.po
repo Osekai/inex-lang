@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 06:55+0000\n"
+"PO-Revision-Date: 2026-12-05 07:42+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -373,8 +373,8 @@ msgstr "Ditambah pada {tipDate}"
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
-"Tambahkan seseorang ke Osekai - butuh waktu 1-5 hari hingga muncul di daftar "
-"peringkat!"
+"Tambahkan pengguna lain ke Osekai - dan nama mereka akan muncul di papan "
+"peringkat dalam 1-5 hari!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
@@ -412,7 +412,7 @@ msgid ""
 "more - now on INEX!"
 msgstr ""
 "Tinjauan mendalam seputar profil osu! kamu, lengkap dengan medali, linimasa, "
-"tujuan, dan lainnya - kini hadir di INEX!"
+"tujuan, dan fitur-fitur lainnya - kini hadir di INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -713,7 +713,7 @@ msgstr "Tanggal"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr "Tanggal diperoleh"
+msgstr "Tanggal Diperoleh"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
@@ -895,7 +895,7 @@ msgstr "Cari Profil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr "Mencari opsi yang paling cocok untukmu..."
+msgstr "Mencari medali yang paling cocok untukmu..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
@@ -911,11 +911,11 @@ msgstr "Diperoleh Pertama Kali Oleh"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr "pertama diraih pada {awardedDate}"
+msgstr "pertama kali diberikan pada {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr "Pertama diraih pada {date}"
+msgstr "Pertama kali diberikan pada {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -927,7 +927,7 @@ msgstr "Keseruan menanti!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr "Mode Game"
+msgstr "Mode Permainan"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -955,7 +955,7 @@ msgstr "Global <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr "Peringkat global"
+msgstr "Peringkat Global"
 
 #: views/profiles.php:158
 msgid "Goals"
@@ -975,7 +975,7 @@ msgstr ""
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr "Punya versi yang tidak kami punya? Kirimkan!"
+msgstr "Punya versi yang tidak kami miliki? Kirimkan versi ini kepada kami!"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
@@ -1000,11 +1000,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr "Paham"
+msgstr "Mengerti"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr "Akhirnya dapat skor 727pp pertamaku!"
+msgstr "Akhirnya aku dapat skor 727pp pertamaku!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1134,7 +1134,7 @@ msgstr "Terakhir diproses <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr "Papan peringkat"
+msgstr "Papan Peringkat"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
@@ -1659,8 +1659,8 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
-"Tolong jangan melakukan spam ke banyak pengguna! Apabila kamu ingin "
-"menambahkan banyak orang, hubungi kami!"
+"Mohon untuk tidak menambahkan terlalu banyak pengguna secara berulang-ulang! "
+"Apabila kamu perlu untuk menambahkan banyak pengguna, silakan hubungi kami!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
@@ -1820,7 +1820,7 @@ msgstr "Dirender dalam {time} / Revisi Aplikasi {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
-msgstr "Rekaman"
+msgstr "Tayangan Ulang"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
@@ -2033,11 +2033,11 @@ msgstr "pelanggan"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr "Pelanggan"
+msgstr "Pengikut Mapping"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr "Saram / Masukan"
+msgstr "Saran / Masukan"
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
@@ -2501,8 +2501,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Kamu bisa menggunakan ini untuk menambahkan lencana yang hilang ke bagian "
-"Lencana atau meningkatan keakuratan data kami!"
+"Kamu bisa menggunakan fitur ini untuk menambahkan lencana yang hilang ke "
+"bagian Lencana, atau untuk meningkatan akurasi data kami!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
