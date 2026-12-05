@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 22:36+0000\n"
+"PO-Revision-Date: 2026-12-05 11:36+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -762,27 +762,29 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"אל דאגה, אנחנו כאן בשבילך. גלו כמה מהמדורים הפופולריים שלנו בהמשך, ומצאו את "
+"הדרך לחזור למסלול."
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "נעשה"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "הורדה"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "הורדה מ-Osekai סרבר"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "הורד קישור"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "הורדות"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
