@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
-"Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
-"Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/medal-"
-"solutions/ja/>\n"
+"PO-Revision-Date: 2026-12-05 01:20+0000\n"
+"Last-Translator: Weblate Admin <archie@untone.uk>\n"
+"Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -121,12 +121,6 @@ msgstr ""
 "width=\"250\">"
 
 #. S-Ranker
-#, fuzzy
-#| msgctxt "medal 15"
-#| msgid ""
-#| "Get five S (or SS) ranks on different maps within 24 hours.\n"
-#| "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
-#| "done when using HD or FL) also work.</solution-note>"
 msgctxt "medal 15"
 msgid ""
 "Get five S (or SS) ranks on different maps within 24 hours.\n"
@@ -134,8 +128,9 @@ msgid ""
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
 "5つのS（またはSS）ランクを異なるマップで24時間以内に獲得する。\n"
-"<solution-note advice>HDやFLを使うことで獲得できる、銀のS(S+)と銀のSS(SS+)ラ"
-"ンクでも獲得できます。</solution-note>"
+"<solution-note "
+"advice>HDやFLを使うことで獲得できる、銀のS(S+)と銀のSS(SS+)ランクでも獲得でき"
+"ます。</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -149,13 +144,6 @@ msgstr ""
 "<solution-note advice>難易度低下modは使用可能です。</solution-note>"
 
 #. Non-stop Dancer
-#, fuzzy
-#| msgctxt "medal 17"
-#| msgid ""
-#| "Pass <i>Yoko Ishida - paraparaMAX I</i> with over 3,000,000 score.\n"
-#| "<solution-note advice>No-Fail is <b>not</b> allowed.</solution-note>\n"
-#| "<solution-note>In lazer, you must pass with over 100,000 score in lazer "
-#| "scoring.</solution-note>"
 msgctxt "medal 17"
 msgid ""
 "Pass <i>Yoko Ishida - paraparaMAX I</i> with over 100,000 score.\n"
@@ -165,8 +153,9 @@ msgid ""
 msgstr ""
 "<i>Yoko Ishida - paraparaMAX I</i>を3,000,000点以上のスコアでパスする。\n"
 "<solution-note advice>No-Failは使用 <b>できません</b>。 </solution-note>\n"
-"<solution-note>lazerでは、lazerのスコアシステムで100,000点以上のスコアでパス"
-"する必要があります。</solution-note>"
+"<solution-"
+"note>lazerでは、lazerのスコアシステムで100,000点以上のスコアでパスする必要が"
+"あります。</solution-note>"
 
 #. Internet! Pack vol.2
 msgctxt "medal 18"
@@ -367,13 +356,9 @@ msgid ""
 msgstr ""
 
 #. Quick Draw
-#, fuzzy
-#| msgctxt "medal 42"
-#| msgid "Be the first to submit a score on any ranked or qualified map."
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
-msgstr ""
-"rankedまたはqualifiedの任意のマップで他の誰よりも先にスコアを送信する。"
+msgstr "rankedまたはqualifiedの任意のマップで他の誰よりも先にスコアを送信する。"
 
 #. Obsessed
 msgctxt "medal 43"
@@ -450,19 +435,11 @@ msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr "いずれかのゲームモードのppランキングで1,000位以内に到達する。"
 
 #. Twin Perspectives
-#, fuzzy
-#| msgctxt "medal 54"
-#| msgid "Pass any ranked mania map with 100 combo or more."
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
 msgstr "maniaモードの任意のrankedマップを最大コンボ100以上でパスする。"
 
 #. Rising Star
-#, fuzzy
-#| msgctxt "medal 55"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 55"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -472,11 +449,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Constellation Prize
-#, fuzzy
-#| msgctxt "medal 56"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 56"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -486,11 +458,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Building Confidence
-#, fuzzy
-#| msgctxt "medal 57"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 57"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -500,11 +467,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Insanity Approaches
-#, fuzzy
-#| msgctxt "medal 58"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 58"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -514,11 +476,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. These Clarion Skies
-#, fuzzy
-#| msgctxt "medal 59"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 59"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -528,11 +485,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Above and Beyond
-#, fuzzy
-#| msgctxt "medal 60"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 60"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -542,11 +494,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Supremacy
-#, fuzzy
-#| msgctxt "medal 61"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 61"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -556,11 +503,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Absolution
-#, fuzzy
-#| msgctxt "medal 62"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 62"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -570,11 +512,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Totality
-#, fuzzy
-#| msgctxt "medal 63"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 63"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -584,11 +521,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Business As Usual
-#, fuzzy
-#| msgctxt "medal 64"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 64"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -598,11 +530,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Building Steam
-#, fuzzy
-#| msgctxt "medal 65"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 65"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -612,11 +539,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Moving Forward
-#, fuzzy
-#| msgctxt "medal 66"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 66"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -626,11 +548,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Paradigm Shift
-#, fuzzy
-#| msgctxt "medal 67"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 67"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -640,11 +557,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Anguish Quelled
-#, fuzzy
-#| msgctxt "medal 68"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 68"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -654,11 +566,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Never Give Up
-#, fuzzy
-#| msgctxt "medal 69"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 69"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -668,11 +575,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Aberration
-#, fuzzy
-#| msgctxt "medal 70"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 70"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -682,11 +584,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. My First Don
-#, fuzzy
-#| msgctxt "medal 71"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 71"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -696,11 +593,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Katsu Katsu Katsu
-#, fuzzy
-#| msgctxt "medal 72"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 72"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -710,11 +602,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Not Even Trying
-#, fuzzy
-#| msgctxt "medal 73"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 73"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -724,11 +611,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Face Your Demons
-#, fuzzy
-#| msgctxt "medal 74"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 74"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -738,11 +620,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. The Demon Within
-#, fuzzy
-#| msgctxt "medal 75"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 75"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -752,11 +629,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Drumbreaker
-#, fuzzy
-#| msgctxt "medal 76"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 76"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -766,11 +638,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. The Godfather
-#, fuzzy
-#| msgctxt "medal 77"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 77"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -780,11 +647,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Rhythm Incarnate
-#, fuzzy
-#| msgctxt "medal 78"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 78"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -794,12 +656,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. A Slice Of Life
-#, fuzzy
-#| msgctxt "medal 79"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods.\n"
-#| "<solution-note advice>dont fail</solution-note>"
 msgctxt "medal 79"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -811,11 +667,6 @@ msgstr ""
 "<solution-note advice>failしてはいけません</solution-note>"
 
 #. Dashing Ever Forward
-#, fuzzy
-#| msgctxt "medal 80"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 80"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -825,11 +676,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Zesty Disposition
-#, fuzzy
-#| msgctxt "medal 81"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 81"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -839,11 +685,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Hyperdash ON!
-#, fuzzy
-#| msgctxt "medal 82"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 82"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -853,11 +694,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. It's Raining Fruit
-#, fuzzy
-#| msgctxt "medal 83"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 83"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -867,11 +703,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Fruit Ninja
-#, fuzzy
-#| msgctxt "medal 84"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 84"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -881,11 +712,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Dreamcatcher
-#, fuzzy
-#| msgctxt "medal 85"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 85"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -895,11 +721,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Lord of the Catch
-#, fuzzy
-#| msgctxt "medal 86"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 86"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -909,11 +730,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. First Steps
-#, fuzzy
-#| msgctxt "medal 87"
-#| msgid ""
-#| "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 87"
 msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -923,11 +739,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. No Normal Player
-#, fuzzy
-#| msgctxt "medal 88"
-#| msgid ""
-#| "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 88"
 msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -937,11 +748,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Impulse Drive
-#, fuzzy
-#| msgctxt "medal 89"
-#| msgid ""
-#| "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 89"
 msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -951,11 +757,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Hyperspeed
-#, fuzzy
-#| msgctxt "medal 90"
-#| msgid ""
-#| "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 90"
 msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -965,11 +766,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Ever Onwards
-#, fuzzy
-#| msgctxt "medal 91"
-#| msgid ""
-#| "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 91"
 msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -979,11 +775,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Another Surpassed
-#, fuzzy
-#| msgctxt "medal 92"
-#| msgid ""
-#| "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 92"
 msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -993,11 +784,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Extra Credit
-#, fuzzy
-#| msgctxt "medal 93"
-#| msgid ""
-#| "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 93"
 msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -1007,11 +793,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Maniac
-#, fuzzy
-#| msgctxt "medal 94"
-#| msgid ""
-#| "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 94"
 msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -1021,11 +802,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Keeping Time
-#, fuzzy
-#| msgctxt "medal 95"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 95"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -1035,11 +811,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. To Your Own Beat
-#, fuzzy
-#| msgctxt "medal 96"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 96"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -1049,11 +820,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Big Drums
-#, fuzzy
-#| msgctxt "medal 97"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 97"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -1063,11 +829,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Adversity Overcome
-#, fuzzy
-#| msgctxt "medal 98"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 98"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -1077,11 +838,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Demonslayer
-#, fuzzy
-#| msgctxt "medal 99"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 99"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -1091,11 +847,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Rhythm's Call
-#, fuzzy
-#| msgctxt "medal 100"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 100"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -1105,11 +856,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Time Everlasting
-#, fuzzy
-#| msgctxt "medal 101"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 101"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -1119,11 +865,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. The Drummer's Throne
-#, fuzzy
-#| msgctxt "medal 102"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 102"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -1133,11 +874,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Sweet And Sour
-#, fuzzy
-#| msgctxt "medal 103"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 103"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -1147,11 +883,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Reaching The Core
-#, fuzzy
-#| msgctxt "medal 104"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 104"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -1161,11 +892,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Clean Platter
-#, fuzzy
-#| msgctxt "medal 105"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 105"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -1175,11 +901,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Between The Rain
-#, fuzzy
-#| msgctxt "medal 106"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 106"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -1189,11 +910,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Addicted
-#, fuzzy
-#| msgctxt "medal 107"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 107"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -1203,11 +919,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Quickening
-#, fuzzy
-#| msgctxt "medal 108"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 108"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -1217,11 +928,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Supersonic
-#, fuzzy
-#| msgctxt "medal 109"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 109"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -1231,11 +937,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Dashing Scarlet
-#, fuzzy
-#| msgctxt "medal 110"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 110"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -1245,11 +946,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Keystruck
-#, fuzzy
-#| msgctxt "medal 111"
-#| msgid ""
-#| "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 111"
 msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
@@ -1259,11 +955,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Keying In
-#, fuzzy
-#| msgctxt "medal 112"
-#| msgid ""
-#| "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 112"
 msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
@@ -1273,11 +964,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Hyperflow
-#, fuzzy
-#| msgctxt "medal 113"
-#| msgid ""
-#| "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 113"
 msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
@@ -1287,11 +973,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Breakthrough
-#, fuzzy
-#| msgctxt "medal 114"
-#| msgid ""
-#| "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 114"
 msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
@@ -1301,11 +982,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Everything Extra
-#, fuzzy
-#| msgctxt "medal 115"
-#| msgid ""
-#| "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 115"
 msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
@@ -1315,11 +991,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Level Breaker
-#, fuzzy
-#| msgctxt "medal 116"
-#| msgid ""
-#| "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 116"
 msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
@@ -1329,11 +1000,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Step Up
-#, fuzzy
-#| msgctxt "medal 117"
-#| msgid ""
-#| "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 117"
 msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
@@ -1343,11 +1009,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Behind The Veil
-#, fuzzy
-#| msgctxt "medal 118"
-#| msgid ""
-#| "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 118"
 msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
@@ -1357,147 +1018,92 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Finality
-#, fuzzy
-#| msgctxt "medal 119"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Perfectionist
-#, fuzzy
-#| msgctxt "medal 120"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Rock Around The Clock
-#, fuzzy
-#| msgctxt "medal 121"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Time And A Half
-#, fuzzy
-#| msgctxt "medal 122"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Sweet Rave Party
-#, fuzzy
-#| msgctxt "medal 123"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Blindsight
-#, fuzzy
-#| msgctxt "medal 124"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Are You Afraid Of The Dark?
-#, fuzzy
-#| msgctxt "medal 125"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Dial It Right Back
-#, fuzzy
-#| msgctxt "medal 126"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Risk Averse
-#, fuzzy
-#| msgctxt "medal 127"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Slowboat
-#, fuzzy
-#| msgctxt "medal 128"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Burned Out
-#, fuzzy
-#| msgctxt "medal 131"
-#| msgid ""
-#| "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
-#| "specified mod."
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
-"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod <b>"
-"のみ </b>を使用してパスする。"
+"ranked、qualified、loved、approvedいずれかの任意のマップを、指定されたmod "
+"<b>のみ </b>を使用してパスする。"
 
 #. Perseverance
 msgctxt "medal 132"
@@ -1531,9 +1137,6 @@ msgid "Pass any map with AR8.5+, using the mods below."
 msgstr "指定されたmodを使用して、任意のマップをパスする。"
 
 #. Afterimage
-#, fuzzy
-#| msgctxt "medal 136"
-#| msgid "Pass any map, using only the mods specified."
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
 msgstr "指定されたmodのみを使用して、任意のマップをパスする。"
@@ -1546,33 +1149,21 @@ msgid ""
 msgstr ""
 
 #. Prepared
-#, fuzzy
-#| msgctxt "medal 138"
-#| msgid "PFC any map, using the mods specified."
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
 msgstr "指定されたmodを使用して、任意のマップをPFCする。"
 
 #. Eclipse
-#, fuzzy
-#| msgctxt "medal 139"
-#| msgid "Pass any map, using the mods specified."
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
 msgstr "指定されたmodを使用して、任意のマップをパスする。"
 
 #. Reckless Abandon
-#, fuzzy
-#| msgctxt "medal 140"
-#| msgid ""
-#| "PFC any map, using the mods specified, that is <star-rating>3+</star-"
-#| "rating> after mods."
 msgctxt "medal 140"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
-"指定されたmodを使用して、任意のマップ（mod適応後<star-rating>3+</star-"
+msgstr "指定されたmodを使用して、任意のマップ（mod適応後<star-rating>3+</star-"
 "rating>）をPFCする。"
 
 #. Tunnel Vision
@@ -1607,9 +1198,6 @@ msgid "PFC any map with AR10+, OD10+, and HP10+."
 msgstr ""
 
 #. Lights Out
-#, fuzzy
-#| msgctxt "medal 144"
-#| msgid "Pass any map, using the mods specified."
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
 msgstr "指定されたmodを使用して、任意のマップをパスする。"
@@ -1641,9 +1229,6 @@ msgid ""
 msgstr ""
 
 #. Camera Shy
-#, fuzzy
-#| msgctxt "medal 147"
-#| msgid "PFC any map, using the mods specified."
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
 msgstr "指定されたmodを使用して、任意のマップをPFCする。"
@@ -1654,17 +1239,11 @@ msgid "\"PFC\" any map, but miss on the very first or very last combo."
 msgstr ""
 
 #. Dekasight
-#, fuzzy
-#| msgctxt "medal 149"
-#| msgid ""
-#| "PFC any map, using the mods specified, that is <star-rating>3+</star-"
-#| "rating> after mods."
 msgctxt "medal 149"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
-"指定されたmodを使用して、任意のマップ（mod適応後<star-rating>3+</star-"
+msgstr "指定されたmodを使用して、任意のマップ（mod適応後<star-rating>3+</star-"
 "rating>）をPFCする。"
 
 #. Hour Before The Dawn
@@ -1687,30 +1266,17 @@ msgstr ""
 "rating>）をPFCする。"
 
 #. No Time To Spare
-#, fuzzy
-#| msgctxt "medal 152"
-#| msgid ""
-#| "PFC any map, using the mods specified, that is 30 seconds or shorter "
-#| "(after mods).\n"
-#| "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
-#| "note>"
 msgctxt "medal 152"
 msgid ""
 "PFC any map that is 30 seconds or shorter (after mods), using the mods "
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
-"指定されたmodを使用して、任意のマップ（mod適応後の長さが30秒以下）をPFCす"
-"る。\n"
+"指定されたmodを使用して、任意のマップ（mod適応後の長さが30秒以下）をPFCする。"
+"\n"
 "<br><solution-note advice>DT/NCは使用可能です。</solution-note>"
 
 #. Sognare
-#, fuzzy
-#| msgctxt "medal 153"
-#| msgid ""
-#| "Pass <i>LeaF - Evanescent</i>, using the specified mods.\n"
-#| "<br><solution-note advice>Difficulty reduction mods, including NF, are "
-#| "allowed.</solution-note>"
 msgctxt "medal 153"
 msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
@@ -1720,21 +1286,14 @@ msgstr ""
 "<solution-note advice>NFを含む難易度低下modは使用可能です。</solution-note>"
 
 #. Realtor Extraordinaire
-#, fuzzy
-#| msgctxt "medal 154"
-#| msgid ""
-#| "PFC any difficulty of <i>cYsmix - House With Legs</i>, using the mods "
-#| "specified.\n"
-#| "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
-#| "note>"
 msgctxt "medal 154"
 msgid ""
 "PFC any difficulty of <i>cYsmix - House With Legs</i>, using the mods "
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
-"指定されたmodを用いて、<i>cYsmix - House With Legs</i>の任意の難易度をPFCす"
-"る。\n"
+"指定されたmodを用いて、<i>cYsmix - House With "
+"Legs</i>の任意の難易度をPFCする。\n"
 "<br><solution-note advice>DT/NCは使用可能です。</solution-note>"
 
 #. Realität
@@ -1748,17 +1307,11 @@ msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
 msgstr "<i>Traktion - The Near Distant Future</i>を85%以上の精度でパスする。"
 
 #. Meticulous
-#, fuzzy
-#| msgctxt "medal 157"
-#| msgid ""
-#| "Pass any map, using the mods specified, that is <star-rating>3+</star-"
-#| "rating> after mods."
 msgctxt "medal 157"
 msgid ""
 "Pass any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
-"指定されたmodを使用して、任意のマップ（mod適応後 <star-rating>3+</star-"
+msgstr "指定されたmodを使用して、任意のマップ（mod適応後 <star-rating>3+</star-"
 "rating>）をパスする。"
 
 #. Infinitesimal
@@ -1777,13 +1330,6 @@ msgid ""
 msgstr ""
 
 #. Impeccable
-#, fuzzy
-#| msgctxt "medal 160"
-#| msgid ""
-#| "Pass any map using the mods specified, that is <star-rating>4+</star-"
-#| "rating> after mods.\n"
-#| "<br><solution-note advice>DT and NC can be used interchangeably.</"
-#| "solution-note>"
 msgctxt "medal 160"
 msgid ""
 "Pass any map that is <star-rating>4+</star-rating> (after mods), using the "
@@ -1885,9 +1431,6 @@ msgid ""
 msgstr ""
 
 #. Spooked
-#, fuzzy
-#| msgctxt "medal 178"
-#| msgid "Pass any map with <=65% accuracy, using the mod specified."
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
 msgstr "指定されたmodを使用して、任意のマップを65%以下の精度でパスする。"
@@ -1951,18 +1494,12 @@ msgid ""
 msgstr ""
 
 #. Any%
-#, fuzzy
-#| msgctxt "medal 194"
-#| msgid ""
-#| "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
-#| "specified."
 msgctxt "medal 194"
 msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
-msgstr ""
-"指定されたmodの\"いずれか\"を使用して、<i>LukHash - GLITCH</i>の任意の難易度"
-"をパスする。"
+msgstr "指定されたmodの\"いずれか\"を使用して、<i>LukHash - "
+"GLITCH</i>の任意の難易度をパスする。"
 
 #. Mirage
 msgctxt "medal 195"
@@ -2131,26 +1668,15 @@ msgstr ""
 "複数のmodを使用しても構いません。"
 
 #. Inundate
-#, fuzzy
-#| msgctxt "medal 216"
-#| msgid ""
-#| "Pass <i>tieff - Waterflow</i> with with 85%+ accuracy, using the mod "
-#| "specified."
 msgctxt "medal 216"
 msgid "Pass <i>tieff - Waterflow</i> with 85%+ accuracy, using the mod below."
-msgstr ""
-"指定されたmodを使用して、<i>tieff - Waterflow</i>を85%以上の精度でパスする。"
+msgstr "指定されたmodを使用して、<i>tieff - Waterflow</i>を85%以上の精度でパスする。"
 
 #. Not Bluffing
-#, fuzzy
-#| msgctxt "medal 217"
-#| msgid ""
-#| "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods specified."
 msgctxt "medal 217"
 msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods below."
-msgstr ""
-"指定されたmodを使用して、<i>onumi - ARROGANCE [Hard]</i>またはそれより上の難"
-"易度をPFCする。"
+msgstr "指定されたmodを使用して、<i>onumi - ARROGANCE [Hard]"
+"</i>またはそれより上の難易度をPFCする。"
 
 #. Eureka!
 #, fuzzy
@@ -2204,18 +1730,12 @@ msgid ""
 msgstr ""
 
 #. Kaleidoscope
-#, fuzzy
-#| msgctxt "medal 223"
-#| msgid ""
-#| "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80% accuracy or "
-#| "higher, using the mods specified."
 msgctxt "medal 223"
 msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80%+ accuracy, using the "
 "mods below."
-msgstr ""
-"指定されたmodを使用して、<i>The Flashbulb - DIDJ PVC [EX III]</i>を80%以上の"
-"精度でパスする。"
+msgstr "指定されたmodを使用して、<i>The Flashbulb - DIDJ PVC [EX III]"
+"</i>を80%以上の精度でパスする。"
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -2227,20 +1747,13 @@ msgid ""
 msgstr ""
 
 #. Valediction
-#, fuzzy
-#| msgctxt "medal 225"
-#| msgid ""
-#| "Pass <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
-#| "i> with 90% accuracy or higher.\n"
-#| "<br><solution-note advice>Difficulty reduction mods, including NF, are "
-#| "allowed.</solution-note>"
 msgctxt "medal 225"
 msgid ""
 "Complete <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
 "i> with 90%+ accuracy. NF and other difficulty reduction mods are allowed."
 msgstr ""
-"<i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</i>を90%以"
-"上の精度でパスする。\n"
+"<i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin "
+"Sekai</i>を90%以上の精度でパスする。\n"
 "<solution-note advice>NFを含む難易度低下modは使用可能です。</solution-note>"
 
 #. Mappers' Guild Pack III
@@ -2384,11 +1897,6 @@ msgid ""
 msgstr ""
 
 #. Event Horizon
-#, fuzzy
-#| msgctxt "medal 242"
-#| msgid ""
-#| "Pass any ranked <star-rating>9</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 242"
 msgid ""
 "Pass any Ranked <star-rating>9</star-rating> map (after mods) without using "
@@ -2398,11 +1906,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Chosen
-#, fuzzy
-#| msgctxt "medal 243"
-#| msgid ""
-#| "PFC any ranked <star-rating>9</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 243"
 msgid ""
 "PFC any Ranked <star-rating>9</star-rating> map (after mods) without using "
@@ -2412,11 +1915,6 @@ msgstr ""
 "ranked mapをPFCする。"
 
 #. Phantasm
-#, fuzzy
-#| msgctxt "medal 244"
-#| msgid ""
-#| "Pass any ranked <star-rating>10</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 244"
 msgid ""
 "Pass any Ranked <star-rating>10</star-rating> map (after mods) without using "
@@ -2426,11 +1924,6 @@ msgstr ""
 "ranked mapをパスする。"
 
 #. Unfathomable
-#, fuzzy
-#| msgctxt "medal 245"
-#| msgid ""
-#| "PFC any ranked <star-rating>10</star-rating> map (calculated with mods) "
-#| "without using EZ/NF/HT mods."
 msgctxt "medal 245"
 msgid ""
 "PFC any Ranked <star-rating>10</star-rating> map (after mods) without using "
@@ -2751,18 +2244,12 @@ msgstr ""
 "rating>）をPFCする。"
 
 #. Sanguine
-#, fuzzy
-#| msgctxt "medal 278"
-#| msgid ""
-#| "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
-#| "using the mod specified."
 msgctxt "medal 278"
 msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod below."
-msgstr ""
-"指定されたmodを使用して、val0108が作成した<i>Lily - Scarlet Rose</i>を92%以上"
-"の精度でパスする。"
+msgstr "指定されたmodを使用して、val0108が作成した<i>Lily - Scarlet "
+"Rose</i>を92%以上の精度でパスする。"
 
 #. Not Again
 #, fuzzy
@@ -3110,18 +2597,14 @@ msgstr ""
 "の難易度でスコアを取得する。NFを含むすべてのmodが使用可能です。"
 
 #. Project Loved: Winter 2022
-#, fuzzy
-#| msgctxt "medal 315"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Project "
-#| "Loved: Winter 2021\". You can use any mods including NF."
 msgctxt "medal 315"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2022\". You can use any mods including NF."
 msgstr ""
-"ビートマップパック「Project Loved: Winter 2021」のすべてのビートマップの任意"
-"の難易度でスコアを取得する。NFを含むすべてのmodが使用可能です。"
+"ビートマップパック「Project Loved: Winter "
+"2021」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Project Loved: Spring 2023
 #, fuzzy
@@ -3177,12 +2660,6 @@ msgid ""
 msgstr ""
 
 #. Causality
-#, fuzzy
-#| msgctxt "medal 321"
-#| msgid ""
-#| "Pass <i>KNOWER - Time Traveler</i> with 75%+ accuracy.\n"
-#| "<solution-note important>Remember to enable storyboard and enjoy the "
-#| "experience!</solution-note>"
 msgctxt "medal 321"
 msgid ""
 "Pass <i>KNOWER - Time Traveler</i> with 75%+ accuracy.\n"
@@ -3190,8 +2667,8 @@ msgid ""
 "</solution-note>"
 msgstr ""
 "<i>KNOWER - Time Traveler</i>を75%以上の精度でパスする。\n"
-"<solution-note important>ストーリーボードを有効にするとより楽しめます！</"
-"solution-note>"
+"<solution-note important>ストーリーボードを有効にするとより楽しめます"
+"！</solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
@@ -3237,18 +2714,14 @@ msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 msgstr ""
 
 #. Project Loved: Summer 2023
-#, fuzzy
-#| msgctxt "medal 325"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Project "
-#| "Loved: Winter 2021\". You can use any mods including NF."
 msgctxt "medal 325"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Summer 2023\". You can use any mods including NF."
 msgstr ""
-"ビートマップパック「Project Loved: Winter 2021」のすべてのビートマップの任意"
-"の難易度でスコアを取得する。NFを含むすべてのmodが使用可能です。"
+"ビートマップパック「Project Loved: Winter "
+"2021」のすべてのビートマップの任意の難易度でスコアを取得する。NFを含むすべて"
+"のmodが使用可能です。"
 
 #. Festive Fever
 msgctxt "medal 326"
@@ -3493,17 +2966,12 @@ msgstr ""
 "の難易度でスコアを取得する。NFを含むすべてのmodが使用可能です。"
 
 #. Weather Reverie
-#, fuzzy
-#| msgctxt "medal 351"
-#| msgid ""
-#| "Pass any difficulty of Xyris - Nefelibata with the Floating Fruits mod."
 msgctxt "medal 351"
 msgid ""
 "Pass any difficulty of <i>Xyris - Nefelibata</i> with the Floating Fruits "
 "mod."
-msgstr ""
-"Floating Fruits modを使用して、「Xyris - Nefelibata」の任意の難易度をパスす"
-"る。"
+msgstr "Floating Fruits modを使用して、「Xyris - "
+"Nefelibata」の任意の難易度をパスする。"
 
 #. Up To Eleven
 msgctxt "medal 352"
