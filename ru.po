@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 18:36+0000\n"
+"PO-Revision-Date: 2026-12-05 20:36+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -34,8 +34,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
-msgstr ""
-"Баннер {bannerName} будет удалён, и все ссылки на него перестанут работать."
+msgstr "{bannerName} будет удалён, и все ссылки на него перестанут работать."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -87,7 +86,7 @@ msgstr "{firstName} и ещё {otherCount}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr "{got}/{total} получено"
+msgstr "получено {got}/{total}"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
@@ -146,9 +145,9 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
-"{medalsToGo, plural, one {# медаль осталась до {clubRank}% клуба!} few {# "
-"медали осталось до {clubRank}% клуба!} many {# медалей осталось до {clubRank}"
-"% клуба!} other {# медалей осталось до {clubRank}% клуба!}}"
+"{medalsToGo, plural, one {# медаль осталась до клуба {clubRank}%!} few {# "
+"медали осталось до клуба {clubRank}%!} many {# медалей осталось до клуба "
+"{clubRank}%!} other {# медалей осталось до клуба {clubRank}%!}}"
 
 #: frontend/src/js/views/profiles.js:424
 #, fuzzy
@@ -308,25 +307,25 @@ msgstr "Получено <0/>"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr "<0/> прокомментировал(а) медаль"
+msgstr "<0/> прокомментировал медаль"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr "<0/> прокомментировал(а) версию в Архиве"
+msgstr "<0/> прокомментировал версию в Архиве"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr "<0/> оставил(а) комментарий в вашем профиле"
+msgstr "<0/> оставил комментарий в вашем профиле"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr "<0/> ответил(а) на комментарий"
+msgstr "<0/> ответил на комментарий"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
-msgstr "<0/> ответил(а) на ваш комментарий"
+msgstr "<0/> ответил на ваш комментарий"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
@@ -461,7 +460,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Что ещё нам следует знать? (необязательно)"
 
 #: views/404.php:49
 msgid "archive"
@@ -473,37 +472,38 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
-msgstr ""
+msgstr "архивировано"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "архивировано {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
-msgstr ""
+msgstr "архивировано <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
+#, fuzzy
 msgid "archiver unknown"
-msgstr ""
+msgstr "архивист неизвестен"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "архивисты"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "архивирование версий osu! с 2007 по настоящее время"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr "Уверены, что хотите удалить этот пост?"
+msgstr "Вы уверены, что хотите удалить этот пост?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr "около {number}"
+msgstr "примерно {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
@@ -514,26 +514,27 @@ msgid "At the top."
 msgstr "На вершине."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
+#, fuzzy
 msgid "Automatically Updated"
-msgstr ""
+msgstr "Автоматическое обновление"
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "Назад"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "Назад к баннерам"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr "значки"
+msgstr "награды"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr "Значки"
+msgstr "Награды"
 
 #: views/profiles.php:88
 msgid "Banners"
@@ -541,11 +542,11 @@ msgstr "Баннеры"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr "Лайки на предложения карт"
+msgstr "Одобрено предложений карт"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr "Предложений карт"
+msgstr "Предложено карт"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -561,19 +562,19 @@ msgstr "В лучшем случае ваши данные обновят <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "Сообщение об ошибке отправлено!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr "Баги?"
+msgstr "Ошибки?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "Медаль не найдена!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr ""
+msgstr "Версия не найдена!"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -1106,7 +1107,7 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
-"Если вы обнаружили баги, пожалуйста, сообщите о них в нашем репозитории на "
+"Если вы обнаружили ошибки, пожалуйста, сообщите о них в нашем репозитории на "
 "GitHub: <0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
@@ -1954,8 +1955,8 @@ msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
-"Отправка отчёта о баге включает в себя информацию о вашем браузере, ОС и "
-"устройстве."
+"При отправке этого отчёта об ошибке он будет включать в себя информацию о "
+"вашем браузере, ОС и устройстве."
 
 #: templates/page.php:120
 msgid "settings"
@@ -2069,7 +2070,7 @@ msgstr ""
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
-msgstr "предложения / баги"
+msgstr "предложения / ошибки"
 
 #: views/system_error.php:3
 msgid "System Error"
@@ -2466,7 +2467,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr "Как можно повторить этот баг? (Необязательно)"
+msgstr "Как можно воспроизвести эту ошибку? (Необязательно)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
