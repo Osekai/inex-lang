@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 01:20+0000\n"
-"Last-Translator: Weblate Admin <archie@untone.uk>\n"
+"PO-Revision-Date: 2026-12-05 02:36+0000\n"
+"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
 "Language: ru\n"
@@ -15,22 +15,22 @@ msgstr ""
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
-msgstr "Получите как минимум 500 комбо на любой карте с любыми модами."
+msgstr "Наберите как минимум 500 комбо на любой карте с любыми модами."
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
-msgstr "Получите как минимум 750 комбо на любой карте с любыми модами."
+msgstr "Наберите как минимум 750 комбо на любой карте с любыми модами."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
-msgstr "Получите как минимум 1,000 комбо на любой карте с любыми модами."
+msgstr "Наберите как минимум 1,000 комбо на любой карте с любыми модами."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
-msgstr "Получите как минимум 2,000 комбо на любой карте с любыми модами."
+msgstr "Наберите как минимум 2,000 комбо на любой карте с любыми модами."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
