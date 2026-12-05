@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 18:36+0000\n"
+"PO-Revision-Date: 2026-12-05 21:48+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -1309,15 +1309,15 @@ msgstr ""
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "vielleicht findest du weiter unten, wohin du möchtest?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "Medaille"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Medaille"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1325,19 +1325,19 @@ msgstr ""
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Medaillenhistorie"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Medaillenname"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Medaillenbesitzer"
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "Medaillen"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1345,107 +1345,107 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Medaillen"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "Medaillen nach Seltenheit sortiert"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Benötigte Medaillen für"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Benötigte Medaillen für Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Zu erreichende Medaillen"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Medium"
 
 #: views/archive.php:197
 msgid "Mirrors"
-msgstr ""
+msgstr "Mirrors"
 
 #: views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderatoren"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Mehr Informationen"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Am häufigsten zuerst"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Am häufigsten heruntergeladen"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Meiste Spieler zuerst"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Meistgesehen"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Name"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "Schon gut"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "Neue Medaillen sind da!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Neueste zuerst"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Nächste Seite"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Keine Medaillen entsprechen der Suche"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Noch keine Medaillen erhalten"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Noch keine Medaillen!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Noch keine Empfehlungen"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Keine Ergebnisse gefunden"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Keine Benutzer gefunden"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
-msgstr ""
+msgstr "Hier gibt es noch keine Versionen!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
@@ -1456,11 +1456,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Keine"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
@@ -1468,44 +1468,44 @@ msgstr "Kein Osekai-Mitglied"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Nicht genügend Medaillen, um Empfehlungen anzuzeigen"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Nicht angemeldet"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Anmerkung (optional)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Hier gibt es noch nichts"
 
 #: templates/page.php:123
 msgid "notifications"
-msgstr ""
+msgstr "Benachrichtigungen"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "Benachrichtigungen"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "Oh nein, die Seite existiert nicht!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Oh nein! Wir konnten leider nicht finden, wonach Du gesucht hast!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Älteste zuerst"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
@@ -1513,11 +1513,11 @@ msgstr "älteste Version"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "zu {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "zu {title} im Archiv"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
@@ -1526,11 +1526,11 @@ msgstr "auf {title}s Profil"
 
 #: views/archive.php:122
 msgid "On This Day"
-msgstr ""
+msgstr "An diesem Tag"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Hoppla, irgendetwas ist schiefgegangen!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
@@ -1558,6 +1558,9 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai kann nur die Daten von einer begrenzten Anzahl von Nutzern anzeigen, "
+"ohne dass die Verarbeitungszeiten drastisch ansteigen. Deshalb können wir "
+"nicht immer alle Nutzer anzeigen, die eine Medaille besitzen."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
