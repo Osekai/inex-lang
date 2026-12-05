@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 09:36+0000\n"
+"PO-Revision-Date: 2026-12-05 13:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
@@ -72,7 +72,7 @@ msgid ""
 "luv-my-computer-friends.gif\">"
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"Internet! Pack vol. 1\" lmao. Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Internet! Pack vol. 1\" lmao. Kamu boleh menggunakan mod apa saja, "
 "termasuk NF.\n"
 "\n"
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
@@ -85,7 +85,7 @@ msgid ""
 "vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"Anime Pack vol. 1\" uwu. Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Anime Pack vol. 1\" uwu. Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Video Game Pack vol.2
@@ -95,7 +95,7 @@ msgid ""
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"Video Game Pack vol. 2\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Video Game Pack vol. 2\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Anime Pack vol.2
@@ -105,7 +105,7 @@ msgid ""
 "vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"Anime Pack vol. 2\". <...<. Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Anime Pack vol. 2\". <...<. Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Catch 20,000 fruits
@@ -127,7 +127,7 @@ msgid ""
 "width=\"250\">"
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"Video Game Pack vol. 3\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Video Game Pack vol. 3\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF.\n"
 "<br><br>\n"
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
@@ -180,7 +180,7 @@ msgid ""
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
 "beatmap \"Internet! Pack vol. 1\" roflcopter. Kamu boleh menggunakan mod apa "
-"pun, termasuk NF."
+"saja, termasuk NF."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -189,7 +189,7 @@ msgid ""
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"Rhythm Game Pack vol. 2\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Rhythm Game Pack vol. 2\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. 5,000 Plays
@@ -244,7 +244,7 @@ msgid ""
 "vol. 3\" ^_^. You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Anime Pack vol. 3\" ^_^. Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Anime Pack vol. 3\" ^_^. Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Rhythm Game Pack vol.3
@@ -254,7 +254,7 @@ msgid ""
 "Pack vol. 3\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Rhythm Game Pack vol. 3\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Rhythm Game Pack vol. 3\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Internet! Pack vol.3
@@ -264,7 +264,7 @@ msgid ""
 "Pack vol. 3\" XD. You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Internet! Pack vol. 3\" XD. Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Internet! Pack vol. 3\" XD. Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. 50,000 Plays
@@ -310,7 +310,7 @@ msgid ""
 "vol. 4\" OwO. You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Anime Pack vol. 4\" OwO. Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Anime Pack vol. 4\" OwO. Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Rhythm Game Pack vol.4
@@ -320,7 +320,7 @@ msgid ""
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Rhythm Game Pack vol. 4\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Rhythm Game Pack vol. 4\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Internet! Pack vol.4
@@ -331,7 +331,7 @@ msgid ""
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
 "beatmap \"Internet! Pack vol. 4\" Holy Guacamole. Kamu boleh menggunakan mod "
-"apa pun, termasuk NF."
+"apa saja, termasuk NF."
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
@@ -340,7 +340,7 @@ msgid ""
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Video Game Pack vol. 4\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Video Game Pack vol. 4\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Consolation Prize
@@ -370,6 +370,16 @@ msgid ""
 "639515567233171476/1237885713979146362\">please join here</a> and show us so "
 "that we can potentially understand it better.</stable-difference>"
 msgstr ""
+"Tuntaskan map Approved mana pun dengan peringkat A atau lebih tinggi.\n"
+"<stable-difference>Pada situasi tertentu di osu! stable, sering kalinya kamu "
+"tidak perlu untuk mendapatkan peringkat A, meskipun kami tidak yakin mengapa"
+".</stable-difference>\n"
+"<stable-difference>Apabila kamu menemui situasi di mana skor yang harusnya "
+"memenuhi syarat tidak membuka medali, <a href="
+"\"https://discord.com/channels/639515567233171476/1237885713979146362\""
+">silakan gabung ke server ini\n"
+"</a> dan tunjukkan skormu kepada kami agar kami bisa memahami medali ini "
+"lebih lanjut.</stable-difference>"
 
 #. Stumbler
 msgctxt "medal 40"
@@ -401,6 +411,10 @@ msgid ""
 "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
 "count as a play.</solution-note>"
 msgstr ""
+"Ulangi suatu map 100 kali atau lebih dan lalu tuntaskan map ini, semua dalam "
+"rentang waktu 24 jam.\n"
+"<br><solution-note>Masing-masing 'pengulangan' harus memliki skor setidaknya "
+"10.000 untuk bisa dihitung sebagai permainan yang valid.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -411,6 +425,13 @@ msgid ""
 "beatmap page.\n"
 "<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
 msgstr ""
+"PFC map mana pun dengan durasi bersih/drain time 8:41 atau lebih lama ("
+"sebelum mod).\n"
+"<solution-note>Pastikan kamu memeriksa durasi bersih dari map ini, bukan "
+"durasi totalnya! Kamu bisa melihat durasi bersih ini dengan melayangkan "
+"kursormu di atas keterangan durasi yang ada pada halaman beatmap.\n"
+"<br>(Ya, batas waktunya benar-benar 8:41, kami tidak tahu mengapa haha"
+")</solution-note>"
 
 #. Jack of All Trades
 msgctxt "medal 45"
@@ -1283,6 +1304,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"MOtOLOID\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
@@ -1290,6 +1313,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack I\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack I\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Cranky
 msgctxt "medal 189"
@@ -1297,6 +1323,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Cranky\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
@@ -1304,6 +1332,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack II\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack II\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. High Tea Music
 msgctxt "medal 191"
@@ -1311,6 +1342,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"High Tea "
 "Music\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"MHigh Tea Music\". Kamu boleh menggunakan mod apa saja, termasuk "
+"NF."
 
 #. Skylord
 msgctxt "medal 192"
@@ -1400,6 +1434,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Culprate\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Culprate\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Fall 2018 Beatmap Spotlights
 msgctxt "medal 207"
@@ -1414,6 +1450,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"HyuN\". You "
 "can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"HyuN\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Winter 2019 Beatmap Spotlights
 msgctxt "medal 209"
@@ -1435,6 +1473,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Imperial "
 "Circus Dead Decadence\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Imperial Circus Dead Decadence\". Kamu boleh menggunakan mod apa "
+"saja, termasuk NF."
 
 #. tieff
 msgctxt "medal 214"
@@ -1442,6 +1483,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"tieff\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"tieff\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Summer 2019 Beatmap Spotlights
 msgctxt "medal 215"
@@ -1524,6 +1567,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack III\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack III\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Mappers' Guild Pack IV
 msgctxt "medal 227"
@@ -1531,6 +1577,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack IV\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack IV\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Autumn 2019 Beatmap Spotlights
 msgctxt "medal 228"
@@ -1545,6 +1594,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Afterparty\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Afterparty\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Ben Briggs
 msgctxt "medal 230"
@@ -1552,6 +1603,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ben "
 "Briggs\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Ben Briggs\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Carpool Tunnel
 msgctxt "medal 231"
@@ -1559,6 +1612,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Carpool "
 "Tunnel\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Carpool Tunnel\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Creo
 msgctxt "medal 232"
@@ -1566,6 +1621,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Creo\". You "
 "can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Creo\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. cYsmix
 msgctxt "medal 233"
@@ -1573,6 +1630,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"cYsmix\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"cYsmix\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Fractal Dreamers
 msgctxt "medal 234"
@@ -1580,6 +1639,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Fractal "
 "Dreamers\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Fractal Dreamers\". Kamu boleh menggunakan mod apa saja, termasuk "
+"NF."
 
 #. LukHash
 msgctxt "medal 235"
@@ -1587,6 +1649,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LukHash\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"LukHash\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. *namirin
 msgctxt "medal 236"
@@ -1594,6 +1658,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"*namirin\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"*namirin\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. onumi
 msgctxt "medal 237"
@@ -1601,6 +1667,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"onumi\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"onumi\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. The Flashbulb
 msgctxt "medal 238"
@@ -1608,6 +1676,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"The "
 "Flashbulb\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"The Flashbulb\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Undead Corporation
 msgctxt "medal 239"
@@ -1615,6 +1685,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Undead "
 "Corporation\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Undead Corporation\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Wisp X
 msgctxt "medal 240"
@@ -1622,6 +1695,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Wisp X\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Wisp X\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Winter 2020 Beatmap Spotlights
 msgctxt "medal 241"
@@ -1664,6 +1739,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Sets Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Camellia Sets Pack\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Camellia II
 msgctxt "medal 247"
@@ -1671,6 +1749,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Challenges Pack\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Camellia Challenges Pack\". Mod-mod pengurang kesulitan tidak "
+"diperbolehkan untuk paket ini!"
 
 #. Celldweller
 msgctxt "medal 248"
@@ -1678,6 +1759,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Celldweller\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Celldweller\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Cranky II
 msgctxt "medal 249"
@@ -1685,6 +1768,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky "
 "II\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Cranky II\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Cute Anime Girls
 msgctxt "medal 250"
@@ -1692,6 +1777,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cute Anime "
 "Girls\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Cute Anime Girls\". Kamu boleh menggunakan mod apa saja, termasuk "
+"NF."
 
 #. ELFENSJoN
 msgctxt "medal 251"
@@ -1699,6 +1787,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"ELFENSJoN\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"ELFENSJoN\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Hyper Potions
 msgctxt "medal 252"
@@ -1706,6 +1796,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Hyper "
 "Potions\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Hyper Potions\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Kola Kid
 msgctxt "medal 253"
@@ -1713,6 +1805,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Kola Kid\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Kola Kid\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. LeaF
 msgctxt "medal 254"
@@ -1720,6 +1814,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LeaF\". You "
 "can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"LeaF\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Panda Eyes
 msgctxt "medal 255"
@@ -1727,6 +1823,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Panda "
 "Eyes\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Panda Eyes\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. PUP
 msgctxt "medal 256"
@@ -1734,6 +1832,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"PUP\". You "
 "can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"PUP\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Ricky Montgomery
 msgctxt "medal 257"
@@ -1741,6 +1841,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ricky "
 "Montgomery\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Ricky Montgomery\". Kamu boleh menggunakan mod apa saja, termasuk "
+"NF."
 
 #. Rin
 msgctxt "medal 258"
@@ -1748,6 +1851,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rin\". You "
 "can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Rin\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. S3RL
 msgctxt "medal 259"
@@ -1755,6 +1860,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"S3RL\". You "
 "can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"S3RL\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Sound Souler
 msgctxt "medal 260"
@@ -1762,6 +1869,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Sound "
 "Souler\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Sound Souler\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Teminite
 msgctxt "medal 261"
@@ -1769,6 +1878,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Teminite\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Teminite\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. VINXIS
 msgctxt "medal 262"
@@ -1776,6 +1887,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"VINXIS\". "
 "You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"VINXIS\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Mappers' Guild Pack V
 msgctxt "medal 263"
@@ -1783,6 +1896,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack V\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack V\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Mappers' Guild Pack VI
 msgctxt "medal 264"
@@ -1790,6 +1906,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack VI\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack VI\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Mappers' Guild Pack VII
 msgctxt "medal 265"
@@ -1797,6 +1916,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack VII\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack VII\". Mod-mod pengurang kesulitan tidak "
+"dibolehkan untuk paket ini!"
 
 #. Mappers' Guild Pack VIII
 msgctxt "medal 266"
@@ -1805,6 +1927,9 @@ msgid ""
 "Guild Pack VIII\". Difficulty reducing mods are not allowed for this pack! "
 "uwu"
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack VIII\". Mod-mod pengurang kesulitan tidak "
+"dibolehkan untuk paket ini! uwu"
 
 #. Mappers' Guild Pack IX
 msgctxt "medal 267"
@@ -1812,6 +1937,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack IX\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mappers Guild Pack IX\". Mod-mod pengurang kesulitan tidak "
+"dibolehkan untuk paket ini!"
 
 #. Ten To One
 msgctxt "medal 268"
@@ -1963,6 +2091,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Vocaloid "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Vocaloid Pack\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Maduk Pack
 msgctxt "medal 289"
@@ -1970,6 +2100,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Maduk "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Maduk Pack\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Aitsuki Nakuru Pack
 msgctxt "medal 290"
@@ -1977,6 +2109,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Aitsuki "
 "Nakuru Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Aitsuki Nakuru Pack\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. 30,000,000 Drum Hits
 msgctxt "medal 291"
@@ -2022,6 +2157,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Omoi "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Omoi Pack\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Chill Pack
 msgctxt "medal 296"
@@ -2029,6 +2166,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chill "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Chill Pack\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Mortal Coils
 msgctxt "medal 297"
@@ -2149,6 +2288,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Winter 2021\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Project Loved: Spring 2022
 msgctxt "medal 312"
@@ -2156,6 +2298,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2022\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Spring 2022\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Project Loved: Summer 2022
 msgctxt "medal 313"
@@ -2191,18 +2336,13 @@ msgid ""
 msgstr ""
 
 #. Project Loved: Autumn 2022
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 314"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Autumn 2022\". You can use any mods including NF."
 msgstr ""
-"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Video Game Pack vol. 1\". Kamu boleh menggunakan mod apa pun, "
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Autumn 2022\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Project Loved: Winter 2022
@@ -2212,7 +2352,7 @@ msgid ""
 "Loved: Winter 2022\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"Project Loved: Winter 2022\". Kamu boleh menggunakan mod apa pun, "
+"beatmap \"Project Loved: Winter 2022\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Project Loved: Spring 2023
@@ -2221,8 +2361,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2023\". You can use any mods including NF."
 msgstr ""
-"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Project Loved: Spring 2023\". Kamu boleh menggunakan mod apa pun, "
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Spring 2023\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Resurgence
@@ -2351,8 +2491,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Summer 2023\". You can use any mods including NF."
 msgstr ""
-"Catatkan skor di tingkat kesulitan mana pun pada semua map dalam paket "
-"beatmap \"Project Loved: Summer 2023\". Kamu boleh menggunakan mod apa pun, "
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Summer 2023\". Kamu boleh menggunakan mod apa saja, "
 "termasuk NF."
 
 #. Festive Fever
@@ -2585,6 +2725,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2024\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Best of 2024\". Kamu boleh menggunakan mod apa "
+"saja, termasuk NF."
 
 #. Weather Reverie
 msgctxt "medal 351"
@@ -2667,6 +2810,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2025\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Project Loved: Best of 2025\". Kamu boleh menggunakan mod apa "
+"saja, termasuk NF."
 
 #. Chroma Pack
 msgctxt "medal 360"
@@ -2674,6 +2820,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chroma "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Chroma Pack\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Mili Pack
 msgctxt "medal 361"
@@ -2681,6 +2829,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mili "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"Mili Pack\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. 4K Globetrotter
 msgctxt "medal 362"
@@ -2688,6 +2838,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"4K "
 "Globetrotter\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"4K Globetrotter\". Kamu boleh menggunakan mod apa saja, termasuk "
+"NF."
 
 #. 7K World Cup Anthology
 msgctxt "medal 363"
@@ -2695,6 +2848,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"7K World "
 "Cup Anthology\". You can use any mods including NF."
 msgstr ""
+"Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
+"beatmap \"7K World Cup Anthology\". Kamu boleh menggunakan mod apa saja, "
+"termasuk NF."
 
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
