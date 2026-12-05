@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 01:20+0000\n"
-"Last-Translator: Weblate Admin <archie@untone.uk>\n"
+"PO-Revision-Date: 2026-12-05 09:36+0000\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
 "Language: pl\n"
@@ -16,21 +16,29 @@ msgstr ""
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
 msgstr ""
+"Zdobądź co najmniej 500 combo na dowolnej beatmapie, używając dowolnych "
+"modyfikatorów."
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
 msgstr ""
+"Zdobądź co najmniej 750 combo na dowolnej beatmapie, używając dowolnych "
+"modyfikatorów."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
 msgstr ""
+"Zdobądź co najmniej 1000 combo na dowolnej beatmapie, używając dowolnych "
+"modyfikatorów."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
 msgstr ""
+"Zdobądź co najmniej 2000 combo na dowolnej beatmapie, używając dowolnych "
+"modyfikatorów."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
@@ -285,6 +293,9 @@ msgid ""
 "identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other difficulty "
 "reduction mods are allowed."
 msgstr ""
+"Ukończ mapę z wynikiem powyżej 100 000, w którym wszystkie cyfry są takie "
+"same (np. 222,222 / 7,777,777 / 99,999,999). NF i inne modyfikatory "
+"ułatwiające są dozwolone."
 
 #. Quick Draw
 msgctxt "medal 42"
