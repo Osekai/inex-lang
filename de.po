@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 17:29+0000\n"
-"Last-Translator: Kathrin Seibert <kseibert@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-05 18:36+0000\n"
+"Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
 "Language: de\n"
@@ -1010,7 +1010,7 @@ msgstr "Verstanden"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Mein erstes 727pp-Spiel geschafft!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1018,17 +1018,19 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Gruppe"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "gehalten von"
 
 #: views/archive.php:102
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Hilf uns, den Verlauf von osu! lebendig zu halten. Wenn du eine Version "
+"hast, die wir noch nicht haben, schick sie uns!"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
@@ -1036,11 +1038,11 @@ msgstr "Hilf uns, Osekai zu verbessern"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Hi! Möchtest du mit uns Kontakt aufnehmen?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Verberge Erreicht"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1049,24 +1051,26 @@ msgstr ""
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "home"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Wie wichtig ist dir das?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "So kannst du helfen"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Wie war deine Erfahrung mit {readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Ich gebe mein Bestes, um herauszufinden, wo du bist, aber ich habe einfach "
+"keine Ahnung..."
 
 #: views/home.php:193
 msgid ""
@@ -1097,15 +1101,17 @@ msgstr "in {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Mit Fehlerberichten übermittelte Informationen"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
 msgstr ""
+"Es sieht so aus, als wärst du auf einer Seite gelandet, die gar nicht "
+"existiert!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Es ist dann endgültig verschwunden."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
@@ -1113,11 +1119,11 @@ msgstr "Osekai beigetreten"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "osu! beigetreten"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "Springe zu einem Screenshot"
 
 #: templates/page.php:94
 msgid "language"
@@ -1149,36 +1155,44 @@ msgstr "Hinterlasse eine Antwort"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Ehemalige Spender"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
 msgstr ""
+"Bringen wir dich zurück zur Startseite... oder zu einer anderen App, du hast "
+"die Wahl:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
+"Bringen wir dich mit einigen unserer empfohlenen Seiten weiter unten zurück "
+"auf den richtigen Weg."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "Bringen wir dich zurück auf den richtigen Weg!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "bringen wir dich zurück auf den richtigen Weg."
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Gib die Hoffnung noch nicht auf. Wirf einen Blick auf einige unserer "
+"empfohlenen Seiten weiter unten."
 
 #: views/404.php:29
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"Lass dich davon nicht zu sehr entmutigen. Schau dir einige unserer anderen "
+"Seiten weiter unten an. Vielleicht findest du dort, wonach du suchst."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1270,7 +1284,7 @@ msgstr "Niedrig"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "erstellt von {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
@@ -1283,7 +1297,7 @@ msgstr "Beatmapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Erreichte markieren"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
