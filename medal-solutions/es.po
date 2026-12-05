@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 18:36+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 20:36+0000\n"
+"Last-Translator: whatever <rgnlo115@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
 "Language: es\n"
@@ -1263,6 +1263,16 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"Pasa cualquier mapa, usando DTHR, que sea al menos AR10, OD10 y HP10 usando "
+"solo HR, y al menos 240BPM con DT.\n"
+"\n"
+"<solution-note advice><b>DT rate change ESTÁ PERMITIDO</b> en osu!lazer, "
+"mientras se cumplan los requerimientos anteriores después de aplicar el rate "
+"change.</solution-note>\n"
+"\n"
+"<solution-note>El mapa en cuestión debe ser al menos AR7.2, OD7.2, HP7.2, y "
+"al menos 160BPM antes de mods. Debes usar los mods de abajo; otros mods como "
+"HD también están permitidos.</solution-note>"
 
 #. Is This Real Life?
 msgctxt "medal 146"
@@ -1280,7 +1290,7 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "Consigue un PFC en cualquier mapa, usando los mods que aparecen abajo."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
@@ -1293,6 +1303,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Consigue un PFC en cualquier mapa de <star-rating>3+</star-rating> (después "
+"de aplicar mods), usando los mods que aparecen abajo."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
@@ -1305,6 +1317,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Consigue un PFC en cualquier mapa de <star-rating>3+</star-rating> (después "
+"de aplicar mods), usando los mods que aparecen abajo."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1313,6 +1327,9 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Consigue un PFC en cualquier mapa que dure 30 segundos o menos (después de "
+"aplicar mods), usando los mods que aparecen abajo.\n"
+"<solution-note advice>Puedes usar DT o NC.</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1320,6 +1337,8 @@ msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
 msgstr ""
+"Pasa <i>LeaF - Evanescent</i>, usando los mods que aparecen abajo. NF y "
+"otros mods de reducción de dificultad están permitidos."
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
