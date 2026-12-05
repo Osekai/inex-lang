@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 13:36+0000\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
 "Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
@@ -382,6 +382,8 @@ msgstr ""
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
 msgstr ""
+"Jako pierwszy uzyskaj wynik na dowolnej mapie rankingowej lub "
+"zakwalifikowanej."
 
 #. Obsessed
 msgctxt "medal 43"
@@ -390,6 +392,10 @@ msgid ""
 "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
 "count as a play.</solution-note>"
 msgstr ""
+"Powtórz mapę co najmniej 100 razy, a następnie ją przejdź — wszystko w ciągu "
+"24 godzin.\n"
+"<br><solution-note>Każda „ponowna próba” musi mieć wynik co najmniej 10 000, "
+"aby została zaliczona jako rozegrana próba.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -400,6 +406,13 @@ msgid ""
 "beatmap page.\n"
 "<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie, której czas rozgrywki wynosi co najmniej 8:41 "
+"(przed modyfikacjami).\n"
+"<br><solution-note>Upewnij się, że sprawdzasz czas rozgrywki mapy (drain "
+"time), a nie jej całkowitą długość! Czas rozgrywki możesz sprawdzić, "
+"najeżdżając kursorem na informację o długości mapy na jej stronie.\n"
+"<br>(Tak, faktycznie chodzi o 8:41. Sami nie wiemy dlaczego, lol.)</solution-"
+"note>"
 
 #. Jack of All Trades
 msgctxt "medal 45"
@@ -409,6 +422,10 @@ msgid ""
 "<br><solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
+"Osiągnij ponad 5 000 zagrań na każdym z czterech trybów gry (Standard / "
+"Taiko / Mania / Catch the Beat).\n"
+"<br><solution-note>Na Twoim profilu na stronie osu! możesz sprawdzić swoją "
+"liczbę zagrań.</solution-note>"
 
 #. 40,000 Keys
 msgctxt "medal 46"
@@ -434,22 +451,22 @@ msgstr ""
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Zajmij co najmniej 50 000 miejsce w rankingu pp w dowolnym trybie gry."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Zajmij co najmniej 10 000 miejsce w rankingu pp w dowolnym trybie gry."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Zajmij co najmniej 5 000 miejsce w rankingu pp w dowolnym trybie gry."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Zajmij co najmniej 1 000 miejsce w rankingu pp w dowolnym trybie gry."
 
 #. Twin Perspectives
 msgctxt "medal 54"
@@ -462,6 +479,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>1</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -469,6 +488,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>2</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -476,6 +497,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>3</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -483,6 +506,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>4</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -490,6 +515,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>5</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -497,6 +524,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>6</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -504,6 +533,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>7</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -511,6 +542,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>8</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -518,6 +551,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>1</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -525,6 +560,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>2</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -532,6 +569,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>3</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -539,6 +578,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>4</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -546,6 +587,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>5</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -553,6 +596,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>6</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -560,6 +605,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>7</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Aberration
 msgctxt "medal 70"
@@ -567,6 +614,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>8</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. My First Don
 msgctxt "medal 71"
@@ -574,6 +623,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>1</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -581,6 +632,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>2</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -588,6 +641,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>3</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -595,6 +650,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>4</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -602,6 +659,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>5</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -609,6 +668,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>6</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -616,6 +677,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>7</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -623,6 +686,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>8</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -631,6 +696,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>1</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT.\n"
+"<solution-note advice>nie przegraj</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -638,6 +706,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>2</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -645,6 +715,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>3</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -652,6 +724,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>4</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -659,6 +733,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>5</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -666,6 +742,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>6</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -673,6 +751,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>7</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -680,6 +760,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>8</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. First Steps
 msgctxt "medal 87"
@@ -687,6 +769,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>1</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -694,6 +778,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>2</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -701,6 +787,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>3</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -708,6 +796,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>4</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -715,6 +805,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>5</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -722,6 +814,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>6</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -729,6 +823,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>7</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Maniac
 msgctxt "medal 94"
@@ -736,6 +832,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Przejdź dowolną rankingową <star-rating>8</star-rating> mapę (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -743,6 +841,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>1</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -750,6 +850,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>2</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -757,6 +859,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>3</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -764,6 +868,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>4</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -771,6 +877,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>5</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -778,6 +886,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>6</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -785,6 +895,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>7</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -792,6 +904,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>8</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -799,6 +913,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>1</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -806,6 +922,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>2</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -813,6 +931,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>3</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -820,6 +940,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>4</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Addicted
 msgctxt "medal 107"
@@ -827,6 +949,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>5</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Quickening
 msgctxt "medal 108"
@@ -834,6 +958,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>6</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -841,6 +967,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>7</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -848,6 +976,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>8</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -855,6 +985,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>1</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Keying In
 msgctxt "medal 112"
@@ -862,6 +994,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>2</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -869,6 +1003,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>3</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -876,6 +1012,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>4</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -883,6 +1021,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>5</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -890,6 +1030,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>6</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Step Up
 msgctxt "medal 117"
@@ -897,6 +1039,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>7</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -904,82 +1048,106 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Uzyskaj PFC na dowolnej rankingowej <star-rating>8</star-rating> mapie (po "
+"modyfikacjach), nie używając EZ/NF/HT."
 
 #. Finality
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> SD."
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> PF."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> HR."
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> DT."
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> NC."
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> HD."
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> FL."
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> EZ."
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> NF."
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> HT."
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
+"Przejdź dowolną Rankingową, Zakwalifikowaną, Ulubioną społeczności lub "
+"Zatwierdzoną mapę używając <b>tylko</b> SO."
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Przejdź dowolną mapę trwającą co najmniej 7 minut."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "Uzyskaj PFC na dowolnej mapie trwającej co najmniej 7 minut."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -993,6 +1161,14 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
+"Przejdź dowolną mapę trwającą co najmniej 8 minut (po zastosowaniu "
+"modyfikacji), używając jednej z poniższych modyfikacji.\n"
+"NF jest niedozwolone, ale wszystkie pozostałe modyfikacje ułatwiające są.\n"
+"<solution-note advice>Oznacza to, że mapa musi mieć co najmniej 12 minut "
+"przed zastosowaniem DT/NC.</solution-note>\n"
+"<solution-note>Upewnij się, że sprawdzasz czas rozgrywki mapy (drain time), "
+"a nie jej całkowitą długość! Czas rozgrywki możesz sprawdzić, najeżdżając "
+"kursorem na informację o długości mapy na jej stronie.</solution-note>"
 
 #. Just One Second
 msgctxt "medal 135"
