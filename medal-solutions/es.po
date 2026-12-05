@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 06:55+0000\n"
-"Last-Translator: Eto <mack.jpop@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
 "Language: es\n"
@@ -35,7 +35,7 @@ msgstr "Consigue al menos 2000 de combo en cualquier mapa con cualquier mod."
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
-"Logra un PFC en cualquier dificultad de <i>Chatmonchy - Make Up! Make "
+"Consigue un PFC en cualquier dificultad de <i>Chatmonchy - Make Up! Make "
 "Up!</i>."
 
 #. Video Game Pack vol.1
@@ -44,8 +44,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
-"Consigue una puntuación en cualquier dificultad de cada mapa del paquete de "
-"beatmaps «Video Game Pack vol. 1». Puedes usar cualquier mod, incluyendo NF."
+"Consigue una puntuación en cualquier dificultad de todos los mapas del "
+"paquete de beatmaps «Video Game Pack vol. 1». Puedes usar cualquier mod, "
+"incluyendo NF."
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
@@ -53,8 +54,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
-"Consigue una puntuación en cualquier dificultad de cada mapa del paquete de "
-"beatmaps «Rhythm Game Pack vol. 1». Puedes usar cualquier mod, incluyendo NF."
+"Consigue una puntuación en cualquier dificultad de todos los mapas del "
+"paquete de beatmaps «Rhythm Game Pack vol. 1». Puedes usar cualquier mod, "
+"incluyendo NF."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -66,7 +68,7 @@ msgid ""
 "luv-my-computer-friends.gif\">"
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack\"Internet! Pack vol. 1\" jaja. Puedes usar cualquier mod, "
+"paquete de beatmaps «Internet! Pack vol. 1» jaja. Puedes usar cualquier mod, "
 "incluyendo NF.\n"
 "\n"
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
@@ -79,7 +81,7 @@ msgid ""
 "vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Anime Pack vol. 1\" uwu. Puedes usar cualquier mod, "
+"paquete de beatmaps «Anime Pack vol. 1» uwu. Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Video Game Pack vol.2
@@ -89,7 +91,7 @@ msgid ""
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Video Game Pack vol. 2\". Puedes usar cualquier mod, "
+"paquete de beatmaps «Video Game Pack vol. 2». Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Anime Pack vol.2
@@ -99,7 +101,7 @@ msgid ""
 "vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Anime Pack vol. 2\" <...<. Puedes usar cualquier mod, "
+"paquete de beatmaps «Anime Pack vol. 2» <...<. Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Catch 20,000 fruits
@@ -108,6 +110,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Atrapa 20 000 frutas. En tu perfil del sitio web de osu! podrás ver cuántas "
+"frutas has atrapado hasta ahora."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -118,6 +122,12 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
+"Consigue una puntuación en cualquier dificultad de todos los mapas del "
+"paquete de beatmaps «Video Game Pack vol. 3». Puedes usar cualquier mod, "
+"incluyendo NF.\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -126,6 +136,9 @@ msgid ""
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"Consigue cinco rangos S (o SS) en mapas diferentes en un plazo de 24 horas.\n"
+"<solution-note advice>Los rangos Silver S (S+) y Silver SS (SS+), los cuales "
+"se obtienen al usar HD o FL, también funcionan.</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -143,6 +156,10 @@ msgid ""
 "<stable-difference>In osu! stable, you need over 3,000,000 score.</stable-"
 "difference>"
 msgstr ""
+"Pasa <i>Yoko Ishida - paraparaMAX I</i> con una puntuación mayor a 100 000.\n"
+"<solution-note advice>No-Fail <b>no</b> está permitido.</solution-note>\n"
+"<stable-difference>En osu! stable, necesitas una puntuación mayor a 3 000 000"
+".</stable-difference>"
 
 #. Internet! Pack vol.2
 msgctxt "medal 18"
@@ -151,8 +168,8 @@ msgid ""
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Internet! Pack vol. 2\" roflcopter. Puedes usar cualquier "
-"mod, incluyendo NF."
+"paquete de beatmaps «Internet! Pack vol. 2» roflcopter. Puedes usar "
+"cualquier mod, incluyendo NF."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -161,7 +178,7 @@ msgid ""
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Rhythm Game Pack vol. 2\". Puedes usar cualquier mod, "
+"paquete de beatmaps «Rhythm Game Pack vol. 2». Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. 5,000 Plays
@@ -170,8 +187,8 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Alcanza las 5,000 Plays. En tu perfil de la web de osu! podrás ver cuántas "
-"plays tienes hasta ahora."
+"Alcanza las 5 000 jugadas. En tu perfil del sitio web de osu! podrás ver "
+"cuántas jugadas tienes hasta ahora."
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -179,8 +196,8 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Alcanza las 15,000 Plays. En tu perfil de la web de osu! podrás ver cuántas "
-"plays tienes hasta ahora."
+"Alcanza las 15 000 jugadas. En tu perfil del sitio web de osu! podrás ver "
+"cuántas jugadas tienes hasta ahora."
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -188,8 +205,8 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Alcanza las 25,000 Plays. En tu perfil de la web de osu! podrás ver cuántas "
-"plays tienes hasta ahora."
+"Alcanza las 25 000 jugadas. En tu perfil del sitio web de osu! podrás ver "
+"cuántas jugadas tienes hasta ahora."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -197,7 +214,7 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
-"Atrapa 200,000 frutas. En tu perfil de la web de osu! podrás ver cuántas "
+"Atrapa 200 000 frutas. En tu perfil del sitio web de osu! podrás ver cuántas "
 "frutas has atrapado hasta ahora."
 
 #. Catch 2,000,000 fruits
@@ -206,8 +223,8 @@ msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
-"Atrapa 2,000,000 frutas. En tu perfil de la web de osu! podrás ver cuántas "
-"frutas has atrapado hasta ahora."
+"Atrapa 2 000 000 frutas. En tu perfil del sitio web de osu! podrás ver "
+"cuántas frutas has atrapado hasta ahora."
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
@@ -216,7 +233,7 @@ msgid ""
 "vol. 3\" ^_^. You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Anime Pack vol. 3\" ^_^. Puedes usar cualquier mod, "
+"paquete de beatmaps «Anime Pack vol. 3» ^_^. Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Rhythm Game Pack vol.3
@@ -226,7 +243,7 @@ msgid ""
 "Pack vol. 3\". You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Rhythm Game Pack vol. 3\". Puedes usar cualquier mod, "
+"paquete de beatmaps «Rhythm Game Pack vol. 3». Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Internet! Pack vol.3
@@ -236,7 +253,7 @@ msgid ""
 "Pack vol. 3\" XD. You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Internet! Pack vol. 3\" XD. Puedes usar cualquier mod, "
+"paquete de beatmaps «Internet! Pack vol. 3» XD. Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. 50,000 Plays
@@ -245,8 +262,8 @@ msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Alcanza las 50,000 Plays. En tu perfil de la web de osu! podrás ver cuántas "
-"plays tienes hasta ahora."
+"Alcanza las 50 000 jugadas. En tu perfil del sitio web de osu! podrás ver "
+"cuántas jugadas tienes hasta ahora."
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -254,6 +271,8 @@ msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Alcanza 30 000 golpes de tambor. En tu perfil del sitio web de osu! podrás "
+"ver cuántos golpes de tambor llevas hasta ahora."
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
@@ -261,6 +280,8 @@ msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Alcanza 300 000 golpes de tambor. En tu perfil del sitio web de osu! podrás "
+"ver cuántos golpes de tambor llevas hasta ahora."
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
@@ -268,6 +289,8 @@ msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
 msgstr ""
+"Alcanza 3 000 000 golpes de tambor. En tu perfil del sitio web de osu! "
+"podrás ver cuántos golpes de tambor llevas hasta ahora."
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
@@ -276,7 +299,7 @@ msgid ""
 "vol. 4\" OwO. You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Anime Pack vol. 4\" OwO. Puedes usar cualquier mod, "
+"paquete de beatmaps «Anime Pack vol. 4» OwO. Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Rhythm Game Pack vol.4
@@ -286,7 +309,7 @@ msgid ""
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Rhythm Game Pack vol. 4\". Puedes usar cualquier mod, "
+"paquete de beatmaps «Rhythm Game Pack vol. 4». Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Internet! Pack vol.4
@@ -296,8 +319,8 @@ msgid ""
 "Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Internet! Pack vol. 4\" Holy Guacamole. Puedes usar cualquier "
-"mod, incluyendo NF."
+"paquete de beatmaps «Internet! Pack vol. 4» Holy Guacamole. Puedes usar "
+"cualquier mod, incluyendo NF."
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
@@ -306,7 +329,7 @@ msgid ""
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
 "Consigue una puntuación en cualquier dificultad de todos los mapas del "
-"beatmap pack \"Video Game Pack vol. 4\". Puedes usar cualquier mod, "
+"paquete de beatmaps «Video Game Pack vol. 4». Puedes usar cualquier mod, "
 "incluyendo NF."
 
 #. Consolation Prize
@@ -318,7 +341,7 @@ msgid ""
 "osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal "
 "beforehand.</stable-difference>"
 msgstr ""
-"Consigue un rango D en cualquier mapa con una puntuación superior a 100,000. "
+"Consigue un rango D en cualquier mapa con una puntuación superior a 100 000. "
 "<br>No puedes usar ningún mod.\n"
 "<stable-difference>En osu! stable, necesitas conseguir la medalla <a href="
 "\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> de "
@@ -349,9 +372,9 @@ msgid ""
 "identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other difficulty "
 "reduction mods are allowed."
 msgstr ""
-"Completa un mapa con una puntuación superior a 100,000 en la que todos los "
-"dígitos de la puntuación sean idénticos (por ejemplo: 222,222 / 7,777,777 / "
-"99,999,999). Se permiten NF y otros mods de reducción de dificultad."
+"Completa un mapa con una puntuación superior a 100 000 en la que todos los "
+"dígitos de la puntuación sean idénticos (p. ej.: 222 222 / 7 777 777 / 99 "
+"999 999). Se permiten NF y otros mods de reducción de dificultad."
 
 #. Quick Draw
 msgctxt "medal 42"
@@ -367,10 +390,10 @@ msgid ""
 "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
 "count as a play.</solution-note>"
 msgstr ""
-"Reintenta un mapa 100 veces o más y luego supéralo, todo dentro de las 24 "
+"Reintenta un mapa 100 veces o más y luego supéralo, todo en un plazo de 24 "
 "horas.\n"
-"<br><solution-note>Cada \"reintento\" debe tener al menos 10,000 puntos para "
-"que cuente como una partida.</solution-note>"
+"<br><solution-note>Cada «reintento» debe tener al menos 10 000 puntos para "
+"que cuente como una jugada.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -381,11 +404,11 @@ msgid ""
 "beatmap page.\n"
 "<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
 msgstr ""
-"Logra un PFC en cualquier mapa con un drain time de 8:41 o más (antes de "
-"aplicar mods).\n"
-"<solution-note>¡Asegúrate de revisar el drain time del mapa y no la duración "
-"total! Puedes ver el drain time pasando el cursor sobre la duración en la "
-"página del beatmap.\n"
+"Consigue un PFC en cualquier mapa con un tiempo de drenaje de 8:41 o más ("
+"antes de aplicar mods).\n"
+"<solution-note>¡Asegúrate de revisar el tiempo de drenaje del mapa y no la "
+"duración total! Puedes ver el tiempo de drenaje pasando el cursor sobre la "
+"duración total en la página del beatmap.\n"
 "<br>(Sí, de verdad es 8:41, no sabemos por qué XD)</solution-note>"
 
 #. Jack of All Trades
@@ -396,10 +419,10 @@ msgid ""
 "<br><solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
-"Supera los 5,000 de playcount en cada uno de los cuatro modos de juego ("
-"Standard / Taiko / Mania / Catch the Beat).\n"
-"<br><solution-note>Tu perfil en el sitio web de osu! te mostrará cuánto "
-"playcount has acumulado hasta ahora.</solution-note>"
+"Supera las 5 000 jugadas en cada uno de los cuatro modos de juego (Standard /"
+" Taiko / Mania / Catch the Beat).\n"
+"<br><solution-note>Tu perfil en el sitio web de osu! te mostrará cuántas "
+"jugadas has acumulado hasta ahora.</solution-note>"
 
 #. 40,000 Keys
 msgctxt "medal 46"
@@ -407,6 +430,8 @@ msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Alcanza 40 000 golpes de tecla. En tu perfil del sitio web de osu! podrás "
+"ver cuántos golpes de tecla llevas hasta ahora."
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -414,6 +439,8 @@ msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Alcanza 400 000 golpes de tecla. En tu perfil del sitio web de osu! podrás "
+"ver cuántos golpes de tecla llevas hasta ahora."
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -421,31 +448,41 @@ msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Alcanza 4 000 000 golpes de tecla. En tu perfil del sitio web de osu! podrás "
+"ver cuántos golpes de tecla llevas hasta ahora."
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
+"Alcanza como mínimo el puesto 50 000 en las clasificaciones de pp de "
+"cualquier modo de juego."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
 msgstr ""
+"Alcanza como mínimo el puesto 10 000 en las clasificaciones de pp de "
+"cualquier modo de juego."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
 msgstr ""
+"Alcanza como mínimo el puesto 5 000 en las clasificaciones de pp de "
+"cualquier modo de juego."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr ""
+"Alcanza como mínimo el puesto 1 000 en las clasificaciones de pp de "
+"cualquier modo de juego."
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "Pasa cualquier mapa clasificado de mania con 100 o más de combo."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -453,6 +490,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>1</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -460,6 +499,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>2</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -467,6 +508,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>3</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -474,6 +517,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>4</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -481,6 +526,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>5</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -488,6 +535,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>6</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -495,6 +544,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>7</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -502,6 +553,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>8</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -509,6 +562,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>1</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -516,6 +571,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>2</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -523,6 +580,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>3</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -530,6 +589,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>4</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -537,6 +598,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>5</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -544,6 +607,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>6</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -551,6 +616,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>7</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Aberration
 msgctxt "medal 70"
@@ -558,6 +625,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Consigue un PFC en cualquier mapa clasificado de <star-rating>8</star-"
+"rating> (después de aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. My First Don
 msgctxt "medal 71"
@@ -565,6 +634,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>1</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -572,6 +643,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>2</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -579,6 +652,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>3</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -586,6 +661,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>4</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -593,6 +670,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>5</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -600,6 +679,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>6</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -607,6 +688,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>7</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -614,6 +697,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>8</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -622,6 +707,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>1</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT.\n"
+"<solution-note advice>no falles</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -629,6 +717,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>2</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -636,6 +726,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>3</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -643,6 +735,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>4</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -650,6 +744,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>5</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -657,6 +753,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>6</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -664,6 +762,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>7</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -671,6 +771,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Pasa cualquier mapa clasificado de <star-rating>8</star-rating> (después de "
+"aplicar mods) sin usar los mods EZ/NF/HT."
 
 #. First Steps
 msgctxt "medal 87"
@@ -2152,46 +2254,34 @@ msgid ""
 msgstr ""
 
 #. Project Loved: Autumn 2022
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 314"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Autumn 2022\". You can use any mods including NF."
 msgstr ""
-"Consigue una puntuación en cualquier dificultad de cada mapa del paquete de "
-"beatmaps «Video Game Pack vol. 1». Puedes usar cualquier mod, incluyendo NF."
+"Consigue una puntuación en cualquier dificultad de todos los mapas del "
+"paquete de beatmaps «Project Loved: Autumn 2022». Puedes usar cualquier mod, "
+"incluyendo NF."
 
 #. Project Loved: Winter 2022
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 315"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2022\". You can use any mods including NF."
 msgstr ""
-"Consigue una puntuación en cualquier dificultad de cada mapa del paquete de "
-"beatmaps «Video Game Pack vol. 1». Puedes usar cualquier mod, incluyendo NF."
+"Consigue una puntuación en cualquier dificultad de todos los mapas del "
+"paquete de beatmaps «Project Loved: Winter 2022». Puedes usar cualquier mod, "
+"incluyendo NF."
 
 #. Project Loved: Spring 2023
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 316"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2023\". You can use any mods including NF."
 msgstr ""
-"Consigue una puntuación en cualquier dificultad de cada mapa del paquete de "
-"beatmaps «Video Game Pack vol. 1». Puedes usar cualquier mod, incluyendo NF."
+"Consigue una puntuación en cualquier dificultad de todos los mapas del "
+"paquete de beatmaps «Project Loved: Spring 2023». Puedes usar cualquier mod, "
+"incluyendo NF."
 
 #. Resurgence
 msgctxt "medal 317"
@@ -2284,18 +2374,14 @@ msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 msgstr ""
 
 #. Project Loved: Summer 2023
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 325"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Summer 2023\". You can use any mods including NF."
 msgstr ""
-"Consigue una puntuación en cualquier dificultad de cada mapa del paquete de "
-"beatmaps «Video Game Pack vol. 1». Puedes usar cualquier mod, incluyendo NF."
+"Consigue una puntuación en cualquier dificultad de todos los mapas del "
+"paquete de beatmaps «Project Loved: Summer 2023». Puedes usar cualquier mod, "
+"incluyendo NF."
 
 #. Festive Fever
 msgctxt "medal 326"
