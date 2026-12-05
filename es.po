@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 22:36+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 01:16+0000\n"
+"Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -361,7 +361,7 @@ msgstr "Añadir otro"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr "Añadir un mapa"
+msgstr "Añadir un beatmap"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
@@ -919,7 +919,7 @@ msgstr "concedido por primera vez {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Concedida por primera vez {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -943,8 +943,8 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
-"Obtén información detallada sobre tu perfil de osu!, traza tu pasado en una "
-"línea de tiempo ¡y crea metas futuras!"
+"Obtén información detallada sobre tu perfil de osu!, ¡traza tu trayectoria "
+"en una cronología, y crea metas futuras!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
@@ -1400,7 +1400,7 @@ msgstr "¡Nuevas medallas han llegado!"
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr "Más reciente primero"
+msgstr "Más recientes primero"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
@@ -1490,7 +1490,7 @@ msgstr "VALE"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Más antiguas primero"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
@@ -1582,6 +1582,8 @@ msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings es un lugar para conseguir clasificaciones alternativas para "
+"medallas de osu!, mapas clasificados ¡y más!"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
@@ -1635,7 +1637,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Cantidad de jugadores"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
@@ -1994,7 +1996,7 @@ msgstr "Desviación Estándar"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Iniciada <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2136,11 +2138,11 @@ msgstr "Este usuario no tiene ninguna meta aún."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr "Ese usuario no ha añadido nada a su línea de tiempo aún."
+msgstr "Ese usuario aún no ha añadido nada a su cronología."
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr "Línea de tiempo"
+msgstr "Cronología"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2221,7 +2223,7 @@ msgstr "El usuario ya existe"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr "ID del usuario"
+msgstr "ID de usuario"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
@@ -2407,7 +2409,7 @@ msgstr "Bienvenido a <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr "Bienvenido a Objetivos"
+msgstr "Bienvenido a Metas"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2478,6 +2480,8 @@ msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Aún no tienes ningún elemento en tu cronología, ¡haz clic en algún punto de "
+"la línea para añadir uno!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
