@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 20:38+0000\n"
+"PO-Revision-Date: 2026-12-05 15:36+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -236,7 +236,6 @@ msgid "{value} accuracy"
 msgstr "{value} nauwkeurigheid"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
-#, fuzzy
 msgid "{value} level"
 msgstr "{value} level"
 
@@ -772,185 +771,193 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Geen probleem, we staan achter je. Ontdek wat van onze populaire secties "
+"beneden en vind je weg terug op het goede spoor."
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Klaar"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Download"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Download van Osekai servers"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Download link"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "downloads"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Sleep afbeelding hierheen"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Neerzetten om te uploaden?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Bewerken"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Bewerk tijdlijnpunt"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Fout met sturen van bugrapportage"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Elk medaille behaald!"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "Experimenteel"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Ontdek INEX"
 
 #: views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Ontdek interactieve speler rankings over medailles, mapping, alle-modus pp, "
+"en meer"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Ontdek osu!'s rankings"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Ontdek ons archief van osu! versies, daterend van 2007 naar nu!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Ontdek Snapshots"
 
 #: views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Ontdek oplossingen, laat reacties achter, en suggesteer beatmaps op elke "
+"medaille over heel osu!, allemaal op één plek!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Ontdek de badges van osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Ontdek de medailles"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Extra informatie"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Favoriete medaille"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Functieverzoek/ Andere feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Feedback gestuurd!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Minste spelers eerst"
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filter"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Een profiel vinden"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "De beste match voor jou zoeken..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Jouw minst favorite medailles vinden..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "eerst behaald <0>2 jaar geleden</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Eerst Behaald Door"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "eerst toegekend {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Eerst toegekend {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Volg ons!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Plezier wacht!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Spelmodus"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "Krijg eerst 60 medailles, dan hebben we iets om jou te laten zien!"
 
 #: views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Krijg in-diepte informatie over jouw osu! profiel, mappeer jouw verleden in "
+"een tijdlijn, en creëer toekomstige doelen!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Geef feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Geef feedback over {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Globaal <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Globale Rang"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Doelen"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -959,96 +966,111 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Doelen zijn een manier van het bijhouden naar wat je aan het werken bent in "
+"osu!, van medailleaantallen en pp naar badges en rang. Kies een doeltype, "
+"zet een doel en klik toevoeg, en wij houden jouw voortgang geüpdatet en "
+"markeren het compleet wanneer je daar bent!"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Heb je een versie dat wij niet hebben? Stuur het naar ons!"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Heb je een oude osu! versie?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Heb je een osu! versie dat wij nog niet hebben? Stuur ons een link en wij "
+"nemen een kijkje. Alsjeblieft bevat zoveel info als je kan over waar het "
+"vandaan komt!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"Heb je nog ideeën voor een functie dat hier bijhoort, een manier om de ui te "
+"verbeteren, of gewoon om hoi te zeggen? We horen het graag van je!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Begreep het"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Ik heb mijn eerste 727pp score gekregen!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Grafiek"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Groep"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "gehouden door"
 
 #: views/archive.php:102
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Help ons met osu!'s geschiedenis tot leven te houden. Als je een versie heb "
+"wat wij nog niet hebben, stuur het onze kant op!"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Help ons met het verbeteren van Osekai"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Hoi! Wil je contact met ons?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Verberg Behaald"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Hoog"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "Begin"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Hoe belangrijk is dit voor jou?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Hoe je kan helpen"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Hoe was jouw ervaring met het gebruiken van {readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Ik ben mijn best aan het doen om te vinden waar je bent, maar ik heb geen "
+"idee..."
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Als je bugs vindt, rapporteer ze alsjeblieft op onze github-repositorie bij "
+"<0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1056,84 +1078,89 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Als je geïnteresseerd bent in contributeren, alsjeblieft check onze github-"
+"repositorie bij <0>https://github.com/osekai/inex</0> of neem deel aan onze "
+"ontwikkel discord bij <1>discord.gg/zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Belangrijk"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "in {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Informatie gestuurd met bugrapportages"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Het blijkt dat je een pagina die niet bestaat bent tegengekomen!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Het zal voorgoed weg zijn."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Osekai gejoint"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "osu! gejoint"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "Spring naar een screenshot"
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "taal"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "Taal"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
-msgstr ""
+msgstr "Laatst geprocesseerd"
 
 #: frontend/src/js/layout/navbar.js:152
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Laatst geprocesseerd <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Ranglijst"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Laat een reactie achter"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Laat een antwoord achter"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Eerste donateurs"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "laten we je terugbrengen... of andere app, jouw keuze:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
+"Laten we je terug op het goede pad brengen met wat van onze voorgestelde "
+"pagina's beneden."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "laten we je terug op het goede spoor brengen!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
