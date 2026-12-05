@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-05 20:36+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
 "Language: pl\n"
@@ -273,6 +273,8 @@ msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Uzyskaj 30 000 uderzeń w bębny. Na Twoim profilu na stronie osu! możesz "
+"sprawdzić swoją liczbę uderzeń."
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
@@ -280,6 +282,8 @@ msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Uzyskaj 300 000 uderzeń w bębny. Na Twoim profilu na stronie osu! możesz "
+"sprawdzić swoją liczbę uderzeń."
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
@@ -287,6 +291,8 @@ msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
 msgstr ""
+"Uzyskaj 3 000 000 uderzeń w bębny. Na Twoim profilu na stronie osu! możesz "
+"sprawdzić swoją liczbę uderzeń."
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
@@ -433,6 +439,8 @@ msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Uzyskaj 40 000 uderzeń klawiszy. Na Twoim profilu na stronie osu! możesz "
+"sprawdzić swoją liczbę uderzeń."
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -440,6 +448,8 @@ msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Uzyskaj 400 000 uderzeń klawiszy. Na Twoim profilu na stronie osu! możesz "
+"sprawdzić swoją liczbę uderzeń."
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -447,6 +457,8 @@ msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Uzyskaj 4 000 000 uderzeń klawiszy. Na Twoim profilu na stronie osu! możesz "
+"sprawdzić swoją liczbę uderzeń."
 
 #. I Can See The Top
 msgctxt "medal 50"
@@ -1390,6 +1402,8 @@ msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
 msgstr ""
+"Zdobądź wynik na dowolnej mapie, uzyskując taką samą liczbę 300, 100 i 50, "
+"przy czym każdej z nich musi być co najmniej 15."
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1398,6 +1412,9 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Przejdź dowolną <star-rating>4+</star-rating> mapę (po modyfikacjach), "
+"używając poniższych modyfikacji.\n"
+"<solution-note advice>DT i NC można stosować zamiennie.</solution-note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1409,11 +1426,18 @@ msgid ""
 "requirement; check Bathbot / osu!api or the map's .osu file to find the "
 "\"AR\" of the map you are trying to play.</solution-note>"
 msgstr ""
+"Uzyskaj 1337 combo na dowolnej mapie, która ma co najmniej 3.5★, AR8 i OD8 "
+"<b>przed zastosowaniem modyfikacji</b> oraz maksymalne combo wynoszące co "
+"najmniej 1500.\n"
+"\n"
+"<solution-note>Jeśli grasz w Taiko lub Mania, AR mapy nadal jest wymaganym "
+"kryterium. Wartość „AR\" możesz sprawdzić, korzystając z Bathbot / osu!api "
+"lub otwierając plik .osu wybranej mapy.</solution-note>"
 
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Zdobądź 50 razy ocenę 50 na dowolnej mapie."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1423,21 +1447,31 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"Uzyskaj PFC na dowolnym poziomie trudności mapy <i>cYsmix - Classic Pursuit</"
+"i>, który po zastosowaniu modyfikacji wynosi co najmniej <star-rating>2.5"
+"+</star-rating>, używając obu poniższych modyfikacji.\n"
+"<solution-note>Modyfikacje DT i NC można stosować zamiennie. Dozwolone jest "
+"również używanie innych modyfikacji razem z DT/NC (np. HDSDDT, SDNCHR"
+").</solution-note>"
 
 #. The Girl in the Forest
+#, fuzzy
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
 msgstr ""
+"Zdobądź 151 maksymalnego combo i 95%+ celności na <i>S3RL - Pika Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"Uzyskaj PFC na dowolnej <star-rating>4+</star-rating> mapie, używając "
+"poniższych modyfikacji."
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
-msgstr ""
+msgstr "Przejdź <i>Helblinde - The Solace of Oblivion</i> z 70%+ celnością."
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1448,6 +1482,13 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
+"Przejdź dowolny poziom trudności <i>cYsmix - Moonlight Sonata</i> który ma "
+"<star-rating>3+</star-rating> (po modyfikacjach), używając wszystkich 4 "
+"poniższych modyfikacji.\n"
+"<solution-note>możesz to zrobić na którymkolwiek z wymienionych mapsetów"
+".</solution-note>\n"
+"<stable-difference>na osu! stable, potrzebujesz tylko 3 z 4 modyfikacji"
+".</stable-difference>"
 
 #. Too Fast, Too Furious
 msgctxt "medal 175"
@@ -1455,6 +1496,8 @@ msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
 "below. HD can be used."
 msgstr ""
+"Przejdż dowolny poziom trudności <i>cYsmix - Fright March</i>, używając "
+"jednej z poniższych modyfikacji. Możesz również użyć HD."
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -1467,6 +1510,13 @@ msgid ""
 "beatmapset BPM and the beatmap BPM are different, the medal may seem to not "
 "work.</solution-note>"
 msgstr ""
+"Zdobądź wynik, w którym Twoje maksymalne combo jest dzielnikiem BPM mapy.\n"
+"<solution-note>Na przykład Twoje combo może być równe BPM mapy, połowie tej "
+"wartości, 1/4 tej wartości itd.</solution-note>\n"
+"<solution-note extra>Ten medal wykorzystuje BPM <b>całego zestawu beatmap "
+"(beatmapset)<b>, a nie BPM samej mapy. Oznacza to, że na bardzo rzadkich "
+"mapach, w których BPM zestawu beatmap różni się od BPM danej mapy, medal "
+"może nie zostać przyznany.</solution-note>"
 
 #. Overconfident
 msgctxt "medal 177"
@@ -1474,11 +1524,15 @@ msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
 msgstr ""
+"Przejdź dowolną mapę z celnością <65%, używając dowolnych modów "
+"utrudniających (HD, HR, DT, NC, i/lub FL)."
 
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
 msgstr ""
+"Przejdź dowolną mapę z celnością 65% lub mniejszą, używając poniższej "
+"modyfikacji."
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1486,6 +1540,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap "
+"„MOtOLOiD”. Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
@@ -1493,6 +1549,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack I\". You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap „"
+"Mappers Guild Pack I”. Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. Cranky
 msgctxt "medal 189"
@@ -1500,6 +1558,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". "
 "You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap "
+"„Cranky”. Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
@@ -1507,6 +1567,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack II\". You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap „"
+"Mappers Guild Pack II”. Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. High Tea Music
 msgctxt "medal 191"
@@ -1514,11 +1576,13 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"High Tea "
 "Music\". You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap „"
+"High Tea Music\". Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "Uzyskaj wynik SS na <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
 msgctxt "medal 193"
