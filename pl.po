@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 15:36+0000\n"
-"Last-Translator: axermnok <miyobit@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 20:36+0000\n"
+"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -379,7 +379,7 @@ msgstr "Dodano użytkownika do rankingu"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Porada"
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
@@ -1915,7 +1915,7 @@ msgstr "Rozwiązanie"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Notka do rozwiązania"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
