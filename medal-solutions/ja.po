@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-05 18:36+0000\n"
-"Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
+"Last-Translator: RAiMEi_BOTTliUM <pettobotoruleiming@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ja/>\n"
 "Language: ja\n"
@@ -328,6 +328,11 @@ msgid ""
 "osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal "
 "beforehand.</stable-difference>"
 msgstr ""
+"任意のマップで100,000点以上のスコアでDランクを獲得する。<br>modは使用できませ"
+"ん。\n"
+"<stable-difference>osu! stableでは、あらかじめ <a href="
+"\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> "
+"を獲得する必要があります。</stable-difference>"
 
 #. Challenge Accepted
 msgctxt "medal 39"
@@ -1338,7 +1343,8 @@ msgctxt "medal 159"
 msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
-msgstr ""
+msgstr "任意のマップで300、100、50の数がそれぞれ15個以上かつ、同数となるプレイを記録"
+"する。"
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1365,7 +1371,7 @@ msgstr ""
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "任意のマップで50個の50を獲得する。"
 
 #. Thrill of the Chase
 msgctxt "medal 170"
