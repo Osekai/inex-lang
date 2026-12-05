@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 01:16+0000\n"
-"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
+"PO-Revision-Date: 2026-12-05 01:20+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -175,6 +175,9 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Не получено медалей, в то время как вышло # "
+"обновление медалей} other {Не получено медалей, в то время как вышло # "
+"обновления медалей}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -883,11 +886,11 @@ msgstr "Любимая Медаль"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Запросить функцию / Другие отзывы"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Отзыв отправлен!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -1034,7 +1037,7 @@ msgstr ""
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Помогите нам сделать Osekai лучше"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1708,7 +1711,7 @@ msgstr "Профиль"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
-msgstr ""
+msgstr "Ссылки профиля"
 
 #: views/404.php:48
 msgid "profiles"
@@ -1848,7 +1851,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:117
 msgid "Report a bug"
-msgstr ""
+msgstr "Сообщить о баге"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
@@ -2445,7 +2448,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Куда будет вести ссылка игрока"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
