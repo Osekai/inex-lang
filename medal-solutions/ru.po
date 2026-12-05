@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-04 22:36+0000\n"
+"PO-Revision-Date: 2026-12-05 00:36+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -43,6 +43,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Video Game Pack vol. 1\". Все моды, включая NF, разрешены."
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
@@ -50,6 +52,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Rhythm Game Pack vol. 1\". Все моды, включая NF, разрешены."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -72,6 +76,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Anime Pack vol. 1\" uwu. Все моды, включая NF, разрешены."
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
@@ -79,6 +85,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Video Game Pack vol. 2\". Все моды, включая NF, разрешены."
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
@@ -86,6 +94,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Anime Pack vol. 2\" <...<. Все моды, включая NF, разрешены."
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
@@ -93,6 +103,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Поймайте 20,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
+"на данный момент."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -151,6 +163,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Internet! Pack vol. 2\" roflcopter. Все моды, включая NF, разрешены."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -158,6 +172,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Rhythm Game Pack vol. 2\". Все моды, включая NF, разрешены."
 
 #. 5,000 Plays
 msgctxt "medal 20"
@@ -165,6 +181,8 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Достигните 5,000 игр. Ваш профиль в osu! покажет, сколько попаданий у вас на "
+"данный момент."
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -172,6 +190,8 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Достигните 15,000 игр. Ваш профиль в osu! покажет, сколько попаданий у вас "
+"на данный момент."
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -179,6 +199,8 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Достигните 25,000 игр. Ваш профиль в osu! покажет, сколько попаданий у вас "
+"на данный момент."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -186,6 +208,8 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Поймайте 200,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
+"на данный момент."
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
@@ -193,6 +217,8 @@ msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Поймайте 2,000,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у "
+"вас на данный момент."
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
@@ -200,6 +226,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 3\" ^_^. You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Anime Pack vol. 3\" ^_^. Все моды, включая NF, разрешены."
 
 #. Rhythm Game Pack vol.3
 msgctxt "medal 26"
@@ -207,6 +235,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 3\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Rhythm Game Pack vol. 3\". Все моды, включая NF, разрешены."
 
 #. Internet! Pack vol.3
 msgctxt "medal 27"
@@ -214,6 +244,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 3\" XD. You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Internet! Pack vol. 3\" XD. Все моды, включая NF, разрешены."
 
 #. 50,000 Plays
 msgctxt "medal 28"
@@ -221,6 +253,8 @@ msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Достигните 50,000 игр. Ваш профиль в osu! покажет, сколько попаданий у вас "
+"на данный момент."
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -228,6 +262,8 @@ msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Достигните 30,000 попаданий в osu!taiko. Ваш профиль в osu! покажет, сколько "
+"попаданий у вас на данный момент."
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
@@ -235,6 +271,8 @@ msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Достигните 300,000 попаданий в osu!taiko. Ваш профиль в osu! покажет, "
+"сколько попаданий у вас на данный момент."
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
@@ -242,6 +280,8 @@ msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
 msgstr ""
+"Достигните 3,000,000 попаданий в osu!taiko. Ваш профиль в osu! покажет, "
+"сколько попаданий у вас на данный момент."
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
@@ -249,6 +289,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 4\" OwO. You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Anime Pack vol. 4\" OwO. Все моды, включая NF, разрешены."
 
 #. Rhythm Game Pack vol.4
 msgctxt "medal 35"
@@ -256,6 +298,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Rhythm Game Pack vol. 4\". Все моды, включая NF, разрешены."
 
 #. Internet! Pack vol.4
 msgctxt "medal 36"
@@ -273,6 +317,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Video Game Pack vol. 4\". Все моды, включая NF, разрешены."
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -331,6 +377,8 @@ msgstr ""
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any ranked or qualified map."
 msgstr ""
+"Будьте первым, кто поставит скор на любой карте со статусом Ranked или "
+"Qualified."
 
 #. Obsessed
 msgctxt "medal 43"
@@ -378,6 +426,8 @@ msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Достигните 40,000 попаданий в osu!mania. Ваш профиль в osu! покажет, сколько "
+"попаданий у вас на данный момент."
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -385,6 +435,8 @@ msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Достигните 400,000 попаданий в osu!mania. Ваш профиль в osu! покажет, "
+"сколько попаданий у вас на данный момент."
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -392,31 +444,33 @@ msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Достигните 4,000,000 попаданий в osu!mania. Ваш профиль в osu! покажет, "
+"сколько попаданий у вас на данный момент."
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Достигните ранга 50,000 по pp в любом режиме."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Достигните ранга 10,000 по pp в любом режиме."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Достигните ранга 5,000 по pp в любом режиме."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Достигните ранга 1,000 по pp в любом режиме."
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "Пассните любую карту в osu!mania с 100 комбо и выше."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -424,6 +478,8 @@ msgid ""
 "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>1</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -431,6 +487,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>2</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -438,6 +496,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>3</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -445,6 +505,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>4</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -452,6 +514,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>5</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -459,6 +523,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>6</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -466,6 +532,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>7</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -473,6 +541,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>8</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -480,6 +550,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -487,6 +559,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -494,6 +568,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -501,6 +577,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -508,6 +586,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -515,6 +595,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -522,6 +604,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Aberration
 msgctxt "medal 70"
@@ -529,6 +613,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. My First Don
 msgctxt "medal 71"
@@ -536,6 +622,8 @@ msgid ""
 "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>1</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -543,6 +631,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>2</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -550,6 +640,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>3</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -557,6 +649,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>4</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -564,6 +658,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>5</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -571,6 +667,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>6</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -578,6 +676,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>7</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -585,6 +685,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>8</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -593,6 +695,9 @@ msgid ""
 "without using EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Пассните любую <star-rating>1</star-rating> карту со статусом Ranked (с "
+"учётом модов), не используя моды EZ/NF/HT.\n"
+"<solution-note advice>не проиграйте</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -600,6 +705,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>2</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -607,6 +714,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>3</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -614,6 +723,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>4</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -621,6 +732,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>5</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -628,6 +741,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>6</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -635,6 +750,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>7</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -642,6 +759,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>8</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. First Steps
 msgctxt "medal 87"
@@ -649,6 +768,8 @@ msgid ""
 "Pass any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>1</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -656,6 +777,8 @@ msgid ""
 "Pass any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>2</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -663,6 +786,8 @@ msgid ""
 "Pass any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>3</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -670,6 +795,8 @@ msgid ""
 "Pass any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>4</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -677,6 +804,8 @@ msgid ""
 "Pass any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>5</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -684,6 +813,8 @@ msgid ""
 "Pass any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>6</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -691,6 +822,8 @@ msgid ""
 "Pass any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>7</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Maniac
 msgctxt "medal 94"
@@ -698,6 +831,8 @@ msgid ""
 "Pass any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>8</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -705,6 +840,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -712,6 +849,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -719,6 +858,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -726,6 +867,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -733,6 +876,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -740,6 +885,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -747,6 +894,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -754,6 +903,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -761,6 +912,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -768,6 +921,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -775,6 +930,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -782,6 +939,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Addicted
 msgctxt "medal 107"
@@ -789,6 +948,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Quickening
 msgctxt "medal 108"
@@ -796,6 +957,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -803,6 +966,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -810,6 +975,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -817,6 +984,8 @@ msgid ""
 "PFC any ranked <star-rating>1</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>1"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Keying In
 msgctxt "medal 112"
@@ -824,6 +993,8 @@ msgid ""
 "PFC any ranked <star-rating>2</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>2"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -831,6 +1002,8 @@ msgid ""
 "PFC any ranked <star-rating>3</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>3"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -838,6 +1011,8 @@ msgid ""
 "PFC any ranked <star-rating>4</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>4"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -845,6 +1020,8 @@ msgid ""
 "PFC any ranked <star-rating>5</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>5"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -852,6 +1029,8 @@ msgid ""
 "PFC any ranked <star-rating>6</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>6"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Step Up
 msgctxt "medal 117"
@@ -859,6 +1038,8 @@ msgid ""
 "PFC any ranked <star-rating>7</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>7"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -866,6 +1047,8 @@ msgid ""
 "PFC any ranked <star-rating>8</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>8"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Finality
 msgctxt "medal 119"
@@ -873,6 +1056,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Perfectionist
 msgctxt "medal 120"
@@ -880,6 +1065,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
@@ -887,6 +1074,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Time And A Half
 msgctxt "medal 122"
@@ -894,6 +1083,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Sweet Rave Party
 msgctxt "medal 123"
@@ -901,6 +1092,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Blindsight
 msgctxt "medal 124"
@@ -908,6 +1101,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
@@ -915,6 +1110,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Dial It Right Back
 msgctxt "medal 126"
@@ -922,6 +1119,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Risk Averse
 msgctxt "medal 127"
@@ -929,6 +1128,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Slowboat
 msgctxt "medal 128"
@@ -936,6 +1137,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Burned Out
 msgctxt "medal 131"
@@ -943,6 +1146,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using <b>only</b> the "
 "specified mod."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя <b>только</b> указанный мод."
 
 #. Perseverance
 msgctxt "medal 132"
@@ -991,6 +1196,8 @@ msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
 "either of the mods specified."
 msgstr ""
+"Пассните любую карту со словом 'Nightcore' в названии песни или имени "
+"исполнителя, используя указанные моды."
 
 #. Prepared
 msgctxt "medal 138"
@@ -1008,6 +1215,8 @@ msgid ""
 "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> "
 "after mods."
 msgstr ""
+"Сделайте PFC на любой карте, используя указанные моды. SR карты должен быть "
+"<star-rating>3+</star-rating> после модов."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1034,6 +1243,8 @@ msgid ""
 "PFC any map, using the mods specified, that is <star-rating>4+</star-rating> "
 "<b>after</b> mods."
 msgstr ""
+"Сделайте PFC на любой карте, используя указанные моды. SR карты должен быть "
+"<star-rating>4+</star-rating> <b>после</b> модов."
 
 #. Up For The Challenge
 msgctxt "medal 143"
@@ -1096,6 +1307,8 @@ msgstr ""
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
 msgstr ""
+"Сделайте \"PFC\" на любой карте, но промахнитесь на первом или последнем "
+"комбо."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1103,6 +1316,8 @@ msgid ""
 "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> "
 "after mods."
 msgstr ""
+"Сделайте PFC на любой карте, используя указанные моды. SR карты должен быть "
+"<star-rating>3+</star-rating> после модов."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
@@ -1115,6 +1330,8 @@ msgid ""
 "PFC any map, using the mods specified, that is <star-rating>3+</star-rating> "
 "<b>after</b> mods."
 msgstr ""
+"Сделайте PFC на любой карте, используя указанные моды. SR карты должен быть "
+"<star-rating>3+</star-rating> <b>после</b> модов."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1124,6 +1341,9 @@ msgid ""
 "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
 "note>"
 msgstr ""
+"Сделайте PFC на любой карте длительностью 30 секунд и короче (после модов), "
+"используя указанные моды.\n"
+"<br><solution-note advice>DT и NC можно менять между собой.</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1132,6 +1352,9 @@ msgid ""
 "<br><solution-note advice>Difficulty reduction mods, including NF, are "
 "allowed.</solution-note>"
 msgstr ""
+"Пассните <i>LeaF - Evanescent</i>, используя указанные моды.\n"
+"<br><solution-note advice>Облегчающие моды, включая NF, разрешены.</solution-"
+"note>"
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -1141,6 +1364,9 @@ msgid ""
 "<br><solution-note advice>DT and NC can be used interchangably.</solution-"
 "note>"
 msgstr ""
+"Сделайте PFC на любой сложности <i>cYsmix - House With Legs</i>, используя "
+"указанные моды.\n"
+"<br><solution-note advice>DT и NC можно менять между собой.</solution-note>"
 
 #. Realität
 msgctxt "medal 155"
@@ -1166,6 +1392,9 @@ msgid ""
 "<solution-note advice>Using other mods (Like HDHR) is allowed.</solution-"
 "note>"
 msgstr ""
+"Сделайте PFC на любой карте, используя указанные моды, на которой будет "
+"CS7.8+.\n"
+"<solution-note advice>Другие моды (например, HDHR) разрешены.</solution-note>"
 
 #. Equilibrium
 msgctxt "medal 159"
@@ -1173,6 +1402,8 @@ msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
 msgstr ""
+"Поставьте скор на любой карте, в котором количество оценок 300, 100 и 50 "
+"одинаково, минимум по 15 на каждую оценку."
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1182,6 +1413,9 @@ msgid ""
 "<br><solution-note advice>DT and NC can be used interchangeably.</solution-"
 "note>"
 msgstr ""
+"Пассните любую карту со сложностью <star-rating>4+</star-rating> после "
+"модов, используя указанные моды.\n"
+"<br><solution-note advice>DT и NC можно менять между собой.</solution-note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1257,6 +1491,8 @@ msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with EITHER of the mods "
 "specified. HD can be used."
 msgstr ""
+"Паасните любую сложность на <i>cYsmix - Fright March</i>, используя ЛЮБОЙ из "
+"указанных модов. Можно использовать HD."
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -1283,6 +1519,8 @@ msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
 msgstr ""
+"Пассните любую карту с точностью <65%, используя любой усложняющий мод (HD, "
+"HR, DT, NC, and/or FL)."
 
 #. Spooked
 msgctxt "medal 178"
@@ -1295,6 +1533,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"MOtOLOiD\". "
+"Все моды, включая NF, разрешены."
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
@@ -1302,6 +1542,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack I\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Mappers Guild Pack I\". Все моды, включая NF, разрешены."
 
 #. Cranky
 msgctxt "medal 189"
@@ -1309,6 +1551,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Cranky\". Все "
+"моды, включая NF, разрешены."
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
@@ -1316,6 +1560,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack II\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Mappers Guild Pack II\". Все моды, включая NF, разрешены."
 
 #. High Tea Music
 msgctxt "medal 191"
@@ -1323,6 +1569,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"High Tea "
 "Music\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"High Tea Music\". Все моды, включая NF, разрешены."
 
 #. Skylord
 msgctxt "medal 192"
@@ -1336,6 +1584,9 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Пассните <i>Cranky - T&J</i> с 80%+ точностью.\n"
+"<stable-difference>В osu!stable можно использовать моды на количество нот в "
+"конвертированных картах, в отличие от osu!lazer.</stable-difference>"
 
 #. Any%
 msgctxt "medal 194"
@@ -1343,6 +1594,8 @@ msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "specified."
 msgstr ""
+"Пассните любую сложность на <i>LukHash - GLITCH</i>, используя ЛЮБОЙ из "
+"указанных модов."
 
 #. Mirage
 msgctxt "medal 195"
@@ -1351,6 +1604,9 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Сделайте PFC на <i>Culprate - Relucent feat. ZES</i>.\n"
+"<stable-difference>В osu!stable можно использовать моды на количество нот в "
+"конвертированных картах, в отличие от osu!lazer.</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
@@ -1365,6 +1621,9 @@ msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i>, using the mod "
 "specified, that is <star-rating>4+</star-rating> after mods."
 msgstr ""
+"Пассните любую сложность <i>Gourski x Himmes - Silence</i>, используя "
+"указанные моды. SR карты должен быть <star-rating>4+</star-rating> после "
+"модов."
 
 #. Aeon
 msgctxt "medal 199"
@@ -1384,6 +1643,8 @@ msgid ""
 "Pass any difficulty on <i>Cranky - Hanaarashi</i>, using the mod specified, "
 "that is <star-rating>4+</star-rating> after mods."
 msgstr ""
+"Пассните любую сложность на <i>Cranky - Hanaarashi</i>, используя указанные "
+"моды. SR карты должен быть <star-rating>4+</star-rating> после модов."
 
 #. Vantage
 msgctxt "medal 201"
@@ -1407,7 +1668,7 @@ msgctxt "medal 205"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Culprate
 msgctxt "medal 206"
@@ -1415,13 +1676,15 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Culprate\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Culprate\". "
+"Все моды, включая NF, разрешены."
 
 #. Fall 2018 Beatmap Spotlights
 msgctxt "medal 207"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. HyuN
 msgctxt "medal 208"
@@ -1429,20 +1692,22 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"HyuN\". You "
 "can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"HyuN\". Все "
+"моды, включая NF, разрешены."
 
 #. Winter 2019 Beatmap Spotlights
 msgctxt "medal 209"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
@@ -1450,6 +1715,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Imperial "
 "Circus Dead Decadence\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Imperial Circus Dead Decadence\". Все моды, включая NF, разрешены."
 
 #. tieff
 msgctxt "medal 214"
@@ -1457,13 +1724,15 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"tieff\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"tieff\". Все "
+"моды, включая NF, разрешены."
 
 #. Summer 2019 Beatmap Spotlights
 msgctxt "medal 215"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Inundate
 msgctxt "medal 216"
@@ -1483,6 +1752,8 @@ msgid ""
 "PFC any difficulty on any map by song artist <i>The Flashbulb</i> that is "
 "<star-rating>4+</star-rating> after mods."
 msgstr ""
+"Сделайте PFC на любой сложности любой карты от исполнителя <i>The Flashbulb</"
+"i>. SR карты должен быть <star-rating>4+</star-rating> после модов."
 
 #. Regicide
 msgctxt "medal 219"
@@ -1490,6 +1761,8 @@ msgid ""
 "PFC any difficulty on <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> after mods."
 msgstr ""
+"Сделайте PFC на любой сложности на <i>Cranky - Chandelier - King</i>. SR "
+"карты должен быть <star-rating>4+</star-rating> после модов."
 
 #. Permadeath
 msgctxt "medal 220"
@@ -1497,6 +1770,9 @@ msgid ""
 "Pass any difficulty on <i>antiPLUR - One Life Left to Live</i>, using either "
 "of the specified mods, that is <star-rating>4+</star-rating> after mods."
 msgstr ""
+"Пассните любую сложность (после модов) на <i>antiPLUR - One Life Left to "
+"Live</i>, используя указанные моды. SR карты должен составлять <star-rating>4"
+"+</star-rating> ."
 
 #. The Future Is Now
 msgctxt "medal 221"
@@ -1504,6 +1780,8 @@ msgid ""
 "Pass <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
 "200STEP'' Remix)</i> with 70%+ accuracy."
 msgstr ""
+"Пассните <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY/"
+"/200STEP'' Remix)</i> с точностью 70% и выше."
 
 #. Natural 20
 msgctxt "medal 222"
@@ -1511,6 +1789,8 @@ msgid ""
 "PFC any map that is <star-rating>5+</star-rating> after mods with a play in "
 "which your 300 count is a multiple of 20."
 msgstr ""
+"Сделайте PFC на любой карте со сложностью <star-rating>5+</star-rating> "
+"после модов так, чтобы количество оценок 300 делилось на 20 без остатка."
 
 #. Kaleidoscope
 msgctxt "medal 223"
@@ -1518,6 +1798,8 @@ msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80% accuracy or higher, "
 "using the mods specified."
 msgstr ""
+"Пассните <i>The Flashbulb - DIDJ PVC [EX III]</i> с точностью 80% или выше, "
+"используя указанные моды."
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -1527,6 +1809,10 @@ msgid ""
 "<solution-note important>This medal can only be achieved in Standard.</"
 "solution-note>"
 msgstr ""
+"Пассните одну сложность каждой из указанных карт.\n"
+"\n"
+"<solution-note important>Эту медаль можно получить только в Standard"
+".</solution-note>"
 
 #. Valediction
 msgctxt "medal 225"
@@ -1536,6 +1822,10 @@ msgid ""
 "<br><solution-note advice>Difficulty reduction mods, including NF, are "
 "allowed.</solution-note>"
 msgstr ""
+"Пассните <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
+"i> с точностью 90% и выше.\n"
+"<br><solution-note advice>Облегчающие моды, включая NF, разрешены.</solution-"
+"note>"
 
 #. Mappers' Guild Pack III
 msgctxt "medal 226"
@@ -1543,6 +1833,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack III\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Mappers Guild Pack III\". Все моды, включая NF, разрешены."
 
 #. Mappers' Guild Pack IV
 msgctxt "medal 227"
@@ -1550,13 +1842,15 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack IV\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Mappers Guild Pack IV\". Все моды, включая NF, разрешены."
 
 #. Autumn 2019 Beatmap Spotlights
 msgctxt "medal 228"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Afterparty
 msgctxt "medal 229"
@@ -1564,6 +1858,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Afterparty\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Afterparty\". "
+"Все моды, включая NF, разрешены."
 
 #. Ben Briggs
 msgctxt "medal 230"
@@ -1571,6 +1867,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ben "
 "Briggs\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Ben Briggs\". "
+"Все моды, включая NF, разрешены."
 
 #. Carpool Tunnel
 msgctxt "medal 231"
@@ -1578,6 +1876,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Carpool "
 "Tunnel\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Carpool Tunnel\". Все моды, включая NF, разрешены."
 
 #. Creo
 msgctxt "medal 232"
@@ -1585,6 +1885,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Creo\". You "
 "can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Creo\". Все "
+"моды, включая NF, разрешены."
 
 #. cYsmix
 msgctxt "medal 233"
@@ -1592,6 +1894,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"cYsmix\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"cYsmix\". Все "
+"моды, включая NF, разрешены."
 
 #. Fractal Dreamers
 msgctxt "medal 234"
@@ -1599,6 +1903,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Fractal "
 "Dreamers\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Fractal Dreamers\". Все моды, включая NF, разрешены."
 
 #. LukHash
 msgctxt "medal 235"
@@ -1606,6 +1912,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LukHash\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"LukHash\". Все "
+"моды, включая NF, разрешены."
 
 #. *namirin
 msgctxt "medal 236"
@@ -1613,6 +1921,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"*namirin\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"*namirin\". "
+"Все моды, включая NF, разрешены."
 
 #. onumi
 msgctxt "medal 237"
@@ -1620,6 +1930,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"onumi\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"onumi\". Все "
+"моды, включая NF, разрешены."
 
 #. The Flashbulb
 msgctxt "medal 238"
@@ -1627,6 +1939,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"The "
 "Flashbulb\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"The Flashbulb\""
+". Все моды, включая NF, разрешены."
 
 #. Undead Corporation
 msgctxt "medal 239"
@@ -1634,6 +1948,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Undead "
 "Corporation\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Undead Corporation\". Все моды, включая NF, разрешены."
 
 #. Wisp X
 msgctxt "medal 240"
@@ -1641,13 +1957,15 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Wisp X\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Wisp X\". Все "
+"моды, включая NF, разрешены."
 
 #. Winter 2020 Beatmap Spotlights
 msgctxt "medal 241"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "Сыграйте все карты в паке карт. Играть можно в любых модах и режимах."
 
 #. Event Horizon
 msgctxt "medal 242"
@@ -1683,6 +2001,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Sets Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Camellia Sets Pack\". Все моды, включая NF, разрешены."
 
 #. Camellia II
 msgctxt "medal 247"
@@ -1690,6 +2010,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Challenges Pack\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Camellia Challenges Pack\". Облегчающие моды, включая NF, запрещены для "
+"этого пака!"
 
 #. Celldweller
 msgctxt "medal 248"
@@ -1697,6 +2020,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Celldweller\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Celldweller\". "
+"Все моды, включая NF, разрешены."
 
 #. Cranky II
 msgctxt "medal 249"
@@ -1704,6 +2029,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky "
 "II\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Cranky II\". "
+"Все моды, включая NF, разрешены."
 
 #. Cute Anime Girls
 msgctxt "medal 250"
@@ -1711,6 +2038,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cute Anime "
 "Girls\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Cute Anime Girls\". Все моды, включая NF, разрешены."
 
 #. ELFENSJoN
 msgctxt "medal 251"
@@ -1718,6 +2047,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"ELFENSJoN\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"ELFENSJoN\". "
+"Все моды, включая NF, разрешены."
 
 #. Hyper Potions
 msgctxt "medal 252"
@@ -1725,6 +2056,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Hyper "
 "Potions\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Hyper Potions\""
+". Все моды, включая NF, разрешены."
 
 #. Kola Kid
 msgctxt "medal 253"
@@ -1732,6 +2065,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Kola Kid\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Kola Kid\". "
+"Все моды, включая NF, разрешены."
 
 #. LeaF
 msgctxt "medal 254"
@@ -1739,6 +2074,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LeaF\". You "
 "can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"LeaF\". Все "
+"моды, включая NF, разрешены."
 
 #. Panda Eyes
 msgctxt "medal 255"
@@ -1746,6 +2083,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Panda "
 "Eyes\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Panda Eyes\". "
+"Все моды, включая NF, разрешены."
 
 #. PUP
 msgctxt "medal 256"
@@ -1753,6 +2092,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"PUP\". You "
 "can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"PUP\". Все "
+"моды, включая NF, разрешены."
 
 #. Ricky Montgomery
 msgctxt "medal 257"
@@ -1760,6 +2101,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ricky "
 "Montgomery\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Ricky Montgomery\". Все моды, включая NF, разрешены."
 
 #. Rin
 msgctxt "medal 258"
@@ -1767,6 +2110,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rin\". You "
 "can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Rin\". Все "
+"моды, включая NF, разрешены."
 
 #. S3RL
 msgctxt "medal 259"
@@ -1774,6 +2119,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"S3RL\". You "
 "can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"S3RL\". Все "
+"моды, включая NF, разрешены."
 
 #. Sound Souler
 msgctxt "medal 260"
@@ -1781,6 +2128,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Sound "
 "Souler\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Sound Souler\""
+". Все моды, включая NF, разрешены."
 
 #. Teminite
 msgctxt "medal 261"
@@ -1788,6 +2137,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Teminite\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Teminite\". "
+"Все моды, включая NF, разрешены."
 
 #. VINXIS
 msgctxt "medal 262"
@@ -1795,6 +2146,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"VINXIS\". "
 "You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"VINXIS\". Все "
+"моды, включая NF, разрешены."
 
 #. Mappers' Guild Pack V
 msgctxt "medal 263"
@@ -1802,6 +2155,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack V\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Mappers Guild Pack V\"\". Все моды, включая NF, разрешены."
 
 #. Mappers' Guild Pack VI
 msgctxt "medal 264"
@@ -1809,6 +2164,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack VI\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Mappers Guild Pack VI\". Все моды, включая NF, разрешены."
 
 #. Mappers' Guild Pack VII
 msgctxt "medal 265"
@@ -1836,6 +2193,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack IX\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Mappers' Guild Pack IX\". Облегчающие моды, включая NF, запрещены для "
+"этого пака!"
 
 #. Ten To One
 msgctxt "medal 268"
@@ -1862,6 +2222,8 @@ msgid ""
 "PFC two different <star-rating>3+</star-rating> maps back to back, using "
 "either of the mods specified."
 msgstr ""
+"Сделайте PFC на двух разных <star-rating>3+</star-rating> картах подряд, "
+"используя любой из указанных модов."
 
 #. Persistence Is Key
 msgctxt "medal 270"
@@ -1888,6 +2250,10 @@ msgid ""
 "<solution-note advice>Difficulty reduction mods, including No Fail (NF), are "
 "not allowed.</solution-note>"
 msgstr ""
+"Пассните каждую сложность на <i>Thank You Scientist - Mr. Invisible</i>, "
+"используя HD.\n"
+"<solution-note advice>Облегчающие моды, включая No Fail (NF), запрещены"
+".</solution-note>"
 
 #. Tribulation
 msgctxt "medal 272"
@@ -1951,6 +2317,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> after mods and has an "
 "equal amount of circles and sliders."
 msgstr ""
+"Сделайте PFC на любой карте со сложностью выше <star-rating>3+</star-rating> "
+"после модов, в которой количество нот и слайдеров одинаково."
 
 #. In Memoriam
 msgctxt "medal 277"
@@ -1965,6 +2333,8 @@ msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod specified."
 msgstr ""
+"Пассните мапсет <i>Lily - Scarlet Rose</i> от val0108 с точностью 92%+, "
+"используя указанный мод."
 
 #. Not Again
 msgctxt "medal 279"
@@ -1994,6 +2364,10 @@ msgid ""
 "<solution-note advice> Using additional mods (e.x. HTHR) is allowed.</"
 "solution-note>"
 msgstr ""
+"Сделайте PFC на любой карте со статусом \"Ranked\" или \"Loved\", с модом "
+"HT, и сложностью карты <star-rating>6+</star-rating> после модов.\n"
+"<solution-note advice> Дополнительные моды (например, HTHR) разрешены"
+".</solution-note>"
 
 #. Lightless
 msgctxt "medal 286"
@@ -2001,6 +2375,8 @@ msgid ""
 "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the specified mod.\n"
 "<solution-note>You can do this in any mode.</solution-note>"
 msgstr ""
+"Пассните <i>LeaF - MEPHISTO [Extra]</i>, используя указанный мод.\n"
+"<solution-note>Это можно сделать в любом режиме.</solution-note>"
 
 #. When You See It
 msgctxt "medal 287"
@@ -2023,6 +2399,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Vocaloid "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Vocaloid Pack\""
+". Все моды, включая NF, разрешены."
 
 #. Maduk Pack
 msgctxt "medal 289"
@@ -2030,6 +2408,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Maduk "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Maduk Pack\". "
+"Все моды, включая NF, разрешены."
 
 #. Aitsuki Nakuru Pack
 msgctxt "medal 290"
@@ -2037,6 +2417,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Aitsuki "
 "Nakuru Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Aitsuki Nakuru Pack\". Все моды, включая NF, разрешены."
 
 #. 30,000,000 Drum Hits
 msgctxt "medal 291"
@@ -2047,6 +2429,11 @@ msgid ""
 "<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-"
 "bad.gif\">"
 msgstr ""
+"Достигните 30,000,000 попаданий в osu!taiko. Ваш профиль в osu! покажет, "
+"сколько попаданий у вас на данный момент.\n"
+"\n"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\""
+">"
 
 #. Catch 20,000,000 fruits
 msgctxt "medal 292"
@@ -2054,6 +2441,8 @@ msgid ""
 "Catch 20,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Поймайте 20,000,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у "
+"вас на данный момент."
 
 #. 40,000,000 Keys
 msgctxt "medal 293"
@@ -2061,6 +2450,8 @@ msgid ""
 "Reach 40,000,000 key hits. Your profile on the osu! website will show you "
 "how many keys you have hit so far."
 msgstr ""
+"Достигните 40,000,000 попаданий в osu!mania. Ваш профиль в osu! покажет, "
+"сколько попаданий у вас на данный момент."
 
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
@@ -2073,6 +2464,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Omoi "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Omoi Pack\". "
+"Все моды, включая NF, разрешены."
 
 #. Chill Pack
 msgctxt "medal 296"
@@ -2080,6 +2473,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chill "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Chill Pack\". "
+"Все моды, включая NF, разрешены."
 
 #. Mortal Coils
 msgctxt "medal 297"
@@ -2087,6 +2482,8 @@ msgid ""
 "Pass any difficulty of the ranked mapsets of <i>Fleshgod Apocalypse - The "
 "Deceit</i> and <i>Fleshgod Apocalypse - The Violation</i>."
 msgstr ""
+"Пассните любую сложность мапсетов <i>Fleshgod Apocalypse - The Deceit</i> и "
+"<i>Fleshgod Apocalypse - The Violation</i> со статусом Ranked."
 
 #. Dark Familiarity
 msgctxt "medal 298"
@@ -2094,6 +2491,8 @@ msgid ""
 "PFC <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]</i>, "
 "using the mods specified."
 msgstr ""
+"Сделайте PFC на <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) "
+"[Lumiere]</i>, используя указанные моды."
 
 #. Creator's Gambit
 msgctxt "medal 299"
@@ -2134,6 +2533,9 @@ msgid ""
 "<solution-note advice>This medal is doable on converts, so long as the star "
 "rating of the convert is 100*+.</solution-note>"
 msgstr ""
+"Пассните любую карту со сложностью 100*+ после модов.\n"
+"<solution-note advice>Эту медаль можно получить и через конверты, если "
+"сложность конверта будет больше 100*+.</solution-note>"
 
 #. You're Here Forever
 msgctxt "medal 302"
@@ -2192,6 +2594,8 @@ msgid ""
 "PFC any difficulty of any map by the artist <i>II-L</i> that is <star-"
 "rating>6+</star-rating> after mods."
 msgstr ""
+"Сделайте PFC любой сложности любой карты от исполнителя <i>II-L</i>. SR "
+"карты должен быть <star-rating>6+</star-rating> после модов."
 
 #. Superfan
 msgctxt "medal 306"
@@ -2200,6 +2604,10 @@ msgid ""
 "beatmap sets.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Сыграйте 10 карт с одним и тем же исполнителем подряд. Все плеи должны быть "
+"сыграны на разных мапсетах.\n"
+"<solution-note advice>Облегчающие моды, включая NF, разрешены.</solution-"
+"note>"
 
 #. Iron Will
 msgctxt "medal 307"
@@ -2207,6 +2615,7 @@ msgid ""
 "Pass all of the osu! World Cup Grand Finals custom tiebreaker maps from 2020 "
 "to 2022."
 msgstr ""
+"Пассните все тайбрейкеры гранд-финалов osu! World Cup с 2020 по 2022 годы."
 
 #. USAO Pack
 msgctxt "medal 308"
@@ -2232,6 +2641,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Winter 2021\". Все моды, включая NF, разрешены."
 
 #. Project Loved: Spring 2022
 msgctxt "medal 312"
@@ -2239,6 +2650,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2022\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Spring 2022\". Все моды, включая NF, разрешены."
 
 #. Project Loved: Summer 2022
 msgctxt "medal 313"
@@ -2308,6 +2721,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Winter 2021\". Все моды, включая NF, разрешены."
 
 #. Project Loved: Winter 2022
 msgctxt "medal 315"
@@ -2315,6 +2730,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Winter 2022\". Все моды, включая NF, разрешены."
 
 #. Project Loved: Spring 2023
 msgctxt "medal 316"
@@ -2322,6 +2739,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Spring 2023\". Все моды, включая NF, разрешены."
 
 #. Resurgence
 msgctxt "medal 317"
@@ -2343,6 +2762,9 @@ msgid ""
 "i>.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Пассните мапсет <i>Camellia vs Akira Complex - Reality Distortion</i> от "
+"rrtyui.\n"
+"<solution-note advice>Облегчающие моды разрешены.</solution-note>"
 
 #. Autocreation
 msgctxt "medal 319"
@@ -2351,6 +2773,9 @@ msgid ""
 "person.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Пассните любую карту, в которой маппер и исполнитель - один и тот же человек."
+"\n"
+"<solution-note advice>Облегчающие моды разрешены.</solution-note>"
 
 #. Star Power
 msgctxt "medal 320"
@@ -2382,6 +2807,9 @@ msgid ""
 "<solution-note important>Remember to enable storyboard and enjoy the "
 "experience!</solution-note>"
 msgstr ""
+"Пассните <i>KNOWER - Time Traveler</i> с 75%+ точности.\n"
+"<solution-note important>Не забудьте включить сториборд и наслаждайтесь "
+"картой!</solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
@@ -2460,6 +2888,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Summer 2023\". Все моды, включая NF, разрешены."
 
 #. Festive Fever
 msgctxt "medal 326"
@@ -2630,6 +3060,8 @@ msgid ""
 "Pass any ranked, qualified, loved, or approved map using any of the lazer "
 "mods below."
 msgstr ""
+"Пассните любую карту со статусом Ranked, Qualified, Loved или Approved, "
+"используя один из модов osu!lazer ниже."
 
 #. Game Night
 msgctxt "medal 340"
@@ -2642,6 +3074,8 @@ msgid ""
 "Achieve a 30-day streak (or higher) in Daily Challenge, break it, and then "
 "start a new streak."
 msgstr ""
+"Достигните серии в 30 дней (или выше) в Daily Challenge, сбросьте её и "
+"начните новую серию."
 
 #. Pioneer
 msgctxt "medal 342"
@@ -2681,6 +3115,8 @@ msgid ""
 "Pass <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-Anu "
 "Remix)</i> with 95%+ accuracy."
 msgstr ""
+"Пассните <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-"
+"Anu Remix)</i> с 95%+ точности."
 
 #. Stargazer
 msgctxt "medal 344"
@@ -2768,6 +3204,8 @@ msgid ""
 "Pass any map with 15 or more mods enabled.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Пассните любую карту с 15 и более модами.\n"
+"<solution-note advice>Облегчающие моды разрешены.</solution-note>"
 
 #. Project Loved: Best of 2024
 msgctxt "medal 350"
@@ -2775,6 +3213,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2024\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Best of 2024\". Все моды, включая NF, разрешены."
 
 #. Weather Reverie
 msgctxt "medal 351"
@@ -2892,6 +3332,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2025\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"Project Loved: Best of 2025\". Все моды, включая NF, разрешены."
 
 #. Chroma Pack
 msgctxt "medal 360"
@@ -2899,6 +3341,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chroma "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Chroma Pack\". "
+"Все моды, включая NF, разрешены."
 
 #. Mili Pack
 msgctxt "medal 361"
@@ -2906,6 +3350,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mili "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт \"Mili Pack\". "
+"Все моды, включая NF, разрешены."
 
 #. 4K Globetrotter
 msgctxt "medal 362"
@@ -2913,6 +3359,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"4K "
 "Globetrotter\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"4K Globetrotter\". Все моды, включая NF, разрешены."
 
 #. 7K World Cup Anthology
 msgctxt "medal 363"
@@ -2920,8 +3368,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"7K World "
 "Cup Anthology\". You can use any mods including NF."
 msgstr ""
+"Поставьте скор на каждой сложности каждой карты в паке карт "
+"\"7K World Cup Anthology\". Все моды, включая NF, разрешены."
 
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
 msgid "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
-msgstr ""
+msgstr "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
