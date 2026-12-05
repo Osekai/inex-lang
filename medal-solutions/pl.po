@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"PO-Revision-Date: 2026-12-05 18:36+0000\n"
 "Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
@@ -1161,8 +1161,8 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
-"Przejdź dowolną mapę trwającą co najmniej 8 minut (po zastosowaniu "
-"modyfikacji), używając jednej z poniższych modyfikacji.\n"
+"Przejdź dowolną mapę trwającą co najmniej 8 minut (po modyfikacjach), "
+"używając jednej z poniższych modyfikacji.\n"
 "NF jest niedozwolone, ale wszystkie pozostałe modyfikacje ułatwiające są.\n"
 "<solution-note advice>Oznacza to, że mapa musi mieć co najmniej 12 minut "
 "przed zastosowaniem DT/NC.</solution-note>\n"
@@ -1173,12 +1173,12 @@ msgstr ""
 #. Just One Second
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods below."
-msgstr ""
+msgstr "Przejdź dowolną mapę z AR8.5+, używając poniższych modyfikacji."
 
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
-msgstr ""
+msgstr "Przejdź dowolną mapę, używając modyfikacji poniżej."
 
 #. To The Core
 msgctxt "medal 137"
@@ -1186,16 +1186,18 @@ msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
 "either of the mods below."
 msgstr ""
+"Przejdź dowolną mapę, której tytuł lub nazwa artysty zawiera „Nightcore”, "
+"używając jednej z poniższych modyfikacji."
 
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "Uzyskaj PFC na dowolnej mapie, używając modyfikacji poniżej."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Przejdź dowolną mapę, używając poniższych modyfikacji."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -1203,6 +1205,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Uzyskaj PFC na dowolnej <star-rating>3+</star-rating> mapie (po "
+"modyfikacjach), używając poniższych modyfikacji."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1215,6 +1219,12 @@ msgid ""
 "spinners must be at least 400. Only god knows why this is a requirement.</"
 "solution-note>"
 msgstr ""
+"Przejdź dowolną mapę rankingową, ulubioną przez społeczność lub "
+"zatwierdzoną, używając FL i nie osiągając combo większego niż 200.\n"
+"<solution-note advice>Modyfikacje ułatwiające są dozwolone.</solution-note>\n"
+"<solution-note>Niezależnie od wybranej mapy, suma liczby kółek, podwójnej "
+"liczby sliderów i potrójnej liczby spinnerów musi wynosić co najmniej 400. "
+"Tylko Bóg wie, dlaczego jest to wymagane.</solution-note>"
 
 #. Behold No Deception
 msgctxt "medal 142"
@@ -1222,16 +1232,18 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Uzyskaj PFC na dowolnej <star-rating>4+</star-rating> mapie (po modyfikacji)"
+", używając modyfikacji poniżej."
 
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
-msgstr ""
+msgstr "Uzyskaj PFC na dowolnej mapie z AR10+, OD10+, i HP10+."
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Przejdź dowolną mapę, używając poniższych modyfikacji."
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1245,6 +1257,14 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"Przejdź dowolną mapę, używając DTHR, która po zastosowaniu samego HR osiąga "
+"AR10, OD10 i HP10, oraz co najmniej 240 BPM po zastosowaniu DT.\n"
+"<solution-note advice><b>Zmiana prędkości DT JEST DOZWOLONA</b> w osu!lazer, "
+"pod warunkiem że po jej zastosowaniu mapa nadal spełnia wszystkie powyższe "
+"wymagania.</solution-note>\n"
+"<solution-note>Wybrana mapa musi mieć co najmniej AR7.2, OD7.2, HP7.2 oraz "
+"160 BPM przed zastosowaniem modyfikacji. Musisz użyć poniższych modyfikacji, "
+"ale dozwolone są również inne, takie jak HD.</solution-note>"
 
 #. Is This Real Life?
 msgctxt "medal 146"
@@ -1258,16 +1278,26 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie, używając DTHR, która po zastosowaniu samego "
+"HR osiąga AR10, OD10 i HP10, oraz co najmniej 240 BPM po zastosowaniu DT.\n"
+"<solution-note advice><b>Zmiana prędkości DT JEST DOZWOLONA</b> w osu!lazer, "
+"pod warunkiem że po jej zastosowaniu mapa nadal spełnia wszystkie powyższe "
+"wymagania.</solution-note>\n"
+"<solution-note>Wybrana mapa musi mieć co najmniej AR7.2, OD7.2, HP7.2 oraz "
+"160 BPM przed zastosowaniem modyfikacji. Musisz użyć poniższych modyfikacji, "
+"ale dozwolone są również inne, takie jak HD.</solution-note>"
 
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "Uzyskaj PFC na dowolnej mapie, używając poniższych modyfikacji."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
 msgstr ""
+"Uzyskaj „PFC\" na dowolnej mapie, ale spudłuj na pierwszym lub ostatnim "
+"combo."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1275,11 +1305,13 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Uzyskaj PFC na dowolnej <star-rating>3+</star-rating> mapie (po "
+"modyfikacjach), używając poniższych modyfikacji."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "Uzyskaj PFC na dowolnym poziomie trudności <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1287,6 +1319,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Uzyskaj PFC na dowolnej <star-rating>3+</star-rating> mapie (po "
+"modyfikacjach), używając poniższych modyfikacji."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1295,6 +1329,9 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie krótszej niż 30 sekund (po modyfikacji), "
+"używając modyfikacji poniżej\n"
+"<solution-note advice>DT i NC można stosować zamiennie.</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1302,6 +1339,8 @@ msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
 msgstr ""
+"Ukończ <i>LeaF - Evanescent</i>, używając poniższej modyfikacji. NF i inne "
+"modyfikacje ułatwiające są dozwolone."
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -1310,16 +1349,19 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Uzyskaj PFC na dowolnym poziomie trudności <i>cYsmix - House With Legs</i>, "
+"używając poniższych modyfikacji.\n"
+"<solution-note advice>DT i NC można stosować zamiennie.</solution-note>"
 
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "Przejdź <i>LeaF - Evanescent</i> z 90%+ celnością."
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
-msgstr ""
+msgstr "Przejdź <i>Traktion - The Near Distant Future</i> z 85%+ celnością."
 
 #. Meticulous
 msgctxt "medal 157"
@@ -1327,6 +1369,8 @@ msgid ""
 "Pass any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Przejdź dowolną <star-rating>3+</star-rating> mapę (po modyfikacjach), "
+"używając poniższych modyfikacji."
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1335,6 +1379,10 @@ msgid ""
 "<solution-note advice>Using other mods (e.g. HDHR) is allowed.</solution-"
 "note>"
 msgstr ""
+"Uzyskaj PFC na mapie która ma CS7.8+ (po modyfikacji), używając poniższej "
+"modyfikacji.\n"
+"<solution-note advice>Używanie innych modyfikacji (np. HDHR) jest dozwolone"
+".</solution-note>"
 
 #. Equilibrium
 msgctxt "medal 159"
