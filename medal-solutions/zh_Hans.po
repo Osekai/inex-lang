@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 05:25+0000\n"
+"PO-Revision-Date: 2026-12-05 06:55+0000\n"
 "Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/medal-solutions/zh_Hans/>\n"
@@ -49,7 +49,8 @@ msgctxt "medal 8"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Rhythm Game Pack vol. 1” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -60,34 +61,42 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-"
 "luv-my-computer-friends.gif\">"
 msgstr ""
+"在曲包 “Internet! Pack vol. 1” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 1\" uwu. You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Anime Pack vol. 1” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组 uwu。"
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 2\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Video Game Pack vol. 2” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<. You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Anime Pack vol. 2” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
 msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
-msgstr ""
+msgstr "接住 20,000 个水果。osu! 网站的个人资料会显示目前接住的水果数量。"
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -98,6 +107,11 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
+"在曲包 “Video Game Pack vol. 3” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -106,6 +120,9 @@ msgid ""
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"在 24 小时内于 5 张不同的谱面上取得 S（或 SS）评价。\n"
+"<solution-note advice>使用 HD 或 FL 时获得的银 S（S+）与银 "
+"SS（SS+）评价同样有效。</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -136,14 +153,16 @@ msgctxt "medal 18"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Internet! Pack vol. 2” 所有谱面的任意难度取得成绩，你可以使用包括 NF "
+"在内的任意模组。"
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Rhythm Game Pack vol. 2” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. 5,000 Plays
 msgctxt "medal 20"
@@ -171,35 +190,38 @@ msgctxt "medal 23"
 msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
-msgstr ""
+msgstr "接住 200,000 个水果。osu! 网站的个人资料会显示目前接住的水果数量。"
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
 msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
-msgstr ""
+msgstr "接住 2,000,000 个水果。osu! 网站的个人资料会显示目前接住的水果数量。"
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 3\" ^_^. You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Anime Pack vol. 3” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Rhythm Game Pack vol.3
 msgctxt "medal 26"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 3\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Rhythm Game Pack vol. 3” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Internet! Pack vol.3
 msgctxt "medal 27"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 3\" XD. You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Internet! Pack vol. 3” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. 50,000 Plays
 msgctxt "medal 28"
@@ -213,49 +235,53 @@ msgctxt "medal 31"
 msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
-msgstr ""
+msgstr "鼓击数达到 30,000 次。osu! 网站的个人资料会显示目前达成的鼓击数。"
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
 msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
-msgstr ""
+msgstr "鼓击数达到 300,000 次。osu! 网站的个人资料会显示目前达成的鼓击数。"
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
 msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
-msgstr ""
+msgstr "鼓击数达到 3,000,000 次。osu! 网站的个人资料会显示目前达成的鼓击数。"
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 4\" OwO. You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Anime Pack vol. 4” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组 OwO。"
 
 #. Rhythm Game Pack vol.4
 msgctxt "medal 35"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 4\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Rhythm Game Pack vol. 4” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Internet! Pack vol.4
 msgctxt "medal 36"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Internet! Pack vol. 4” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 4\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Video Game Pack vol. 4” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -266,6 +292,10 @@ msgid ""
 "osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal "
 "beforehand.</stable-difference>"
 msgstr ""
+"在任意谱面上以高于 100,000 分的成绩取得 D 评价。 <br>不能使用任何模组。\n"
+"<stable-difference>在 osu! stable 中，需要先完成 <a href="
+"\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> 成就"
+"。</stable-difference>"
 
 #. Challenge Accepted
 msgctxt "medal 39"
@@ -279,6 +309,12 @@ msgid ""
 "639515567233171476/1237885713979146362\">please join here</a> and show us so "
 "that we can potentially understand it better.</stable-difference>"
 msgstr ""
+"以 A 及以上评价通过任意达标谱面。\n"
+"<stable-difference>在 osu! stable 中通常不需要取得 A "
+"评价，但这只在特定情况下成立，我们也不确定原因。</stable-difference>\n"
+"<stable-difference>如果你遇到本应获得成就却没有获得的情况，<a href="
+"\"https://discord.com/channels/639515567233171476/1237885713979146362\""
+">请点此加入</a>并向我们展示，以便我们进一步弄清原因。</stable-difference>"
 
 #. Stumbler
 msgctxt "medal 40"
@@ -320,6 +356,11 @@ msgid ""
 "beatmap page.\n"
 "<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
 msgstr ""
+"完美全连（PFC）通过任意掉血时间不少于 8:41 的谱面（使用模组前）。\n"
+"<solution-"
+"note>注意要查看谱面的掉血时间，而不是总时长！在谱面页面把鼠标悬停在总时长上即"
+"可查看掉血时间。\n"
+"<br>（没错，确实是 8:41，我们也不知道为什么w）</solution-note>"
 
 #. Jack of All Trades
 msgctxt "medal 45"
@@ -339,21 +380,21 @@ msgctxt "medal 46"
 msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
-msgstr ""
+msgstr "按键击打数达到 40,000 次。osu! 网站的个人资料会显示你目前达成的击打数。"
 
 #. 400,000 Keys
 msgctxt "medal 47"
 msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
-msgstr ""
+msgstr "按键击打数达到 400,000 次。osu! 网站的个人资料会显示你目前达成的击打数。"
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
 msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
-msgstr ""
+msgstr "按键击打数达到 4,000,000 次。osu! 网站的个人资料会显示你目前达成的击打数。"
 
 #. I Can See The Top
 msgctxt "medal 50"
@@ -1015,6 +1056,13 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
+"使用以下任意一个模组，通过任意时长不少于 8 分钟的谱面（使用模组后）。\n"
+"不允许使用 NF，但可以使用其他所有降低难度的模组。\n"
+"<solution-note advice>也就是说，谱面在应用 DT/NC 之前的长度至少为 12 分钟"
+"。</solution-note>\n"
+"<solution-"
+"note>注意要查看谱面的掉血时间，而不是总时长！在谱面页面把鼠标悬停在总时长上即"
+"可看到掉血时间。</solution-note>"
 
 #. Just One Second
 msgctxt "medal 135"
@@ -1031,7 +1079,7 @@ msgctxt "medal 137"
 msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
 "either of the mods below."
-msgstr ""
+msgstr "使用以下任意一个模组，通过任意曲名或歌手名中包含 “Nightcore” 的谱面。"
 
 #. Prepared
 msgctxt "medal 138"
@@ -1062,6 +1110,11 @@ msgid ""
 "spinners must be at least 400. Only god knows why this is a requirement.</"
 "solution-note>"
 msgstr ""
+"使用 FL 通过任意上架/社区喜爱/达标谱面，且连击数不超过 200。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>\n"
+"<solution-note>无论选择哪张谱面，其圆圈数、"
+"滑条数的两倍与转盘数的三倍之和都必须不少于 400。只有天知道为什么会有这条要求"
+"。</solution-note>"
 
 #. Behold No Deception
 msgctxt "medal 142"
@@ -1093,6 +1146,12 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"使用 DTHR 通过任意谱面：仅使用 HR 时至少达到 AR10、OD10、HP10，使用 DT "
+"时至少达到 240BPM。\n"
+"<solution-note advice>在 osu!lazer 中<b>允许调整 DT "
+"速率</b>，只要应用速率调整后仍满足上述条件即可。</solution-note>\n"
+"<solution-note>该谱面在使用模组前必须至少为 AR7.2、OD7.2、HP7.2，且至少 "
+"160BPM。必须使用以下模组；其他模组（如 HD）也可以使用。</solution-note>"
 
 #. Is This Real Life?
 msgctxt "medal 146"
@@ -1106,6 +1165,12 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"使用 DTHR 完美全连（PFC）通过任意谱面：仅使用 HR 时至少达到 "
+"AR10、OD10、HP10，使用 DT 时至少达到 240BPM。\n"
+"<solution-note advice>在 osu!lazer 中<b>允许调整 DT "
+"速率</b>，只要应用速率调整后仍满足上述条件即可。</solution-note>\n"
+"<solution-note>该谱面在使用模组前必须至少为 AR7.2、OD7.2、HP7.2，且至少 "
+"160BPM。必须使用以下模组；其他模组（如 HD）也可以使用。</solution-note>"
 
 #. Camera Shy
 msgctxt "medal 147"
@@ -1122,19 +1187,21 @@ msgctxt "medal 149"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
+msgstr "使用以下模组完美全连（PFC）通过任意 <star-rating>3+</star-"
+"rating>（使用模组后）的谱面。"
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "完美全连（PFC）通过 <i>ginkiha - EOS</i> 的任意难度。"
 
 #. Slow And Steady
 msgctxt "medal 151"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
+msgstr "使用以下模组完美全连（PFC）通过任意 <star-rating>3+</star-"
+"rating>（使用模组后）的谱面。"
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1143,13 +1210,15 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"使用以下模组完美全连（PFC）通过任意不超过 30 秒的谱面（使用模组后）。\n"
+"<solution-note advice>DT 与 NC 可以互换使用。</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
 msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
-msgstr ""
+msgstr "使用以下模组完成 <i>LeaF - Evanescent</i>。允许使用 NF 与其他降低难度的模组。"
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -1158,6 +1227,9 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"使用以下模组完美全连（PFC）通过 <i>cYsmix - House With Legs</i> 的任意难度。"
+"\n"
+"<solution-note advice>DT 与 NC 可以互换使用。</solution-note>"
 
 #. Realität
 msgctxt "medal 155"
@@ -1174,7 +1246,7 @@ msgctxt "medal 157"
 msgid ""
 "Pass any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
+msgstr "使用以下模组通过任意 <star-rating>3+</star-rating>（使用模组后）的谱面。"
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1183,13 +1255,15 @@ msgid ""
 "<solution-note advice>Using other mods (e.g. HDHR) is allowed.</solution-"
 "note>"
 msgstr ""
+"使用以下模组完美全连（PFC）通过任意 CS7.8+（使用模组后）的谱面。\n"
+"<solution-note advice>可以同时使用其他模组（例如 HDHR）。</solution-note>"
 
 #. Equilibrium
 msgctxt "medal 159"
 msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
-msgstr ""
+msgstr "在任意谱面打出一次 300、100、50 判定数量相等、且每种判定至少 15 个的成绩。"
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1198,6 +1272,8 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"使用以下模组通过任意 <star-rating>4+</star-rating>（使用模组后）的谱面。\n"
+"<solution-note advice>DT 与 NC 可以互换使用。</solution-note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1209,6 +1285,11 @@ msgid ""
 "requirement; check Bathbot / osu!api or the map's .osu file to find the "
 "\"AR\" of the map you are trying to play.</solution-note>"
 msgstr ""
+"在任意谱面上取得 1337 连击，该谱面<b>在使用模组前</b>至少为 3.5*、AR8、OD8，"
+"且最大连击不少于 1500。\n"
+"\n"
+"<solution-note>对于 taiko 或 mania 模式，仍需满足 AR 条件；请查询 Bathbot / "
+"osu!api 或谱面的 .osu 文件，以确认你要游玩的谱面的 “AR”值。</solution-note>"
 
 #. 50/50
 msgctxt "medal 168"
@@ -1223,21 +1304,25 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"使用以下两个模组完美全连（PFC）通过 <i>cYsmix - Classic Pursuit</i> 中 <star-"
+"rating>2.5+</star-rating>（使用模组后）的任意难度。\n"
+"<solution-note>DT 与 NC 可以互换，并且可以在 DT/NC 之外同时使用其他模组（"
+"例如 HDSDDT、SDNCHR）。</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
-msgstr ""
+msgstr "在 <i>S3RL - Pika Girl</i> 上取得 151 最大连击与 95%+ 准确率。"
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
-msgstr ""
+msgstr "使用以下模组完美全连（PFC）通过任意 <star-rating>4+</star-rating> 谱面。"
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
-msgstr ""
+msgstr "以 70%+ 准确率通过 <i>Helblinde - The Solace of Oblivion</i>。"
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1248,13 +1333,19 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
+"使用以下全部 4 个模组，通过 <i>cYsmix - Moonlight Sonata</i> 中 <star-"
+"rating>3+</star-rating>（使用模组后）的任意难度。\n"
+"<solution-note>以下列出的所有谱面集选择一个完成即可。</solution-note>\n"
+"<stable-difference>在 osu! stable 中，只需使用 4 个模组中的任意 3 个"
+"。</stable-difference>"
 
 #. Too Fast, Too Furious
 msgctxt "medal 175"
 msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
 "below. HD can be used."
-msgstr ""
+msgstr "使用以下任意一个模组通过 <i>cYsmix - Fright March</i> 的任意难度。可以使用 "
+"HD。"
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -1267,53 +1358,64 @@ msgid ""
 "beatmapset BPM and the beatmap BPM are different, the medal may seem to not "
 "work.</solution-note>"
 msgstr ""
+"打出一局最大连击为谱面 BPM 的约数的成绩。\n"
+"<solution-note>例如，连击数可以等于 BPM，也可以是其一半、1/4 等。</solution-"
+"note>\n"
+"<solution-note extra>该成就使用的是<b>谱面集</b>的 BPM，而不是谱面本身的 "
+"BPM。这意味着在极少数谱面集 BPM 与谱面 BPM "
+"不一致的谱面上，成就可能看起来不生效。</solution-note>"
 
 #. Overconfident
 msgctxt "medal 177"
 msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
-msgstr ""
+msgstr "使用任意增加难度的模组（HD、HR、DT、NC 和/或 FL），以低于 65% "
+"的准确率通过任意谱面。"
 
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
-msgstr ""
+msgstr "使用以下模组，以不高于 65% 的准确率通过任意谱面。"
 
 #. MOtOLOiD
 msgctxt "medal 179"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “MOtOLOiD” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack I\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Mappers Guild Pack I” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Cranky
 msgctxt "medal 189"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Cranky” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack II\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Mappers Guild Pack II” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. High Tea Music
 msgctxt "medal 191"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"High Tea "
 "Music\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “High Tea Music” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Skylord
 msgctxt "medal 192"
@@ -1327,13 +1429,16 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"以 80%+ 准确率通过 <i>Cranky - T&J</i>。\n"
+"<stable-difference>在 osu! stable 中，与 osu! lazer 不同，你可以在 mania "
+"转谱上使用计入表现分的按键模组。</stable-difference>"
 
 #. Any%
 msgctxt "medal 194"
 msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
-msgstr ""
+msgstr "使用以下任意一个模组通过 <i>LukHash - GLITCH</i> 的任意难度。"
 
 #. Mirage
 msgctxt "medal 195"
@@ -1342,6 +1447,9 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"完美全连（PFC）通过 <i>Culprate - Relucent feat. ZES</i>。\n"
+"<stable-difference>在 osu! stable 中，与 osu! lazer 不同，你可以在 mania "
+"转谱上使用计入表现分的按键模组。</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
@@ -1349,6 +1457,8 @@ msgid ""
 "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</"
 "i>, using the mods below."
 msgstr ""
+"使用以下模组通过 <i>Phonetic - Journey</i> 中 <star-rating>4+</star-rating> "
+"的任意难度。"
 
 #. Senseless
 msgctxt "medal 197"
@@ -1356,6 +1466,8 @@ msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i> that is <star-"
 "rating>4+</star-rating> (after mods), using the mod below."
 msgstr ""
+"使用以下模组通过 <i>Gourski x Himmes - Silence</i> 中 <star-rating>4+</star-"
+"rating>（使用模组后）的任意难度。"
 
 #. Aeon
 msgctxt "medal 199"
@@ -1364,6 +1476,8 @@ msgid ""
 "map must be <star-rating>4+</star-rating> and at least 3 minutes long (after "
 "mods)."
 msgstr ""
+"使用以下模组完美全连（PFC）通过任意在 2011 年<b>之前或当年</b>上架的谱面。"
+"谱面必须为 <star-rating>4+</star-rating> 且至少 3 分钟长（使用模组后）。"
 
 #. Upon The Wind
 msgctxt "medal 200"
@@ -1371,18 +1485,20 @@ msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
 "star-rating> (after mods), using the mod below."
 msgstr ""
+"使用以下模组通过 <i>Cranky - Hanaarashi</i> 中 <star-rating>4+</star-"
+"rating>（使用模组后）的任意难度。"
 
 #. Vantage
 msgctxt "medal 201"
 msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
-msgstr ""
+msgstr "以 70%+ 准确率通过 <i>Culprate & Au5 - Impulse</i>。"
 
 #. Quick Maths
 msgctxt "medal 202"
 msgid ""
 "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable</"
 "i>."
-msgstr ""
+msgstr "在 <i>Function Phantom - Variable</i> 的任意难度上取得刚好 34 个 Miss。"
 
 #. Efflorescence
 msgctxt "medal 204"
@@ -1396,63 +1512,65 @@ msgctxt "medal 205"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "游玩该曲包中的全部谱面。任意模式与模组组合均可。"
 
 #. Culprate
 msgctxt "medal 206"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Culprate\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Culprate” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Fall 2018 Beatmap Spotlights
 msgctxt "medal 207"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "游玩该曲包中的全部谱面。任意模式与模组组合均可。"
 
 #. HyuN
 msgctxt "medal 208"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"HyuN\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “HyuN” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Winter 2019 Beatmap Spotlights
 msgctxt "medal 209"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "游玩该曲包中的全部谱面。任意模式与模组组合均可。"
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "游玩该曲包中的全部谱面。任意模式与模组组合均可。"
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Imperial "
 "Circus Dead Decadence\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Imperial Circus Dead Decadence” 所有谱面的任意难度取得成绩，"
+"可以使用包括 NF 在内的任意模组。"
 
 #. tieff
 msgctxt "medal 214"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"tieff\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “tieff” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Summer 2019 Beatmap Spotlights
 msgctxt "medal 215"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "游玩该曲包中的全部谱面。任意模式与模组组合均可。"
 
 #. Inundate
 msgctxt "medal 216"
@@ -1462,7 +1580,7 @@ msgstr "使用下列模组，以 85%+ 准确率通过 <i>tieff - Waterflow</i>�
 #. Not Bluffing
 msgctxt "medal 217"
 msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods below."
-msgstr ""
+msgstr "使用以下模组完美全连（PFC）通过 <i>onumi - ARROGANCE [Hard]</i> 或更高难度。"
 
 #. Eureka!
 msgctxt "medal 218"
@@ -1470,6 +1588,8 @@ msgid ""
 "PFC any map with song artist <i>The Flashbulb</i> that is <star-rating>4+</"
 "star-rating> (after mods)."
 msgstr ""
+"完美全连（PFC）通过任意艺术家为 <i>The Flashbulb</i> 且 <star-rating>4"
+"+</star-rating>（使用模组后）的谱面。"
 
 #. Regicide
 msgctxt "medal 219"
@@ -1477,6 +1597,8 @@ msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> (after mods)."
 msgstr ""
+"完美全连（PFC）通过 <i>Cranky - Chandelier - King</i> 中 <star-rating>4"
+"+</star-rating>（使用模组后）的任意难度。"
 
 #. Permadeath
 msgctxt "medal 220"
@@ -1484,6 +1606,8 @@ msgid ""
 "Pass any difficulty of <i>antiPLUR - One Life Left to Live</i> that is <star-"
 "rating>4+</star-rating> (after mods), using either of the mods below."
 msgstr ""
+"使用以下任意一个模组通过 <i>antiPLUR - One Life Left to Live</i> 中 <star-"
+"rating>4+</star-rating>（使用模组后）的任意难度。"
 
 #. The Future Is Now
 msgctxt "medal 221"
@@ -1491,6 +1615,8 @@ msgid ""
 "Pass <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
 "200STEP'' Remix)</i> with 70%+ accuracy."
 msgstr ""
+"以 70%+ 准确率通过 <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''"
+"PLANETARY//200STEP'' Remix)</i>。"
 
 #. Natural 20
 msgctxt "medal 222"
@@ -1498,13 +1624,15 @@ msgid ""
 "PFC any map that is <star-rating>5+</star-rating> (after mods) with a play "
 "in which your 300 count is a multiple of 20."
 msgstr ""
+"完美全连（PFC）通过任意 <star-rating>5+</star-rating>（使用模组后）的谱面，"
+"且本次成绩中 300 判定的数量为 20 的倍数。"
 
 #. Kaleidoscope
 msgctxt "medal 223"
 msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80%+ accuracy, using the "
 "mods below."
-msgstr ""
+msgstr "使用以下模组，以 80%+ 准确率通过 <i>The Flashbulb - DIDJ PVC [EX III]</i>。"
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -1514,6 +1642,9 @@ msgid ""
 "<solution-note important>This medal can only be achieved in Standard.</"
 "solution-note>"
 msgstr ""
+"在列出的每张谱面上各通过一个难度。\n"
+"\n"
+"<solution-note important>该成就只能在 Standard 模式中完成。</solution-note>"
 
 #. Valediction
 msgctxt "medal 225"
@@ -1521,125 +1652,137 @@ msgid ""
 "Complete <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
 "i> with 90%+ accuracy. NF and other difficulty reduction mods are allowed."
 msgstr ""
+"以 90%+ 准确率完成 <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to "
+"Seishin Sekai</i>。允许使用 NF 及其他降低难度的模组。"
 
 #. Mappers' Guild Pack III
 msgctxt "medal 226"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack III\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Mappers Guild Pack III” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Mappers' Guild Pack IV
 msgctxt "medal 227"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack IV\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Mappers Guild Pack IV” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Autumn 2019 Beatmap Spotlights
 msgctxt "medal 228"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "游玩该曲包中的全部谱面。任意模式与模组组合均可。"
 
 #. Afterparty
 msgctxt "medal 229"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Afterparty\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Afterparty” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Ben Briggs
 msgctxt "medal 230"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ben "
 "Briggs\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Ben Briggs” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Carpool Tunnel
 msgctxt "medal 231"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Carpool "
 "Tunnel\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Carpool Tunnel” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Creo
 msgctxt "medal 232"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Creo\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Creo” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. cYsmix
 msgctxt "medal 233"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"cYsmix\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “cYsmix” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Fractal Dreamers
 msgctxt "medal 234"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Fractal "
 "Dreamers\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Fractal Dreamers” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. LukHash
 msgctxt "medal 235"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LukHash\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “LukHash” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. *namirin
 msgctxt "medal 236"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"*namirin\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “*namirin” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. onumi
 msgctxt "medal 237"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"onumi\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “onumi” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. The Flashbulb
 msgctxt "medal 238"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"The "
 "Flashbulb\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “The Flashbulb” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Undead Corporation
 msgctxt "medal 239"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Undead "
 "Corporation\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Undead Corporation” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Wisp X
 msgctxt "medal 240"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Wisp X\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Wisp X” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Winter 2020 Beatmap Spotlights
 msgctxt "medal 241"
 msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
-msgstr ""
+msgstr "游玩该曲包中的全部谱面。任意模式与模组组合均可。"
 
 #. Event Horizon
 msgctxt "medal 242"
 msgid ""
 "Pass any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>9</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Chosen
 msgctxt "medal 243"
@@ -1647,13 +1790,16 @@ msgid ""
 "PFC any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>9</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Phantasm
 msgctxt "medal 244"
 msgid ""
 "Pass any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
-msgstr ""
+msgstr "在不使用 EZ/NF/HT 模组的情况下，通过任意 <star-rating>10</star-"
+"rating>（使用模组后）上架谱面。"
 
 #. Unfathomable
 msgctxt "medal 245"
@@ -1661,146 +1807,163 @@ msgid ""
 "PFC any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"在不使用 EZ/NF/HT 模组的情况下，完美全连（PFC）通过任意 <star-rating>10"
+"</star-rating>（使用模组后）上架谱面。"
 
 #. Camellia I
 msgctxt "medal 246"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Sets Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Camellia Sets Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Camellia II
 msgctxt "medal 247"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Challenges Pack\". Difficulty reducing mods are not allowed for this pack!"
-msgstr ""
+msgstr "在曲包 “Camellia Challenges Pack” "
+"所有谱面的任意难度取得成绩。该曲包不允许使用降低难度的模组！"
 
 #. Celldweller
 msgctxt "medal 248"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Celldweller\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Celldweller” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Cranky II
 msgctxt "medal 249"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky "
 "II\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Cranky II” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Cute Anime Girls
 msgctxt "medal 250"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cute Anime "
 "Girls\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Cute Anime Girls” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. ELFENSJoN
 msgctxt "medal 251"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"ELFENSJoN\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “ELFENSJoN” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Hyper Potions
 msgctxt "medal 252"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Hyper "
 "Potions\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Hyper Potions” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Kola Kid
 msgctxt "medal 253"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Kola Kid\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Kola Kid” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. LeaF
 msgctxt "medal 254"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LeaF\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “LeaF” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Panda Eyes
 msgctxt "medal 255"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Panda "
 "Eyes\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Panda Eyes” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. PUP
 msgctxt "medal 256"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"PUP\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “PUP” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Ricky Montgomery
 msgctxt "medal 257"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ricky "
 "Montgomery\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Ricky Montgomery” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Rin
 msgctxt "medal 258"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rin\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Rin” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. S3RL
 msgctxt "medal 259"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"S3RL\". You "
 "can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “S3RL” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Sound Souler
 msgctxt "medal 260"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Sound "
 "Souler\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Sound Souler” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Teminite
 msgctxt "medal 261"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Teminite\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Teminite” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. VINXIS
 msgctxt "medal 262"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"VINXIS\". "
 "You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “VINXIS” 所有谱面的任意难度取得成绩，可以使用包括 NF 在内的任意模组。"
 
 #. Mappers' Guild Pack V
 msgctxt "medal 263"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack V\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Mappers Guild Pack V” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Mappers' Guild Pack VI
 msgctxt "medal 264"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack VI\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Mappers Guild Pack VI” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Mappers' Guild Pack VII
 msgctxt "medal 265"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack VII\". Difficulty reducing mods are not allowed for this pack!"
-msgstr ""
+msgstr "在曲包 “Mappers' Guild Pack VII” "
+"所有谱面的任意难度取得成绩。该曲包不允许使用降低难度的模组！"
 
 #. Mappers' Guild Pack VIII
 msgctxt "medal 266"
@@ -1808,14 +1971,16 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack VIII\". Difficulty reducing mods are not allowed for this pack! "
 "uwu"
-msgstr ""
+msgstr "在曲包 “Mappers' Guild Pack VIII” "
+"所有谱面的任意难度取得成绩。该曲包不允许使用降低难度的模组！ uwu"
 
 #. Mappers' Guild Pack IX
 msgctxt "medal 267"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack IX\". Difficulty reducing mods are not allowed for this pack!"
-msgstr ""
+msgstr "在曲包 “Mappers' Guild Pack IX” "
+"所有谱面的任意难度取得成绩。该曲包不允许使用降低难度的模组！"
 
 #. Ten To One
 msgctxt "medal 268"
@@ -1828,13 +1993,20 @@ msgid ""
 "runtime! You can view the drain time by hovering over the runtime on the "
 "beatmap page.</solution-note>"
 msgstr ""
+"通过一张时长不少于 10 分钟的谱面，然后通过一张时长不超过 1 分钟的谱面。\n"
+"<br><solution-note advice>允许使用 DT 和 NC，"
+"但要注意谱面在应用模组前必须长于 10 分钟。</solution-note>\n"
+"<solution-"
+"note>注意要查看谱面的掉血时间，而不是总时长！在谱面页面把鼠标悬停在总时长上即"
+"可查看掉血时间。</solution-note>"
 
 #. Exquisite
 msgctxt "medal 269"
 msgid ""
 "PFC two different <star-rating>3+</star-rating> maps back to back, using "
 "either of the mods below."
-msgstr ""
+msgstr "使用以下任意一个模组，连续完美全连（PFC）两张不同的 <star-rating>3+</star-"
+"rating> 谱面。"
 
 #. Persistence Is Key
 msgctxt "medal 270"
@@ -1846,6 +2018,10 @@ msgid ""
 "<solution-note advice>Each failed play must have at least 10,000 score for "
 "it to count as a play.</solution-note>"
 msgstr ""
+"在 <i>Thaehan - Never Give Up</i> 的任意难度上失败<b>五次</b>，然后通过它。\n"
+"<br><solution-note advice>允许使用降低难度的模组，包括 NF。</solution-note>\n"
+"<solution-note advice>每次失败的游玩得分必须不低于 10,000，才算作有效游玩"
+"。</solution-note>"
 
 #. Mad Scientist
 msgctxt "medal 271"
@@ -1855,6 +2031,9 @@ msgid ""
 "<solution-note advice>Difficulty reduction mods, including No Fail (NF), are "
 "not allowed.</solution-note>"
 msgstr ""
+"使用 HD 通过 <i>Thank You Scientist - Mr. Invisible</i> 的所有难度。\n"
+"<solution-note advice>不允许使用降低难度的模组，包括 No Fail（NF"
+"）。</solution-note>"
 
 #. Tribulation
 msgctxt "medal 272"
@@ -1864,6 +2043,10 @@ msgid ""
 "over 100 playcount on, and play that difficulty in a converted gamemode "
 "(e.g. a standard map on taiko), it will count.</solution-note>"
 msgstr ""
+"通过任意一张你游玩次数已达 100 次以上、但尚未通过的谱面。\n"
+"<solution-note>由于代码问题，如果你使用游玩次数超过 100 "
+"次的谱面，并在转换后的游戏模式中游玩该难度（例如在 taiko 中游玩 standard "
+"谱面），也能计入。</solution-note>"
 
 #. Right On Time
 msgctxt "medal 273"
@@ -1874,6 +2057,11 @@ msgid ""
 "XX:59, and the play must be submitted within the first minute of the hour "
 "(XX:00).</solution-note>"
 msgstr ""
+"在任一小时（如下午 5:00 或 6:00）的第一分钟提交一次 <i>Kola Kid - timer</i> "
+"分数。\n"
+"<solution-note advice>需要在 XX:59 的前半分钟使用 DT "
+"开始游玩，并且这次游玩必须在下一小时的第一分钟（XX:00）内提交。</solution-"
+"note>"
 
 #. Replica
 msgctxt "medal 274"
@@ -1883,6 +2071,10 @@ msgid ""
 "<solution-note>Plays must be on the same mapset and in the same gamemode, "
 "and this can only be done on the beatmaps specified.</solution-note>"
 msgstr ""
+"在 <i>Zekk - Duplication</i> 的两个不同难度上取得相同的准确率。\n"
+"<solution-"
+"note>两次游玩必须在同一谱面集、同一游戏模式中进行，并且只能在指定的谱面上完成"
+"。</solution-note>"
 
 #. All Good
 msgctxt "medal 275"
@@ -1893,27 +2085,35 @@ msgid ""
 "to use mods, you <b>must</b> use the same mods on both scores.</solution-"
 "note>"
 msgstr ""
+"在 <i>Carpool Tunnel - Better Now</i> "
+"的同一难度上打出两次成绩，其中第二次的准确率高于第一次，或者为 SS。\n"
+"<solution-note "
+"advice>允许使用降低难度的模组。如果你决定使用模组，两次成绩<b>必须</b>使用相"
+"同的模组。</solution-note>"
 
 #. Dead Center
 msgctxt "medal 276"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
 "equal amount of circles and sliders."
-msgstr ""
+msgstr "完美全连（PFC）通过任意 <star-rating>3+</star-"
+"rating>（使用模组后）且圆圈数与滑条数相等的谱面。"
 
 #. In Memoriam
 msgctxt "medal 277"
 msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
+msgstr "使用以下模组完美全连（PFC）通过任意 <star-rating>4+</star-"
+"rating>（使用模组后）的谱面。"
 
 #. Sanguine
 msgctxt "medal 278"
 msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod below."
-msgstr ""
+msgstr "使用以下模组，以 92%+ 准确率通过 val0108 制作的 <i>Lily - Scarlet Rose</i> "
+"谱面集。"
 
 #. Not Again
 msgctxt "medal 279"
@@ -1943,6 +2143,9 @@ msgid ""
 "<solution-note advice>Using additional mods (e.g. HTHR) is allowed.</"
 "solution-note>"
 msgstr ""
+"使用 HT 完美全连（PFC）通过任意 <star-rating>6+</star-"
+"rating>（使用模组后）的上架或社区喜爱谱面。\n"
+"<solution-note advice>可以同时使用其他模组（例如 HTHR）。</solution-note>"
 
 #. Lightless
 msgctxt "medal 286"
@@ -1950,6 +2153,8 @@ msgid ""
 "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the mod below.\n"
 "<solution-note>You can do this in any mode.</solution-note>"
 msgstr ""
+"使用以下模组通过 <i>LeaF - MEPHISTO [Extra]</i>。\n"
+"<solution-note>可以在任意模式中完成。</solution-note>"
 
 #. When You See It
 msgctxt "medal 287"
@@ -1960,27 +2165,34 @@ msgid ""
 "capital X -- that is a different person and their maps do not count for this "
 "medal.</solution-note>"
 msgstr ""
+"以 X7.27% 的准确率通过艺术家为 <i>xi</i> 的任意谱面（例如 97.27%、87.27%）。"
+"\n"
+"<solution-note important>另有一位名为 “Xi”（大写 "
+"X）的歌手——那是另一位艺术家，其谱面不计入该成就。</solution-note>"
 
 #. Vocaloid Pack
 msgctxt "medal 288"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Vocaloid "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Vocaloid Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Maduk Pack
 msgctxt "medal 289"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Maduk "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Maduk Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Aitsuki Nakuru Pack
 msgctxt "medal 290"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Aitsuki "
 "Nakuru Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Aitsuki Nakuru Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. 30,000,000 Drum Hits
 msgctxt "medal 291"
@@ -1991,20 +2203,24 @@ msgid ""
 "<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-"
 "bad.gif\">"
 msgstr ""
+"鼓击数达到 30,000,000 次。osu! 网站的个人资料会显示目前达成的鼓击数。\n"
+"\n"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\""
+">"
 
 #. Catch 20,000,000 fruits
 msgctxt "medal 292"
 msgid ""
 "Catch 20,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
-msgstr ""
+msgstr "接住 20,000,000 个水果。osu! 网站的个人资料会显示目前接住的水果数量。"
 
 #. 40,000,000 Keys
 msgctxt "medal 293"
 msgid ""
 "Reach 40,000,000 key hits. Your profile on the osu! website will show you "
 "how many keys you have hit so far."
-msgstr ""
+msgstr "按键击打数达到 40,000,000 次。osu! 网站的个人资料会显示你目前达成的击打数。"
 
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
@@ -2016,14 +2232,16 @@ msgctxt "medal 295"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Omoi "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Omoi Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Chill Pack
 msgctxt "medal 296"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chill "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Chill Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Mortal Coils
 msgctxt "medal 297"
@@ -2031,6 +2249,8 @@ msgid ""
 "Pass any difficulty of the Ranked mapsets of <i>Fleshgod Apocalypse - The "
 "Deceit</i> and <i>Fleshgod Apocalypse - The Violation</i>."
 msgstr ""
+"通过 <i>Fleshgod Apocalypse - The Deceit</i> 与 <i>Fleshgod Apocalypse - The "
+"Violation</i> 已上架谱面集中的任意难度。"
 
 #. Dark Familiarity
 msgctxt "medal 298"
@@ -2038,6 +2258,8 @@ msgid ""
 "PFC <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]</i>, "
 "using the mods below."
 msgstr ""
+"使用以下模组完美全连（PFC）通过 <i>Maduk ft. Veela - Ghost Assassin ("
+"Hourglass Bonusmix) [Lumiere]</i>。"
 
 #. Creator's Gambit
 msgctxt "medal 299"
@@ -2048,6 +2270,9 @@ msgid ""
 "<solution-note>The guest difficulty must have the mapper stated on the "
 "beatmap page.</solution-note>"
 msgstr ""
+"通过一张由你自己制作的（作为主难度或客串难度）上架、过审或社区喜爱谱面。\n"
+"\n"
+"<solution-note>如果是客串难度，谱面页面必须标注该谱师。</solution-note>"
 
 #. Time Sink
 msgctxt "medal 300"
@@ -2059,6 +2284,12 @@ msgid ""
 "have >10,000 score), but if you fail on Camo's, you will have to restart the "
 "medal attempt from the beginning.</solution-note>"
 msgstr ""
+"按顺序连续通过 <i>Alestorm - Keelhauled</i> 的 AWP 2009 版与 Camo 2021 "
+"版谱面集。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>\n"
+"<solution-note advice>AWP 的谱面集不必通过（只要得分超过 10,000 即可），"
+"但如果在 Camo 的谱面集上失败，就必须从头重新开始这次成就尝试。</solution-"
+"note>"
 
 #. Unseen Heights
 msgctxt "medal 301"
@@ -2067,6 +2298,9 @@ msgid ""
 "<solution-note advice>This medal is doable on converts, as long as the star "
 "rating of the convert is 100+.</solution-note>"
 msgstr ""
+"通过任意 <star-rating>100+</star-rating>（使用模组后）的谱面。\n"
+"<solution-note advice>该成就也可以在转谱上完成，只要转谱的星数达到 100"
+"+。</solution-note>"
 
 #. You're Here Forever
 msgctxt "medal 302"
@@ -2080,6 +2314,13 @@ msgid ""
 "another 2 weeks.</solution-note>\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"在至少 2 周没有游玩某个游戏模式后，在该模式中通过任意谱面。\n"
+"<solution-note>回归的游戏模式游玩次数必须超过 2,500，否则不会生效"
+"。</solution-note>\n"
+"<solution-"
+"note>确保你提交的成绩是通过（不要中途重开），否则这次失败会被算作一次已提交的"
+"游玩，你就得再等 2 周。</solution-note>\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>"
 
 #. Hospitality
 msgctxt "medal 303"
@@ -2091,6 +2332,11 @@ msgid ""
 "host diff, but the first one must be specifically a guest difficulty.</"
 "solution-note>"
 msgstr ""
+"游玩任意谱师的客串难度，然后通过该谱师的另一张谱面。\n"
+"<solution-note>不允许使用 NF。</solution-note>\n"
+"<solution-note "
+"advice>第二张谱面可以是任意谱面，客串难度或主难度都可以，但第一张必须是客串难"
+"度。</solution-note>"
 
 #. True North
 msgctxt "medal 304"
@@ -2100,6 +2346,9 @@ msgid ""
 "<solution-note advice>Guest difficulties count for the person credited for "
 "mapping it, not for the host of the mapset.</solution-note>"
 msgstr ""
+"连续游玩 10 张同一谱师的谱面。所有游玩必须位于不同的谱面集中。\n"
+"<solution-note advice>客串难度的游玩算作对应谱师，而不是谱面主的。</solution-"
+"note>"
 
 #. Astronomic
 msgctxt "medal 305"
@@ -2107,6 +2356,8 @@ msgid ""
 "PFC any map with song artist <i>II-L</i> that is <star-rating>6+</star-"
 "rating> (after mods)."
 msgstr ""
+"完美全连（PFC）通过任意艺术家为 <i>II-L</i> 且 <star-rating>6+</star-"
+"rating>（使用模组后）的谱面。"
 
 #. Superfan
 msgctxt "medal 306"
@@ -2115,13 +2366,15 @@ msgid ""
 "beatmap sets.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"连续游玩 10 张同一艺术家的谱面。所有游玩必须位于不同的谱面集中。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>"
 
 #. Iron Will
 msgctxt "medal 307"
 msgid ""
 "Pass all of the osu! World Cup Grand Finals custom tiebreaker maps from 2020 "
 "to 2022."
-msgstr ""
+msgstr "通过 2020 至 2022 年 osu! 世界杯总决赛的所有定制 Tiebreaker 谱面。"
 
 #. USAO Pack
 msgctxt "medal 308"
@@ -2130,6 +2383,8 @@ msgid ""
 "so much hotter going to locals in secret with the boys than literally "
 "cheating on her which I also did (sorry patricia)"
 msgstr ""
+"我曾经和一个女孩交往了两年，却从没告诉她我玩游戏王。跟兄弟们偷偷去参加店赛，"
+"比真的背着她出轨还要刺激——当然，这两件事我都干了（对不起，patricia）"
 
 #. Drum & Bass Pack
 msgctxt "medal 310"
@@ -2137,20 +2392,24 @@ msgid ""
 "<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
 "'Comic Sans', cursive;\">:3</b>"
 msgstr ""
+"<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
+"'Comic Sans', cursive;\">:3</b>"
 
 #. Project Loved: Winter 2021
 msgctxt "medal 311"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2021\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Winter 2021” 所有谱面的任意难度取得成绩，可以使用包括 "
+"NF 在内的任意模组。"
 
 #. Project Loved: Spring 2022
 msgctxt "medal 312"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2022\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Spring 2022” 所有谱面的任意难度取得成绩，可以使用包括 "
+"NF 在内的任意模组。"
 
 #. Project Loved: Summer 2022
 msgctxt "medal 313"
@@ -2190,21 +2449,24 @@ msgctxt "medal 314"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Autumn 2022\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Autumn 2022” 所有谱面的任意难度取得成绩，可以使用包括 "
+"NF 在内的任意模组。"
 
 #. Project Loved: Winter 2022
 msgctxt "medal 315"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Winter 2022\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Winter 2022” 所有谱面的任意难度取得成绩，可以使用包括 "
+"NF 在内的任意模组。"
 
 #. Project Loved: Spring 2023
 msgctxt "medal 316"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Spring 2023\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Spring 2023” 所有谱面的任意难度取得成绩，可以使用包括 "
+"NF 在内的任意模组。"
 
 #. Resurgence
 msgctxt "medal 317"
@@ -2214,6 +2476,9 @@ msgid ""
 "Yvette)</i>.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"游玩任意曲名中含有 “ashes” 一词的谱面，然后通过 <i>Panda Eyes & Teminite - "
+"Immortal Flame (feat. Anna Yvette)</i> 的任意难度。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>"
 
 #. Clarity
 msgctxt "medal 318"
@@ -2222,6 +2487,9 @@ msgid ""
 "i>.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"通过 rrtyui 制作的 <i>Camellia vs Akira Complex - Reality Distortion</i> "
+"谱面集。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>"
 
 #. Autocreation
 msgctxt "medal 319"
@@ -2230,6 +2498,8 @@ msgid ""
 "person.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"通过任意艺术家与谱面主为同一人的谱面。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>"
 
 #. Star Power
 msgctxt "medal 320"
@@ -2244,6 +2514,15 @@ msgid ""
 "HR, but said mods must be present on both plays. For example, HD → HDHR "
 "works, but NM → HDHR does not.</solution-note>"
 msgstr ""
+"在不使用 HR 的情况下 SS 任意谱面，然后紧接着使用 HR SS 任意 <star-rating>4"
+"+</star-"
+"rating>（使用模组后）的谱面。如果在第二张谱面上任何时刻失误，或中途重开该谱面"
+"，都必须从头重新开始这次成就尝试。\n"
+"<solution-note>如果你想在 Taiko 中完成该成就，所游玩的谱面必须不含转盘或黄条"
+"。</solution-note>\n"
+"<solution-note>你可以在 NM/HR "
+"之外同时使用其他增加难度的模组，但两次游玩都要使用这些模组。例如 HD → HDHR "
+"可行，而 NM → HDHR 不可行。</solution-note>"
 
 #. Causality
 msgctxt "medal 321"
@@ -2258,7 +2537,7 @@ msgstr ""
 #. Abrogation
 msgctxt "medal 322"
 msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
-msgstr ""
+msgstr "以 72%+ 准确率通过 <i>aran - Graces of Heaven</i>。"
 
 #. Internment
 msgctxt "medal 323"
@@ -2292,18 +2571,44 @@ msgid ""
 "b> changed, as the osu! team does not want medals that change their solution "
 "over time.</solution-note>"
 msgstr ""
+"在 <i>Frums - theyaremanycolors</i> 的任意 “Insane” 难度（4.0* - 5.29*）上，"
+"连续打出三次连击数分别等于你所游玩谱面难度标识的 R、G、B 值（以成就发布时的 "
+"osu! 网站为准）的成绩。可能的组合如下：\n"
+"\n"
+"<style>.ict th,td{padding:5px; border-bottom: 1px solid "
+"rgb(var(--accent));}.ict{border: 2px solid rgb(var(--accent)); background-"
+"color: rgb(var(--accentdark)); border-collapse: collapse;}</style><table "
+"class=\"ict\"><tr><th>游玩次序</th><th>连击（<a href="
+"\"https://osu.ppy.sh/beatmapsets/1416051#osu/3022086\""
+">vanchanicalinsane</a>）</th><th>连击（<a href="
+"\"https://osu.ppy.sh/beatmapsets/1533352#osu/4052455\">celinsane</a>）</th></"
+"tr><tr><td>第 1 次</td><td>255x</td><td>243x</td></tr><tr><td>第 2 "
+"次</td><td>104x</td><td>76x</td></tr><tr><td>第 3 "
+"次</td><td>108x</td><td>133x</td></tr></table>\n"
+"可在右侧（移动端为下方）的置顶评论中找到解法说明。\n"
+"<solution-"
+"note>尽管该成就属于这一分类，但前两次游玩允许使用降低难度的模组，也允许失败"
+"。</solution-note>\n"
+"<solution-note "
+"important>这些成绩必须连续取得，且第三次必须是通过；如果在第二次或第三次游玩"
+"中超出所需连击数、第三次失败，或第二、三次未能达到所需的连击数，都必须从头重"
+"新开始这次成就尝试。</solution-note>\n"
+"<solution-note extra>自 2024 年 10 月的 SR 与 PP 重做后，网站上的 RGB "
+"值已与解法不同。由于 osu! "
+"团队不希望成就的解法随时间变化，因此解法<b>并没有</b>改变。</solution-note>"
 
 #. Anabasis
 msgctxt "medal 324"
 msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
-msgstr ""
+msgstr "通过 <i>Kikuo - Sight, Noise, Life and the Earth</i>。"
 
 #. Project Loved: Summer 2023
 msgctxt "medal 325"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Summer 2023\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Summer 2023” 所有谱面的任意难度取得成绩，可以使用包括 "
+"NF 在内的任意模组。"
 
 #. Festive Fever
 msgctxt "medal 326"
@@ -2316,13 +2621,19 @@ msgid ""
 "<solution-note important>This medal is only achievable starting December 19 "
 "and ending around the end of the festive season.</solution-note>"
 msgstr ""
+"在 12 月节日期间，通过所有 osu! 原创圣诞歌曲的每个谱面集中的任意难度。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>\n"
+"<solution-note important>尽管被列为全模式成就，该成就只能在 Standard "
+"模式中完成。</solution-note>\n"
+"<solution-note important>该成就只能从 12 月 19 "
+"日开始，到节日季结束前后为止完成。</solution-note>"
 
 #. Literal
 msgctxt "medal 327"
 msgid ""
 "Achieve a 1xMiss, 0x100 score on any difficulty of <i>BilliumMoto - 1xMISS</"
 "i>."
-msgstr ""
+msgstr "在 <i>BilliumMoto - 1xMISS</i> 的任意难度上取得 1 个 Miss、0 个 100 的成绩。"
 
 #. Value Your Identity
 msgctxt "medal 328"
@@ -2333,6 +2644,10 @@ msgid ""
 "<solution-note>If your User ID ends in 000, you need to get a 1,000 combo "
 "score.</solution-note>"
 msgstr ""
+"在任意谱面上取得最大连击等于用户 ID 后 3 位的成绩。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>\n"
+"<solution-note>如果你的用户 ID 以 000 结尾，则需要取得 1,000 连击的成绩"
+"。</solution-note>"
 
 #. Banana Republic
 msgctxt "medal 329"
@@ -2345,6 +2660,14 @@ msgid ""
 "score by collecting more bananas. Be sure to collect as few bananas as "
 "possible during your first play.</solution-note>"
 msgstr ""
+"在任意谱面上取得 SS "
+"评价，然后在两次成绩使用相同模组的前提下，打出一个准确率更低但总分更高的新成"
+"绩。\n"
+"<br>必须连续完成这两次成绩；如果失误或重开第二次游玩，都需要重新开始这次成就"
+"尝试。\n"
+"<solution-note "
+"advice>这只能通过收集更多香蕉、在转盘上取得比上一次更高的转盘分来实现。第一次"
+"游玩时务必尽量少收集香蕉。</solution-note>"
 
 #. Dexterity
 msgctxt "medal 331"
@@ -2360,6 +2683,13 @@ msgid ""
 "<solution-note>If the CS of either difficulty is a decimal (e.g. 3.8), "
 "<b>different keycounts are not required.</b></solution-note>"
 msgstr ""
+"在同一谱面集中的两个键数不同的难度上各取得一次 95%+ 的成绩（例如 4K、7K）。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>\n"
+"<solution-note>键数判定会完全忽略按键模组。例如，在标注为 [5K] 的谱面上启用 "
+"4K 模组，仍会按 5K 计算。</solution-note>\n"
+"<solution-note>如果使用转谱，则以其 CS 作为按键数。</solution-note>\n"
+"<solution-note>如果任一难度的 CS 为小数（例如 "
+"3.8），则<b>不要求按键数不同。</b></solution-note>"
 
 #. Hybrid Hyperion
 msgctxt "medal 332"
@@ -2376,6 +2706,16 @@ msgid ""
 "in all four gamemodes. Examples of this kind of map are listed on this page "
 "in the \"Beatmaps\" section.</solution-note>"
 msgstr ""
+"在一个混合谱面集（hybrid set）中，用全部 4 个游戏模式在非转谱的 <star-"
+"rating>4+</star-rating> 难度上各取得一次 A 及以上评价。 "
+"<br>每个成绩都必须是你在该游戏模式中最近的一次游玩。\n"
+"<solution-note>对于前三次游玩，模组不会影响游戏所检查的星数；例如，"
+"如果第一次游玩的是 <star-rating>3</star-rating> 谱面，即使你开启 DT 使其变为 "
+"<star-rating>4+</star-rating>，它仍会被视为 <star-rating>3</star-"
+"rating>，对该成就无效。</solution-note>\n"
+"<solution-"
+"note>“混合谱面集”指在一个谱面集中，四个游戏模式都有已上架的难度。本页面的谱面"
+"部分列出了这类谱面的示例。</solution-note>"
 
 #. Divination Break
 msgctxt "medal 333"
@@ -2385,6 +2725,10 @@ msgid ""
 "<solution-note>It is not recommended to attempt this in osu! mania due to "
 "how PFCs work in the gamemode.</solution-note>"
 msgstr ""
+"“完美全连（PFC）”通过 <i>Yooh - Ice Angel</i> 中 <star-rating>5+</star-"
+"rating> 的任意难度，但 Miss 掉第一个或最后一个连击。\n"
+"<solution-note>由于 mania 模式中 PFC 的判定方式，不建议在 osu! mania "
+"中尝试该成就。</solution-note>"
 
 #. Unwilted
 msgctxt "medal 334"
@@ -2399,6 +2743,13 @@ msgid ""
 "wait 24 hours for your previous score to clear from your 'Recent Plays', and "
 "attempt it again.</solution-note>"
 msgstr ""
+"在满足以下条件的情况下，<b>首次尝试</b>就完美全连（PFC）任意 <star-rating>4"
+"+</star-rating>（使用模组后）的谱面：\n"
+"- 你此前已游玩过该谱面，且你在其上的最佳成绩是 PFC。\n"
+"- 你至少一年没有刷新该谱面的最佳成绩。\n"
+"- 你使用的模组组合与该谱面最佳成绩的模组组合相同。\n"
+"<solution-note>如果你没能超过之前的最高成绩，可以等待 24 "
+"小时让先前的成绩从最近游玩记录中清除，然后再试一次。</solution-note>"
 
 #. in love with a ghost
 msgctxt "medal 335"
@@ -2407,6 +2758,9 @@ msgid ""
 "<comments-section dropdown=\"comments_dropdown\" section=\"Custom\" "
 "ref=\"12424\" aria-hidden=\"true\"></comments-section>"
 msgstr ""
+"超级机密的幽灵恋爱评论区\n"
+"<comments-section dropdown=\"comments_dropdown\" section=\"Custom\" ref="
+"\"12424\" aria-hidden=\"true\"></comments-section>"
 
 #. Daily Sprout
 msgctxt "medal 336"
@@ -2460,6 +2814,18 @@ msgid ""
 "These values correspond to the launch date of the VOSTOK-1 (12/04/1961) in "
 "DMY."
 msgstr ""
+"依次通过以下谱面，且每张谱面上的准确率需以对应的数字结尾：\n"
+"<!-- NOTE: this styling should really be applied site-wide but i don't want "
+"to deploy a change right now. I'll update it later.) !-->\n"
+"<div style=\"padding-left: 20px; padding-top: 5px;\">\n"
+"\n"
+"1. **II-L feat. amelie xoxo - THE EARTH**，准确率 *XX.12%*\n"
+"2. **Camellia - Exit This Earth's Atomosphere**，准确率 *XX.04%*\n"
+"3. **False Noise - Space Angel**，准确率 *XX.61%*\n"
+"\n"
+"</div>\n"
+"<br>\n"
+"这些数字对应 VOSTOK-1 的发射日期（1961 年 4 月 12 日，按日/月/年顺序）。"
 
 #. Overcooked?
 msgctxt "medal 343"
@@ -2467,6 +2833,8 @@ msgid ""
 "Pass <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-Anu "
 "Remix)</i> with 95%+ accuracy."
 msgstr ""
+"以 95%+ 准确率通过 <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice ("
+"Aiobahn & Jh-Anu Remix)</i>。"
 
 #. Stargazer
 msgctxt "medal 344"
@@ -2476,6 +2844,10 @@ msgid ""
 "<solution-note important>The plays must be set more than 24h apart from each "
 "other to count as the \"next day\".</solution-note>"
 msgstr ""
+"连续 3 天，每天完美全连（PFC）<i>Tenchio - 3 day observer</i> "
+"的一个不同难度。\n"
+"<solution-note important>两次游玩间必须间隔超过 24 小时，才算作 “第二天"
+"”。</solution-note>"
 
 #. Candescence
 msgctxt "medal 345"
@@ -2485,6 +2857,10 @@ msgid ""
 "<solution-note advice>Toggling on \"<b>Snaking out sliders</b>\" under "
 "Ruleset settings may drastically help with the fast sliders.</solution-note>"
 msgstr ""
+"使用 Strict Tracking 模组，以 95%+ 准确率通过 <i>Halozy - Kikoku Doukoku "
+"Jigokuraku</i>。\n"
+"<solution-note advice>在 Ruleset 设置中开启 “<b>渐出滑条</b>” "
+"可能对应对快速滑条有极大帮助。</solution-note>"
 
 #. By The Skin Of The Teeth
 msgctxt "medal 346"
@@ -2494,6 +2870,9 @@ msgid ""
 "<solution-note>For example, if you set Accuracy Challenge to 99%, you must "
 "get exactly 99.00% accuracy.</solution-note>"
 msgstr ""
+"使用 Accuracy Challenge 模组打出一次准确率<b>恰好</b>等于设定值的成绩。\n"
+"<solution-note>例如，如果将 Accuracy Challenge 设为 99%，就必须取得恰好 "
+"99.00% 的准确率。</solution-note>"
 
 #. The Strongest Ice Fairy
 msgctxt "medal 347"
@@ -2501,6 +2880,8 @@ msgid ""
 "PFC <i>UNDEAD CORPORATION - Frozen [Collab Advanced]</i> or higher with "
 "Freeze Frame."
 msgstr ""
+"使用 Freeze Frame 模组完美全连（PFC）通过 <i>UNDEAD CORPORATION - Frozen "
+"[Collab Advanced]</i> 或更高难度。"
 
 #. Infectious Enthusiasm
 msgctxt "medal 348"
@@ -2521,6 +2902,20 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/gN8c7o0TlnQAAAAd/reddit-reddit-"
 "gold.gif\">"
 msgstr ""
+"在多人房间中，与另一位已拥有该成就的玩家一起游玩艺术家为 <i>Infected "
+"Mushroom</i> 的任意谱面。\n"
+"<solution-note important><b style=\"font-size:30px;\">这是一个随机成就。</"
+"b><br>每次尝试获得该成就的概率约为 1/8。如果第一次没有拿到，就多试几次；"
+"少数情况下可能需要 20 次或更多（最高记录为 140 次）。</solution-note>\n"
+"<solution-note>单人游玩任意 Infected Mushroom "
+"谱面也有很小的概率获得该成就。实际概率未知，但很可能低于 1/100。</solution-"
+"note>\n"
+"<solution-note>如果你需要帮助完成该成就，请加入 <a href="
+"\"https://discord.gg/8qpNTs6\">osu! Medal Hunters Discord 服务器</a>，并在 "
+"#hunt-general 频道使用以下命令：\n"
+"<br><code>/request-mushroom-medal-help</code></solution-note>\n"
+"<img src="
+"\"https://media1.tenor.com/m/gN8c7o0TlnQAAAAd/reddit-reddit-gold.gif\">"
 
 #. Meticulous Mayhem
 msgctxt "medal 349"
@@ -2528,20 +2923,23 @@ msgid ""
 "Pass any map with 15 or more mods enabled.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"在启用 15 个或更多模组的情况下通过任意谱面。\n"
+"<solution-note advice>允许使用降低难度的模组。</solution-note>"
 
 #. Project Loved: Best of 2024
 msgctxt "medal 350"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2024\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Best of 2024” 所有谱面的任意难度取得成绩，"
+"可以使用包括 NF 在内的任意模组。"
 
 #. Weather Reverie
 msgctxt "medal 351"
 msgid ""
 "Pass any difficulty of <i>Xyris - Nefelibata</i> with the Floating Fruits "
 "mod."
-msgstr ""
+msgstr "使用 Floating Fruits 模组通过 <i>Xyris - Nefelibata</i> 的任意难度。"
 
 #. Up To Eleven
 msgctxt "medal 352"
@@ -2554,6 +2952,13 @@ msgid ""
 "<solution-note advice>Toggle Extended Limits in Difficulty Adjust settings "
 "to set attributes higher than 10.</solution-note>"
 msgstr ""
+"使用 Difficulty Adjust 模组，通过任意 <star-rating>4+</star-"
+"rating>（使用模组前）的谱面，且至少有一项属性被设定为高于 10。\n"
+"\n"
+"<solution-note>如果调整多项属性，不能将任何一项设为低于原始值的数值"
+"。</solution-note>\n"
+"<solution-note advice>在 Difficulty Adjust 设置中开启 Extended Limits，"
+"才能将属性设置为高于 10。</solution-note>"
 
 #. Hotshot
 msgctxt "medal 353"
@@ -2608,6 +3013,13 @@ msgid ""
 "<solution-note important>If you <strong>have</strong> the Fading Reflection "
 "medal, you must use a reflecting mod (HR, MR).</solution-note>"
 msgstr ""
+"通过 <i>Sad Keyboard Guy & Gardens - Waking Shadows feat. eili</i> "
+"的任意难度。\n"
+"\n"
+"<solution-note important>如果你<strong>没有</strong> Fading Reflection "
+"成就，则不能使用镜像类模组（HR、MR）。</solution-note>\n"
+"<solution-note important>如果你<strong>拥有</strong> Fading Reflection "
+"成就，则必须使用一个镜像类模组（HR、MR）。</solution-note>"
 
 #. Fading Reflection
 msgctxt "medal 358"
@@ -2620,41 +3032,52 @@ msgid ""
 "<solution-note important>If you <strong>have</strong> the Waning Memory "
 "medal, you must use a reflecting mod (HR, MR).</solution-note>"
 msgstr ""
+"通过 <i>Imy feat. Natsume Itsuki - Lies playing Truth</i> 的任意难度。\n"
+"\n"
+"<solution-note important>如果你<strong>没有</strong> Waning Memory "
+"成就，则不能使用镜像类模组（HR、MR）。</solution-note>\n"
+"<solution-note important>如果你<strong>拥有</strong> Waning Memory "
+"成就，则必须使用一个镜像类模组（HR、MR）。</solution-note>"
 
 #. Project Loved: Best of 2025
 msgctxt "medal 359"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Project "
 "Loved: Best of 2025\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Project Loved: Best of 2025” 所有谱面的任意难度取得成绩，"
+"可以使用包括 NF 在内的任意模组。"
 
 #. Chroma Pack
 msgctxt "medal 360"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Chroma "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Chroma Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Mili Pack
 msgctxt "medal 361"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mili "
 "Pack\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “Mili Pack” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. 4K Globetrotter
 msgctxt "medal 362"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"4K "
 "Globetrotter\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “4K Globetrotter” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. 7K World Cup Anthology
 msgctxt "medal 363"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"7K World "
 "Cup Anthology\". You can use any mods including NF."
-msgstr ""
+msgstr "在曲包 “7K World Cup Anthology” 所有谱面的任意难度取得成绩，可以使用包括 NF "
+"在内的任意模组。"
 
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
