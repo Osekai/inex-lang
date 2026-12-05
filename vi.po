@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 05:25+0000\n"
+"PO-Revision-Date: 2026-12-05 05:45+0000\n"
 "Last-Translator: Luong Xuan Phong <xuanphongofficial@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -208,6 +208,8 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, other {Danh sách này chứa <0>{maxAdoption}</0> out of "
+"<1>#</1> người dùng có medal này.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
