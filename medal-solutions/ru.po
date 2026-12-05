@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 00:36+0000\n"
-"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
+"PO-Revision-Date: 2026-12-05 01:16+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
 "Language: ru\n"
@@ -35,7 +35,7 @@ msgstr "Получите как минимум 2,000 комбо на любой 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
-msgstr ""
+msgstr "Сделайте PFC на любой сложности <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -308,7 +308,7 @@ msgid ""
 "Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
 msgstr ""
 "Поставьте скор на каждой сложности каждой карты в паке карт "
-"\"Internet! Pack vol. 4\". Ёлки-палки. Облегчающие моды, включая NF, "
+"\"Internet! Pack vol. 4\". Итижи пассатижи. Облегчающие моды, включая NF, "
 "разрешены."
 
 #. Video Game Pack vol.4
@@ -359,7 +359,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr ""
+msgstr "Сделайте PFC на любой карте с точностью ниже 85%."
 
 #. Jackpot
 msgctxt "medal 41"
@@ -402,9 +402,9 @@ msgid ""
 msgstr ""
 "Сделайте PFC на любой карте с игровым временем от 8:41 или дольше (до модов)."
 "\n"
-"<solution-note>Make sure you are looking at the map's drain time and not the "
-"total runtime! You can see a map's drain time by hovering your mouse over "
-"the runtime on the map's beatmap page.\n"
+"<solution-note>Убедитесь, что смотрите на игровое время (drain time), а не "
+"всю длительность карты! Игровое время можно узнать, наведясь курсором на "
+"длительность карты на сайте.\n"
 "<br>(Да, там действительно 8:41, мы без понятия почему)</solution-note>"
 
 #. Jack of All Trades
@@ -1152,12 +1152,12 @@ msgstr ""
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Пассните любую карту длительностью 7+ минут."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "Сделайте PFC на карте длительностью 7+ минут."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -1183,12 +1183,12 @@ msgstr ""
 #. Just One Second
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods specified."
-msgstr ""
+msgstr "Пассните любую карту с AR8.5+, используя указанные моды."
 
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods specified."
-msgstr ""
+msgstr "Пассните любую карту, используя только указанные моды."
 
 #. To The Core
 msgctxt "medal 137"
@@ -1202,12 +1202,12 @@ msgstr ""
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods specified."
-msgstr ""
+msgstr "Сделайте PFC на любой карте, используя указанные моды."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods specified."
-msgstr ""
+msgstr "Пассните любую карту, используя указанные моды."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -1249,12 +1249,12 @@ msgstr ""
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC a map with AR10+, OD10+ and HP10+."
-msgstr ""
+msgstr "Сделайте PFC на карте с AR10+, OD10+ и HP10+."
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods specified."
-msgstr ""
+msgstr "Пассните любую карту, используя указанные моды."
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1301,7 +1301,7 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods specified."
-msgstr ""
+msgstr "Сделайте PFC на любой карте, используя указанные моды."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
@@ -1322,7 +1322,7 @@ msgstr ""
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "Сделайте PFC на любой сложности <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1371,12 +1371,13 @@ msgstr ""
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "Пассните <i>LeaF - Evanescent</i> с точностью 90% и выше."
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
 msgstr ""
+"Пассните <i>Traktion - The Near Distant Future</i> с точностью 85% и выше."
 
 #. Meticulous
 msgctxt "medal 157"
@@ -1384,6 +1385,8 @@ msgid ""
 "Pass any map, using the mods specified, that is <star-rating>3+</star-"
 "rating> after mods."
 msgstr ""
+"Пассните любую карту, используя указанные моды. SR карты должен быть <star-"
+"rating>3+</star-rating> после модов."
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1437,7 +1440,7 @@ msgstr ""
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Получите 50 оценок \"50\" на любой карте."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1458,16 +1461,20 @@ msgstr ""
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
 msgstr ""
+"Получите 151 максимального комбо и 95%+ точности на <i>S3RL - Pika Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods specified."
 msgstr ""
+"Сделайте PFC на любой карте со сложностью <star-rating>4+</star-rating>, "
+"используя указанные моды."
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
 msgstr ""
+"Пассните <i>Helblinde - The Solace of Oblivion</i> с точностью 70% и выше."
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1525,7 +1532,7 @@ msgstr ""
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with <=65% accuracy, using the mod specified."
-msgstr ""
+msgstr "Пассните любую карту с <=65% точности, используя указанный мод."
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1575,7 +1582,7 @@ msgstr ""
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "Сделайте SS на <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
 msgctxt "medal 193"
@@ -1614,6 +1621,8 @@ msgid ""
 "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</"
 "i>, using the mods specified."
 msgstr ""
+"Пассните любую <star-rating>4+</star-rating> сложность на<i>Phonetic - "
+"Journey</i>, используя указанные моды."
 
 #. Senseless
 msgctxt "medal 197"
@@ -1649,19 +1658,22 @@ msgstr ""
 #. Vantage
 msgctxt "medal 201"
 msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
-msgstr ""
+msgstr "Пассните Pass <i>Culprate & Au5 - Impulse</i> с точностью 70% и выше."
 
 #. Quick Maths
 msgctxt "medal 202"
 msgid ""
 "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable<i>."
 msgstr ""
+"Получите ровно 34 мисса на любой сложности <i>Function Phantom - Variable<i>."
 
 #. Efflorescence
 msgctxt "medal 204"
 msgid ""
 "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 msgstr ""
+"Пассните <i>sakuraburst - cherry blossoms explode across the dying "
+"horizon</i>."
 
 #. Summer 2018 Beatmap Spotlights
 msgctxt "medal 205"
@@ -1740,11 +1752,15 @@ msgid ""
 "Pass <i>tieff - Waterflow</i> with with 85%+ accuracy, using the mod "
 "specified."
 msgstr ""
+"Пассните <i>tieff - Waterflow</i> с точностью 85% и выше, используя "
+"указанные моды."
 
 #. Not Bluffing
 msgctxt "medal 217"
 msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods specified."
 msgstr ""
+"Сделайте PFC <i>onumi - ARROGANCE [Hard]</i> или выше, используя указанные "
+"моды."
 
 #. Eureka!
 msgctxt "medal 218"
@@ -1973,6 +1989,8 @@ msgid ""
 "Pass any ranked <star-rating>9</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>9</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Chosen
 msgctxt "medal 243"
@@ -1980,6 +1998,8 @@ msgid ""
 "PFC any ranked <star-rating>9</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>9"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Phantasm
 msgctxt "medal 244"
@@ -1987,6 +2007,8 @@ msgid ""
 "Pass any ranked <star-rating>10</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Пассните любую карту со статусом Ranked и сложностью <star-rating>10</star-"
+"rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Unfathomable
 msgctxt "medal 245"
@@ -1994,6 +2016,8 @@ msgid ""
 "PFC any ranked <star-rating>10</star-rating> map (calculated with mods) "
 "without using EZ/NF/HT mods."
 msgstr ""
+"Сделайте PFC на любой карте со статусом Ranked и сложностью <star-rating>10"
+"</star-rating> (с учётом модов), не используя моды EZ/NF/HT."
 
 #. Camellia I
 msgctxt "medal 246"
@@ -2326,6 +2350,8 @@ msgid ""
 "PFC any map, using the mods specified, that is <star-rating>4+</star-rating> "
 "after mods."
 msgstr ""
+"Сделайте PFC на любой карте, используя указанные моды. SR карты должен быть "
+"<star-rating>4+</star-rating> после модов."
 
 #. Sanguine
 msgctxt "medal 278"
@@ -2339,22 +2365,22 @@ msgstr ""
 #. Not Again
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i>  with 1x Miss and 99%+ accuracy."
-msgstr ""
+msgstr "Пассните <i>ARForest - Regret.</i> с одним промахом 99%+ точности."
 
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
-msgstr ""
+msgstr "Пассните <i>Yooh - RPG [Divinity]</i> с точностью 92% и выше."
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr ""
+msgstr "Пассните <i>meganeko - Feral [Veracious]</i> с точностью 98% и выше."
 
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
-msgstr ""
+msgstr "угадай"
 
 #. Deliberation
 msgctxt "medal 285"
@@ -2456,7 +2482,7 @@ msgstr ""
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
 msgid "Don't guess"
-msgstr ""
+msgstr "Не угадывай"
 
 #. Omoi Pack
 msgctxt "medal 295"
@@ -2634,6 +2660,8 @@ msgid ""
 "<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
 "'Comic Sans', cursive;\">:3</b>"
 msgstr ""
+"<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
+"'Comic Sans', cursive;\">:3</b>"
 
 #. Project Loved: Winter 2021
 msgctxt "medal 311"
@@ -2814,7 +2842,7 @@ msgstr ""
 #. Abrogation
 msgctxt "medal 322"
 msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
-msgstr ""
+msgstr "Пассните <i>aran - Graces of Heaven</i> с точностью 72% и выше."
 
 #. Internment
 msgctxt "medal 323"
@@ -2880,7 +2908,7 @@ msgstr ""
 #. Anabasis
 msgctxt "medal 324"
 msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
-msgstr ""
+msgstr "Пассните <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 
 #. Project Loved: Summer 2023
 msgctxt "medal 325"
@@ -2916,6 +2944,8 @@ msgid ""
 "Achieve a 1xMiss, 0x100 score on any difficulty of <i>BilliumMoto - 1xMISS</"
 "i>."
 msgstr ""
+"Достигните 1xMiss, 0x100 скора на любой сложности <i>BilliumMoto - "
+"1xMISS</i>."
 
 #. Value Your Identity
 msgctxt "medal 328"
@@ -2926,6 +2956,11 @@ msgid ""
 "<solution-note>If your User ID ends in 000, you need to get a 1,000 combo "
 "score.</solution-note>"
 msgstr ""
+"На любой карте поставьте скор, в котором максимальное комбо будет равно "
+"последним трём цифрам вашего ID.\n"
+"<solution-note advice>Облегчающие моды разрешены.</solution-note>\n"
+"<solution-note>Если ваш ID заканчивается на 000, вам нужно набрать 1000 "
+"комбо на скоре.</solution-note>"
 
 #. Banana Republic
 msgctxt "medal 329"
@@ -3038,21 +3073,24 @@ msgid ""
 "<comments-section dropdown=\"comments_dropdown\" section=\"Custom\" "
 "ref=\"12424\" aria-hidden=\"true\"></comments-section>"
 msgstr ""
+"супер секретная секция комментариев про любовь к призракам\n"
+"<comments-section dropdown=\"comments_dropdown\" section=\"Custom\" ref="
+"\"12424\" aria-hidden=\"true\"></comments-section>"
 
 #. Daily Sprout
 msgctxt "medal 336"
 msgid "Achieve a 1-day streak in Daily Challenge."
-msgstr ""
+msgstr "Достигните серии из 1 дня в Карте дня."
 
 #. Weekly Sapling
 msgctxt "medal 337"
 msgid "Achieve a 7-day streak in Daily Challenge."
-msgstr ""
+msgstr "Достигните серии из 7 дней в Карте дня."
 
 #. Monthly Shrub
 msgctxt "medal 338"
 msgid "Achieve a 30-day streak in Daily Challenge."
-msgstr ""
+msgstr "Достигните серии из 30 дней в Карте дня."
 
 #. Gear Shift
 msgctxt "medal 339"
@@ -3066,7 +3104,7 @@ msgstr ""
 #. Game Night
 msgctxt "medal 340"
 msgid "Complete a map with any Fun mod enabled."
-msgstr ""
+msgstr "Пройдите карту с любым модом из категории Fun."
 
 #. Deciduous Arborist
 msgctxt "medal 341"
@@ -3074,8 +3112,8 @@ msgid ""
 "Achieve a 30-day streak (or higher) in Daily Challenge, break it, and then "
 "start a new streak."
 msgstr ""
-"Достигните серии в 30 дней (или выше) в Daily Challenge, сбросьте её и "
-"начните новую серию."
+"Достигните серии в 30 дней (или выше) в Карте дня, сбросьте её и начните "
+"новую серию."
 
 #. Pioneer
 msgctxt "medal 342"
@@ -3163,6 +3201,8 @@ msgid ""
 "PFC <i>UNDEAD CORPORATION - Frozen [Collab Advanced]</i> or higher with "
 "Freeze Frame."
 msgstr ""
+"Сделайте PFC на <i>UNDEAD CORPORATION - Frozen [Collab Advanced]</i> или "
+"выше с модом Freeze Frame."
 
 #. Infectious Enthusiasm
 msgctxt "medal 348"
@@ -3219,7 +3259,7 @@ msgstr ""
 #. Weather Reverie
 msgctxt "medal 351"
 msgid "Pass any difficulty of Xyris - Nefelibata with the Floating Fruits mod."
-msgstr ""
+msgstr "Пассните любую сложность Xyris - Nefelibata с модом Floating Fruits."
 
 #. Up To Eleven
 msgctxt "medal 352"
@@ -3265,7 +3305,7 @@ msgstr ""
 #. Cyclone
 msgctxt "medal 354"
 msgid "Reach 477 spins per minute on a spinner."
-msgstr ""
+msgstr "Достигните 477 вращений в минуту на спиннере."
 
 #. Hamster Wheel
 msgctxt "medal 355"
@@ -3282,7 +3322,7 @@ msgstr ""
 #. Courier Catapult
 msgctxt "medal 356"
 msgid "Drag and \"throw\" any notification to the left."
-msgstr ""
+msgstr "Перетащите и «выбросьте» любое уведомление влево."
 
 #. Waning Memory
 msgctxt "medal 357"
