@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 15:36+0000\n"
+"PO-Revision-Date: 2026-12-05 17:29+0000\n"
 "Last-Translator: Luong Xuan Phong <xuanphongofficial@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
@@ -24,12 +24,12 @@ msgstr "Có ít nhất 750 Combo tại bất kỳ map nào với bất kỳ mod 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
-msgstr "Có ít nhất 1,000 Combo tại bất kỳ map nào với bất kỳ mod nào."
+msgstr "Có ít nhất 1.000 Combo tại bất kỳ map nào với bất kỳ mod nào."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
-msgstr "Có ít nhất 2,000 Combo tại bất kỳ map nào với bất kỳ mod nào."
+msgstr "Có ít nhất 2.000 Combo tại bất kỳ map nào với bất kỳ mod nào."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
@@ -102,7 +102,7 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
-"Hứng 20,000 trái. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"Hứng 20.000 trái. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
 "hứng được bao nhiêu trái từ trước tới giờ."
 
 #. Video Game Pack vol.3
@@ -117,7 +117,6 @@ msgstr ""
 "Có ít nhất một điểm trong bất kỳ độ khó nào của mỗi map trong beatmap pack "
 "\"Video Game Pack vol. 3\". Bạn có thể dùng mod nào cũng được kể cả NF.\n"
 "<br><br>\n"
-"\n"
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 
@@ -139,7 +138,7 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
-"Đạt hạng D với hơn 100,000 điểm, rồi đạt hạng A hoặc cao hơn trong cùng map "
+"Đạt hạng D với hơn 100.000 điểm, rồi đạt hạng A hoặc cao hơn trong cùng map "
 "đó trong vòng 24 giờ.\n"
 "<solution-note advice>Mod giảm độ khó được phép sử dụng.</solution-note>"
 
@@ -151,10 +150,10 @@ msgid ""
 "<stable-difference>In osu! stable, you need over 3,000,000 score.</stable-"
 "difference>"
 msgstr ""
-"Qua bài <i>Yoko Ishida - paraparaMAX I</i> với hơn 100,000 điểm.\n"
+"Qua bài <i>Yoko Ishida - paraparaMAX I</i> với hơn 100.000 điểm.\n"
 "<solution-note advice>No-Fail <b>không được</b> cho phép sử dụng.</solution-"
 "note>\n"
-"<stable-difference>Trong osu! stable, bạn cần hơn 3,000,000 điểm.</stable-"
+"<stable-difference>Trong osu! stable, bạn cần hơn 3.000.000 điểm.</stable-"
 "difference>"
 
 #. Internet! Pack vol.2
@@ -182,7 +181,7 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Đạt 5,000 lần chơi. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"Đạt 5.000 lần chơi. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
 "chơi bao nhiêu lần từ trước tới giờ."
 
 #. 15,000 Plays
@@ -191,7 +190,7 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Đạt 15,000 lần chơi. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"Đạt 15.000 lần chơi. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
 "chơi bao nhiêu lần từ trước tới giờ."
 
 #. 25,000 Plays
@@ -200,7 +199,7 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Đạt 25,000 lần chơi. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"Đạt 25.000 lần chơi. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
 "chơi bao nhiêu lần từ trước tới giờ."
 
 #. Catch 200,000 fruits
@@ -209,7 +208,7 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
-"Hứng 200,000 trái. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"Hứng 200.000 trái. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
 "hứng được bao nhiêu trái từ trước tới giờ."
 
 #. Catch 2,000,000 fruits
@@ -218,7 +217,7 @@ msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
-"Hứng 2,000,000 trái. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"Hứng 2.000.000 trái. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
 "hứng được bao nhiêu trái từ trước tới giờ."
 
 #. Anime Pack vol.3
@@ -254,6 +253,8 @@ msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Đạt 50.000 lần chơi. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"chơi bao nhiêu lần từ trước tới giờ."
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -261,6 +262,8 @@ msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Gõ 30.000 cú đánh trống. Hồ sơ của bạn trong osu! website sẽ cho bạn biết "
+"bạn đã đấm cái trống bao nhiêu lần từ trước tới giờ."
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
@@ -268,6 +271,8 @@ msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Gõ 300.000 cú đánh trống. Hồ sơ của bạn trong osu! website sẽ cho bạn biết "
+"bạn đã đấm cái trống bao nhiêu lần từ trước tới giờ."
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
@@ -275,6 +280,8 @@ msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
 msgstr ""
+"Gõ 3.000.000 cú đánh trống. Hồ sơ của bạn trong osu! website sẽ cho bạn biết "
+"bạn đã đấm cái trống bao nhiêu lần từ trước tới giờ."
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
@@ -282,6 +289,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 4\" OwO. You can use any mods including NF."
 msgstr ""
+"Có ít nhất một điểm trong bất kỳ độ khó nào của mỗi map trong beatmap pack "
+"\"Anime Pack vol. 4\" UwU. Bạn có thể dùng mod nào cũng được kể cả NF."
 
 #. Rhythm Game Pack vol.4
 msgctxt "medal 35"
@@ -289,6 +298,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Có ít nhất một điểm trong bất kỳ độ khó nào của mỗi map trong beatmap pack "
+"\"Rhythm Game Pack vol. 4\". Bạn có thể dùng mod nào cũng được kể cả NF."
 
 #. Internet! Pack vol.4
 msgctxt "medal 36"
@@ -296,6 +307,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
 msgstr ""
+"Có ít nhất một điểm trong bất kỳ độ khó nào của mỗi map trong beatmap pack "
+"\"Internet! Pack vol. 4\". Bạn có thể dùng mod nào cũng được kể cả NF."
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
@@ -303,6 +316,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Có ít nhất một điểm trong bất kỳ độ khó nào của mỗi map trong beatmap pack "
+"\"Video Game Pack vol. 4\". Bạn có thể dùng mod nào cũng được kể cả NF."
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -313,6 +328,11 @@ msgid ""
 "osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal "
 "beforehand.</stable-difference>"
 msgstr ""
+"Đạt hạng D tại map bất kỳ với hơn 100.000 điểm. <br>Bạn không được dùng bất "
+"cứ mod nào.\n"
+"<stable-difference>Trong osu! stable, bạn cần có medal <a href="
+"\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> trước"
+".</stable-difference>"
 
 #. Challenge Accepted
 msgctxt "medal 39"
@@ -326,11 +346,20 @@ msgid ""
 "639515567233171476/1237885713979146362\">please join here</a> and show us so "
 "that we can potentially understand it better.</stable-difference>"
 msgstr ""
+"Qua map được Approved bất kỳ với hạng A hoặc cao hơn.\n"
+"<stable-difference>Trong osu! stable, bạn không nhất thiết có hạng A, nhưng "
+"nó chỉ ở trong một số trường hợp, và chúng tôi ứ hiểu sao lại thế.</stable-"
+"difference>\n"
+"<stable-difference>Nếu bạn gặp trường hợp đáng lẽ điểm số của mình phải giúp "
+"bạn nhận được huy chương nhưng lại không nhận được, <a href="
+"\"https://discord.com/channels/639515567233171476/1237885713979146362\">hãy "
+"vào đây</a> và cho chúng tôi biết để chúng tôi có thể hiểu rõ hơn.</stable-"
+"difference>"
 
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr ""
+msgstr "PFC bất kỳ map nào với thấp hơn 85% độ chính xác."
 
 #. Jackpot
 msgctxt "medal 41"
@@ -339,11 +368,16 @@ msgid ""
 "identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other difficulty "
 "reduction mods are allowed."
 msgstr ""
+"Hoàn thành một map với điểm số trên 100.000 nơi mọi chữ số của điểm số y hệt "
+"nhau (ví dụ: 222,222 / 7,777,777 / 99,999,999). NF và các loại mod giảm độ "
+"khác được cho phép sử dụng."
 
 #. Quick Draw
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
 msgstr ""
+"Trở thành người đầu tiên ghi danh trên bảng xếp hạng của map Ranked hoặc "
+"Qualified."
 
 #. Obsessed
 msgctxt "medal 43"
@@ -352,6 +386,10 @@ msgid ""
 "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
 "count as a play.</solution-note>"
 msgstr ""
+"Thử lại một map với 100 lần hoặc hơn rồi hoàn thành nó, tất cả cần thực hiện "
+"trong 24 giờ.\n"
+"<br><solution-note>Mỗi lần thử lại phải có ít nhất 10.000 điểm mới được tính"
+".</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -362,6 +400,12 @@ msgid ""
 "beatmap page.\n"
 "<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
 msgstr ""
+"PFC map bất kì mà thời gian chơi thực tế dài 8:41 hoặc dài hơn (trước khi "
+"xài mods).\n"
+"<solution-note>Hãy chắc chắn rằng bạn đã kiểm tra thời gian chơi thực tế, "
+"không phải tổng thời gian! Bạn có thể xem thời gian chơi thực tế của map "
+"bằng cách di chuột lên phần runtime trong trang beatmap.\n"
+"<br>(Ừ đúng rồi đấy nó là 8:41, sao mà biết được lmao)</solution-note>"
 
 #. Jack of All Trades
 msgctxt "medal 45"
@@ -371,6 +415,10 @@ msgid ""
 "<br><solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
+"Đạt hơn 5.000 playcount trong mỗi bốn chế độ chơi (Standard / Taiko / Mania /"
+" Catch the Beat).\n"
+"<br><solution-note>Hồ sơ của bạn trên osu! website sẽ cho bạn thấy tổng số "
+"lượt chơi mà bạn đã đạt được từ trước tới giờ.</solution-note>"
 
 #. 40,000 Keys
 msgctxt "medal 46"
@@ -378,6 +426,8 @@ msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Nhấn 40.000 phím. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"lướt cây đàn bao nhiêu phím tổng cộng từ trước tới giờ."
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -385,6 +435,8 @@ msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Nhấn 400.000 phím. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"lướt cây đàn bao nhiêu phím tổng cộng từ trước tới giờ."
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -392,31 +444,37 @@ msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Nhấn 4.000.000 phím. Hồ sơ của bạn trong osu! website sẽ cho bạn biết bạn đã "
+"lướt cây đàn bao nhiêu phím tổng cộng từ trước tới giờ."
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
+"Đạt ít nhất đến hạng 50.000 trong hệ thống xếp hạng pp ở bất kỳ mode nào."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
 msgstr ""
+"Đạt ít nhất đến hạng 10.000 trong hệ thống xếp hạng pp ở bất kỳ mode nào."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
 msgstr ""
+"Đạt ít nhất đến hạng 5.000 trong hệ thống xếp hạng pp ở bất kỳ mode nào."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr ""
+"Đạt ít nhất đến hạng 1.000 trong hệ thống xếp hạng pp ở bất kỳ mode nào."
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "Qua map mania được Ranked bất kỳ với 100 combo hoặc hơn."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -424,6 +482,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -431,6 +491,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -438,6 +500,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -445,6 +509,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -452,6 +518,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -459,6 +527,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -466,6 +536,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -473,6 +545,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -480,6 +554,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -487,6 +563,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -494,6 +572,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -501,6 +581,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -508,6 +590,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -515,6 +599,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -522,6 +608,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Aberration
 msgctxt "medal 70"
@@ -529,6 +617,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. My First Don
 msgctxt "medal 71"
@@ -536,6 +626,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -543,6 +635,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -550,6 +644,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -557,6 +653,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -564,6 +662,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -571,6 +671,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -578,6 +680,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -585,6 +689,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -593,6 +699,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Qua map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT.\n"
+"<solution-note advice>đừng chết</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -600,6 +709,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -607,6 +718,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -614,6 +727,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -621,6 +736,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -628,6 +745,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -635,6 +754,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -642,6 +763,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. First Steps
 msgctxt "medal 87"
@@ -649,6 +772,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -656,6 +781,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -663,6 +790,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -670,6 +799,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -677,6 +808,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -684,6 +817,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -691,6 +826,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Maniac
 msgctxt "medal 94"
@@ -698,6 +835,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Qua map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -705,6 +844,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -712,6 +853,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -719,6 +862,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -726,6 +871,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -733,6 +880,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -740,6 +889,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -747,6 +898,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -754,6 +907,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -761,6 +916,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -768,6 +925,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -775,6 +934,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -782,6 +943,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Addicted
 msgctxt "medal 107"
@@ -789,6 +952,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Quickening
 msgctxt "medal 108"
@@ -796,6 +961,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -803,6 +970,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -810,6 +979,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -817,6 +988,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>1</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Keying In
 msgctxt "medal 112"
@@ -824,6 +997,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>2</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -831,6 +1006,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>3</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -838,6 +1015,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>4</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -845,6 +1024,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>5</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -852,6 +1033,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>6</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Step Up
 msgctxt "medal 117"
@@ -859,6 +1042,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>7</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -866,82 +1051,95 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked <star-rating>8</star-rating> bất kỳ (sau khi xài mod) với "
+"không sử dụng mod EZ/NF/HT."
 
 #. Finality
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> SD."
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> PF."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> HR."
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> DT."
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> NC."
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> HD."
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> FL."
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> EZ."
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> NF."
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> HT."
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
+"Qua map Ranked, Qualified, Loved hoặc Approved bất kỳ sử dụng <b>mỗi</b> SO."
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Qua map bất kỳ dài hơn 7+ phút."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "PFC map bất kỳ dài hơn 7+ phút."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -955,16 +1153,24 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
+"Qua map bất kỳ dài hơn 8 phút (sau khi xài mods), và sử dụng một trong các "
+"mod bên dưới.\n"
+"NF không được cho phép, nhưng tất cả mod giảm độ khó khác thì được.\n"
+"<solution-note advice>Tức là map phải dài hơn ít nhất 12 phút trước khi DT/"
+"NC được sử dụng.</solution-note>\n"
+"<solution-note>Hãy chắc chắn rằng bạn đã kiểm tra thời gian chơi thực tế, "
+"không phải tổng thời gian! Bạn có thể xem thời gian chơi thực tế của map "
+"bằng cách di chuột lên phần runtime trong trang beatmap.</solution-note>"
 
 #. Just One Second
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods below."
-msgstr ""
+msgstr "Qua map với AR8.5+, xài các mod bên dưới."
 
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
-msgstr ""
+msgstr "Qua bất kì map nào, xài mod bên dưới."
 
 #. To The Core
 msgctxt "medal 137"
@@ -972,16 +1178,18 @@ msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
 "either of the mods below."
 msgstr ""
+"Qua bất kỳ map nào chứa từ 'Nightcore' trong tiêu đề hoặc tên tác giả, xài "
+"một trong hai mod bên dưới."
 
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "PFC map bất kỳ, xài mod bên dưới."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Qua bất kỳ map nào, xài mod bên dưới."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -989,6 +1197,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map bất kỳ có độ khó <star-rating>3+</star-rating> (sau khi xài mods), "
+"dùng mod bên dưới."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1001,6 +1211,12 @@ msgid ""
 "spinners must be at least 400. Only god knows why this is a requirement.</"
 "solution-note>"
 msgstr ""
+"Qua bất kỳ map Ranked, Loved hoặc Approved map nào, xài FL, với không được "
+"đạt 200+ combo.\n"
+"<solution-note advice>Mod giảm độ khó được cho phép.</solution-note>\n"
+"<solution-note>Với map bạn chọn, tổng số circles, cộng với gấp đôi số "
+"sliders, và gấp ba số spinners, phải đạt ít nhất 400. Có Trời mới biết tại "
+"sao lại có yêu cầu quái đản này.</solution-note>"
 
 #. Behold No Deception
 msgctxt "medal 142"
@@ -1008,16 +1224,18 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map bất kỳ mà có độ khó <star-rating>4+</star-rating> (sau khi xài mods)"
+", dùng các mod bên dưới."
 
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
-msgstr ""
+msgstr "PFC map bất kỳ với AR10+, OD10+, và HP10+."
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Pass map bất kỳ, sử dụng mod bên dưới."
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1031,6 +1249,13 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"Qua map bất kỳ, xài DTHR, mà ít nhất AR10, OD10 và HP10 với chỉ HR, và ít "
+"nhất 240BPM với DT.\n"
+"<solution-note advice><b>DT ĐƯỢC CHO PHÉP chỉnh</b> trong osu!lazer, miễn "
+"đáp ứng tiêu chí trên thì có thể chỉnh.</solution-note>\n"
+"<solution-note>Điều đó có nghĩa map phải ít nhất AR7.2, OD7.2, HP7.2, và ít "
+"nhất 160BPM trước khi xài mod. Bạn phải xài mod bên dưới; các mod khác như "
+"HD cũng được cho phép.</solution-note>"
 
 #. Is This Real Life?
 msgctxt "medal 146"
