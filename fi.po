@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"PO-Revision-Date: 2026-12-05 18:36+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -434,11 +434,11 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "tuntematon arkistoija"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "arkistoijat"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
@@ -468,7 +468,7 @@ msgstr ""
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "Takaisin"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
@@ -539,7 +539,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr ""
+msgstr "Peruuta"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
@@ -721,7 +721,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Poista"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
@@ -2041,7 +2041,7 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Tätä ei voi perua!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "This client cannot be opened without connecting to a private server."
