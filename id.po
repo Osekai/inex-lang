@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 09:36+0000\n"
+"PO-Revision-Date: 2026-12-05 13:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -513,7 +513,7 @@ msgstr "Beatmap"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr "Paling cepat permintaanmu akan diproses <0/>"
+msgstr "Secepat-cepatnya, data kamu akan diproses <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -933,8 +933,8 @@ msgstr "Mode Permainan"
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
-"Raih 60 medali terlebih dulu, dan kami baru akan bisa menampilkan "
-"rekomendasi medali untukmu!"
+"Raih 60 medali terlebih dulu, dan setelahnya kami baru akan bisa menampilkan "
+"rekomendasi untukmu!"
 
 #: views/home.php:61
 msgid ""
@@ -1073,7 +1073,7 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
-"Apabila kamu menemukan bug apa pun, silakan laporkan bug ini pada repositori "
+"Apabila kamu menemukan suatu bug, silakan laporkan bug ini pada repositori "
 "GitHub kami di <0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
@@ -1656,7 +1656,7 @@ msgstr "Waktu Bermain"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr "Mohon jelaskan bug ini serinci mungkin"
+msgstr "Silakan jelaskan bug ini serinci mungkin"
 
 #: views/rankings_home.php:30
 msgid ""
@@ -1710,7 +1710,7 @@ msgstr "Kebijakan Privasi"
 
 #: templates/page.php:108
 msgid "process state"
-msgstr "status proses"
+msgstr "status pemrosesan"
 
 #: views/profiles.php:80
 msgid "Profile"
@@ -1718,7 +1718,7 @@ msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:21
 msgid "Profile links"
-msgstr "Tautan-tautan profil"
+msgstr "Tautan profil"
 
 #: views/404.php:48
 msgid "profiles"
@@ -2105,7 +2105,8 @@ msgstr "Tema"
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
-"Terdapat kesalahan saat mengirim laporan bug. Mohon coba beberapa saat lagi."
+"Terdapat kesalahan dalam mengirim laporan bug. Silakan coba beberapa saat "
+"lagi."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
@@ -2347,7 +2348,7 @@ msgid ""
 msgstr ""
 "Kami mungkin akan mencoba menghubungi melalui Discord, E-Mail, atau metode "
 "lain apabila kami membutuhkan lebih banyak informasi atau memiliki pembaruan "
-"terhadap permasalahan ini!"
+"seputar permasalahan ini!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
@@ -2356,7 +2357,7 @@ msgid ""
 msgstr ""
 "Kami mungkin akan mencoba menghubungi melalui Discord, E-Mail, atau metode "
 "lain apabila kami membutuhkan lebih banyak informasi atau memiliki pembaruan "
-"untuk ini!"
+"seputar hal ini!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
@@ -2370,9 +2371,10 @@ msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
-"Kami memperbarui secara perlahan data osu! semua orang, memprioritaskan "
-"pemain terbaik terlebih dahulu. Ini muncul saat data milikmu adalah yang "
-"selanjutnya. Perubahan bisa memakan waktu beberapa jam untuk muncul."
+"Kami memperbarui data osu! semua pengguna secara perlahan, dengan "
+"memprioritaskan pemain yang berperingkat teratas terlebih dahulu. Notifikasi "
+"ini akan muncul pada saat data milikmu adalah yang selanjutnya diproses. "
+"Perubahan yang ada bisa memerlukan waktu beberapa jam untuk muncul."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
@@ -2463,8 +2465,8 @@ msgstr "Apa yang terjadi?"
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
 msgstr ""
-"Langkah-langkah seperti apa yang bisa kamu lakukan untuk mereka ulang bug "
-"ini? (Opsional)"
+"Langkah-langkah apa saja yang bisa kamu lakukan untuk mereka ulang bug ini? "
+"(Opsional)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
@@ -2476,11 +2478,11 @@ msgstr "Apa idemu?"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
-msgstr "Beralih ke mana saat mengklik profil?"
+msgstr "Situs mana yang akan dibuka pada saat mengeklik profil?"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
-msgstr "Beralih ke mana saat mengunjungi tautan pemain"
+msgstr "Situs mana yang akan dibuka pada saat mengunjuni tautan pemain"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2496,7 +2498,7 @@ msgstr "Kamu abis dari mana aja, sih?"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
-msgstr "Paling lama permohonanmu akan diproses <0/>"
+msgstr "Selambat-lambatnya, data kamu akan diproses <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
