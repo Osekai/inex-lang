@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 02:36+0000\n"
-"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
+"PO-Revision-Date: 2026-12-05 04:36+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -172,8 +172,8 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
 msgstr ""
-"{rankedCount, plural, one {# ranked карта} few {# ranked карты} many {# "
-"ranked карт} other {# ranked карт}}"
+"{rankedCount, plural, one {# рейтинговая карта} few {# рейтинговые карты} "
+"many {# рейтинговых карт} other {# рейтинговых карт}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
@@ -569,7 +569,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr ""
+msgstr "Отменить"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
@@ -621,7 +621,7 @@ msgstr "Классические/Eclipse приложения"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Нажмите сюда, чтобы узнать, какая информация отправится."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
@@ -721,11 +721,11 @@ msgstr "Создать Баннер"
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Критический"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Выбрано"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -1057,7 +1057,7 @@ msgstr "Скрыть выполненные"
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Высокий"
 
 #: views/404.php:44
 msgid "home"
@@ -1109,7 +1109,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Информация к отчёту об ошибке"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
@@ -1280,7 +1280,7 @@ msgstr "Loved карты"
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Низкий"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1367,7 +1367,7 @@ msgstr "Недостигнутые медали"
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Средний"
 
 #: views/archive.php:197
 msgid "Mirrors"
@@ -1662,7 +1662,7 @@ msgstr "Время игры"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Пожалуйста, опишите ошибку как можно подробнее"
 
 #: views/rankings_home.php:30
 msgid ""
@@ -1702,7 +1702,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "Приоритет"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
@@ -1735,7 +1735,7 @@ msgstr "Ранг"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr "Ranked карты"
+msgstr "Рейтинговые карты"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
@@ -1776,7 +1776,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr "Достигнуть <0>{value}</0>{typeName}"
+msgstr "Достигнуть <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
@@ -1858,11 +1858,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:117
 msgid "Report a bug"
-msgstr "Сообщить о баге"
+msgstr "Сообщить об ошибке"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "Сообщить об ошибке с {readableType}"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
@@ -1931,6 +1931,8 @@ msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
+"Отправка отчёта о баге включает в себя информацию о вашем браузере, ОС и "
+"устройстве."
 
 #: templates/page.php:120
 msgid "settings"
@@ -2005,7 +2007,7 @@ msgstr "pp со стандартным отклонением"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr "Стандартное Отклонение"
+msgstr "Стандартное отклонение"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2126,6 +2128,8 @@ msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Эта информация помогает нам при отладке и исправлении ошибок. Она не "
+"включает в себя никакой личной информации."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
@@ -2321,7 +2325,7 @@ msgstr "Посетить Профили!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Мы также записываем, какой пользователь сообщил об ошибке."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
@@ -2431,7 +2435,7 @@ msgstr "Что такое цели?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Чего вы ожидали? (Необязательно)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
@@ -2439,11 +2443,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Как можно повторить этот баг? (Необязательно)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "В чём проблема?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
