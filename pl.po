@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 00:36+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 09:36+0000\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -114,7 +114,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · posiada go {percentage}% użytkowników"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -206,10 +206,10 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
-#, fuzzy
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
-"{userCount, plural, one {<0>#</0> użytkownik} other {<0>#</0> użytkowników}}"
+"{userCount, plural, one {<0>#</0> użytkownik} few {<0>#</0> użytkowników} "
+"many {<0>#</0> użytkowników} other {<0>#</0> użytkowników}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 #, fuzzy
