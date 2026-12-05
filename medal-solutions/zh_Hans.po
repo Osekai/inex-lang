@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 04:36+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 04:45+0000\n"
+"Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/medal-solutions/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -147,21 +147,21 @@ msgctxt "medal 20"
 msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
-msgstr ""
+msgstr "游玩次数达到 5000 次。osu! 网站的个人资料会显示目前达成的游玩次数。"
 
 #. 15,000 Plays
 msgctxt "medal 21"
 msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
-msgstr ""
+msgstr "游玩次数达到 15000 次。osu! 网站的个人资料会显示目前达成的游玩次数。"
 
 #. 25,000 Plays
 msgctxt "medal 22"
 msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
-msgstr ""
+msgstr "游玩次数达到 25000 次。osu! 网站的个人资料会显示目前达成的游玩次数。"
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -203,7 +203,7 @@ msgctxt "medal 28"
 msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
-msgstr ""
+msgstr "游玩次数达到 50000 次。osu! 网站的个人资料会显示目前达成的游玩次数。"
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -321,6 +321,10 @@ msgid ""
 "<br><solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
+"四个游戏模式（Standard / Taiko / Mania / Catch the Beat）的游玩次数均达到 "
+"5000 次。\n"
+"<br><solution-note>osu! 网站的个人资料会显示目前达成的游玩次数。</solution-"
+"note>"
 
 #. 40,000 Keys
 msgctxt "medal 46"
@@ -886,12 +890,12 @@ msgstr ""
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "通过任意长度大于 7 分钟的谱面。"
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "完美全连（PFC）通过任意长度大于 7 分钟的谱面。"
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -909,12 +913,12 @@ msgstr ""
 #. Just One Second
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods below."
-msgstr ""
+msgstr "使用以下模组通过任意 AR8.5+ 的谱面。"
 
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
-msgstr ""
+msgstr "只使用以下模组通过任意谱面。"
 
 #. To The Core
 msgctxt "medal 137"
@@ -926,19 +930,20 @@ msgstr ""
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "使用以下模组完美全连（PFC）通过任意谱面。"
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "使用以下模组通过任意谱面。"
 
 #. Reckless Abandon
 msgctxt "medal 140"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
+msgstr "使用以下模组完美全连通过任意 <star-rating>3+</star-"
+"rating>（使用模组后）的谱面。"
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -957,17 +962,18 @@ msgctxt "medal 142"
 msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
-msgstr ""
+msgstr "使用以下模组完美全连通过任意 <star-rating>4+</star-"
+"rating>（使用模组后）的谱面。"
 
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
-msgstr ""
+msgstr "完美全连（PFC）通过任意 AR10+、OD10+、HP10+ 谱面。"
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "使用以下模组通过任意谱面。"
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1003,7 +1009,7 @@ msgstr ""
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
-msgstr ""
+msgstr "“完美全连（PFC）”通过任意谱面，但 Miss 掉第一个或最后一个连击。"
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1050,12 +1056,12 @@ msgstr ""
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "以 90%+ 准确率通过 <i>LeaF - Evanescent</i>。"
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
-msgstr ""
+msgstr "以 85%+ 准确率通过 <i>Traktion - The Near Distant Future</i>。"
 
 #. Meticulous
 msgctxt "medal 157"
