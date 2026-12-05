@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 20:36+0000\n"
+"PO-Revision-Date: 2026-12-05 23:36+0000\n"
 "Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
@@ -483,7 +483,7 @@ msgstr "Zajmij co najmniej 1 000 miejsce w rankingu pp w dowolnym trybie gry."
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr "Przejdź jakąkolwiek rankingową mapę manii mając co najmniej 100 komba."
+msgstr "Przejdź dowolną rankingową mapę mania, mając co najmniej 100 combo."
 
 #. Rising Star
 msgctxt "medal 55"
