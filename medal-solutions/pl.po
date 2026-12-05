@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 18:36+0000\n"
-"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 20:36+0000\n"
+"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
 "Language: pl\n"
@@ -1669,6 +1669,8 @@ msgid ""
 "PFC any map with song artist <i>The Flashbulb</i> that is <star-rating>4+</"
 "star-rating> (after mods)."
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie artysty <i>The Flashbulb</i>, która ma "
+"przynajmniej <star-rating>4+</star-rating> (po modyfikatorach)."
 
 #. Regicide
 msgctxt "medal 219"
@@ -1697,6 +1699,9 @@ msgid ""
 "PFC any map that is <star-rating>5+</star-rating> (after mods) with a play "
 "in which your 300 count is a multiple of 20."
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie, która ma przynajmniej <star-rating>5+</star-"
+"rating> (po modyfikatorach), z zagraniem w którym ilość 300ek jest "
+"wielokrotnością 20."
 
 #. Kaleidoscope
 msgctxt "medal 223"
@@ -2099,6 +2104,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
 "equal amount of circles and sliders."
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie, która ma przynajmniej <star-rating>3+</star-"
+"rating> (po modyfikatorach) i ma takąsamą ilość kółek co sliderów."
 
 #. In Memoriam
 msgctxt "medal 277"
@@ -2106,6 +2113,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie, która ma przynajmniej <star-rating>4+</star-"
+"rating> (po modyfikatorach), używając poniższych modyfikatorów."
 
 #. Sanguine
 msgctxt "medal 278"
