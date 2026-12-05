@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 00:36+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
-"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/medal-"
-"solutions/pl/>\n"
+"PO-Revision-Date: 2026-12-05 01:20+0000\n"
+"Last-Translator: Weblate Admin <archie@untone.uk>\n"
+"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -360,9 +360,6 @@ msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr ""
 
 #. Twin Perspectives
-#, fuzzy
-#| msgctxt "medal 54"
-#| msgid "Pass any ranked mania map with 100 combo or more."
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
 msgstr "Przejdź jakąkolwiek rankingową mapę manii mając co najmniej 100 komba."
