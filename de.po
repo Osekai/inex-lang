@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 21:48+0000\n"
+"PO-Revision-Date: 2026-12-05 23:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -1456,7 +1456,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr "Keine"
+msgstr "Keiner"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
@@ -1572,6 +1572,9 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai wird seit 2019 kontinuierlich weiterentwickelt. Im Laufe der Jahre "
+"haben viele großartige Menschen an diesem Projekt mitgewirkt! Wir haben "
+"versucht, hier alle festzuhalten, die etwas dazu beigetragen haben."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1582,6 +1585,8 @@ msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai basiert auf zahlreicher Open-Source-Software. Danke an alle, die "
+"daran mitarbeiten!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1597,19 +1602,19 @@ msgstr ""
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, veröffentlicht {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "Lösungen für osu!-Medaillen"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Unsere Empfehlungen für dich"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Unser Team"
 
 #: views/home.php:25
 msgid ""
@@ -1617,68 +1622,79 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Im Laufe der Jahre wurde die vorherige Version von Osekai, bekannt als "
+"„Eclipse“, immer umfangreicher und schwieriger zu warten. Daher waren wir "
+"der Meinung, dass sich eine vollständige Neuentwicklung lohnen würde!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Performance"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Wähle eine Lieblingsmedaille"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "wähle unten einen Bereich aus unserer Auswahl aus!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Wähle deine Lieblingsmedaille"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Angehefteter Kommentar"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
-msgstr ""
+msgstr "Plane deine Medaillenjagd"
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Spieleranzahl"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "Spielzeit"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Spielzeit"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Bitte beschreibe den Fehler so detailliert wie möglich"
 
 #: views/rankings_home.php:30
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Bitte füge nicht massenhaft Nutzer hinzu! Wenn du viele Personen hinzufügen "
+"möchtest, kontaktiere uns bitte!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "Bitte überprüfe, ob die URL richtig ist"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr ""
+"Bitte wähle einen Bereich der Seite aus, auf den sich dein Feedback bezieht! "
+"Falls das nicht möglich ist, wähle einfach „Keiner“ aus und versuche, dein "
+"Anliegen zu beschreiben!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"Bitte wähle einen Bereich der Seite aus, in dem der Fehler auftritt! Falls "
+"das nicht möglich ist, wähle einfach „Keiner“ aus und versuche, den Fehler "
+"zu beschreiben."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
