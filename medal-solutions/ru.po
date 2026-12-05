@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-05 02:36+0000\n"
-"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
 "Language: ru\n"
@@ -151,11 +151,11 @@ msgid ""
 "<stable-difference>In osu! stable, you need over 3,000,000 score.</stable-"
 "difference>"
 msgstr ""
-"Пассните <i>Yoko Ishida - paraparaMAX I</i> с количеством очков 3,000,000 и "
-"более.\n"
+"Пройдите карту <i>Yoko Ishida - paraparaMAX I</i> с количеством очков "
+"3,000,000 и более.\n"
 "<solution-note advice>No-Fail <b>запрещён</b>.</solution-note>\n"
-"<solution-note>В osu!lazer, you must pass with over 100,000 score in lazer "
-"scoring.</solution-note>"
+"<solution-note>В osu!lazer, для получения медали нужно пройти карту в "
+"100,000 очков и более.</solution-note>"
 
 #. Internet! Pack vol.2
 msgctxt "medal 18"
@@ -1197,18 +1197,13 @@ msgid "Pass any map, using the mods below."
 msgstr "Пассните любую карту, используя указанные моды."
 
 #. Reckless Abandon
-#, fuzzy
-#| msgctxt "medal 276"
-#| msgid ""
-#| "PFC any map that is <star-rating>3+</star-rating> after mods and has an "
-#| "equal amount of circles and sliders."
 msgctxt "medal 140"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
 "Сделайте PFC на любой карте со сложностью выше <star-rating>3+</star-rating> "
-"после модов, в которой количество нот и слайдеров одинаково."
+"после модов."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1306,18 +1301,13 @@ msgstr ""
 "комбо."
 
 #. Dekasight
-#, fuzzy
-#| msgctxt "medal 276"
-#| msgid ""
-#| "PFC any map that is <star-rating>3+</star-rating> after mods and has an "
-#| "equal amount of circles and sliders."
 msgctxt "medal 149"
 msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
 "Сделайте PFC на любой карте со сложностью выше <star-rating>3+</star-rating> "
-"после модов, в которой количество нот и слайдеров одинаково."
+"после модов."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
