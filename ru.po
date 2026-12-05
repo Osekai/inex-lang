@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 18:02+0000\n"
+"PO-Revision-Date: 2026-12-05 01:16+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -431,7 +431,7 @@ msgstr ""
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "архив"
 
 #: views/archive.php:53
 msgid "Archive Home"
@@ -612,13 +612,13 @@ msgstr ""
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "закрыть"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "Закрыть"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
@@ -848,7 +848,7 @@ msgstr "Изучить рейтинги"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr "Архив версий osu! с 2007 года до наших дней!"
+msgstr "Посмотрите наш архив версий osu! с 2007 года до наших дней!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -1039,7 +1039,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Скрыть выполненные"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1284,7 +1284,7 @@ msgstr "Мапсеты"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Пометить выполненные"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
@@ -1883,7 +1883,7 @@ msgstr ""
 
 #: views/archive.php:50 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "поиск"
 
 #: views/rankings.php:77
 msgid "Search"
@@ -1929,7 +1929,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Показать все"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2288,7 +2288,7 @@ msgstr ""
 
 #: views/archive.php:206 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Видео"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
@@ -2319,6 +2319,9 @@ msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Мы можем попробовать связаться через Discord, эл. почту или другие способы "
+"если нам нужно будет больше информации или если будут новости касательно "
+"этой проблемы!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
