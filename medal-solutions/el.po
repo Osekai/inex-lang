@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 06:55+0000\n"
+"PO-Revision-Date: 2026-12-05 07:42+0000\n"
 "Last-Translator: Thomas Falcon <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -15,32 +15,35 @@ msgstr ""
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
 msgstr ""
-"Απόκτησε Combo τουλάχιστον 500 σε οποιοδήποτε beatmap, χρησιμοποιώντας "
+"Πέτυχε Combo τουλάχιστον 500 σε οποιοδήποτε beatmap, χρησιμοποιώντας "
 "οποιαδήποτε mods."
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
 msgstr ""
-"Απόκτησε Combo τουλάχιστον 750 σε οποιοδήποτε beatmap, χρησιμοποιώντας "
+"Πέτυχε Combo τουλάχιστον 750 σε οποιοδήποτε beatmap, χρησιμοποιώντας "
 "οποιαδήποτε mods."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
 msgstr ""
-"Απόκτησε Combo τουλάχιστον 1,000 σε οποιοδήποτε beatmap, χρησιμοποιώντας "
+"Πέτυχε Combo τουλάχιστον 1.000 σε οποιοδήποτε beatmap, χρησιμοποιώντας "
 "οποιαδήποτε mods."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
 msgstr ""
+"Πέτυχε Combo τουλάχιστον 2.000 σε οποιοδήποτε beatmap, χρησιμοποιώντας "
+"οποιαδήποτε mods."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
+"Πέτυχε PFC σε οποιαδήποτε δυσκολία του <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -48,6 +51,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Πέτυχε ένα score σε οποιαδήποτε δυσκολία από κάθε beatmap του πακέτου "
+"\"Video Game Pack vol. 1\". Μπορείς να χρησιμοποιήσης αποιαδήποτε mods, "
+"ακόμα και το NF."
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
@@ -55,6 +61,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Πέτυχε ένα score σε οποιαδήποτε δυσκολία από κάθε beatmap του πακέτου "
+"\"Rhythm Game Pack vol. 1\". Μπορείς να χρησιμοποιήσης αποιαδήποτε mods, "
+"ακόμα και το NF."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -65,6 +74,12 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-"
 "luv-my-computer-friends.gif\">"
 msgstr ""
+"Πέτυχε ένα score σε οποιαδήποτε δυσκολία από κάθε beatmap του πακέτου "
+"\"Internet! Pack vol. 1\" χαχα. Μπορείς να χρησιμοποιήσης αποιαδήποτε mods, "
+"ακόμα και το NF.\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
@@ -72,6 +87,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
+"Πέτυχε ένα score σε οποιαδήποτε δυσκολία από κάθε beatmap του πακέτου "
+"\"Anime Pack vol. 1\" uwu. Μπορείς να χρησιμοποιήσης αποιαδήποτε mods, ακόμα "
+"και το NF."
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
@@ -79,6 +97,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Πέτυχε ένα score σε οποιαδήποτε δυσκολία από κάθε beatmap του πακέτου "
+"\"Video Game Pack vol. 2\". Μπορείς να χρησιμοποιήσης αποιαδήποτε mods, "
+"ακόμα και το NF."
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
@@ -86,6 +107,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
+"Πέτυχε ένα score σε οποιαδήποτε δυσκολία από κάθε beatmap του πακέτου "
+"\"Anime Pack vol. 2\" <...<. Μπορείς να χρησιμοποιήσης αποιαδήποτε mods, "
+"ακόμα και το NF."
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
@@ -93,6 +117,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Πιάσε 20.000 φρούτα. Στο προφίλ σου στην ιστοστελίδα του osu! μπορείς να "
+"δεις πόσα φρούτα έχεις πιάσει μέχρι στιγμής."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
