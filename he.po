@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 11:36+0000\n"
+"PO-Revision-Date: 2026-12-05 13:36+0000\n"
 "Last-Translator: K1razu <minersolomon229@gmail.com>\n"
 "Language-Team: Hebrew <http://weblate.untone.uk/projects/osekai-inex/web/he/>"
 "\n"
@@ -788,161 +788,165 @@ msgstr "הורדות"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "למשוח תמונה לפה"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "לגרור בשביל לעלות?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "לשנות"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "לשנות נקודת ציר זמן"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "שגיאה בשליחת דוח באגים"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "כל מדליה הושגה!"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "ניסיוני"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "לבדוק INEX"
 
 #: views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
-msgstr ""
+msgstr "לבדוק דירוגי שחקנים אינטראקטיביים לפי מדליות, מפינג, כל-מוד PP, ואוד"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "לבדוק דֵרוּגים של אוסו"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "לבדוק את אוסו! ארכיב של גירסאות מ-שנת 2007 אד אחשיו!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "לבדוק תמונות מצב"
 
 #: views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"חקור פתרונות, השאר תגובות, והציעו מפות (beatmaps) עבור כל מדליה ב-osu! – הכל "
+"במקום אחד!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "תבדוק את הטגים של אוסו!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "תבשוק את המדליות"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "מידע נוסף"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "מדליה אהובה"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "בקשה להוספת תכונה / משוב אחר"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "המשוב נשלח!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "קודם השחקנים המעטים ביותר"
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "פילטר"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "למצוא פרופיל"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "מוצאים את ההתאמה הטובה ביותר עבורך..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "מציאת המדליות שאתם הכי פחות אוהבים..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "הושגה ריאשונה ביותר לפני <0>2 years ago</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "הושגה רישונה ביותר על-ידי"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "הוענק לראשונה {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "הוענק לראשונה {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "עקבו אחרינו!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "כיף מחכה לכם!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "מצב משחק"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "השיגו קודם 60 מדליות, ואז יהיו לנו מהשהוא להראות לכם!"
 
 #: views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"קבל מידע מעמיק על פרופיל האוסו! שלך, למפות את עברך בציר זמן, והגדר לעצמך "
+"יעדים לעתיד!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "תן משוב"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "תן משוב אל {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "גלובלי <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "דרגה גלובלית"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "מטרות"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -951,96 +955,107 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"מטרות הם דרך לעקוב אחר מה שאתה שואף להשיג באוסו! החל ממספר מדליות וPP, ועד "
+"לתגים ודירוג. בחר סוג מטרה, קבע מטרה ולחץ על \"הוספה\"אנו נדאג לעדכן את "
+"ההתקדמות שלך, ונסמן את מטרה כ\"הושלם\" ברגע שתשיג אותו!"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "יש לכם גירסה שאין לנו? שלחו לנו אותה!"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "יש לך גירסה ישנה של osu?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"יש לכם גירסה של אוסו! שעדיין אין לנו? שלחו לנו קישור ונבדוק אותה. אנא צרפו "
+"כמה שיותר פרטים לגבי המקור שלה!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"יש לכם רעיונות לפיצ'ר שאפשר להוסיף כאן, דרך לשפר את ממשק המשתמש, או שסתם בא "
+"לכם להגיד שלום? נשמח לשמוע מכם!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "אבנתי"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "השגתי את המשחק הראשון שלי של 727pp!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "גרף"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "קבוצה"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "מוחזק על-ידי"
 
 #: views/archive.php:102
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"עזרו לנו לשמור על ההיסטוריה של אוסו! בחיים. אם יש ברשותכם גרסה שעדיין אין "
+"לנו – שלחו אותה אלינו!"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "עזרו לנו לשפר את Osekai"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "היי! רוצים ליצור קשר?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "הסתר פריטים שהושלמו"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "גבוה"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "בית"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "עד כמה זה חשוב לך?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "איך לאזור"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "איך הייתה החוויה שלך בשימוש ב-{readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
+msgstr "אני מנסה כמיטב יכולתי להבין איפה אתה נמצא, אבל פשוט אין לי מושג..."
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"‎אם אתם מוצאים באגים, אנא דווחו עליהם במאגר github שלנו בכתובת <0>https://"
+"github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1048,80 +1063,82 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"אם אתם מעוניינים לתרום, אנא בקרו במאגר github בכתובת <0>https://github.com/"
+"osekai/inex</0> או הצטרפו לדיסקורד הפיתוח שלנו ב-<1>discord.gg/zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "חשוב"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "באוד {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "מידע שנשלח עם דיווחי באגים"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "נראה שהגעת לדף שאינו קיים!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "זה ייעלם לתמיד."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "הצטרף ל-Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "הצטרף ל-אוסו!"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "מעבר לצילום מסך"
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "שפה"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "שפה"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
-msgstr ""
+msgstr "עובד לאחרונה"
 
 #: frontend/src/js/layout/navbar.js:152
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "עובד לאחרונה <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "טבלת דירוג"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "השאירו תגובה"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "השאירו תגובת משחק"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "תורמים לדורות"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "בוא נחזיר אותך הביתה... או לאפליקציה אחרת, לבחירתך:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
-msgstr ""
+msgstr "בואו נחזיר אתכם למסלול הנכון בעזרת כמה מהדפים שאנו מציעים להלן."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
