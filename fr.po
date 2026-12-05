@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-05 05:01+0000\n"
-"Last-Translator: qnn <srygloo@gmail.com>\n"
+"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -831,6 +831,8 @@ msgstr "Explorer les classements d'osu!"
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgstr ""
+"Explorez notre archive des versions d'osu!, datant de 2007 jusqu'à "
+"aujourd'hui!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
