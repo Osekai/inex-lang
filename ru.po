@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-06 22:38+0000\n"
-"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
+"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -1434,7 +1434,7 @@ msgstr "Я передумал"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr "Новые Медали уже здесь!"
+msgstr "Новые медали уже здесь!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
@@ -1443,7 +1443,7 @@ msgstr "Сначала новые"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Перейти на следующую страницу"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
