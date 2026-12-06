@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 17:29+0000\n"
-"Last-Translator: jo shua <joshuastoopen@gmail.com>\n"
+"PO-Revision-Date: 2026-12-06 20:56+0000\n"
+"Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
 "Language: nl\n"
@@ -1205,14 +1205,12 @@ msgid "loading"
 msgstr "aan het laden"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
-#, fuzzy
 msgid "Loading editor"
-msgstr "Editor aan het laden"
+msgstr "Editor laden"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
-#, fuzzy
 msgid "Loading editor..."
-msgstr "Editor aan het laden..."
+msgstr "Editor laden..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
@@ -1283,51 +1281,51 @@ msgstr "Mappers"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Mapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Markeer Voltooid"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "Zeshoeken aan het passen..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "Maximale grootte <0>{maxSize}MB</0> | Maximale Bestanden{maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "misschien ergens beneden vind je wat je wilt vinden?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "medaille"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Medaille"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Medaille gehaald door"
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Medaillegeschiedenis"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Medaillenaam"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Medaillebezitters"
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "medailles"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1335,11 +1333,11 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Medailles"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "medailles gerangschikt op zeldzaamheid"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
