@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-06 22:23+0000\n"
-"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
+"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -1189,14 +1189,13 @@ msgstr "Старые донатеры"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr "давайте вернём вас домой... или в другое приложение, выбор ваш:"
+msgstr "давайте вернём вас на главную... или в другое место, выбор за вами:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
-"Давайте вернём наставим вас на правильный путь с помощью предложенных ниже "
-"страниц."
+"Давайте наставим вас на правильный путь с помощью предложенных ниже страниц."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
