@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 18:36+0000\n"
+"PO-Revision-Date: 2026-12-06 09:36+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -475,26 +475,34 @@ msgstr ""
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
+"Κατάφερε να φτάσεις τουλάχιστον στους 50.000 κορυφαίους παίκτες στην "
+"κατάταξη των pp, σε οποιοδήποτε gamemode."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
 msgstr ""
+"Κατάφερε να φτάσεις τουλάχιστον στους 10.000 κορυφαίους παίκτες στην "
+"κατάταξη των pp σε οποιοδήποτε gamemode."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
 msgstr ""
+"Κατάφερε να φτάσεις τουλάχιστον στους 5.000 κορυφαίους παίκτες στην κατάταξη "
+"των pp σε οποιοδήποτε gamemode."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr ""
+"Κατάφερε να φτάσεις τουλάχιστον στους 1.000 κορυφαίους παίκτες στην κατάταξη "
+"των pp σε οποιοδήποτε gamemode."
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "Πέρασε οποιοδήποτε Ranked beatmap στο Mania με Combo 100 ή μεγαλύτερο."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -502,6 +510,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -509,6 +519,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -516,6 +528,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -523,6 +537,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -530,6 +546,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -537,6 +555,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -544,6 +564,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -551,6 +573,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -558,6 +582,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -565,6 +591,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -572,6 +600,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -579,6 +609,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -586,6 +618,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -593,6 +627,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -600,6 +636,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Aberration
 msgctxt "medal 70"
@@ -607,6 +645,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. My First Don
 msgctxt "medal 71"
@@ -614,6 +654,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -621,6 +663,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -628,6 +672,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -635,6 +681,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -642,6 +690,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -649,6 +699,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -656,6 +708,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -663,6 +717,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -671,6 +727,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT.\n"
+"<solution-note advice>Κράτα γερά, μην αποτύχεις!</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -678,6 +737,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -685,6 +746,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -692,6 +755,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -699,6 +764,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -706,6 +773,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -713,6 +782,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -720,6 +791,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. First Steps
 msgctxt "medal 87"
@@ -727,6 +800,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -734,6 +809,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -741,6 +818,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -748,6 +827,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -755,6 +836,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -762,6 +845,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -769,6 +854,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Maniac
 msgctxt "medal 94"
@@ -776,6 +863,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά την "
+"εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -783,6 +872,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -790,6 +881,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -797,6 +890,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -804,6 +899,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -811,6 +908,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -818,6 +917,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -825,6 +926,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -832,6 +935,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -839,6 +944,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -846,6 +953,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -853,6 +962,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -860,6 +971,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Addicted
 msgctxt "medal 107"
@@ -867,6 +980,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Quickening
 msgctxt "medal 108"
