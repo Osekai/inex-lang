@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 22:16+0000\n"
+"PO-Revision-Date: 2026-12-06 22:23+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -486,7 +486,7 @@ msgstr "Banery"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "Poparte sugestie Beatmap"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
@@ -933,7 +933,7 @@ msgstr ""
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Globalnie <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
