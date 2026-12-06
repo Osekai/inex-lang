@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 20:56+0000\n"
-"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
+"PO-Revision-Date: 2026-12-06 21:50+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -28,7 +28,7 @@ msgstr "(в день релиза!)"
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgstr ""
-"{badgeCount, plural, one {# награды} few {# награда} many {# наград} other {#"
+"{badgeCount, plural, one {# награда} few {# награды} many {# наград} other {#"
 " наград}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
@@ -415,7 +415,7 @@ msgstr "Добавить на {tipDate}"
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
-"Добавьте кого-нибудь на Osekai - потребуется от 1 до 5 дней, чтобы он "
+"Добавьте кого-нибудь на Osekai - потребуется от 1 до 5 дней, чтобы игрок "
 "появился в рейтинге!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
@@ -1202,7 +1202,7 @@ msgstr ""
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "давайте вернём вас."
 
 #: views/404.php:27
 msgid ""
@@ -1250,15 +1250,15 @@ msgstr ""
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "Загрузка..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Войти"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Войти"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
@@ -2291,7 +2291,7 @@ msgstr ""
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "игроков сортировано по наградам"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
@@ -2335,7 +2335,7 @@ msgstr "Видео"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "посмотрите (почти) все награды"
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
@@ -2512,8 +2512,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Это можно использовать для добавления новых значков в раздел Значки или "
-"чтобы повысить точность данных!"
+"Это можно использовать для добавления новых наград в раздел Награды или "
+"повышения точности данных!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
