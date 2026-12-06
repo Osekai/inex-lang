@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 14:36+0000\n"
+"PO-Revision-Date: 2026-12-06 22:15+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -138,7 +138,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
-msgstr ""
+msgstr "{medalsToGoText} do <0/>"
 
 #: frontend/src/js/utils/time.js:30
 msgid "{mins, plural, one {# minute} other {# minutes}}"
@@ -281,27 +281,27 @@ msgstr "<0>{percentage}%</0> użytkowników"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>{countryRank}</0> w kraju"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>{globalRank}</0> globalnie"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>{stdevCountry}</0> w kraju"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>{stdevGlobal}</0> globalnie"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>{totalCountry}</0> w kraju"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>{totalGlobal}</0> globalnie"
 
 #: views/retro_achiever.php:6
 msgid ""
@@ -1517,7 +1517,7 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Kontrybucje dla Osekai"
 
 #: views/home.php:139
 msgid ""
@@ -1709,7 +1709,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "Najrzadszy medal"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
@@ -1919,7 +1919,7 @@ msgstr "Rozwiązanie"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr "Notka do rozwiązania"
+msgstr "Notka dla rozwiązania"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
@@ -1989,7 +1989,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Subskrybenci"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
@@ -2188,15 +2188,15 @@ msgstr "Użytkownik już istnieje"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "ID użytkownika"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Nie znaleziono użytkownika"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Nazwa użytkownika"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
