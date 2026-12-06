@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 12:36+0000\n"
+"PO-Revision-Date: 2026-12-06 14:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -579,7 +579,7 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
-"Sieh dir Osekai-Profiles an! Mit Statistiken, Medaillen, Zielen, Zeitleiste "
+"Sieh dir Osekai Profiles an! Mit Statistiken, Medaillen, Zielen, Zeitleiste "
 "und mehr, für jeden einzelnen osu!-Spieler!"
 
 #: views/profiles.php:22
@@ -1590,14 +1590,14 @@ msgstr ""
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr "Osekai-Rankings • Die besten alternativen Ranglisten für osu!"
+msgstr "Osekai Rankings • Die besten alternativen Ranglisten für osu!"
 
 #: views/rankings_home.php:14
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
-"Osekai-Rankings ist ein Ort mit alternativen Ranglisten für osu!-Medaillen, "
+"Osekai Rankings ist ein Ort mit alternativen Ranglisten für osu!-Medaillen, "
 "Ranked Beatmaps und mehr!"
 
 #: views/archive.php:18
@@ -1992,7 +1992,7 @@ msgstr "Quellcode"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr "Stable Unterschiede"
+msgstr "Abweichung in osu! stable"
 
 #: views/home.php:152
 msgid "Staff"
