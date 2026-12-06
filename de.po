@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 09:36+0000\n"
+"PO-Revision-Date: 2026-12-06 11:01+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -1384,7 +1384,7 @@ msgstr "Mehr Informationen"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr "Am häufigsten zuerst"
+msgstr "Häufigste zuerst"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
@@ -2152,147 +2152,147 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr ""
+msgstr "Das ist schwierig..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Dieser Spieler ist hier nicht in der Rangliste aufgeführt"
 
 #: frontend/src/js/layout/navbar.js:197
 msgid "This translation is still in progress"
-msgstr ""
+msgstr "Diese Übersetzung ist noch in Arbeit"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Dieser Benutzer existiert nicht"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Dieser Benutzer hat noch keine Ziele festgelegt."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Dieser Benutzer hat seiner Chronik noch nichts hinzugefügt."
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Chronik"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Heute"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Gesamt"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "Gesamtgenauigkeit"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "Gesamtlevel"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "Gesamt pp"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Hier eingeben..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "Ups, hier sind wir wohl in einer Sackgasse gelandet!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "hoppla, du scheinst dich verirrt zu haben!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Unbekannt"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
-msgstr ""
+msgstr "Unbekannter Backend-Fehler, bitte kontaktiere den Support"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "Unbekanntes Land"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Unbekannter Benutzer"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Ungeranked"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Upvotes"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Benutzer"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "Benutzer{userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "Benutzer existiert schon"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "Benutzer-ID"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Benutzer nicht gefunden"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Benutzername"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Benutzername oder ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "Benutzer"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Benutzer"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "Benutzer nach Genauigkeit sortiert - Gesamtwert und Standardabweichung!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "Benutzer nach Abzeichen sortiert"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "Benutzer nach Anzahl der Medaillen sortiert!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "Benutzer nach Level sortiert - Gesamtwert und Standardabweichung!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
@@ -2300,139 +2300,163 @@ msgstr "Benutzer nach Beatmapsets sortiert"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "Benutzer nach pp sortiert - Gesamtwert und Standardabweichung!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "Benutzer nach angeschauten Replays sortiert"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "Benutzer nach Abonnenten sortiert"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "verwendetes Thema {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Version (z.B. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "archivierte Versionen"
 
 #: views/archive.php:206 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "schau dir (fast) alle osu!-Abzeichen an"
 
 #: views/archive.php:189 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Ansehen auf osu!"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Diese Version ansehen!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Profile ansehen!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Wir erfassen auch, welcher Benutzer den Fehler gemeldet hat."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
+"Diese Medaille hat bisher noch niemand erhalten. Schau später wieder vorbei!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Bei Rückfragen oder Neuigkeiten zu diesem Problem kontaktieren wir dich "
+"gegebenenfalls über Discord, per E-Mail oder auf anderem Wege!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"Bei Rückfragen oder Neuigkeiten kontaktieren wir dich gegebenenfalls über "
+"Discord, per E-Mail oder auf anderem Wege!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Wir berücksichtigen nur etwa 80.000 Spieler. Daher sind Ranglistenplätze "
+"hinter #{rankCutoff} nicht genau"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Wir aktualisieren die osu!-Daten aller Spieler schrittweise und bevorzugen "
+"dabei Top-Spieler. Hier siehst du, wann deine Daten als Nächstes "
+"aktualisiert werden. Bis Änderungen sichtbar sind, kann es einige Stunden "
+"dauern."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"Wir schauen uns deine bisherigen Medaillen an und zeigen dir, welche du als "
+"Nächstes erreichen kannst"
 
 #: views/home.php:190
 msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Wir freuen uns immer über neue Mitwirkende, die uns bei der "
+"Weiterentwicklung der Website unterstützen und sind stets offen für neue "
+"Ideen, die wir umsetzen können!"
 
 #: views/home.php:26
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Wir möchten Snapshots schnellstmöglich integrieren. Allerdings möchten wir "
+"das ordentlich umsetzen, weshalb es noch etwas dauern wird!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
+"Die Daten dieses Spielers werden gerade noch von osu! geladen, schau in ein "
+"paar Minuten wieder vorbei"
 
 #: views/profiles.php:48
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Wir bereiten dein Profil gerade noch vor. Daher sind einige Funktionen "
+"möglicherweise noch nicht verfügbar. Schau in ein paar Minuten wieder vorbei!"
 
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Wir haben die Website von Grund auf neu geschrieben. Die überarbeitete "
+"Version umfasst derzeit Medaillen, Ranglisten und Abzeichen!"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr "Willkommen zurück bei Osekai-Medals, {name}!"
+msgstr "Willkommen zurück bei Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr "Willkommen zurück bei Osekai-Medals!"
+msgstr "Willkommen zurück bei Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Willkommen bei"
 
 #: views/archive.php:91
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Willkommen bei <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Willkommen bei Ziele"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Willkommen beim neuen Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
