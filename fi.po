@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 01:36+0000\n"
+"PO-Revision-Date: 2026-12-06 16:36+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -891,7 +891,7 @@ msgstr ""
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Ensimmäinen saavuttaja"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
