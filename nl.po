@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 20:56+0000\n"
+"PO-Revision-Date: 2026-12-06 21:50+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -1346,164 +1346,164 @@ msgstr "Medailles nodig voor"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Medailles nodig voor Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Medailles om te behalen"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Gemiddeld"
 
 #: views/archive.php:197
 msgid "Mirrors"
-msgstr ""
+msgstr "Mirrors"
 
 #: views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderatoren"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Meer Info"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Meest bekendste eerst"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Meest gedownload"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Meeste spelers eerst"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Meest bekeken"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Naam"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "Laat maar"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "Nieuwe medailles zijn hier!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Nieuwste eerst"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Volgende pagina"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Geen medailles die bij die zoekopdracht passen"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Geen medailles behaald"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Nog geen medailles!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Nog geen recommendaties"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Geen resultaten gevonden"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Geen gebruikers gevonden"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
-msgstr ""
+msgstr "Nog geen versies hier!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Niemand op Osekai heeft deze medaille, kom later terug!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Geen"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normaal"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Niet een Osekai-lid"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Niet genoeg medailles om recommendaties te laten zien"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Niet ingelogd"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Notitie (optioneel)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Nog niks hier"
 
 #: templates/page.php:123
 msgid "notifications"
-msgstr ""
+msgstr "meldingen"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "Meldingen"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "oh nee, deze pagina bestaat niet!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Oh nee! We konden niet vinden naar wat je aan het zoeken was!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Oudste eerst"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "oudste versie"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "op {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "op {title} op Archief"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
@@ -1512,31 +1512,31 @@ msgstr "op {titlePossessive} profiel"
 
 #: views/archive.php:122
 msgid "On This Day"
-msgstr ""
+msgstr "Op Deze Dag"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Oeps, het lijkt erop dat we ergens een verkeerde bocht namen!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "oeps, die pagina bestaat niet!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "oeps, verkeerde plek!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "oeps! dat bestaat niet!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "oepsies, deze pagina bestaat niet >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "of klik hier om te uploaden"
 
 #: views/medals.php:248
 msgid ""
@@ -1544,10 +1544,13 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai kan alleen de data van zoveel gebruikers tracken zonder dat de "
+"processeertijden door de daken gaan. Door die reden, kunnen we niet altijd "
+"laten zien welke gebruiker welke medaille heeft."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Osekai Contributies"
 
 #: views/home.php:139
 msgid ""
@@ -1555,42 +1558,49 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai was in constante ontwikkeling sinds 2019, en heeft veel geweldige "
+"mensen gehad die hiermee bezig was! Wij hebben geprobeerd om iedereen te "
+"documenteren die hieraan heeft gecontributeerd."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX is de volgende generatie van Osekai. Leer Meer"
 
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai is gebouwd op veel open source software. Dankjewel aan iedereen die "
+"werkt op dat!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Rankings • De beste alternatieve ranking voor osu!"
 
 #: views/rankings_home.php:14
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings is een plek om alternatieve rankings voor osu! medailles, "
+"ranked maps, en meer te vinden!"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, uitgekomen {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "osu! medailleoplossingen"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Onze aanbevelingen voor jou"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Ons Team"
 
 #: views/home.php:25
 msgid ""
@@ -1598,10 +1608,13 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Door de jaren heen, de vorige versie van Osekai, ook wel bekend als "
+"\"Eclipse\", groeide groot en onhoudbaar, en in zo'n staat vinden we dat een "
+"herschrijving het waard was!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Prestatie"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
