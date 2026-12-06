@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 22:23+0000\n"
+"PO-Revision-Date: 2026-12-06 22:31+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1210,7 +1210,7 @@ msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
-"Давайте не оставлять надежд. Посмотрите предложенные нами страницы ниже."
+"Давайте не оставлять надежд. Взгляните на предложенные нами страницы ниже."
 
 #: views/404.php:29
 msgid ""
@@ -1272,11 +1272,11 @@ msgstr "Войдите в аккаунт, чтобы проверить, ест�
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Войдите в аккаунт, чтобы прислать версию"
 
 #: views/archive.php:57
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "Войдите в аккаунт, чтобы присылать версии"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
