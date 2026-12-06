@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 14:36+0000\n"
+"PO-Revision-Date: 2026-12-06 16:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -515,7 +515,7 @@ msgstr "Beatmaps"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr "Bestenfalls wirst Du an Positiion <0/> bearbeitet"
+msgstr "Bestenfalls werden deine Daten <0/> verarbeitet"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -2503,7 +2503,7 @@ msgstr "wo bist du hier nur gelandet?"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
-msgstr "Schlimmstenfalls wirst du an Position <0/> bearbeitet"
+msgstr "Schlimmstenfalls werden deine Daten <0/> verarbeitet"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
