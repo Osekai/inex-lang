@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 09:36+0000\n"
+"PO-Revision-Date: 2026-12-06 11:01+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -426,9 +426,9 @@ msgid ""
 msgstr ""
 "Κάνε PFC σε οποιοδήποτε beatmap με διάρκεια 8:41 ή μεγαλύτερη (πριν από την "
 "εφαρμογή των mods).\n"
-"Βεβαιώσου ότι ελέγχεις το «drain time» του map και όχι τη συνολική διάρκειά "
-"του! Μπορείς να δεις το drain time περνώντας τον δείκτη του ποντικιού πάνω "
-"από τη συνολική διάρκεια στη σελίδα των beatmap.\n"
+"Βεβαιώσου ότι ελέγχεις το «drain time» του beatmap και όχι τη συνολική "
+"διάρκειά του! Μπορείς να δεις το drain time περνώντας τον δείκτη του "
+"ποντικιού πάνω από τη συνολική διάρκεια στη σελίδα των beatmap.\n"
 "<br>(Ναι, είναι όντως 8:41, ούτε εμείς ξέρουμε γιατί χαχα)</solution-note>"
 
 #. Jack of All Trades
@@ -989,6 +989,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -996,6 +998,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -1003,6 +1007,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -1010,6 +1016,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>1</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Keying In
 msgctxt "medal 112"
@@ -1017,6 +1025,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>2</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -1024,6 +1034,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>3</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -1031,6 +1043,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>4</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -1038,6 +1052,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>5</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -1045,6 +1061,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>6</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Step Up
 msgctxt "medal 117"
@@ -1052,6 +1070,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>7</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -1059,82 +1079,106 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε Ranked <star-rating>8</star-rating> beatmap (μετά "
+"την εφαρμογή των mods) χωρίς να χρησιμοποιήσεις τα mods EZ/NF/HT."
 
 #. Finality
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το SD."
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το PF."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το HR."
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το DT."
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το NC."
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το HD."
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το FL."
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το EZ."
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το NF."
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το HT."
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Qualified, Loved ή Approved beatmap "
+"χρησιμοποιώντας <b>μόνο</b> το SO."
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Πέρασε οποιοδήποτε beatmap με διάρκεια 7 λεπτών ή μεγαλύτερη."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "Κάνε PFC σε οποιοδήποτε beatmap με διάρκεια 7 λεπτών ή μεγαλύτερη."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -1148,11 +1192,23 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
+"Πέρασε οποιοδήποτε beatmap διάρκειας 8 λεπτών ή μεγαλύτερης (μετά την "
+"εφαρμογή των mods), χρησιμοποιώντας ένα από τα παρακάτω mods.\n"
+"Το NF δεν επιτρέπεται, αλλά όλα τα υπόλοιπα mods μείωσης δυσκολίας "
+"επιτρέπονται.\n"
+"<solution-note advice>Αυτό σημαίνει ότι το beatmap πρέπει να έχει διάρκεια "
+"τουλάχιστον 12 λεπτών πριν από την εφαρμογή του DT/NC.</solution-note>\n"
+"<solution-note>Βεβαιώσου ότι ελέγχεις το «drain time» του beatmap και όχι τη "
+"συνολική διάρκειά του! Μπορείς να δεις το «drain time» περνώντας τον δείκτη "
+"του ποντικιού πάνω από τη συνολική διάρκεια στη σελίδα των beatmap"
+".</solution-note>"
 
 #. Just One Second
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods below."
 msgstr ""
+"Πέρασε οποιοδήποτε beatmap με AR 8.5 ή μεγαλύτερο, χρησιμοποιώντας τα "
+"παρακάτω mods."
 
 #. Afterimage
 msgctxt "medal 136"
