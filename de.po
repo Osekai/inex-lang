@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 11:01+0000\n"
+"PO-Revision-Date: 2026-12-06 11:33+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -516,7 +516,7 @@ msgstr "Beatmaps"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Best case you'll be processed <0/>"
-msgstr "Im besten Fall wirst Du an Positiion <0/> bearbeitet"
+msgstr "Bestenfalls wirst Du an Positiion <0/> bearbeitet"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -1014,7 +1014,7 @@ msgstr "Mein erstes 727pp-Spiel geschafft!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Grafik"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
@@ -1047,7 +1047,7 @@ msgstr "Verberge Erreicht"
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Hoch"
 
 #: views/404.php:44
 msgid "home"
@@ -1301,7 +1301,7 @@ msgstr "Erreichte markieren"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "Sechsecke abgleichen..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
@@ -2172,11 +2172,11 @@ msgstr "Dieser Benutzer hat noch keine Ziele festgelegt."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr "Dieser Benutzer hat seiner Chronik noch nichts hinzugefügt."
+msgstr "Dieser Benutzer hat seiner Zeitleiste noch nichts hinzugefügt."
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr "Chronik"
+msgstr "Zeitleiste"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2460,79 +2460,83 @@ msgstr "Willkommen beim neuen Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Was sind Ziele?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Was sollte deiner Meinung nach passieren? (Optional)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Was ist passiert?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Welche Schritte sind nötig, um den Fehler zu reproduzieren? (Optional)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Was ist das Problem?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Was schlägst Du vor?"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "Wohin soll ein Klick auf ein Profil führen?"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Wohin soll ein Spielerlink führen?"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "wo sind wir hier nur gelandet?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "wo bist du nur gelandet?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "wo bist du hier nur gelandet?"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "Schlimmstenfalls wirst du an Position <0/> bearbeitet"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "Schreib zuerst etwas!"
 
 #: views/rankings_home.php:22
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Du kannst damit fehlende Abzeichen ergänzen oder uns helfen, unsere Daten zu "
+"verbessern!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Du hast noch keine Einträge in deiner Timeline. Klicke einfach an eine "
+"beliebige Stelle, um einen Eintrag hinzuzufügen!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Diese Medaille hast du noch nicht."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Du hast keine Benachrichtigungen!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Du hast diese Medaille!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
