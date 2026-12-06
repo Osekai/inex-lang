@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 20:56+0000\n"
+"PO-Revision-Date: 2026-12-06 22:56+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -25,12 +25,12 @@ msgstr "Наберите как минимум 750 комбо на любой к
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
-msgstr "Наберите как минимум 1,000 комбо на любой карте с любыми модами."
+msgstr "Наберите как минимум 1 000 комбо на любой карте с любыми модами."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
-msgstr "Наберите как минимум 2,000 комбо на любой карте с любыми модами."
+msgstr "Наберите как минимум 2 000 комбо на любой карте с любыми модами."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
@@ -208,7 +208,7 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
-"Поймайте 200,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
+"Поймайте 200 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
 "на данный момент."
 
 #. Catch 2,000,000 fruits
@@ -2438,8 +2438,8 @@ msgstr ""
 "Достигните 30,000,000 попаданий в osu!taiko. Ваш профиль в osu! покажет, "
 "сколько попаданий у вас на данный момент.\n"
 "\n"
-"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-"
-"bad.gif\">"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\""
+">"
 
 #. Catch 20,000,000 fruits
 msgctxt "medal 292"
