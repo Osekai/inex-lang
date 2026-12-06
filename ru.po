@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 22:16+0000\n"
+"PO-Revision-Date: 2026-12-06 22:23+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1211,8 +1211,7 @@ msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
-"Давайте не будем терять надежду. Взгляните на некоторые рекомендованные "
-"страницы ниже."
+"Давайте не оставлять надежд. Посмотрите предложенные нами страницы ниже."
 
 #: views/404.php:29
 msgid ""
@@ -1399,7 +1398,7 @@ msgstr "Средний"
 
 #: views/archive.php:197
 msgid "Mirrors"
-msgstr ""
+msgstr "Зеркала"
 
 #: views/home.php:162
 msgid "Moderators"
@@ -1407,7 +1406,7 @@ msgstr "Модераторы"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Подробнее"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
