@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 11:01+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-06 11:33+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -2124,7 +2124,7 @@ msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
-"Esta información se nos envía para ayudarnos a depurar y arreglar fallos. No "
+"Esta información se envía para ayudarnos a detectar y corregir errores. No "
 "incluye información personal."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
@@ -2185,7 +2185,7 @@ msgstr "Escribe aquí..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "¡Nooo, parece que hemos llegado a un callejón sin salida!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
@@ -2352,12 +2352,17 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Solo hacemos un seguimiento de unos 80 mil jugadores, así que los puestos "
+"posteriores al #{rankCutoff} no son precisos"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Actualizamos gradualmente los datos de osu! de todos los usuarios, dando "
+"prioridad a los mejores jugadores. Aquí se muestra cuándo será tu turno. Los "
+"cambios pueden tardar unas horas en aparecer."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
