@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 04:36+0000\n"
+"PO-Revision-Date: 2026-12-06 06:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -2095,8 +2095,8 @@ msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
-"Cara paling cepat adalah bergabung ke server Discord Osekai atau langsung "
-"menghubungi saya (Tanza) melalui Discord di @tanza3d!"
+"Cara yang tercepat adalah dengan bergabung ke <0>server Discord Osekai</0> "
+"atau langsung menghubungi saya (Tanza) melalui Discord di @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2212,7 +2212,9 @@ msgstr "Tidak diketahui"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
-msgstr "Terjadi kesalahan backend, mohon hubungi support"
+msgstr ""
+"Terjadi kesalahan backend yang tidak diketahui, silakan hubungi layanan "
+"dukungan"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
@@ -2363,8 +2365,8 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
-"Kami hanya melacak sekitar 80 ribu pemain, maka peringkat diatas "
-"{rankCutoff} tidak akan akurat"
+"Kami hanya melacak sekitar 80 ribu pemain, sehingga data untuk pemain dengan "
+"peringkat di atas {rankCutoff} akan tidak akurat"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
@@ -2509,8 +2511,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Kamu bisa menggunakan fitur ini untuk menambahkan lencana yang hilang ke "
-"bagian Lencana, atau untuk meningkatkan akurasi data kami!"
+"Kamu bisa menggunakan fitur ini untuk menambahkan lencana yang belum "
+"terdaftar ke bagian Lencana, atau untuk meningkatkan akurasi data kami!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
