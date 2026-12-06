@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 14:36+0000\n"
+"PO-Revision-Date: 2026-12-06 16:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -1150,13 +1150,13 @@ msgstr "低"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "由 {mapperName} 製作"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17
 #: views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "譜師"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32
 #: views/rankings.php:38
@@ -1181,11 +1181,11 @@ msgstr ""
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "成就"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "成就"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1205,7 +1205,7 @@ msgstr ""
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "成就"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1216,7 +1216,7 @@ msgstr ""
 #: views/rankings.php:8
 #: views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "成就"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
@@ -1238,7 +1238,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "中"
 
 #: views/archive.php:197
 msgid "Mirrors"
