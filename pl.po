@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 20:36+0000\n"
+"PO-Revision-Date: 2026-12-06 14:36+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -243,7 +243,7 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "Globalnie <0/>"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
@@ -315,7 +315,7 @@ msgstr "A do Z"
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "O tobie"
 
 #: views/profiles.php:99
 msgid "Account"
@@ -357,7 +357,7 @@ msgstr "Dodaj Beatmapę"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Dodano w {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -537,7 +537,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "Kategoria"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -851,7 +851,7 @@ msgstr "Dodatkowe informacje"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Ulubiony medal"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
@@ -948,6 +948,10 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Cele pozwalają śledzić do czego dążysz w osu! Od ilości medalii i pp aż po "
+"odznaki i ranki. Wybierz typ celu, wybierz cel i kliknij dodaj, i będziemy "
+"bięrząco aktualizować twój postęp, a gdy osiągniesz wyznaczony cel, "
+"oznaczymy go jako zrealizowany!"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
@@ -971,7 +975,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Zrozumiano"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
@@ -1958,7 +1962,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Zaczęto <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2105,7 +2109,7 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Oś czasu"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2365,7 +2369,7 @@ msgstr "Witamy w <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Witamy w celach"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2373,7 +2377,7 @@ msgstr "Witamy w nowym Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Czym są cele?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2457,7 +2461,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "Nie masz jeszcze wpisanego biogramu, kliknij edytuj, aby go dodać!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
