@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 21:50+0000\n"
+"PO-Revision-Date: 2026-12-06 22:15+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1189,7 +1189,7 @@ msgstr "Старые донатеры"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr "давайте вернём вас на главную... или в другое место, на ваш выбор:"
+msgstr "давайте вернём вас на главную... или в другое место, выбор за вами:"
 
 #: views/404.php:30
 msgid ""
@@ -1204,21 +1204,23 @@ msgstr "давайте вернём вас в нужное русло!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr "давайте вернём вас."
+msgstr "давайте вернём вас назад."
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Давайте не будем терять надежду. Взгляните на некоторые рекомендованные "
+"страницы ниже."
 
 #: views/404.php:29
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
-"Давайте не расстраиваться. Проверьте страницы ниже и посмотрите, есть ли у "
-"нас то, что вы ищете."
+"Не расстраивайтесь. Проверьте страницы ниже и посмотрите, есть ли у нас то, "
+"что вы ищете."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1232,11 +1234,11 @@ msgstr "Лицензии"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Загрузить больше"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "загрузить больше?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
@@ -1244,11 +1246,11 @@ msgstr "загрузка"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Загружаем редактор"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Загружаем редактор..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
@@ -1264,11 +1266,11 @@ msgstr "Войти"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr "Войдите для рекоммендаций по медалям!"
+msgstr "Войдите в аккаунт, чтобы посмотреть рекомендованные медали!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Войдите в аккаунт, чтобы проверить, есть ли у вас эта медаль!"
 
 #: views/archive.php:106
 msgid "Log in to submit a version"
