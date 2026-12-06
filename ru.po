@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-06 22:31+0000\n"
-"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -1232,11 +1232,11 @@ msgstr "Лицензии"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr "Загрузить больше"
+msgstr "Загрузить ещё"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr "загрузить больше?"
+msgstr "загрузить ещё?"
 
 #: views/archive.php:171 views/medals.php:263
 msgid "loading"
@@ -1335,7 +1335,7 @@ msgstr ""
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "может, снизу есть то место, куда вы хотели попасть?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1475,7 +1475,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Ни у кого на Osekai ещё нет этой медали, вернитесь позже!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
