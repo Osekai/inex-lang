@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 11:33+0000\n"
+"PO-Revision-Date: 2026-12-06 12:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -254,7 +254,6 @@ msgstr ""
 "seit {oldestYear} bis heute}}"
 
 #: views/profiles.php:57
-#, fuzzy
 msgid "#<0/> Global"
 msgstr "#<0/> Global"
 
@@ -843,7 +842,7 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr "Erkunde die Ranglisten von osu!"
+msgstr "Erkunde die osu!-Ranglisten"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
@@ -2523,7 +2522,7 @@ msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
-"Du hast noch keine Einträge in deiner Timeline. Klicke einfach an eine "
+"Du hast noch keine Einträge in deiner Zeitleiste. Klicke einfach an eine "
 "beliebige Stelle, um einen Eintrag hinzuzufügen!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
@@ -2543,59 +2542,63 @@ msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"Du hast ungespeicherte Änderungen am Banner {bannerName}. Wenn du ein "
+"anderes Banner öffnest, gehen sie verloren."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr ""
+"Dein Profil hat noch keine Beschreibung. Klicke auf „Bearbeiten“, um eine "
+"hinzuzufügen!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Melde dich an, um diese Rangliste ansehen zu können!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "du scheinst dich verirrt zu haben!"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Du bist auf Position #{position} in der Warteschlange."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Du bist nicht in der Warteschlange."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Dein {goalValue} {typeName} Ziel wird endgültig gelöscht."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Diese Aktion ist für dein Konto derzeit nicht verfügbar."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Deine Beschreibung kann höchstens {maxLength} Zeichen lang sein"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Dein Medaillendatum wartet..."
 
 #: templates/page.php:193
 msgid "Your profile"
-msgstr ""
+msgstr "Dein Profil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Dein Profil"
 
 #: templates/page.php:195
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Dein osu!-Profil"
 
 #: templates/page.php:174 templates/page.php:184
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Dein Profilbild"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "Z bis A"
