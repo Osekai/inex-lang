@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 22:39+0000\n"
-"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
+"PO-Revision-Date: 2026-12-06 22:56+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -1181,7 +1181,7 @@ msgstr "Оставить комментарий"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr "Ответить"
+msgstr "Написать ответ"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1331,7 +1331,7 @@ msgstr ""
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "Макс. размер <0>{maxSize}MB</0> | Макс. количество файлов {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
@@ -1496,7 +1496,7 @@ msgstr "Недостаточно медалей для рекомендаций"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Вход не выполнен"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
@@ -1533,7 +1533,7 @@ msgstr "Сначала старые"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr "первая версия"
+msgstr "старейшая версия"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1566,15 +1566,15 @@ msgstr "ой, не то место!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "ой! этого не существует!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "ой-ой, этой страницы не существует >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "или нажмите сюда для загрузки"
 
 #: views/medals.php:248
 msgid ""
@@ -1660,7 +1660,7 @@ msgstr ""
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "выберите место из нашего замечательного списка ниже!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
@@ -1668,7 +1668,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Закреплённый комментарий"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
@@ -1750,7 +1750,7 @@ msgstr "Ссылки профиля"
 
 #: views/404.php:48
 msgid "profiles"
-msgstr ""
+msgstr "профили"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
@@ -1845,7 +1845,7 @@ msgstr "релизнулась {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "Убрать"
 
 #: templates/page.php:228 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
@@ -1865,16 +1865,16 @@ msgstr "Ответам"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Ответить"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
-msgstr ""
+msgstr "Пожаловаться"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "Пожаловаться на комментарий {reportedUsername}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
@@ -1948,11 +1948,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "Отправляем отчёт об ошибке"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "Отправляем отзыв"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
@@ -2046,7 +2046,7 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:55
 #: views/archive.php:57
 msgid "Submit"
-msgstr ""
+msgstr "Отправить"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:104
 msgid "Submit a version"
@@ -2070,7 +2070,7 @@ msgstr "Подписчики"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Предложение / Отзыв"
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
@@ -2091,12 +2091,12 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Спасибо за ваш отзыв!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Спасибо за сообщение! Мы скоро его рассмотрим!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
@@ -2110,7 +2110,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Отправится следующая информация:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
@@ -2130,7 +2130,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
-msgstr ""
+msgstr "Произошла ошибка при отправке отчёта. Пожалуйста, попробуйте позже."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
@@ -2139,7 +2139,7 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Это нельзя отменить!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "This client cannot be opened without connecting to a private server."
@@ -2217,11 +2217,11 @@ msgstr ""
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "Ой, кажется, мы зашли в тупик!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "ой-ой, вы, похоже, потерялись!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
@@ -2479,7 +2479,7 @@ msgstr "В чём проблема?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Какая у вас идея?"
 
 #: templates/page.php:160
 msgid "Where to go when clicking on a profile?"
@@ -2491,15 +2491,15 @@ msgstr "Куда будет вести ссылка игрока"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "куда мы забрели?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "куда вы пришли?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "куда вы забрели?"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Worst case you'll be processed <0/>"
