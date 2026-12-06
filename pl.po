@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 22:15+0000\n"
+"PO-Revision-Date: 2026-12-06 22:16+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -308,6 +308,8 @@ msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
+"Lista każdego medalu wymaganego do uzyskania roli \"Retro Achiever\" na "
+"serwerze Discord \"osu! Medal hunters\"!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
