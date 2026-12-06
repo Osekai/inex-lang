@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-06 11:01+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -2078,7 +2078,7 @@ msgstr "Se enviará la siguiente información:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "El software de código abierto Osekai está desarrollado con"
 
 #: views/contact.php:5
 msgid ""
@@ -2124,6 +2124,8 @@ msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Esta información se nos envía para ayudarnos a depurar y arreglar fallos. No "
+"incluye información personal."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
@@ -2216,7 +2218,7 @@ msgstr "Sin clasificar"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Votos positivos"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
