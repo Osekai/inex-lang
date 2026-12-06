@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 19:36+0000\n"
+"PO-Revision-Date: 2026-12-06 20:56+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -76,7 +76,6 @@ msgstr ""
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
-#, fuzzy
 msgid "{duration} ago"
 msgstr "{duration} назад"
 
@@ -150,7 +149,6 @@ msgstr ""
 "{clubRank}%!} other {# медалей осталось до клуба {clubRank}%!}}"
 
 #: frontend/src/js/views/profiles.js:424
-#, fuzzy
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
@@ -414,12 +412,11 @@ msgid "Add on {tipDate}"
 msgstr "Добавить на {tipDate}"
 
 #: views/rankings_home.php:20
-#, fuzzy
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
-"Добавьте кого-нибудь на Osekai - чтобы они отображались в рейтинге, "
-"потребуется от 1 до 5 дней!"
+"Добавьте кого-нибудь на Osekai - потребуется от 1 до 5 дней, чтобы он "
+"появился в рейтинге!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
@@ -513,9 +510,8 @@ msgid "At the top."
 msgstr "На вершине."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
-#, fuzzy
 msgid "Automatically Updated"
-msgstr "Автоматическое обновление"
+msgstr "Автоматически обновляемый"
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
@@ -799,7 +795,7 @@ msgstr "Удалить эту точку на временной шкале?"
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr "Удаление"
+msgstr "Удаляем"
 
 #: views/archive.php:181
 msgid "Description"
@@ -814,7 +810,6 @@ msgid "Discard your changes?"
 msgstr "Отменить внесённые изменения?"
 
 #: views/404.php:28
-#, fuzzy
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
@@ -848,7 +843,6 @@ msgid "Drag image here"
 msgstr "Перетащите сюда изображение"
 
 #: frontend/src/js/elements/image-drag-area.js:171
-#, fuzzy
 msgid "Drop to upload?"
 msgstr "Перетащите для загрузки?"
 
@@ -861,9 +855,8 @@ msgid "Edit timeline point"
 msgstr "Изменить точку на временной шкале"
 
 #: frontend/src/js/layout/bug-reporter.js:146
-#, fuzzy
 msgid "Error sending bug report"
-msgstr "Возникла ошибка при отправке отчёта об ошибке"
+msgstr "Не удалось отправить отчёт об ошибке"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
@@ -894,9 +887,8 @@ msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgstr "Изучите наш архив версий osu! с 2007 по настоящее время!"
 
 #: views/home.php:74
-#, fuzzy
 msgid "Explore Snapshots"
-msgstr "Изучить Snapshots"
+msgstr "Изучить архив"
 
 #: views/home.php:36
 msgid ""
@@ -967,9 +959,8 @@ msgid "First awarded {date}"
 msgstr "Впервые выдана {date}"
 
 #: views/elements/footer-inner.php:8
-#, fuzzy
 msgid "Follow us!"
-msgstr "Подписывайтесь на нас!"
+msgstr "Оставайтесь на связи!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -981,7 +972,7 @@ msgstr "Режим игры"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr "Сначала получите 60 медалей, и затем нам будет что вам показать!"
+msgstr "Сначала получите 60 медалей, и затем нам будет что показать!"
 
 #: views/home.php:61
 msgid ""
@@ -1049,11 +1040,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Понятно"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr "Поставил свой первый 727пп плей!"
+msgstr "Поставил свой первый 727пп скор!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1072,6 +1063,8 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Помогите нам сохранить историю osu!. Если у вас есть версия, которой нет у "
+"нас - отправьте её нам!"
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
@@ -1079,7 +1072,7 @@ msgstr "Помогите нам сделать Osekai лучше"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Привет! Хотите связаться с нами?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
