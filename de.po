@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 01:36+0000\n"
+"PO-Revision-Date: 2026-12-06 09:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -1306,6 +1306,7 @@ msgstr ""
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
 msgstr ""
+"Maximale Größe <0>{maxSize}MB</0> | Maximale Anzahl an Dateien {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
@@ -1321,7 +1322,7 @@ msgstr "Medaille"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Medaillenverlauf"
 
 #: views/profiles.php:220
 msgid "Medal History"
@@ -1992,7 +1993,7 @@ msgstr "Quellcode"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Stable Unterschiede"
 
 #: views/home.php:152
 msgid "Staff"
@@ -2019,38 +2020,38 @@ msgstr "Standardabweichung"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Begonnen <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:55
 #: views/archive.php:57
 msgid "Submit"
-msgstr ""
+msgstr "Absenden"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:104
 msgid "Submit a version"
-msgstr ""
+msgstr "Reiche eine Version ein"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Eingereicht von <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "Wird eingereicht"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "Abonnenten"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Abonnenten"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Vorschlag / Feedback"
 
 #: templates/page.php:112
 msgid "suggestions / bugs"
@@ -2071,28 +2072,28 @@ msgstr "Text"
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Danke für dein Feedback!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Danke für den Hinweis! Wir prüfen ihn schnellstmöglich!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "Danke! Wir schauen uns das in Kürze an."
 
 #: views/rankings_home.php:6
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
-"der beste Ort mit alternativen Ranglisten für Medaillen, Ranked Beatmaps und "
-"mehr!"
+"der beste Ort mit alternativen osu!-Ranglisten für Medaillen, Ranked "
+"Beatmaps und mehr!"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Folgende Informationen werden übermittelt:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
@@ -2103,39 +2104,51 @@ msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Der schnellste Weg ist, dem <0>Osekai Discord server</0> beizutreten oder "
+"mich (Tanza) direkt via Discord zu kontaktieren @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Thema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
+"Dein Fehlerbericht konnte nicht gesendet werden. Bitte versuche es später "
+"erneut."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
+"Diese Beatmap wurde {submittedAgo} eingereicht. Sie funktioniert "
+"möglicherweise nicht mehr!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Diese Aktion kann nicht rückgängig gemacht werden!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "This client cannot be opened without connecting to a private server."
 msgstr ""
+"Zum Öffnen dieses Clients ist eine Verbindung zu einem privaten Server "
+"erforderlich."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Dieser Client verfügte ursprünglich über eine automatische Update-Funktion. "
+"Um dies zu verhindern, haben wir eine _staging-Datei eingefügt."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Diese Informationen helfen uns dabei, Fehler zu analysieren und zu beheben. "
+"Sie enthalten keine personenbezogenen Daten."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
