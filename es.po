@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 05:25+0000\n"
-"Last-Translator: \"Ladwick (ZebbyX)\" <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-06 09:36+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -253,7 +253,7 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr "#<0/> global"
+msgstr "#<0/> Global"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
@@ -291,27 +291,27 @@ msgstr "<0>{percentage} %</0> de los usuarios"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr "<0>#{countryRank}</0> país"
+msgstr "<0>#{countryRank}</0> Nacional"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr "<0>#{globalRank}</0> global"
+msgstr "<0>#{globalRank}</0> Global"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr "<0>#{stdevCountry}</0> país"
+msgstr "<0>#{stdevCountry}</0> Nacional"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr "<0>#{stdevGlobal}</0> global"
+msgstr "<0>#{stdevGlobal}</0> Global"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr "<0>#{totalCountry}</0> país"
+msgstr "<0>#{totalCountry}</0> Nacional"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr "<0>#{totalGlobal}</0> global"
+msgstr "<0>#{totalGlobal}</0> Global"
 
 #: views/retro_achiever.php:6
 msgid ""
@@ -687,7 +687,7 @@ msgstr "País"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr "País <0/>"
+msgstr "Nacional <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
@@ -1800,12 +1800,12 @@ msgstr "Fecha de salida"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
-msgstr ""
+msgstr "lanzada"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:46
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "lanzada {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
@@ -1862,7 +1862,7 @@ msgstr "Reportar errores"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
-msgstr ""
+msgstr "Se requiere un servidor"
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
