@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 09:36+0000\n"
+"PO-Revision-Date: 2026-12-06 14:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -298,7 +298,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "A till Ö"
 
 #: views/profiles.php:142
 msgid "About"
@@ -2458,4 +2458,4 @@ msgstr "Din Profilbild"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "Ö till A"
