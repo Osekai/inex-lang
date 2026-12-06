@@ -1,34 +1,50 @@
 msgid ""
 msgstr ""
+"PO-Revision-Date: 2026-12-06 12:36+0000\n"
+"Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
+"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
 msgstr ""
+"Erreiche mindestens 500 Combo auf einer beliebigen Beatmap mit beliebigen "
+"Mods."
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
 msgstr ""
+"Erreiche mindestens 750 Combo auf einer beliebigen Beatmap mit beliebigen "
+"Mods."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
 msgstr ""
+"Erreiche mindestens 1.000 Combo auf einer beliebigen Beatmap mit beliebigen "
+"Mods."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
 msgstr ""
+"Erreiche mindestens 2.000 Combo auf einer beliebigen Beatmap mit beliebigen "
+"Mods."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
+"PFC einen beliebigen Schwierigkeitsgrad von<i>Chatmonchy - Make Up! Make "
+"Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -36,6 +52,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Erziele auf einem beliebigen Schwierigkeitsgrad einen Score für alle "
+"Beatmaps im Beatmap-Pack „Video Game Pack vol. 1“. Du kannst beliebige Mods "
+"verwenden, einschließlich NF."
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
@@ -43,6 +62,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Erziele auf einem beliebigen Schwierigkeitsgrad einen Score für alle "
+"Beatmaps im Beatmap-Pack „Rhythm Game Pack vol. 1“. Du kannst beliebige Mods "
+"verwenden, einschließlich NF."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -53,6 +75,12 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-"
 "luv-my-computer-friends.gif\">"
 msgstr ""
+"Erziele auf einem beliebigen Schwierigkeitsgrad einen Score für alle "
+"Beatmaps im Beatmap-Pack \"Internet! Pack vol. 1\" lmao. Du kannst beliebige "
+"Mods verwenden, einschließlich NF.\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
@@ -60,6 +88,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
+"Erziele auf einem beliebigen Schwierigkeitsgrad einen Score für alle "
+"Beatmaps im Beatmap-Pack \"Anime Pack vol. 1\" uwu. Du kannst beliebige Mods "
+"verwenden, einschließlich NF."
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
@@ -67,6 +98,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Erziele auf einem beliebigen Schwierigkeitsgrad einen Score für alle "
+"Beatmaps im Beatmap-Pack \"Video Game Pack vol. 2\". Du kannst beliebige "
+"Mods verwenden, einschließlich NF."
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
@@ -74,6 +108,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
+"Erziele auf einem beliebigen Schwierigkeitsgrad einen Score für alle "
+"Beatmaps im Beatmap-Pack \"Anime Pack vol. 2\" <...<. Du kannst beliebige "
+"Mods verwenden, einschließlich NF."
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
@@ -81,6 +118,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Fange 20.000 Früchte auf. In deinem Profil auf der osu!-Website kannst du "
+"sehen, wie viele Früchte du bereits aufgefangen hast."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -91,6 +130,12 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
+"Erziele auf einem beliebigen Schwierigkeitsgrad einen Score für alle "
+"Beatmaps im Beatmap-Pack \"Video Game Pack vol. 3\". Du kannst beliebige "
+"Mods verwenden, einschließlich NF..\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
