@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 11:01+0000\n"
+"PO-Revision-Date: 2026-12-06 11:33+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -1213,7 +1213,7 @@ msgstr ""
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
-msgstr ""
+msgstr "Πέρασε οποιοδήποτε beatmap χρησιμοποιώντας μόνο τα παρακάτω mods."
 
 #. To The Core
 msgctxt "medal 137"
@@ -1221,16 +1221,19 @@ msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
 "either of the mods below."
 msgstr ""
+"Πέρασε οποιοδήποτε beatmap που περιέχει τη λέξη «Nightcore» στον τίτλο ή στο "
+"όνομα του καλλιτέχνη, χρησιμοποιώντας ένα από τα παρακάτω mods."
 
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε beatmap, χρησιμοποιώντας ένα από τα παρακάτω mods."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Πέρασε οποιοδήποτε beatmap χρησιμοποιώντας τα παρακάτω mods."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -1238,6 +1241,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε beatmap που είναι <star-rating>3+</star-rating> ("
+"μετά την εφαρμογή των mods), χρησιμοποιώντας τα παρακάτω mods."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1250,6 +1255,14 @@ msgid ""
 "spinners must be at least 400. Only god knows why this is a requirement.</"
 "solution-note>"
 msgstr ""
+"Πέρασε οποιοδήποτε Ranked, Loved ή Approved map χρησιμοποιώντας το FL, χωρίς "
+"να φτάσεις combo 200 ή μεγαλύτερο.\n"
+"<solution-note advice> Τα mods μείωσης δυσκολίας επιτρέπονται.</solution-"
+"note>\n"
+"<solution-note>Για όποιο beatmap επιλέξεις να ολοκληρώσεις αυτό το μετάλλιο, "
+"το άθροισμα του αριθμού των circles, του διπλάσιου αριθμού των sliders και "
+"του τριπλάσιου αριθμού των spinners πρέπει να είναι τουλάχιστον 400. Μόνο ο "
+"Θεός ξέρει γιατί υπάρχει αυτή η απαίτηση.</solution-note>"
 
 #. Behold No Deception
 msgctxt "medal 142"
