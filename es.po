@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 09:36+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-06 11:01+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -499,7 +499,7 @@ msgstr "Carteles"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr "Votos positivos a sugerencias de mapas"
+msgstr "Votos a favor de mapas sugeridos"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
@@ -1813,7 +1813,7 @@ msgstr "Quitar"
 
 #: templates/page.php:228 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr ""
+msgstr "Tiempo de renderizado: {time} / Revisión de la aplicación {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -1940,7 +1940,7 @@ msgstr "Mostrar todo"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Presume de la que más te enorgullezca"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
@@ -1948,7 +1948,7 @@ msgstr ""
 
 #: templates/page.php:48
 msgid "Skip to content"
-msgstr ""
+msgstr "Ir al contenido"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
@@ -1960,7 +1960,7 @@ msgstr "Solución"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Nota de solución"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
@@ -2074,7 +2074,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Se enviará la siguiente información:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
@@ -2085,6 +2085,8 @@ msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"¡La manera más rápida es unirse al <0>servidor de Discord de Osekai</0> o "
+"contactarme directamente (Tanza) en Discord como @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
