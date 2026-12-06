@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 12:36+0000\n"
+"PO-Revision-Date: 2026-12-06 14:36+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -355,8 +355,8 @@ msgstr ""
 "Απόκτησε μια D-rank κατάταξη σε οποιοδήποτε beatmap με σκορ μεγαλύτερο από "
 "100.000.<br>Δεν επιτρέπεται η χρήση των mods.\n"
 "<stable-difference>Στο osu! stable, χρειάζεται να κάνεις το <a href="
-"\"https://osekai.net/medals/?medal=Most%20Improved\">Η Μεγαλύτερη Βελτίωση</"
-"a> μετάλλιο εκ των προτέρων.</stable-difference>"
+"\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> "
+"μετάλλιο εκ των προτέρων.</stable-difference>"
 
 #. Challenge Accepted
 msgctxt "medal 39"
@@ -427,7 +427,7 @@ msgstr ""
 "Κάνε PFC σε οποιοδήποτε beatmap με διάρκεια 8:41 ή μεγαλύτερη (πριν από την "
 "εφαρμογή των mods).\n"
 "Βεβαιώσου ότι ελέγχεις το «drain time» του beatmap και όχι τη συνολική "
-"διάρκειά του! Μπορείς να δεις το drain time περνώντας τον δείκτη του "
+"διάρκειά του! Μπορείς να δεις το «drain time» περνώντας τον δείκτη του "
 "ποντικιού πάνω από τη συνολική διάρκεια στη σελίδα των beatmap.\n"
 "<br>(Ναι, είναι όντως 8:41, ούτε εμείς ξέρουμε γιατί χαχα)</solution-note>"
 
@@ -1227,8 +1227,7 @@ msgstr ""
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
-msgstr ""
-"Κάνε PFC σε οποιοδήποτε beatmap, χρησιμοποιώντας ένα από τα παρακάτω mods."
+msgstr "Κάνε PFC σε οποιοδήποτε beatmap, χρησιμοποιώντας τα παρακάτω mods."
 
 #. Eclipse
 msgctxt "medal 139"
@@ -1317,8 +1316,9 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
-"Κάνε PFC σε οποιοδήποτε beatmap χρησιμοποιώντας DTHR, που είναι τουλάχιστον "
-"AR10, OD10 και HP10 μόνο με HR, καθώς και τουλάχιστον 240 BPM με DT.\n"
+"Κάνε PFC σε οποιοδήποτε beatmap χρησιμοποιώντας DTHR, που να είναι "
+"τουλάχιστον AR10, OD10 και HP10 μόνο με HR, καθώς και τουλάχιστον 240 BPM με "
+"DT.\n"
 "<solution-note advice><b>H αλλαγή ρυθμού του DT ΕΠΙΤΡΕΠΕΤΑΙ<b> στο "
 "osu!lazer, αρκεί να πληρούνται τα παραπάνω κριτήρια μετά την εφαρμογή της"
 ".</solution-note>\n"
@@ -1330,12 +1330,14 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "Κάνε PFC σε οποιοδήποτε beatmap, χρησιμοποιώντας τα παρακάτω mods."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
 msgstr ""
+"Κάνε «PFC» σε οποιοδήποτε beatmap, αλλά αστόχησε στο πρώτο ή στο τελευταίο "
+"Combo."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1343,11 +1345,13 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε beatmap που είναι <star-rating>3+</star-rating> ("
+"μετά την εφαρμογή των mods), χρησιμοποιώντας τα παρακάτω mods."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "Κάνε PFC σε οποιαδήποτε δυσκολία του <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1355,6 +1359,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Κάνε PFC σε οποιοδήποτε beatmap που είναι <star-rating>3+</star-rating> ("
+"μετά την εφαρμογή των mods), χρησιμοποιώντας τα παρακάτω mods."
 
 #. No Time To Spare
 msgctxt "medal 152"
