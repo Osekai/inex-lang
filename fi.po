@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 18:36+0000\n"
+"PO-Revision-Date: 2026-12-06 01:36+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -387,7 +387,7 @@ msgstr "Käyttäjä lisätty sijoituksiin"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Neuvo"
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
@@ -407,6 +407,8 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Syvällinen katselmus osu! profiilistasi mitalien, aikajanan, tavoitteitten "
+"ja muun kanssa - nyt INEXissä!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -543,11 +545,11 @@ msgstr "Peruuta"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
-msgstr ""
+msgstr "Kategoria"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "Vaihda suosikki mitalia"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
@@ -603,7 +605,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Klubi"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -611,7 +613,7 @@ msgstr ""
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "Tulossa pian!"
 
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
@@ -1574,7 +1576,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Valitse suosikki mitalisi"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
@@ -1590,11 +1592,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "peliaika"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Peliaika"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
