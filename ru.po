@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 21:48+0000\n"
-"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
+"PO-Revision-Date: 2026-12-06 19:36+0000\n"
+"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -423,7 +423,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr "Добавить точку таймлайна"
+msgstr "Добавить точку на временной шкале"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -455,8 +455,8 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
-"Полный анализ вашего профиля osu!, с медалями, таймлайном, целями и прочим - "
-"теперь на INEX!"
+"Полный анализ вашего профиля osu!, с медалями, временной шкалой, целями и "
+"прочим - теперь на INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -598,7 +598,7 @@ msgstr "Категория"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "Изменить любимую медаль"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
@@ -606,43 +606,47 @@ msgstr "Изменить тему"
 
 #: views/archive.php:188
 msgid "Changelog"
-msgstr ""
+msgstr "Список изменений"
 
 #: views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
-"Просмотр каждого значка за всю историю osu!, каким игрокам они принадлежат, "
-"и когда они их получили!"
+"Изучите каждую награду за всю историю osu!, каким игрокам они принадлежат, и "
+"когда они их получили!"
 
 #: views/profiles_home.php:11
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Загляните в Osekai Profiles! Здесь вы найдёте статистику, медали, цели, "
+"временную шкалу и многое другое для каждого игрока osu!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Загляните на страницу игрока {username} в Osekai Profiles! Там вы найдёте "
+"статистику, медали, цели, временную шкалу и многое другое!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr "Смотрим ваши лучшие скоры..."
+msgstr "Смотрим ваши лучшие рекорды..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr "Смотрим ваши худшие скоры..."
+msgstr "Смотрим ваши худшие рекорды..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr "Классические/Eclipse приложения"
+msgstr "Классические/Eclipse-приложения"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr "Нажмите сюда, чтобы узнать, какая информация отправится."
+msgstr "Нажмите сюда, чтобы узнать, какая информация отправляется."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
@@ -660,11 +664,11 @@ msgstr "Клуб"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Столбец"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "Скоро!"
 
 #: views/archive.php:170 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
@@ -689,7 +693,7 @@ msgstr "Выполнено <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Подтвердить"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
@@ -701,23 +705,23 @@ msgstr "Продолжить"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "Ссылка на баннер скопирована!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "скопировано!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Скопировать"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Скопировать ссылку"
 
 #: views/home.php:142
 msgid "Core Contributors"
-msgstr "Главные Разработчики"
+msgstr "Основные участники"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -725,11 +729,11 @@ msgstr "Страна"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr "<0/> по стране"
+msgstr "<0/> в стране"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr "Ранг по стране"
+msgstr "Место в стране"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -737,7 +741,7 @@ msgstr "Создать баннер"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr "Создать Баннер"
+msgstr "Создать баннер"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -746,11 +750,11 @@ msgstr "Критический"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr "Выбрано"
+msgstr "Текущий выбор"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Дата"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
@@ -762,7 +766,7 @@ msgstr "Дате публикации"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "По умолчанию"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -778,42 +782,45 @@ msgstr "Удалить"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Удалить цель"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Удалить этот баннер?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Удалить эту цель?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Удалить эту точку на временной шкале?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Удаление"
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "Описание"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Отменить изменения"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Отменить внесённые изменения?"
 
 #: views/404.php:28
+#, fuzzy
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Не волнуйтесь, мы вам поможем. Ознакомьтесь с некоторыми из наших популярных "
+"разделов ниже - они помогут вам вернуться в нужное русло."
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -822,15 +829,15 @@ msgstr "Готово"
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Скачать"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Скачать с серверов Osekai"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Ссылка для скачивания"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
@@ -838,11 +845,12 @@ msgstr "загрузки"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Перетащите сюда изображение"
 
 #: frontend/src/js/elements/image-drag-area.js:171
+#, fuzzy
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Перетащите для загрузки?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -850,19 +858,20 @@ msgstr "Изменить"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr "Изменить точку таймлайна"
+msgstr "Изменить точку на временной шкале"
 
 #: frontend/src/js/layout/bug-reporter.js:146
+#, fuzzy
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Возникла ошибка при отправке отчёта об ошибке"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Все медали получены!"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "Экспериментальный"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -873,20 +882,21 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
-"Изучайте интерактивные топы игроков по медалям, маппингу, pp во всех модах и "
-"так далее"
+"Изучайте интерактивные рейтинги игроков по медалям, маппингу, pp во всех "
+"режимах и многому другому"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr "Изучить рейтинги"
+msgstr "Изучить рейтинги osu!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr "Посмотрите наш архив версий osu! с 2007 года до наших дней!"
+msgstr "Изучите наш архив версий osu! с 2007 по настоящее время!"
 
 #: views/home.php:74
+#, fuzzy
 msgid "Explore Snapshots"
-msgstr "Изучить Снапшоты"
+msgstr "Изучить Snapshots"
 
 #: views/home.php:36
 msgid ""
@@ -894,23 +904,23 @@ msgid ""
 "across osu!, all in one place!"
 msgstr ""
 "Изучайте решения, оставляйте комментарии и предлагайте карты для каждой "
-"медали в osu!, в одном месте!"
+"медали в osu! - всё в одном месте!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr "Изучить значки osu!"
+msgstr "Изучить награды osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr "Изучить Медали"
+msgstr "Изучить медали"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr "Доп. информация"
+msgstr "Информация"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr "Любимая Медаль"
+msgstr "Любимая медаль"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
@@ -922,7 +932,7 @@ msgstr "Отзыв отправлен!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Сначала с наименьшим"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -930,71 +940,72 @@ msgstr "Фильтр"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr "Найти Профиль"
+msgstr "Найти профиль"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Ищем оптимальный вариант для вас..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Ищем ваши самые нелюбимые медали..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr "впервые получен <0>2 years ago</0>"
+msgstr "впервые получена <0>2 years ago</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr "Первым получил(а)"
+msgstr "Первым получил"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr "впервые выдан {awardedDate}"
+msgstr "впервые выдана {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Впервые выдана {date}"
 
 #: views/elements/footer-inner.php:8
+#, fuzzy
 msgid "Follow us!"
-msgstr "Подпишитесь!"
+msgstr "Подписывайтесь на нас!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Будет весело!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr "Режим"
+msgstr "Режим игры"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "Сначала получите 60 медалей, и затем нам будет что вам показать!"
 
 #: views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
-"Подробная информация о вашем профиле в osu!, сохраните своё прошлое на "
-"таймлайне и создавайте цели на будущее!"
+"Получите подробную информацию о вашем профиле в osu!, сохраните своё прошлое "
+"на временной шкале и создавайте цели на будущее!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Оставить отзыв"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Оставить отзыв о {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr "<0/> по миру"
+msgstr "<0/> в мире"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr "Ранг по миру"
+msgstr "Место в мире"
 
 #: views/profiles.php:158
 msgid "Goals"
@@ -1008,34 +1019,33 @@ msgid ""
 "get there!"
 msgstr ""
 "Цели - это способ отслеживать свой прогресс в osu!, от количества медалей и "
-"pp до значков и ранга. Выберите тип цели, поставьте значение и нажмите "
-"\"добавить\", и мы будем обновлять ваш прогресс и пометим её завершённой, "
-"когда вы её достигнете!"
+"pp до наград и места. Выберите тип цели, добавьте задачу, и мы будем "
+"обновлять ваш прогресс и отметим её завершённой, когда вы её достигнете!"
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "У вас есть версия, которой нет у нас? Отправьте её нам!"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "У вас есть старая версия osu!?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
-"У вас есть версия osu!, которой у нас нет? Дайте нам ссылку и мы посмотрим "
-"на неё. Пожалуйста, укажите как можно больше информации о ней, включая то, "
-"откуда версия была взята!"
+"У вас есть версия osu!, которой нет у нас? Отправьте нам ссылку и мы "
+"посмотрим на неё. Пожалуйста, укажите как можно больше информации о том, "
+"откуда она!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
-"У вас есть идеи для новых функций или улучшения интерфейса, или же вы просто "
-"хотите передать нам привет? Мы рады услышать вас!"
+"У вас есть идеи по поводу новых функций, улучшения интерфейса, или же вы "
+"просто хотите передать нам привет? Мы рады услышать вас!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -2176,11 +2186,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Этот игрок пока ничего не добавил на свою временную шкалу."
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr "Таймлайн"
+msgstr "Временная шкала"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2516,7 +2526,9 @@ msgstr ""
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
-msgstr "В вашей хронологии пока нет записей, нажмите, чтоб добавить!"
+msgstr ""
+"На вашей временной шкале пока нет записей, нажмите в любом месте чтобы "
+"добавить!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
