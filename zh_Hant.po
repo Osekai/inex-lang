@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 09:36+0000\n"
+"PO-Revision-Date: 2026-12-06 14:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -736,7 +736,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:295
 #: views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
@@ -756,7 +756,7 @@ msgstr ""
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "探索 INEX"
 
 #: views/home.php:44
 msgid "Explore interactive player rankings across medals, mapping, all-mode pp, and more"
@@ -764,7 +764,7 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "探索 osu! 排行榜"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
@@ -784,7 +784,7 @@ msgstr ""
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "探索成就"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62
 #: views/medals.php:194
@@ -869,15 +869,15 @@ msgstr ""
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "全球排名 <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "全球排名"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "目標"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid "Goals are a way to keep track of what you're working towards in osu!, from medal counts and pp to badges and rank. Pick a goal type, set a target and hit add, and we'll keep your progress updated and mark it complete once you get there!"
@@ -909,7 +909,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "圖表"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
@@ -938,11 +938,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "高"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "首頁"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
@@ -970,7 +970,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "重要"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
@@ -1003,11 +1003,11 @@ msgstr ""
 
 #: templates/page.php:94
 msgid "language"
-msgstr ""
+msgstr "語言"
 
 #: templates/page.php:100
 msgid "Language"
-msgstr ""
+msgstr "語言"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
@@ -1019,7 +1019,7 @@ msgstr ""
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "排行榜"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
@@ -1061,7 +1061,7 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:87
 #: views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "等級"
 
 #: views/elements/footer-inner.php:23
 #: views/licences.php:5
@@ -1071,16 +1071,16 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "載入更多"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "載入更多?"
 
 #: views/archive.php:171
 #: views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "載入中"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
@@ -1092,15 +1092,15 @@ msgstr ""
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "載入中..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "登入"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "登入"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
@@ -1136,7 +1136,7 @@ msgstr ""
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "登出"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -1146,7 +1146,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "低"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
