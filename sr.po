@@ -1,11 +1,17 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-06 19:36+0000\n"
+"Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
+"Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
+">\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: views/badges.php:15
 msgid ", +{count} more"
@@ -58,7 +64,7 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr ""
+msgstr "pre {duration}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -66,7 +72,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} osvojeno"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
@@ -99,15 +105,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · {percentage}% od korisnika poseduje ovo"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · osvojena {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
-msgstr ""
+msgstr "{medalName} video"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
@@ -284,53 +290,53 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "Od A do Z"
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "O"
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "Nalog"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "Preciznost"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "Osvojeno {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "Osvojeno na {achievedAt}"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "Dodaj"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "Dodaj korisnika"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "Dodaj još jednog"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "Dodaj beatmap-u"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "Dodaj Beatmap-u"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Dodaj {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -378,45 +384,45 @@ msgstr ""
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "arhiva"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr ""
+msgstr "Početna strana arhive"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
-msgstr ""
+msgstr "arhivirano od"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "arhivirano od {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
-msgstr ""
+msgstr "arhivirano od <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "nepoznati arhivalac"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "arhivatori"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "arhiviranje osu! verzija od 2007 sve do sad"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Da li si siguran da oćeš da obrišeš ovu objavu?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "oko {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
