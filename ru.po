@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-06 21:50+0000\n"
-"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
+"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -924,7 +924,7 @@ msgstr "Отзыв отправлен!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr "Сначала с наименьшим"
+msgstr "Сначала с наименьшим количеством игроков"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -1072,7 +1072,7 @@ msgstr "Помогите нам сделать Osekai лучше"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr "Привет! Хотите связаться с нами?"
+msgstr "Привет! Хотите связаться со мной?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1085,24 +1085,24 @@ msgstr "Высокий"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "главная"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr "Насколько это было важно для вас?"
+msgstr "Насколько это было бы важно для вас? (приоритет)"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr "Как помочь"
+msgstr "Как я могу помочь"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Вам понравилось использовать {readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
+msgstr "Я изо всех сил пытаюсь понять, где вы находитесь, но я без понятия..."
 
 #: views/home.php:193
 msgid ""
@@ -1118,30 +1118,30 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
-"Если вы хотите помочь проекту, зайдите на репозиторий на Github: <0>https://"
-"github.com/osekai/inex</0> или на Discord-сервер для разработчиков: "
-"<1>discord.gg/zJY3W5smpU</1>"
+"Если вы хотите помочь проекту, перейдите в репозиторий на Github: <0>https://"
+"github.com/osekai/inex</0> или присоединитесь к нашему Discord-серверу для "
+"разработчиков: <1>discord.gg/zJY3W5smpU</1>"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Важно"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "через {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr "Информация к отчёту об ошибке"
+msgstr "Информация, отправляемая вместе с отчётом об ошибке"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr "Видимо, вы наткнулись на страницу, которой не существует!"
+msgstr "Похоже что вы попали на страницу, которой не существует!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Она исчезнет навсегда."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
@@ -1153,7 +1153,7 @@ msgstr "Присоединился к osu!"
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr "Перейти на скриншот"
+msgstr "Перейти к скриншоту"
 
 #: templates/page.php:94
 msgid "language"
@@ -1165,15 +1165,15 @@ msgstr "Язык"
 
 #: frontend/src/js/layout/navbar.js:112
 msgid "Last processed"
-msgstr ""
+msgstr "Обновлено"
 
 #: frontend/src/js/layout/navbar.js:152
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Обновлено <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr "Рейтинг"
+msgstr "Список лидеров"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
@@ -1181,24 +1181,26 @@ msgstr "Оставить комментарий"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Ответить"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr "Старые Донатеры"
+msgstr "Старые донатеры"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "давайте вернём вас на главную... или в другое место, на ваш выбор:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
+"Давайте вернём наставим вас на правильный путь с помощью предложенных ниже "
+"страниц."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "давайте вернём вас в нужное русло!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
@@ -1415,7 +1417,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Сначала с наибольшим количеством игроков"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
