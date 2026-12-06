@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 13:36+0000\n"
+"PO-Revision-Date: 2026-12-06 04:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -880,7 +880,7 @@ msgstr "Permintaan fitur / Masukan lain"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr "Masukan telah terkirim!"
+msgstr "Masukan terkirim!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -1035,7 +1035,7 @@ msgstr "Bantu kami membuat Osekai menjadi lebih baik"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr "Hai! Ingin menghubungi kami?"
+msgstr "Halo! Ingin menghubungi kami?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1281,7 +1281,7 @@ msgstr "dipetakan oleh {mapperName}"
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr "Pembuat Map"
+msgstr "Mapper"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
@@ -1562,10 +1562,10 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
-"Osekai dikembangkan secara terus-menerus sejak tahun 2019, dan seiring "
-"waktunya sudah banyak orang-orang hebat yang ikut terlibat dalam proyek ini! "
-"Kami berusaha untuk mendokumentasikan semua orang yang sudah berkontribusi "
-"terhadap Osekai di bawah ini."
+"Osekai dikembangkan tanpa henti sejak tahun 2019, dan seiring waktunya sudah "
+"banyak orang-orang hebat yang ikut terlibat dalam proyek ini! Kami berusaha "
+"untuk mendokumentasikan semua orang yang sudah berkontribusi terhadap Osekai "
+"di bawah ini."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1676,8 +1676,8 @@ msgid ""
 "submit with 'None' and try explain!"
 msgstr ""
 "Silakan pilih bagian halaman yang ingin diberikan masukan! Apabila kamu "
-"tidak bisa memilih, cukup kirimkan dengan 'Tidak ada' dan jelaskan masukanmu "
-"kepada kami!"
+"tidak bisa memilih, cukup lanjutkan dengan memilih 'Tidak ada' dan jelaskan "
+"masukanmu kepada kami!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
@@ -1685,8 +1685,8 @@ msgid ""
 "submit with 'None' and try explain."
 msgstr ""
 "Silakan pilih bagian halaman yang bug-nya ingin dilaporkan! Apabila kamu "
-"tidak bisa memilih, cukup kirimkan dengan 'Tidak ada' dan jelaskan bug ini "
-"kepada kami."
+"tidak bisa memilih, cukup lanjutkan dengan memilih 'Tidak ada' dan jelaskan "
+"bug ini kepada kami."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
@@ -1931,7 +1931,7 @@ msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
-"Pengiriman laporan ini akan mencakup informasi tentang browser, OS, dan "
+"Pengiriman laporan ini akan mencakup informasi seputar browser, OS, dan "
 "perangkatmu."
 
 #: templates/page.php:120
@@ -2050,7 +2050,7 @@ msgstr "saran / bug"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr "Sistem Bermasalah"
+msgstr "Kesalahan Sistem"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
@@ -2084,7 +2084,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr "Informasi berikut telah terkirim:"
+msgstr "Berikut adalah informasi yang terkirim:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
@@ -2136,8 +2136,8 @@ msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
-"Informasi ini dikirimkan untuk membantu kami melakukan debug dan memperbaiki "
-"bug. Data yang terkirim tidak mencakup informasi pribadi apa pun."
+"Informasi ini dikirim untuk membantu kami men-debug dan memperbaiki bug yang "
+"ada. Data yang terkirim tidak mencakup informasi pribadi apa pun."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
@@ -2372,7 +2372,7 @@ msgid ""
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
 "Kami memperbarui data osu! semua pengguna secara perlahan, dengan "
-"memprioritaskan pemain yang berperingkat teratas terlebih dahulu. Notifikasi "
+"memprioritaskan pemain yang berperingkat teratas terlebih dulu. Notifikasi "
 "ini akan muncul pada saat data milikmu adalah yang selanjutnya diproses. "
 "Perubahan yang ada bisa memerlukan waktu beberapa jam untuk muncul."
 
@@ -2470,7 +2470,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr "Apa masalahnya?"
+msgstr "Masalah apa yang kamu temui?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
@@ -2482,7 +2482,7 @@ msgstr "Situs mana yang akan dibuka pada saat mengeklik profil?"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Where to go when visiting a player link"
-msgstr "Situs mana yang akan dibuka pada saat mengunjuni tautan pemain"
+msgstr "Situs mana yang akan dibuka pada saat mengunjungi tautan pemain"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2510,7 +2510,7 @@ msgid ""
 "accuracy!"
 msgstr ""
 "Kamu bisa menggunakan fitur ini untuk menambahkan lencana yang hilang ke "
-"bagian Lencana, atau untuk meningkatan akurasi data kami!"
+"bagian Lencana, atau untuk meningkatkan akurasi data kami!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
@@ -2554,7 +2554,7 @@ msgstr "kayaknya kamu nyasar!"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
-msgstr "Kamu berada di posisi {position} di dalam antrian."
+msgstr "Kamu berada pada posisi ke-{position} di dalam antrean."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
