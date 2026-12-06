@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 11:33+0000\n"
+"PO-Revision-Date: 2026-12-06 14:36+0000\n"
 "Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/pl/>\n"
@@ -1644,6 +1644,9 @@ msgid ""
 "map must be <star-rating>4+</star-rating> and at least 3 minutes long (after "
 "mods)."
 msgstr ""
+"Uzyskaj PFC na dowolnej mapie która uzyskała status Ranked, <b>w 2011 roku "
+"lub wcześniej</b>, używając poniższych modyfikatorów. Mapa musi mieć <star-"
+"rating>4+</star-rating> i co najmniej 3 minuty (przed modyfikatorami)."
 
 #. Upon The Wind
 msgctxt "medal 200"
@@ -1651,11 +1654,14 @@ msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
 "star-rating> (after mods), using the mod below."
 msgstr ""
+"Przejdź dowolny poziom trudności <i>Cranky - Hanaarashi</i> który ma <star-"
+"rating>4+</star-rating> (po modyfikatorach), używając poniższego "
+"modyfikatora."
 
 #. Vantage
 msgctxt "medal 201"
 msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
-msgstr ""
+msgstr "Przejdź <i>Culprate & Au5 - Impulse</i> z 70%+ celnością."
 
 #. Quick Maths
 msgctxt "medal 202"
@@ -1663,12 +1669,16 @@ msgid ""
 "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable</"
 "i>."
 msgstr ""
+"Uzyskaj dokładnie 34 pudła na dowolnym poziomie trudności <i>Function "
+"Phantom - Variable</i>."
 
 #. Efflorescence
 msgctxt "medal 204"
 msgid ""
 "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 msgstr ""
+"Przejdź <i>sakuraburst - cherry blossoms explode across the dying "
+"horizon</i>."
 
 #. Summer 2018 Beatmap Spotlights
 msgctxt "medal 205"
@@ -1676,6 +1686,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Zagraj wszystkie beatmapy znajdujące się w paczce beatmap. Dowolny tryb gry "
+"i dowolna kombinacja modyfikatorów są dozwolone."
 
 #. Culprate
 msgctxt "medal 206"
@@ -1683,6 +1695,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Culprate\". "
 "You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap "
+"„Culprate”. Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. Fall 2018 Beatmap Spotlights
 msgctxt "medal 207"
@@ -1690,6 +1704,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Zagraj wszystkie beatmapy znajdujące się w paczce beatmap. Dowolny tryb gry "
+"i dowolna kombinacja modyfikatorów są dozwolone."
 
 #. HyuN
 msgctxt "medal 208"
@@ -1697,6 +1713,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"HyuN\". You "
 "can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap „"
+"HyuN\". Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. Winter 2019 Beatmap Spotlights
 msgctxt "medal 209"
@@ -1704,6 +1722,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Zagraj wszystkie beatmapy znajdujące się w paczce beatmap. Dowolny tryb gry "
+"i dowolna kombinacja modyfikatorów są dozwolone."
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
@@ -1711,6 +1731,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Zagraj wszystkie beatmapy znajdujące się w paczce beatmap. Dowolny tryb gry "
+"i dowolna kombinacja modyfikatorów są dozwolone."
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
@@ -1718,6 +1740,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Imperial "
 "Circus Dead Decadence\". You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap „"
+"Imperial Circus Dead Decadence\". Możesz używać dowolnych modyfikatorów, w "
+"tym NF."
 
 #. tieff
 msgctxt "medal 214"
@@ -1725,6 +1750,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"tieff\". "
 "You can use any mods including NF."
 msgstr ""
+"Uzyskaj wynik na dowolnym poziomie trudności każdej mapy z paczki beatmap "
+"„tieff”. Możesz używać dowolnych modyfikatorów, w tym NF."
 
 #. Summer 2019 Beatmap Spotlights
 msgctxt "medal 215"
@@ -1732,16 +1759,22 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Zagraj wszystkie beatmapy znajdujące się w paczce beatmap. Dowolny tryb gry "
+"i dowolna kombinacja modyfikatorów są dozwolone."
 
 #. Inundate
 msgctxt "medal 216"
 msgid "Pass <i>tieff - Waterflow</i> with 85%+ accuracy, using the mod below."
 msgstr ""
+"Przejdź <i>tieff - Waterflow</i> z 85%+ celnością, używając poniższej "
+"modyfikacji."
 
 #. Not Bluffing
 msgctxt "medal 217"
 msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods below."
 msgstr ""
+"Uzyskaj PFC na <i>onumi - ARROGANCE [Hard]</i> lub trudniejszym, używając "
+"poniższych modyfikatorów."
 
 #. Eureka!
 msgctxt "medal 218"
@@ -1758,6 +1791,8 @@ msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> (after mods)."
 msgstr ""
+"Uzyskaj PFC na dowolnym poziomie trudności <i>Cranky - Chandelier - King</i> "
+"który ma <star-rating>4+</star-rating> (po modyfikatorach)."
 
 #. Permadeath
 msgctxt "medal 220"
@@ -1765,6 +1800,9 @@ msgid ""
 "Pass any difficulty of <i>antiPLUR - One Life Left to Live</i> that is <star-"
 "rating>4+</star-rating> (after mods), using either of the mods below."
 msgstr ""
+"Przejdź dowolny poziom trudności <i>antiPLUR - One Life Left to Live</i> "
+"który ma <star-rating>4+</star-rating> (po modyfikatorach), używając "
+"poniższych modyfikatorów."
 
 #. The Future Is Now
 msgctxt "medal 221"
@@ -1772,6 +1810,8 @@ msgid ""
 "Pass <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
 "200STEP'' Remix)</i> with 70%+ accuracy."
 msgstr ""
+"Przejdź <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
+"200STEP'' Remix)</i> z 70%+ celnością."
 
 #. Natural 20
 msgctxt "medal 222"
@@ -1789,6 +1829,8 @@ msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80%+ accuracy, using the "
 "mods below."
 msgstr ""
+"Przejdź <i>The Flashbulb - DIDJ PVC [EX III]</i> z 80%+ celnością, używając "
+"poniższych modyfikatorów."
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -1798,6 +1840,10 @@ msgid ""
 "<solution-note important>This medal can only be achieved in Standard.</"
 "solution-note>"
 msgstr ""
+"Przejdź jeden poziom trudności na każdej z wymienionych map.\n"
+"\n"
+"<solution-note important>Ten medal może zostać zdobyty tylko na osu! Standard"
+".</solution-note>"
 
 #. Valediction
 msgctxt "medal 225"
@@ -1805,6 +1851,8 @@ msgid ""
 "Complete <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
 "i> with 90%+ accuracy. NF and other difficulty reduction mods are allowed."
 msgstr ""
+"Przejdź <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
+"i> z 90%+ celnością. NF i inne modyfikatory ułatwiające są dozwolone."
 
 #. Mappers' Guild Pack III
 msgctxt "medal 226"
