@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 19:36+0000\n"
+"PO-Revision-Date: 2026-12-06 20:56+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/de/>\n"
@@ -43,7 +43,7 @@ msgstr ""
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
-"Erziele eine perfekte vollständige Combo (PFC) auf einen beliebigen "
+"Erziele eine perfekte vollständige Combo (PFC) auf einem beliebigen "
 "Schwierigkeitsgrad von<i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
@@ -436,7 +436,7 @@ msgstr ""
 "mit einer Drain-Zeit von 8:41 oder länger (vor Verwendung von Mods).\n"
 "<solution-note>Achte darauf, die tatsächliche Drain-Time (beschriftet als "
 "Drain length) und nicht die Gesamtlänge der Beatmap zu berücksichtigen! "
-"Bewege dazu den Mauszeiger auf der Beatmap-Seite über die Länge.“.\n"
+"Bewege dazu den Mauszeiger auf der Beatmap-Seite über die Länge..\n"
 "<br>(Ja, es sind tatsächlich 8:41 Minuten. Keine Ahnung, warum, lol"
 ".)</solution-note>"
 
@@ -459,6 +459,8 @@ msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Erreiche 40.000 Tastenanschläge (Treffer). Dein Profil auf der osu!-Website "
+"zeigt dir die Anzahl deiner Treffer an."
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -466,6 +468,8 @@ msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Erreiche 400.000 Tastenanschläge (Treffer). Dein Profil auf der osu!-Website "
+"zeigt dir die Anzahl deiner Treffer an."
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -473,31 +477,43 @@ msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Erreiche 4.000.000 Tastenanschläge (Treffer). Dein Profil auf der osu!-"
+"Website zeigt dir die Anzahl deiner Treffer an."
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
+"Erreiche mindestens Rang 50.000 auf der pp-Rangliste eines beliebigen "
+"Spielmodus."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
 msgstr ""
+"Erreiche mindestens Rang 10.000 auf der pp-Rangliste eines beliebigen "
+"Spielmodus."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
 msgstr ""
+"Erreiche mindestens Rang 5.000 auf der pp-Rangliste eines beliebigen "
+"Spielmodus."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr ""
+"Erreiche mindestens Rang 1.000 auf der pp-Rangliste eines beliebigen "
+"Spielmodus."
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
 msgstr ""
+"Absolviere (Pass) eine beliebige Mania-Beatmap mit Ranked-Status mit einer "
+"Combo von 100 oder mehr."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -907,6 +923,9 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>1</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -914,6 +933,9 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>2</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -921,6 +943,9 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>3</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -928,6 +953,9 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>4</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -935,6 +963,9 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>5</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -942,6 +973,9 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>6</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -949,6 +983,9 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>7</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -956,6 +993,9 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>8</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -963,6 +1003,9 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>1</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -970,6 +1013,9 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>2</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -977,6 +1023,9 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>3</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -984,6 +1033,9 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>4</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Addicted
 msgctxt "medal 107"
@@ -991,6 +1043,9 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>5</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Quickening
 msgctxt "medal 108"
@@ -998,6 +1053,9 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>6</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -1005,6 +1063,9 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>7</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -1012,6 +1073,9 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>8</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -1019,6 +1083,9 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>1</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Keying In
 msgctxt "medal 112"
@@ -1026,6 +1093,9 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>2</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -1033,6 +1103,9 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>3</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -1040,6 +1113,9 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>4</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -1047,6 +1123,9 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>5</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -1054,6 +1133,9 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>6</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Step Up
 msgctxt "medal 117"
@@ -1061,6 +1143,9 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>7</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -1068,6 +1153,9 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit Ranked-Status im Schwierigkeitsbereich <star-rating>8</star-rating> ("
+"nach Verwendung von Mods) ohne EZ/NF/HT Mods zu verwenden."
 
 #. Finality
 msgctxt "medal 119"
@@ -1082,70 +1170,92 @@ msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> PF."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> HR."
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> DT."
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> NC."
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> HD."
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> FL."
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> EZ."
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> NF."
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> HT."
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Qualified-, Loved- "
+"oder Approved-Status und verwende dabei <b>ausschließlich</b> SO."
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Absolviere (Pass) eine beliebige Beatmap, die 7+ Minuten lang ist."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap, "
+"die 7+ Minuten lang ist."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -1159,16 +1269,31 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit einer Länge von mindestens 8 "
+"Minuten (nach Verwendung von Mods) und verwende dabei einen der beiden unten "
+"aufgeführten Mods.\n"
+"NF ist nicht erlaubt, aber alle anderen Mods zur Verringerung des "
+"Schwierigkeitsgrads sind erlaubt.\n"
+"<solution-note advice>Das bedeutet, dass die Map vor der Anwendung von DT/NC "
+"mindestens 12 Minuten lang sein muss.</solution-note>\n"
+"<solution-note>Achte darauf, die tatsächliche Drain-Time (beschriftet als "
+"Drain length) und nicht die Gesamtlänge der Beatmap zu berücksichtigen! "
+"Bewege dazu den Mauszeiger auf der Beatmap-Seite über die Länge.</solution-"
+"note>"
 
 #. Just One Second
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods below."
 msgstr ""
+"Absolviere eine beliebige Beatmap mit AR8.5+ unter Verwendung der unten "
+"genannten Mods."
 
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap unter ausschließlicher Verwendung "
+"der unten genannten Mods."
 
 #. To The Core
 msgctxt "medal 137"
@@ -1176,16 +1301,22 @@ msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
 "either of the mods below."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap, deren Titel oder Künstlername "
+"„Nightcore“ enthält. Verwende dabei einen der beiden unten aufgeführten Mods."
 
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap "
+"unter Verwendung der unten genannten Mods."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap unter Verwendung der unten "
+"genannten Mods."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -1193,6 +1324,9 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap "
+"im Schwierigkeitsbereich <star-rating>3+</star-rating> (nach Verwendung von "
+"Mods) unter Verwendung der unten genannten Mods."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1205,6 +1339,14 @@ msgid ""
 "spinners must be at least 400. Only god knows why this is a requirement.</"
 "solution-note>"
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit Ranked-, Loved- oder Approved-"
+"Status unter Verwendung von FL und ohne 200+ Combo zu erzielen.\n"
+"<solution-note advice>Mods zur Verringerung des Schwierigkeitsgrads sind "
+"erlaubt.</solution-note>\n"
+"<solution-note>Bei der von dir gewählten Beatmap muss die Summe aus der "
+"Anzahl der Circles, der doppelten Anzahl der Slider und der dreifachen "
+"Anzahl der Spinner mindestens 400 betragen.Nur Gott weiß, warum das eine "
+"Voraussetzung ist.</solution-note>"
 
 #. Behold No Deception
 msgctxt "medal 142"
@@ -1212,16 +1354,23 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap "
+"im Schwierigkeitsbereich <star-rating>4+</star-rating> (nach Verwendung von "
+"Mods) unter Verwendung der unten genannten Mods."
 
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit AR10+, OD10+ und HP10+."
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap unter Verwendung der unten "
+"genannten Mods."
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1235,6 +1384,16 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap unter Verwendung von DTHR, die nur "
+"mit HR mindestens AR10, OD10 und HP10 hat und mit DT mindestens 240 BPM hat."
+"\n"
+"<solution-note advice><b>Eine Änderung der DT-Geschwindigkeit in osu!lazer "
+"ist ERLAUBT</b> , solange die oben genannten Kriterien auch nach Anwendung "
+"der Geschwindigkeitsänderung erfüllt sind.</solution-note>\n"
+"<solution-note>Die betreffende Beatmap muss vor Anwendung der Mods "
+"mindestens AR7,2, OD7,2, HP7,2 und 160 BPM haben. Die unten aufgeführten "
+"Mods müssen verwendet werden. Andere Mods wie HD sind ebenfalls erlaubt"
+".</solution-note>"
 
 #. Is This Real Life?
 msgctxt "medal 146"
@@ -1248,16 +1407,31 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebige Beatmap "
+"unter Verwendung von DTHR, die nur mit HR mindestens AR10, OD10 und HP10 hat "
+"und mit DT mindestens 240 BPM hat.\n"
+"<solution-note advice><b>Eine Änderung der DT-Geschwindigkeit in osu!lazer "
+"ist ERLAUBT</b> , solange die oben genannten Kriterien auch nach Anwendung "
+"der Geschwindigkeitsänderung erfüllt sind.</solution-note>\n"
+"<solution-note>Die betreffende Beatmap muss vor Anwendung der Mods "
+"mindestens AR7,2, OD7,2, HP7,2 und 160 BPM haben. Die unten aufgeführten "
+"Mods müssen verwendet werden. Andere Mods wie HD sind ebenfalls erlaubt"
+".</solution-note>"
 
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap "
+"unter Verwendung der unten genannten Mods."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap, "
+"aber mache einen Fehltreffer (Miss) beim allerersten oder allerletzten Combo-"
+"Treffer."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1265,11 +1439,16 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap "
+"im Schwierigkeitsbereich <star-rating>3+</star-rating> (nach Verwendung von "
+"Mods) unter Verwendung der unten genannten Mods."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einem beliebigen "
+"Schwierigkeitsgrad von <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1277,6 +1456,9 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap "
+"im Schwierigkeitsbereich <star-rating>3+</star-rating> (nach Verwendung von "
+"Mods) unter Verwendung der unten genannten Mods."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1285,6 +1467,11 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap, "
+"die 30 Sekunden oder kürzer ist (nach Verwendung von Mods), unter Verwendung "
+"der unten genannten Mods.\n"
+"<solution-note advice>DT und NC können beliebig gegeneinander ausgetauscht "
+"werden.</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1292,6 +1479,8 @@ msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
 msgstr ""
+"Schließe <i>LeaF - Evanescent</i> unter Verwenndung der unten genannten Mods "
+"ab. NF und andere Mods zur Verringerung des Schwierigkeitsgrads sind erlaubt."
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -2104,6 +2293,15 @@ msgid ""
 "runtime! You can view the drain time by hovering over the runtime on the "
 "beatmap page.</solution-note>"
 msgstr ""
+"Absolviere (Pass) eine Beatmap die 10 Minuten oder länger ist, dann "
+"absolviere (Pass) eine Beatmap die 1 Minute oder kürzer ist.\n"
+"<br><solution-note advice>DT und NC sind erlaubt, achte aber darauf, dass "
+"die Beatmap länger als 10 minuten ist, bevor du Mods verwendest.</solution-"
+"note>\n"
+"<solution-note>Achte darauf, die tatsächliche Drain-Time (beschriftet als "
+"Drain length) und nicht die Gesamtlänge der Beatmap zu berücksichtigen! "
+"Bewege dazu den Mauszeiger auf der Beatmap-Seite über die Länge.</solution-"
+"note>"
 
 #. Exquisite
 msgctxt "medal 269"
