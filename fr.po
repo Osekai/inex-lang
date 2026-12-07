@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:35+0000\n"
-"Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"PO-Revision-Date: 2026-12-07 21:51+0000\n"
+"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -468,7 +468,7 @@ msgstr "Au sommet."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
-msgstr ""
+msgstr "Mis à jour automatiquement"
 
 #: views/archive.php:145 views/medals.php:124
 msgid "Back"
@@ -476,7 +476,7 @@ msgstr "Retour"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "Revenir aux bannières"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
@@ -1780,7 +1780,7 @@ msgstr "Atteindre niveau <0>{value}</0>"
 
 #: views/archive.php:131
 msgid "Recently Added"
-msgstr "Ajoutés récemment"
+msgstr "Ajoutées récemment"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
@@ -2422,11 +2422,11 @@ msgstr "Bienvenue sur"
 
 #: views/archive.php:105
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Bienvenue à <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Bienvenue aux Objectifs"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
