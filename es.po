@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:35+0000\n"
+"PO-Revision-Date: 2026-12-07 21:51+0000\n"
 "Last-Translator: aleph <albertotroko@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1670,6 +1670,8 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"¡Por favor no hagas spam a muchos usuarios! ¡Si tienes mucha gente que "
+"añadir, contáctanos!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
