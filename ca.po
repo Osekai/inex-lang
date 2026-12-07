@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 19:36+0000\n"
+"PO-Revision-Date: 2026-12-07 23:52+0000\n"
 "Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Catalan <http://weblate.untone.uk/projects/osekai-inex/web/ca/"
 ">\n"
@@ -124,7 +124,7 @@ msgstr "{medalName} · aconseguit fa {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
-msgstr "{medalName} vídeo"
+msgstr "Vídeo de {medalName}"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
