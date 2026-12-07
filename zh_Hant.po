@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 16:36+0000\n"
+"PO-Revision-Date: 2026-12-07 18:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -568,11 +568,11 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "精簡"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "已完成"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
@@ -596,7 +596,7 @@ msgstr ""
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "已複製！"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
@@ -1075,7 +1075,7 @@ msgstr "載入更多"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr "載入更多?"
+msgstr "載入更多？"
 
 #: views/archive.php:171
 #: views/medals.php:263
@@ -1288,7 +1288,7 @@ msgstr "最新優先"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "下一頁"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1325,11 +1325,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "無"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "標準"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
@@ -1341,7 +1341,7 @@ msgstr ""
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "未登入"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
@@ -1354,11 +1354,11 @@ msgstr ""
 
 #: templates/page.php:123
 msgid "notifications"
-msgstr ""
+msgstr "通知"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "通知"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
@@ -1370,15 +1370,15 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "確定"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "最舊優先"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "最舊版本"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
