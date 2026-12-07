@@ -385,7 +385,7 @@ msgstr "已添加用户至排行榜"
 msgid "Advice"
 msgstr "建议"
 
-#: php/Data/Home/Member.php:61
+#: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
 msgstr "也叫 {names}"
 
@@ -393,7 +393,7 @@ msgstr "也叫 {names}"
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
 msgstr "或者你也可以发封邮件给我：archie@untone.uk"
 
-#: php/Data/Home/Member.php:64
+#: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
 msgid "Alumni"
 msgstr "名人堂"
@@ -403,6 +403,12 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr "深度分析你的 osu! 资料，成就、时间线、目标等等——都在 INEX！"
+
+#: views/home_saros.php:140
+msgid ""
+"And that brings us to now, with you looking at our homepage! We hope you "
+"enjoy using our site, and here's to many new awesome things to come!"
+msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -550,7 +556,7 @@ msgstr "更改主题"
 msgid "Changelog"
 msgstr "更新日志"
 
-#: views/home.php:52
+#: views/home_saros.php:109 views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
@@ -563,6 +569,12 @@ msgid ""
 msgstr ""
 "试试 Osekai Profiles！有统计数据、成就、目标、时间线，还有更多，所有 osu! 用"
 "户都可以！"
+
+#: views/home_saros.php:145
+msgid ""
+"Check out our <0>Github</0> or join our Discord server where we discuss "
+"development <1>here</1>!"
+msgstr ""
 
 #: views/profiles.php:22
 msgid ""
@@ -659,9 +671,15 @@ msgstr "复制"
 msgid "Copy Link"
 msgstr "复制链接"
 
-#: views/home.php:142
+#: views/home_saros.php:155 views/home.php:142
 msgid "Core Contributors"
 msgstr "核心贡献者"
+
+#: views/home_saros.php:153
+#, fuzzy
+#| msgid "Joined Osekai"
+msgid "Core Osekai Team"
+msgstr "加入 Osekai 于"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -753,11 +771,21 @@ msgstr "放弃"
 msgid "Discard your changes?"
 msgstr "放弃更改？"
 
+#: views/home_saros.php:146
+msgid "Don't know how to develop?"
+msgstr ""
+
 #: views/404.php:28
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
+
+#: views/home_saros.php:185
+#, fuzzy
+#| msgid "Legacy Donators"
+msgid "Donators"
+msgstr "Legacy 捐赠者"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -804,11 +832,19 @@ msgstr "发送问题报告时出错"
 msgid "Every medal obtained!"
 msgstr "所有成就均已获得！"
 
+#: views/home_saros.php:129
+#, fuzzy
+#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
+msgid ""
+"Explore and download a dedicated archive of past osu! versions, from 2007 to "
+"now!"
+msgstr "探索我们的 osu! 版本存档，从 2007 年至今！"
+
 #: views/home.php:31
 msgid "Explore INEX"
 msgstr "探索 INEX"
 
-#: views/home.php:44
+#: views/home_saros.php:99 views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -826,7 +862,7 @@ msgstr "探索我们的 osu! 版本存档，从 2007 年至今！"
 msgid "Explore Snapshots"
 msgstr "探索快照"
 
-#: views/home.php:36
+#: views/home_saros.php:89 views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -864,6 +900,13 @@ msgstr "最少玩家在前"
 msgid "Filter"
 msgstr "过滤"
 
+#: views/home_saros.php:139
+msgid ""
+"Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
+"leading most the development and design, with it just recently in late 2026 "
+"getting all the apps ported!"
+msgstr ""
+
 #: views/profiles_home.php:49
 msgid "Find a Profile"
 msgstr "查找个人资料"
@@ -896,6 +939,12 @@ msgstr "首次获得日期：{date}"
 msgid "Follow us!"
 msgstr "关注我们！"
 
+#: views/home_saros.php:138
+msgid ""
+"From there, after a large rewrite of the site called \"Eclipse\", came "
+"Osekai Profiles, and later even Snapshots and Badges!"
+msgstr ""
+
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
 msgstr "好戏还在前头！"
@@ -908,7 +957,7 @@ msgstr "游戏模式"
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "拿到 60 个成就，我们会给你点惊喜！"
 
-#: views/home.php:61
+#: views/home_saros.php:119 views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -1030,6 +1079,14 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
+#: views/home_saros.php:200
+msgid ""
+"If you feel like financially supporting Osekai, you can support me (Tanza) "
+"personally <0>here</0>! I've been pretty much single handedly developing the "
+"site for the past 2 years, along with paying for most the infrastructure out "
+"of pocket, so anything is greatly appreciated!"
+msgstr ""
+
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
@@ -1046,6 +1103,13 @@ msgid ""
 msgstr ""
 "如果你有兴趣参与贡献，请查看我们的 GitHub 仓库：<0>https://github.com/osekai/"
 "inex</0>，或者加入我们的 Discord 开发频道：<1>discord.gg/zJY3W5smpU</1>"
+
+#: views/home_saros.php:148
+msgid ""
+"If you're particularly knowledgeable about Medals, old osu! versions, or "
+"anything like that, feel free to get in touch on our Discord, we're always "
+"looking for more help running the site and keeping it going!"
+msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1241,6 +1305,10 @@ msgstr "社区喜爱谱面"
 msgid "Low"
 msgstr "低"
 
+#: views/home_saros.php:212
+msgid "Made with ❤️ by the Osekai team."
+msgstr ""
+
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
 msgstr "谱师：{mapperName}"
@@ -1328,11 +1396,20 @@ msgstr "待达成成就"
 msgid "Medium"
 msgstr "中"
 
+#: views/home_saros.php:201
+msgid ""
+"Mention your osu! username in the message (and make it private if you want), "
+"and I'll give you a little heart on your profile and add you to the donators "
+"list! (might take a few days until i notice, be patient or poke me) - Please "
+"keep in mind that donating does not come with any extra features or "
+"benefits, it's just for support!"
+msgstr ""
+
 #: views/archive.php:211
 msgid "Mirrors"
 msgstr "镜像站"
 
-#: views/home.php:162
+#: views/home_saros.php:167 views/home.php:162
 msgid "Moderators"
 msgstr "版主"
 
@@ -1355,6 +1432,14 @@ msgstr "最多玩家在前"
 #: views/profiles_home.php:59
 msgid "Most Viewed"
 msgstr "最多查看"
+
+#: views/home_saros.php:137
+msgid ""
+"Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
+"for medals and all-mode. In 2021, with more team members on board, we "
+"released the first new app: Osekai Medals, a home for all the medal "
+"solutions."
+msgstr ""
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1535,11 +1620,24 @@ msgstr ""
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
 msgstr "Osekai INEX 是 Osekai 的下一代版本。了解更多"
 
+#: views/home_saros.php:75
+msgid ""
+"Osekai is a collection of apps for osu!, primarily oriented towards medal "
+"hunters and all-mode players!"
+msgstr ""
+
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr "Osekai 使用了很多开源软件。感谢这些软件的每位开发者！"
+
+#: views/home_saros.php:144
+msgid ""
+"Osekai is entirely open-source, which means if you're any good at PHP, "
+"Javascript, or anything like that, you can hop in and help us make Osekai "
+"even awesomer!"
+msgstr ""
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1558,6 +1656,22 @@ msgstr "osu! {version}，发布于 {date}"
 #: views/medals.php:14
 msgid "osu! medal solutions"
 msgstr "osu! 成就解决方案"
+
+#: views/home_saros.php:80
+msgid "Our Apps!"
+msgstr ""
+
+#: views/home_saros.php:143
+#, fuzzy
+#| msgid "How to help"
+msgid "Our Future & How to help!"
+msgstr "如何提供帮助"
+
+#: views/home_saros.php:136
+#, fuzzy
+#| msgid "Our Team"
+msgid "Our Past"
+msgstr "我们的团队"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1647,7 +1761,7 @@ msgstr "上一个存档版本：{previousVersion}"
 msgid "Previous page"
 msgstr "上一页"
 
-#: php/Data/Home/Member.php:72
+#: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
 msgstr "前 {role}"
 
@@ -1845,6 +1959,10 @@ msgstr "正在保存更改！"
 msgid "Screenshot {screenshotNumber}"
 msgstr "截图 {screenshotNumber}"
 
+#: views/home_saros.php:65
+msgid "scroll!"
+msgstr ""
+
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
 msgstr "搜索"
@@ -1941,7 +2059,7 @@ msgstr "源代码"
 msgid "Stable Differences"
 msgstr "stable 版本差异"
 
-#: views/home.php:152
+#: views/home_saros.php:161 views/home.php:152
 msgid "Staff"
 msgstr "工作人员"
 
@@ -2028,6 +2146,12 @@ msgstr "感谢举报！我们会很快调查！"
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
 msgstr "谢谢！我们很快会看看的。"
+
+#: views/home_saros.php:147
+msgid ""
+"That's fine as well! If you run into any bugs, you can use the bug reporter "
+"in the navbar to let us know, or report them on our Github <0>here</0>!"
+msgstr ""
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2131,6 +2255,10 @@ msgstr "总等级"
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
 msgstr "总 pp"
+
+#: views/home_saros.php:176
+msgid "Translators"
+msgstr ""
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2344,6 +2472,12 @@ msgid ""
 "check back in a few minutes!"
 msgstr "我们还在准备你的资料，若干功能可能还不可用，过几分钟再回来看看！"
 
+#: views/home_saros.php:76
+msgid ""
+"We've been making Osekai since 2020, and continue to add new features and "
+"work closely with the community every year!"
+msgstr ""
+
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
@@ -2375,6 +2509,12 @@ msgstr "欢迎来到 <0/>"
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
 msgstr "欢迎使用“目标”"
+
+#: views/home_saros.php:74
+#, fuzzy
+#| msgid "Welcome to the new Osekai!"
+msgid "Welcome to Osekai!"
+msgstr "欢迎来到新版 Osekai！"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"

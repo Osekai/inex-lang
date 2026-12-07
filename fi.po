@@ -390,7 +390,7 @@ msgstr "Käyttäjä lisätty sijoituksiin"
 msgid "Advice"
 msgstr "Neuvo"
 
-#: php/Data/Home/Member.php:61
+#: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
 msgstr "tunnetaan myös nimellä {names}"
 
@@ -400,7 +400,7 @@ msgstr ""
 "Vaihtoehtoisesti, voitte myös lähettää minulle mailia osoitteeseen "
 "archie@untone.uk"
 
-#: php/Data/Home/Member.php:64
+#: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
 msgid "Alumni"
 msgstr "Alumni"
@@ -412,6 +412,12 @@ msgid ""
 msgstr ""
 "Perinpohjainen katselmus osu!-profiilisi mitalien, aikajanan, tavoitteiden, "
 "sekä muiden tietojen kera - nyt INEXissä!"
+
+#: views/home_saros.php:140
+msgid ""
+"And that brings us to now, with you looking at our homepage! We hope you "
+"enjoy using our site, and here's to many new awesome things to come!"
+msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -559,7 +565,7 @@ msgstr "Vaihda teemaa"
 msgid "Changelog"
 msgstr "Muutosloki"
 
-#: views/home.php:52
+#: views/home_saros.php:109 views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
@@ -571,6 +577,12 @@ msgstr ""
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
+msgstr ""
+
+#: views/home_saros.php:145
+msgid ""
+"Check out our <0>Github</0> or join our Discord server where we discuss "
+"development <1>here</1>!"
 msgstr ""
 
 #: views/profiles.php:22
@@ -666,9 +678,15 @@ msgstr "Kopioi"
 msgid "Copy Link"
 msgstr "Kopioi linkki"
 
-#: views/home.php:142
+#: views/home_saros.php:155 views/home.php:142
 msgid "Core Contributors"
 msgstr ""
+
+#: views/home_saros.php:153
+#, fuzzy
+#| msgid "Joined Osekai"
+msgid "Core Osekai Team"
+msgstr "Liittyi (Osekai)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -760,11 +778,21 @@ msgstr ""
 msgid "Discard your changes?"
 msgstr ""
 
+#: views/home_saros.php:146
+msgid "Don't know how to develop?"
+msgstr ""
+
 #: views/404.php:28
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+
+#: views/home_saros.php:185
+#, fuzzy
+#| msgid "Moderators"
+msgid "Donators"
+msgstr "Moderaattorit"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -811,11 +839,19 @@ msgstr ""
 msgid "Every medal obtained!"
 msgstr "Kaikki mitalit ansaittu!"
 
+#: views/home_saros.php:129
+#, fuzzy
+#| msgid "archiving osu! versions from 2007 to now"
+msgid ""
+"Explore and download a dedicated archive of past osu! versions, from 2007 to "
+"now!"
+msgstr "arkistoimme osu!n versioita vuodesta 2007 nykyhetkeen"
+
 #: views/home.php:31
 msgid "Explore INEX"
 msgstr ""
 
-#: views/home.php:44
+#: views/home_saros.php:99 views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -833,7 +869,7 @@ msgstr ""
 msgid "Explore Snapshots"
 msgstr ""
 
-#: views/home.php:36
+#: views/home_saros.php:89 views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -871,6 +907,13 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
+#: views/home_saros.php:139
+msgid ""
+"Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
+"leading most the development and design, with it just recently in late 2026 "
+"getting all the apps ported!"
+msgstr ""
+
 #: views/profiles_home.php:49
 msgid "Find a Profile"
 msgstr "Etsi profiili"
@@ -903,6 +946,12 @@ msgstr ""
 msgid "Follow us!"
 msgstr "Seuraa meitä!"
 
+#: views/home_saros.php:138
+msgid ""
+"From there, after a large rewrite of the site called \"Eclipse\", came "
+"Osekai Profiles, and later even Snapshots and Badges!"
+msgstr ""
+
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
 msgstr ""
@@ -915,7 +964,7 @@ msgstr "Pelimuoto"
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
 
-#: views/home.php:61
+#: views/home_saros.php:119 views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -1034,6 +1083,14 @@ msgid ""
 msgstr ""
 "Yritän parhaani löytääkseni missä olet, mutta minulla ei ole mitään hajua..."
 
+#: views/home_saros.php:200
+msgid ""
+"If you feel like financially supporting Osekai, you can support me (Tanza) "
+"personally <0>here</0>! I've been pretty much single handedly developing the "
+"site for the past 2 years, along with paying for most the infrastructure out "
+"of pocket, so anything is greatly appreciated!"
+msgstr ""
+
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
@@ -1045,6 +1102,13 @@ msgid ""
 "If you're interested in contributing, please check out the github repository "
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
+msgstr ""
+
+#: views/home_saros.php:148
+msgid ""
+"If you're particularly knowledgeable about Medals, old osu! versions, or "
+"anything like that, feel free to get in touch on our Discord, we're always "
+"looking for more help running the site and keeping it going!"
 msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
@@ -1241,6 +1305,10 @@ msgstr ""
 msgid "Low"
 msgstr ""
 
+#: views/home_saros.php:212
+msgid "Made with ❤️ by the Osekai team."
+msgstr ""
+
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
 msgstr ""
@@ -1328,11 +1396,20 @@ msgstr ""
 msgid "Medium"
 msgstr ""
 
+#: views/home_saros.php:201
+msgid ""
+"Mention your osu! username in the message (and make it private if you want), "
+"and I'll give you a little heart on your profile and add you to the donators "
+"list! (might take a few days until i notice, be patient or poke me) - Please "
+"keep in mind that donating does not come with any extra features or "
+"benefits, it's just for support!"
+msgstr ""
+
 #: views/archive.php:211
 msgid "Mirrors"
 msgstr ""
 
-#: views/home.php:162
+#: views/home_saros.php:167 views/home.php:162
 msgid "Moderators"
 msgstr "Moderaattorit"
 
@@ -1354,6 +1431,14 @@ msgstr ""
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
+msgstr ""
+
+#: views/home_saros.php:137
+msgid ""
+"Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
+"for medals and all-mode. In 2021, with more team members on board, we "
+"released the first new app: Osekai Medals, a home for all the medal "
+"solutions."
 msgstr ""
 
 #: frontend/src/js/views/badges.js:422
@@ -1531,10 +1616,23 @@ msgstr ""
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
 msgstr ""
 
+#: views/home_saros.php:75
+msgid ""
+"Osekai is a collection of apps for osu!, primarily oriented towards medal "
+"hunters and all-mode players!"
+msgstr ""
+
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
+msgstr ""
+
+#: views/home_saros.php:144
+msgid ""
+"Osekai is entirely open-source, which means if you're any good at PHP, "
+"Javascript, or anything like that, you can hop in and help us make Osekai "
+"even awesomer!"
 msgstr ""
 
 #: views/rankings_home.php:5
@@ -1554,6 +1652,22 @@ msgstr ""
 #: views/medals.php:14
 msgid "osu! medal solutions"
 msgstr ""
+
+#: views/home_saros.php:80
+msgid "Our Apps!"
+msgstr ""
+
+#: views/home_saros.php:143
+#, fuzzy
+#| msgid "How to help"
+msgid "Our Future & How to help!"
+msgstr "Kuinka auttaa"
+
+#: views/home_saros.php:136
+#, fuzzy
+#| msgid "Our Team"
+msgid "Our Past"
+msgstr "Tiimimme"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1643,7 +1757,7 @@ msgstr ""
 msgid "Previous page"
 msgstr ""
 
-#: php/Data/Home/Member.php:72
+#: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
 msgstr ""
 
@@ -1841,6 +1955,10 @@ msgstr ""
 msgid "Screenshot {screenshotNumber}"
 msgstr ""
 
+#: views/home_saros.php:65
+msgid "scroll!"
+msgstr ""
+
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
 msgstr ""
@@ -1937,7 +2055,7 @@ msgstr ""
 msgid "Stable Differences"
 msgstr ""
 
-#: views/home.php:152
+#: views/home_saros.php:161 views/home.php:152
 msgid "Staff"
 msgstr ""
 
@@ -2023,6 +2141,12 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
+msgstr ""
+
+#: views/home_saros.php:147
+msgid ""
+"That's fine as well! If you run into any bugs, you can use the bug reporter "
+"in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
 
 #: views/rankings_home.php:6
@@ -2124,6 +2248,10 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
+msgstr ""
+
+#: views/home_saros.php:176
+msgid "Translators"
 msgstr ""
 
 #: frontend/src/js/elements/advanced-text-field.js:24
@@ -2336,6 +2464,12 @@ msgid ""
 "check back in a few minutes!"
 msgstr ""
 
+#: views/home_saros.php:76
+msgid ""
+"We've been making Osekai since 2020, and continue to add new features and "
+"work closely with the community every year!"
+msgstr ""
+
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
@@ -2366,6 +2500,12 @@ msgstr "Tervetuloa <0/>"
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
 msgstr "Tervetuloa tavoitteisiin"
+
+#: views/home_saros.php:74
+#, fuzzy
+#| msgid "Welcome to the new Osekai!"
+msgid "Welcome to Osekai!"
+msgstr "Tervetuloa uuteen Osekaihin!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
