@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:35+0000\n"
+"PO-Revision-Date: 2026-12-07 21:51+0000\n"
 "Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1225,7 +1225,7 @@ msgstr "Лицензии"
 
 #: frontend/src/js/layout/navbar.js:136
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Привяжите его для указания вас как переводчика"
 
 #: frontend/src/js/layout/navbar.js:137
 msgid "Link Weblate"
