@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:35+0000\n"
+"PO-Revision-Date: 2026-12-07 21:51+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -32,25 +32,32 @@ msgstr "{badgeCount, plural, one {# insigno} other {# insignoj}}"
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"\"{bannerName}\" estos forigita por ĉiam, kaj ĉiuj ligiloj al ĝi ĉesos "
+"funkcii."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# ludanto} other {# ludantoj}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Gajni <0>#</0> insignon} other {Gajni <0>#</0> "
+"insignojn}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Akiri<0>#</0> SS-rangon} other {Akiri<0>#</0> SS-"
+"rangojn}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# tago post eldono)} other {(# tagoj post eldono)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
