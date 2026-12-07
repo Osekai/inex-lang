@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 03:36+0000\n"
-"Last-Translator: Argyi <xaver.futo@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 21:22+0000\n"
+"Last-Translator: Csaba Hegedűs <xaba.violinos@gmail.com>\n"
 "Language-Team: Hungarian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "hu/>\n"
 "Language: hu\n"
@@ -136,10 +136,13 @@ msgstr ""
 "klubba!} other {# medál van hátra, hogy bejuss a {clubRank}% klubba!}}"
 
 #: frontend/src/js/views/profiles.js:424
+#, fuzzy
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> medál amíg <1/> <2/> része leszel} other "
+"{<0>#</0> medál amíg <1/> <2/> része leszel}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
@@ -161,10 +164,13 @@ msgstr ""
 "ek}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
+#, fuzzy
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {0 medál, amíg # új adag jött ki} other {0 medál, "
+"amíg # új adag jött ki}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -249,10 +255,12 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {<0>#</0> osu! verzió arhíválva {oldestYear} óta} "
+"other {<0>#</0> osu! verzió arhíválva {oldestYear} óta}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "#<0/> Globálisan"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
