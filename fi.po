@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 14:36+0000\n"
-"Last-Translator: Alfie <cosmoere@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 18:36+0000\n"
+"Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
 "Language: fi\n"
@@ -409,8 +409,8 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
-"Syvällinen katselmus osu! profiilistasi mitalien, aikajanan, tavoitteitten "
-"ja muun kanssa - nyt INEXissä!"
+"Perinpohjainen katselmus osu!-profiilisi mitalien, aikajanan, tavoitteiden, "
+"sekä muiden tietojen kera - nyt INEXissä!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -1223,7 +1223,7 @@ msgstr ""
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr ""
+msgstr "Kirjaudu Ulos"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -1290,7 +1290,7 @@ msgstr ""
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "mitalit"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1298,7 +1298,7 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Mitalit"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
