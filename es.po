@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 07:36+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 16:36+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -104,8 +104,8 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
-"{medalCount, plural, one {<0># medalla</0> ({percentage} %)} other {<0># "
-"medallas</0> ({percentage} %)}}"
+"{medalCount, plural, one {<0># medalla</0> ({percentage}%)} other {<0># "
+"medallas</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -361,7 +361,7 @@ msgstr "Añadir otro"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr "Añadir un beatmap"
+msgstr "Añadir un mapa"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
@@ -461,7 +461,7 @@ msgstr "¿Estás seguro de que quieres borrar esta publicación?"
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr "alrededor de {number}"
+msgstr "aproximadamente {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
@@ -495,7 +495,7 @@ msgstr "Insignias"
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr "Carteles"
+msgstr "Banners"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
@@ -663,7 +663,7 @@ msgstr "Continuar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr "¡Enlace del cartel copiado!"
+msgstr "¡Enlace del banner copiado!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
@@ -695,11 +695,11 @@ msgstr "Clasificación nacional"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr "Crear cartel"
+msgstr "Crear un banner"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr "Crear Cartel"
+msgstr "Crear Banner"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -744,7 +744,7 @@ msgstr "Eliminar objetivo"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr "¿Eliminar este cartel?"
+msgstr "¿Eliminar este banner?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
@@ -1876,7 +1876,7 @@ msgstr "Guardar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr "¡Se ha guardado tu cartel!"
+msgstr "¡Se ha guardado tu banner!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
@@ -2100,7 +2100,9 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr "Este beatmap fue enviado {submittedAgo}. ¡Puede que ya no funcione!"
+msgstr ""
+"Este mapa fue añadido {submittedAgo}. ¡Puede que ya no funcione para obtener "
+"la medalla!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -2385,6 +2387,8 @@ msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Esperamos añadir Snapshots pronto, pero preferimos hacerlo bien, ¡así que "
+"tardarán un poco más en llegar!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
@@ -2520,12 +2524,13 @@ msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
-"Tienes cambios sin guardar en {bannerName}, si abres otro cartel los "
+"Tienes cambios sin guardar en {bannerName}, si abres otro banner, los "
 "perderás."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr ""
+"Aún no has añadido nada a tu biografía. ¡Presiona «Editar» para empezar!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
@@ -2537,7 +2542,7 @@ msgstr "¡parece que te has perdido!"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "You're #{position} in the queue."
-msgstr "Estás de número #{position} en la cola."
+msgstr "Tu posición en la cola es #{position}."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
@@ -2545,11 +2550,11 @@ msgstr "No estás en la cola."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Tu {goalValue} {typeName} objetivo desaparecerá para siempre."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Tu cuenta no tiene permisos para realizar esta acción en este momento."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
