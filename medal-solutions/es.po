@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 03:36+0000\n"
+"PO-Revision-Date: 2026-12-07 06:06+0000\n"
 "Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
@@ -192,7 +192,7 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
-"Alcanza las 5 000 jugadas. En tu perfil del sitio web de osu! podrás ver "
+"Alcanza las 5000 jugadas. En tu perfil del sitio web de osu! podrás ver "
 "cuántas jugadas tienes hasta ahora."
 
 #. 15,000 Plays
