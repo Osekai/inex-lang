@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-07 06:06+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"Last-Translator: Eto <mack.jpop@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
 "Language: es\n"
@@ -1308,7 +1308,7 @@ msgid ""
 msgstr ""
 "Consigue un PFC con DTHR en cualquier mapa que tenga al menos AR10, OD10 y "
 "HP10 solo con HR, y 240 BPM con DT.\n"
-"<solution-note advice><b>El ajuste de velocidad de DT ESTÁ PERMITIDO</b> en "
+"<solution-note advice><b>El cambio de velocidad de DT ESTÁ PERMITIDO</b> en "
 "osu!lazer si se cumplen los requisitos anteriores tras aplicarlo.</solution-"
 "note>\n"
 "<solution-note>El mapa debe tener al menos AR7.2, OD7.2, HP7.2 y 160 BPM sin "
@@ -1419,6 +1419,8 @@ msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
 msgstr ""
+"Consigue una puntuación en cualquier mapa en la que tengas la misma cantidad "
+"de notas de 300, 100 y 50, con un mínimo de 15 de cada una."
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1451,7 +1453,7 @@ msgstr ""
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Consigue 50 notas de 50 en cualquier mapa."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1461,21 +1463,32 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"Consigue un PFC en cualquier dificultad de <i>cYsmix - Classic Pursuit</i> "
+"que sea de <star-rating>2.5+</star-rating> (tras aplicar los mods), usando "
+"ambos mods indicados abajo.\n"
+"<solution-note>Puedes usar DT o NC, no hay diferencia, y también se permite "
+"usar otros mods junto con DT/NC (como HDSDDT o SDNCHR).</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
 msgstr ""
+"Consigue 151 de combos como máximo y más del 95% de precisión en <i>S3RL - "
+"Pika Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"Consigue un PFC en cualquier mapa de <star-rating>4+</star-rating>, usando "
+"los mods indicados abajo."
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
 msgstr ""
+"Completa <i>Helblinde - The Solace of Oblivion</i> con más del 70% de "
+"precisión."
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1486,6 +1499,11 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
+"Completa cualquier dificultad de <i>cYsmix - Moonlight Sonata</i> de <star-"
+"rating>3+</star-rating> (con mods) usando los 4 mods de abajo.\n"
+"<solution-note>Vale cualquiera de los dos mapsets listados.</solution-note>\n"
+"<stable-difference>En osu! stable basta con 3 de los 4 mods.</stable-"
+"difference>"
 
 #. Too Fast, Too Furious
 msgctxt "medal 175"
@@ -1493,6 +1511,8 @@ msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
 "below. HD can be used."
 msgstr ""
+"Completa cualquier dificultad de <i>cYsmix - Fright March</i> usando "
+"cualquiera de los mods de abajo. Se puede usar HD."
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -1505,6 +1525,13 @@ msgid ""
 "beatmapset BPM and the beatmap BPM are different, the medal may seem to not "
 "work.</solution-note>"
 msgstr ""
+"Consigue una puntuación en la que tu combo máximo sea divisor del BPM del "
+"mapa.\n"
+"<solution-note>Por ejemplo, tu combo puede ser igual al BPM, la mitad, 1/4, "
+"etc.</solution-note>\n"
+"<solution-note extra>Esta medalla usa el BPM del <b>beatmapset</b> en lugar "
+"del BPM del mapa en sí. Esto significa que, en mapas muy raros donde ambos "
+"BPM sean distintos, puede parecer que la medalla no funciona.</solution-note>"
 
 #. Overconfident
 msgctxt "medal 177"
@@ -1512,6 +1539,8 @@ msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
 msgstr ""
+"Completa cualquier mapa con menos del 65% de precisión, usando cualquier mod "
+"que aumente la dificultad (HD, HR, DT, NC y/o FL)."
 
 #. Spooked
 msgctxt "medal 178"
