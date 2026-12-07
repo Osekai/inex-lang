@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 14:36+0000\n"
-"Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
+"PO-Revision-Date: 2026-12-07 21:35+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
 "Language: ru\n"
@@ -1232,11 +1232,11 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:137
 msgid "Link Weblate"
-msgstr ""
+msgstr "Привязать Weblate"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Привязан к {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1989,10 +1989,8 @@ msgid "Show All"
 msgstr "Показать все"
 
 #: frontend/src/js/layout/navbar.js:297
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "Экспериментальный"
+msgstr "Показать экспериментальный дизайн"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2266,7 +2264,7 @@ msgstr "Неизвестный игрок"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Unlink"
-msgstr ""
+msgstr "Отвязать"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2470,7 +2468,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:113
 msgid "Weblate account"
-msgstr ""
+msgstr "Аккаунт Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
