@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:22+0000\n"
+"PO-Revision-Date: 2026-12-07 21:35+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -283,30 +283,33 @@ msgid "<0>#{totalGlobal}</0> Global"
 msgstr ""
 
 #: views/retro_achiever.php:6
+#, fuzzy
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
+"Osu! Medal Hunters Discord sunucusunda \"Retro Achiever\" madalyası için "
+"gereken her madalyanın listesi!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "A'dan Z'ye"
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "Hakkında"
 
 #: views/profiles.php:99
 msgid "Account"
-msgstr ""
+msgstr "Hesap"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
-msgstr ""
+msgstr "İsabet"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "{obtainedDate} tarihinde elde edildi"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
@@ -316,11 +319,11 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "Ekle"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "Bir Kullanıcıyı Ekle"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
@@ -328,11 +331,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "Beatmap ekle"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "Beatmap ekle"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
@@ -349,23 +352,24 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Beatmap eklendi!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Kullanıcı sıralamaya eklendi"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Öneri"
 
 #: php/Data/Home/Member.php:61
 msgid "also known as {names}"
-msgstr ""
+msgstr "mahlaslar> {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
 msgstr ""
+"Alternatif olarak bana archie@untone.uk adresinden e-posta gönderebilirsin"
 
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
