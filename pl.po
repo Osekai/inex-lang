@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:51+0000\n"
-"Last-Translator: axermnok <miyobit@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -251,15 +251,17 @@ msgstr ""
 "many {<0>#</0> użytkowników} other {<0>#</0> użytkowników}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
-#, fuzzy
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
 "{userCount, plural, one {Ta lista zawiera <0>{maxAdoption}</0> z <1>#</1> "
-"użytkownika, który posiada ten medal.} other {Ta lista zawiera "
-"<0>{maxAdoption}</0> z <1>#</1> użytkowników, którzy posiadają ten medal.}}"
+"użytkownika, który posiada ten medal.} few {Ta lista zawiera "
+"<0>{maxAdoption}</0> z <1>#</1> użytkowników, którzy posiadają ten medal.} "
+"many {Ta lista zawiera <0>{maxAdoption}</0> z <1>#</1> użytkowników, którzy "
+"posiadają ten medal.} other {Ta lista zawiera <0>{maxAdoption}</0> z <1>#</"
+"1> użytkownika, który posiada ten medal.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
@@ -279,6 +281,10 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {archiwizowanie <0>#</0> wersję osu! z "
+"{oldestYear} do dziś} few {archiwizowanie <0>#</0> wersje osu! z {oldestYear}"
+" do dziś} many {archiwizowanie <0>#</0> wersji osu! z {oldestYear} do dziś} "
+"other {archiwizowanie <0>#</0> wersji osu! z {oldestYear} do dziś}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -989,11 +995,11 @@ msgstr ""
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Masz wersję, której nie posiadamy? Prześlij nam ją!"
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Posiadasz starszą wersję osu?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
@@ -1064,7 +1070,7 @@ msgstr "Jak pomóc"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr "Jak były Twoje wrażenia z korzystania z {readableType}?"
+msgstr "Jakie były Twoje wrażenia z korzystania z {readableType}?"
 
 #: views/404.php:26
 msgid ""
@@ -1195,15 +1201,15 @@ msgstr "Licencje"
 
 #: frontend/src/js/layout/navbar.js:136
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Powiąż je, aby otrzymać przypisanie autorstwa za swoje tłumaczenia"
 
 #: frontend/src/js/layout/navbar.js:137
 msgid "Link Weblate"
-msgstr ""
+msgstr "Powiąż Weblate"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Powiązano z {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1812,7 +1818,7 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:46
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "wypuszczono {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
@@ -1944,10 +1950,8 @@ msgid "Show All"
 msgstr "Pokaż wszystko"
 
 #: frontend/src/js/layout/navbar.js:297
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "Eksperymentalny"
+msgstr "Pokaż eksperymentalne"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2021,23 +2025,23 @@ msgstr "Zaczęto <0>{time}</0>"
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
 #: views/archive.php:64
 msgid "Submit"
-msgstr ""
+msgstr "Prześlij"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
-msgstr ""
+msgstr "Prześlij wersję"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Przesłane przez <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "Przesyłanie"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "subskrybenci"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
@@ -2045,7 +2049,7 @@ msgstr "Subskrybenci"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Opinie / Sugestie"
 
 #: templates/page.php:105
 msgid "suggestions / bugs"
@@ -2216,7 +2220,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Unlink"
-msgstr ""
+msgstr "Odłącz"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2305,7 +2309,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "zachiwowanych wersji"
 
 #: views/archive.php:220 views/medals.php:184
 msgid "Video"
@@ -2321,7 +2325,7 @@ msgstr "Wyświetl na osu!"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Wyświetl tą wersję!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
@@ -2404,7 +2408,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:113
 msgid "Weblate account"
-msgstr ""
+msgstr "Konto Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
