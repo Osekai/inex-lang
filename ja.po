@@ -784,7 +784,7 @@ msgstr ""
 "ご安心ください。以下のおすすめページから、お探しの情報を見つけられるかもしれ"
 "ません。"
 
-#: views/home_saros.php:185
+#: views/home_saros.php:205
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1093,7 +1093,7 @@ msgid ""
 msgstr ""
 "どこに迷い込んだのか、一生懸命探しているのですが、さっぱり分かりません..."
 
-#: views/home_saros.php:200
+#: views/home_saros.php:220
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1322,7 +1322,7 @@ msgstr "lovedマップ数"
 msgid "Low"
 msgstr "低い"
 
-#: views/home_saros.php:212
+#: views/home_saros.php:232
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1413,7 +1413,7 @@ msgstr "未獲得のメダル"
 msgid "Medium"
 msgstr "普通"
 
-#: views/home_saros.php:201
+#: views/home_saros.php:221
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "

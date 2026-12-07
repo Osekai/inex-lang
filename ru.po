@@ -836,7 +836,7 @@ msgstr ""
 "Не волнуйтесь, мы вам поможем. Ознакомьтесь с некоторыми из наших популярных "
 "разделов ниже - они помогут вам вернуться в нужное русло."
 
-#: views/home_saros.php:185
+#: views/home_saros.php:205
 msgid "Donators"
 msgstr "Донатеры"
 
@@ -1142,7 +1142,7 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "Я изо всех сил пытаюсь понять, где вы находитесь, но я без понятия..."
 
-#: views/home_saros.php:200
+#: views/home_saros.php:220
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1373,7 +1373,7 @@ msgstr "любимые карты"
 msgid "Low"
 msgstr "Низкий"
 
-#: views/home_saros.php:212
+#: views/home_saros.php:232
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1466,7 +1466,7 @@ msgstr "Неполученные медали"
 msgid "Medium"
 msgstr "Средний"
 
-#: views/home_saros.php:201
+#: views/home_saros.php:221
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "

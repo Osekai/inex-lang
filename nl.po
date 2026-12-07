@@ -793,7 +793,7 @@ msgstr ""
 "Geen probleem, we staan achter je. Ontdek wat van onze populaire secties "
 "beneden en vind je weg terug op het goede spoor."
 
-#: views/home_saros.php:185
+#: views/home_saros.php:205
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1106,7 +1106,7 @@ msgstr ""
 "Ik ben mijn best aan het doen om te vinden waar je bent, maar ik heb geen "
 "idee..."
 
-#: views/home_saros.php:200
+#: views/home_saros.php:220
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1339,7 +1339,7 @@ msgstr "loved mappen"
 msgid "Low"
 msgstr "Laag"
 
-#: views/home_saros.php:212
+#: views/home_saros.php:232
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1430,7 +1430,7 @@ msgstr "Medailles om te behalen"
 msgid "Medium"
 msgstr "Gemiddeld"
 
-#: views/home_saros.php:201
+#: views/home_saros.php:221
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
