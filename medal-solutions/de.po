@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 21:50+0000\n"
+"PO-Revision-Date: 2026-12-07 19:58+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/de/>\n"
@@ -1430,8 +1430,7 @@ msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
 msgstr ""
 "Erziele eine vollständige perfekte Combo (PFC) auf einer beliebigen Beatmap, "
-"aber mache einen Fehltreffer (Miss) beim allerersten oder allerletzten Combo-"
-"Treffer."
+"aber verfehle (Miss) den allerersten oder allerletzten Combo-Treffer."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1479,7 +1478,7 @@ msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
 msgstr ""
-"Schließe <i>LeaF - Evanescent</i> unter Verwenndung der unten genannten Mods "
+"Schließe <i>LeaF - Evanescent</i> unter Verwendung der unten genannten Mods "
 "ab. NF und andere Mods zur Verringerung des Schwierigkeitsgrads sind erlaubt."
 
 #. Realtor Extraordinaire
@@ -1505,6 +1504,8 @@ msgstr ""
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
 msgstr ""
+"Absolviere (Pass) <i>Traktion - The Near Distant Future</i> mit einer "
+"Genauigkeit von 85%+."
 
 #. Meticulous
 msgctxt "medal 157"
@@ -1512,6 +1513,9 @@ msgid ""
 "Pass any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap im Schwierigkeitsbereich <star-"
+"rating>3+</star-rating> (nach Verwendung von Mods) unter Verwendung der "
+"unten genannten Mods."
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1520,6 +1524,11 @@ msgid ""
 "<solution-note advice>Using other mods (e.g. HDHR) is allowed.</solution-"
 "note>"
 msgstr ""
+"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
+"mit CS7.8+ (nach Verwendung von Mods), unter Verwendung der unten genannten "
+"Mods.\n"
+"<solution-note advice>Die Verwendung andere Mods (z.B. HDHR) ist erlaubt"
+".</solution-note>"
 
 #. Equilibrium
 msgctxt "medal 159"
@@ -1527,6 +1536,8 @@ msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
 msgstr ""
+"Erziele auf einer beliebigen Beatmap einen Score, bei dem du gleich viele "
+"300er, 100er und 50er erreichst; Davon jeweils mindests 15."
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1535,6 +1546,11 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap im Schwierigkeitsbereich <star-"
+"rating>4+</star-rating> (nach Verwendung von Mods) unter Verwendung der "
+"unten genannten Mods.\n"
+"<solution-note advice>DT und NC können beliebig gegeneinander ausgetauscht "
+"werden.</solution-note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1546,11 +1562,19 @@ msgid ""
 "requirement; check Bathbot / osu!api or the map's .osu file to find the "
 "\"AR\" of the map you are trying to play.</solution-note>"
 msgstr ""
+"Erzie1e eine Combon von 1.337 auf einer beliebigen Beatmap die mindestens "
+"3.5*, AR8 und OD8 <b>VOR</b> Verwendung von Mods hat sowie mindestens 1.500 "
+"als maximale Combo hat.\n"
+"\n"
+"<solution-note>Wenn du Taiko oder Mania spielst, ist die Annäherungsrate (AR)"
+" der Map trotzdem eine Voraussetzung. Überprüfe den Bathbot, die osu!api "
+"oder die .osu-Datei der Beatmap, um den AR-Wert der Beatmap herauszufinden, "
+"die du spielen möchtest.</solution-note>"
 
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Erziele 50 x 50'er auf einer beliebigen Beatmap."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1560,21 +1584,33 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) auf <i>cYsmix - Classic "
+"Pursuit</i> im Schwierigkeitsbereich <star-rating>2,5</star-rating> (nach "
+"Verwendung von Mods) unter Verwendung der unten genannten Mods.\n"
+"<solution-note>DT undNC können beliebig gegeneinander ausgetauscht werden "
+"und die Verwendung weiterer Mods zusätzlich DT/NC (z.B. HDSDDT, SDNCHR) ist "
+"erlaubt.</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
 msgstr ""
+"Erziele 151 maximale Combo und 95%+ Genauigkeit auf <i>S3RL - Pika Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) im Schwierigkeitsbereich "
+"<star-rating>4+</star-rating> (nach Verwendung von Mods) auf einer "
+"beliebigen Beatmap unter Verwendung der unten genannten Mods."
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
 msgstr ""
+"Absolviere (Pass) <i>Helblinde - The Solace of Oblivion</i> mit einer "
+"Genauigkeit von 70%+."
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1585,6 +1621,13 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
+"Absolviere (Pass) einen beliebigen Schwierigkeitsgrad von <i>cYsmix - "
+"Moonlight Sonata</i> im Bereich <star-rating>3+</star-rating> (nach "
+"Verwendung von Mods), unter Verwendung aller 4 unten genannten Mods.\n"
+"<solution-note>Du kannst jedes der gelistete Beatmap-Sets spielen.</solution-"
+"note>\n"
+"<stable-difference>In osu! stable benötigst du nur 3 beliebige Mods von den "
+"4 genannten.</stable-difference>"
 
 #. Too Fast, Too Furious
 msgctxt "medal 175"
@@ -1592,6 +1635,8 @@ msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
 "below. HD can be used."
 msgstr ""
+"Absolviere (Pass) einen beliebigen Schwierigkeitsgrad von<i>cYsmix - Fright "
+"March</i>, mit einem der unten genannten Mods. HD kann verwendet werden."
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -1604,6 +1649,14 @@ msgid ""
 "beatmapset BPM and the beatmap BPM are different, the medal may seem to not "
 "work.</solution-note>"
 msgstr ""
+"Erziele einen Score, bei dem deine maximale Combo ein Teiler des BPM-Werts "
+"der Map ist..\n"
+"<solution-note>Deine Combo can beispielsweise genau gleich wie die BPM sein, "
+"oder die Hälfte davon, oder 1/4 davon etc.</solution-note>\n"
+"<solution-note extra>Für diese Medaille wird der BPM-Wert des gesamten "
+"Beatmapsets verwendet und nicht der BPM-Wert der einzelnen Beatmap. Bei sehr "
+"seltenen Beatmaps, bei denen sich diese beiden BPM-Werte unterscheiden, kann "
+"es passieren, dass die Medaille nicht freigeschaltet wird.</solution-note>"
 
 #. Overconfident
 msgctxt "medal 177"
@@ -1611,11 +1664,16 @@ msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit <65% Genauigkeit unter "
+"Verwendung beliebiger Mods zur Erhöhung des Schwierigkeitsgrads (HD, HR, DT, "
+"NC, und/oder FL)."
 
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
 msgstr ""
+"Absolviere (Pass) eine beliebige Beatmap mit einer Genauigkeit von 65% oder "
+"niedriger unter Verwendung der unten genannten Mods."
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1670,7 +1728,7 @@ msgstr ""
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "Erziele ein SS auf <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
 msgctxt "medal 193"
