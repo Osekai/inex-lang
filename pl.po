@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 12:36+0000\n"
-"Last-Translator: axermnok <miyobit@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 14:36+0000\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -286,7 +286,7 @@ msgstr "Globalnie <0/>"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% Medali"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
@@ -495,7 +495,7 @@ msgstr "grafika autorstwa {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "Na szczycie."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
@@ -948,7 +948,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Tryb gry"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -1020,7 +1020,7 @@ msgstr "Zrozumiano"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Mój pierwszy wynik 727pp!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
