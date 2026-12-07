@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-07 23:23+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -494,7 +494,7 @@ msgstr "Bannières"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "Upvotes des suggestions de beatmap"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
@@ -1202,7 +1202,7 @@ msgstr "Liez votre compte pour être crédité pour vos traductions"
 
 #: frontend/src/js/layout/navbar.js:137
 msgid "Link Weblate"
-msgstr ""
+msgstr "Lier Weblate"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "Linked to {username}"
@@ -1730,7 +1730,7 @@ msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
-msgstr ""
+msgstr "Liens de profil"
 
 #: views/404.php:48
 msgid "profiles"
@@ -1952,7 +1952,7 @@ msgstr "paramètres"
 
 #: templates/page.php:29 templates/page.php:151
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
@@ -2146,6 +2146,8 @@ msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"À l’origine, ce client se mettait à jour automatiquement. Nous avons "
+"appliqué un fichier _staging pour l’empêcher."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
@@ -2220,7 +2222,7 @@ msgstr "oh ho, on dirait que vous vous êtes perdu !"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Inconnu"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
@@ -2244,7 +2246,7 @@ msgstr "Non classé"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Upvotes"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
@@ -2440,7 +2442,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:113
 msgid "Weblate account"
-msgstr ""
+msgstr "Compte Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2497,7 +2499,7 @@ msgstr "Où aller lorsqu'on clique sur un profil ?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Où se diriger en ouvrant le lien d'un joueur"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2513,7 +2515,7 @@ msgstr "dans quoi avez-vous mis les pieds ?"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "Dans le pire des cas, vous serez traité <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
@@ -2541,7 +2543,7 @@ msgstr "Vous n'avez pas encore cette médaille."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Vous n’avez aucune notification !"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
