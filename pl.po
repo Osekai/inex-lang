@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:30+0000\n"
+"PO-Revision-Date: 2026-12-07 23:52+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
-"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/"
-">\n"
+"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
+"\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -832,10 +832,8 @@ msgstr ""
 "poniżej i powróć na właściwą drogę."
 
 #: views/home_saros.php:185
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Starzy donatorzy"
+msgstr "Donatorzy"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
