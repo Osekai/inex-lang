@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-07 12:36+0000\n"
-"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
+"Last-Translator: axermnok <miyobit@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -545,7 +545,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "Zgłoszenie o błędzie wysłane!"
 
 #: views/home.php:192
 msgid "Bugs?"
@@ -557,7 +557,7 @@ msgstr "Nie można znaleźć tego medalu!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr ""
+msgstr "Nie można znaleźć tej wersji!"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -574,7 +574,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr ""
+msgstr "Anuluj"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
@@ -924,19 +924,19 @@ msgstr ""
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "pierwszy raz osiągnięto <0>2 lata temu</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr "Najpierw zdobyte przez"
+msgstr "Pierwszy raz zdobyte przez"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr "najpierw osiągnięto {awardedDate}"
+msgstr "Pierwszy raz osiągnięto {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Pierwszy raz osiągnięto {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -1050,7 +1050,7 @@ msgstr "Cześć! Chcesz się ze mną skontaktować?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Schowaj Osiągnięte"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1226,11 +1226,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Zaloguj się"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Zaloguj Się"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
@@ -1262,16 +1262,16 @@ msgstr ""
 
 #: templates/page.php:199
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Zaloguj się za pomocą osu!"
 
 #: templates/page.php:196
 msgid "Log Out"
-msgstr "Wyloguj"
+msgstr "Wyloguj Się"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "mapy loved"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
@@ -1321,7 +1321,7 @@ msgstr "Zdobycia medalu"
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Historia Medali"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
@@ -1383,7 +1383,7 @@ msgstr ""
 
 #: views/archive.php:110
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Najczęściej pobierane"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1544,7 +1544,7 @@ msgstr "upsi, ta strona nie istnieje >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "albo kliknij tutaj, żeby przesłać plik"
 
 #: views/medals.php:248
 msgid ""
@@ -1624,7 +1624,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Wybierz ulubiony medal"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -1632,7 +1632,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Wybierz swój ulubiony medal"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
@@ -1696,7 +1696,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "Priorytet"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
@@ -1827,7 +1827,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Odpowiedzi"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
@@ -1874,19 +1874,19 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Zapisz"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "Zapisano twój baner!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "Zapisano zmiany!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:225
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Zrzut ekranu {screenshotNumber}"
 
 #: views/archive.php:50 views/medals.php:32
 msgid "search"
