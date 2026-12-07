@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-07 23:43+0000\n"
 "Last-Translator: Eto <mack.jpop@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -2003,11 +2003,11 @@ msgstr "Personal"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "precisión con desviación estándar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "nivel con desviación estándar"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
