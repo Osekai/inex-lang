@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:51+0000\n"
+"PO-Revision-Date: 2026-12-07 23:23+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -537,24 +537,29 @@ msgstr ""
 "edildiğine göz at!"
 
 #: views/profiles_home.php:11
+#, fuzzy
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Her osu! oyuncusunun istatistiklerini, madalyalarını, hedeflerini, zaman "
+"çizelgelerini ve daha fazlasını içeren Osekai profillerine göz at!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"{username} kullanıcısının istatistiklerini, madalyalarını, hedeflerini, "
+"zaman çizelgesini ve daha fazlasını içeren Osekai profil sayfasına göz at!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "En iyi skorlarını kontrol ediyoruz..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "En kötü skorlarını kontrol ediyoruz..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -562,21 +567,21 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Hangi bilgilerin iletildiğini öğrenmek için buraya tıkla."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "kapat"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "Kapat"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Kulüp"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -584,40 +589,40 @@ msgstr ""
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "Yakında!"
 
 #: views/archive.php:184 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "Yorumlar"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "Topluluk Kuralları"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Sıkı"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Tamamlandı"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Tamamlandı <0>{time}<0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Onayla"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "Bize Ulaş"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Devam et"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
@@ -625,31 +630,31 @@ msgstr ""
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "kopyalandı!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Kopyala"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Bağlantıyı Kopyala"
 
 #: views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Temel Katkıda Bulunanlar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "Ülke"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "Ülke <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Ülke Sıralaması"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -662,27 +667,27 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Kritik"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Seçildi"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Tarih"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Elde Edilme Tarihi"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Yayınlanma Tarihi"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Varsayılan"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -694,11 +699,11 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Sil"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Hedefi sil"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -706,7 +711,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Hedefi silelim mi?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -715,19 +720,19 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Siliniyor"
 
 #: views/archive.php:195
 msgid "Description"
-msgstr ""
+msgstr "Açıklama"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "İptal et"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Değişiklikleri iptal edelim mi?"
 
 #: views/404.php:28
 msgid ""
@@ -737,28 +742,28 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Tamamlandı"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "İndir"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Osekai Sunucularından İndir"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "İndirme Bağlantısı"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "indirmeler"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Görseli buraya sürükle"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
@@ -766,7 +771,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Düzenle"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
@@ -774,15 +779,15 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Hata raporu gönderirken hata oluştu"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Bütün madalyalar kazanıldı!"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "INEX'i keşfet"
 
 #: views/home.php:44
 msgid ""
@@ -792,11 +797,11 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Osu! sıralamalarını keşfet"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "2007'den bugüne kadar osu! versiyonlarını içeren arşivimize göz at!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -810,27 +815,27 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Osu!'nun rozetlerine göz at"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Madalyalara göz at"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Ek Bilgi"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Favori Madalya"
 
 #: templates/page.php:111
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Özellik talebi / Diğer geri bildirimler"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Geri bildirim iletildi!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -838,19 +843,19 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filtre"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Profil Ara"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Senin için en uyumlusunu arıyoruz..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "En sevmediğin madalyaları arıyoruz..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
@@ -858,7 +863,7 @@ msgstr ""
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "İlk elde eden kişi"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
@@ -870,11 +875,12 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Bizi takip et!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
+#, fuzzy
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Eğlence bekliyor!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
@@ -882,7 +888,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "İlk önce 60 madalya topla, sonra sana göstereceklerimiz olacak!"
 
 #: views/home.php:61
 msgid ""
@@ -892,23 +898,23 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Geri bildirim ver"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "{readableType} hakkında geri bildirim ver"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Küresel <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Küresel Sıralama"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Hedefler"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -920,17 +926,19 @@ msgstr ""
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Bizde olmayan bir versiyona mı sahipsin? Ozaman bize yolla!"
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Eski bir osu! versiyonunamı sahipsin?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Bizde olmayan bir osu! versiyonuna mı sahipsin? Bize bir link at da bakalım. "
+"Lütfen nerden olduğu hakkında olabildiği kadar bilgi dahil et!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
@@ -940,19 +948,19 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Anlaşıldı"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "İlk 727pp'lik oyunumu gerçekleştirdim!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Grafik"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Grup"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
@@ -963,14 +971,16 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Lütfen osu!'nun tarihini canlı tutmamıza yardım et. Eğer elinde bizde "
+"olmayan bir versiyon varsa onu bize ulaştır!"
 
 #: templates/page.php:109
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Osekai'yi daha iyi hale getirmemiz için bize yardım et"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Selam! İrtibata geçmek mi istiyorsun?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -979,34 +989,38 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Yüksek"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "ana sayfa"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Bu senin için ne kadar önemli?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Nasıl yardımcı olunur"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "{readableType} kullanma tecrübeniz nasıldı?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Nerede olduğunu anlamak için elimden geleni yapıyorum ama hiçbir fikrim "
+"yok..."
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Eğer bir hata ile karşılaşırsanız <0>https://github.com/osekai/inex/issues</"
+"0>! bağlantısından github depomuza rapor gönderin!"
 
 #: views/home.php:191
 msgid ""
@@ -1014,10 +1028,13 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Katkıda bulunmak istiyorsanız <0>https://github.com/osekai/inex</0> "
+"bağlantısından Github depomuza veya <1>discord.gg/zJY3W5smpU</1> "
+"bağlantısından geliştirici Discord sunucumuza göz atabilirsiniz"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Önemli"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
@@ -1026,35 +1043,35 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Bilgiler, hata raporları ile gönderildi"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Görünüşe göre var olmayan bir sayfaya denk geldin!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Temelli yok olacak."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Osekai'ye Katıldı"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Osu!'ya Katıldı"
 
 #: views/archive.php:163
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "Bir ekran görüntüsüne atla"
 
 #: templates/page.php:87
 msgid "language"
-msgstr ""
+msgstr "dil"
 
 #: templates/page.php:93
 msgid "Language"
-msgstr ""
+msgstr "Dil"
 
 #: frontend/src/js/layout/navbar.js:212
 msgid "Last processed"
@@ -1066,74 +1083,77 @@ msgstr ""
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Liderlik Tablosu"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Bir yorum bırak"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Bir yanıt bırak"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Eski Bağışçılar"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "hadi seni eve geri götürelim... yada başka bir yere, nası istersen:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
+"Hadi aşağıda önerdiğimiz sayfalarla seni yeniden doğru rotaya yönlendirelim."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "hadi seni doğru yola yönlendirelim!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "hadi seni doğru yola yönlendirelim."
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
-msgstr ""
+msgstr "Umudunu hemen yitirme, altta önerdiğimiz sayfalara bir göz at."
 
 #: views/404.php:29
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"Aman sinirin bozulmasın. Aşağıdaki diğer sayfalarımıza bir göz at; belki "
+"aradığın şeyi bulabiliriz."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Seviye"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Lisanslar"
 
 #: frontend/src/js/layout/navbar.js:136
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Çevirilerin için öne çıkmak üzere bağla"
 
 #: frontend/src/js/layout/navbar.js:137
 msgid "Link Weblate"
-msgstr ""
+msgstr "Weblate'i bağla"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "Linked to {username}"
-msgstr ""
+msgstr "{username} adına bağlandı"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Daha fazla"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
@@ -1141,35 +1161,35 @@ msgstr ""
 
 #: views/archive.php:185 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "yükleniyor"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Editör yükleniyor"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Editör yükleniyor..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "Yükleniyor..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Oturum aç"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Oturum aç"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Madalya önerileri almak için oturum aç!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Bu madalyaya sahip olup olmadığını öğrenmek için oturum aç!"
 
 #: views/archive.php:120
 msgid "Log in to submit a version"
@@ -2340,7 +2360,7 @@ msgstr ""
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr "Yeni Osekai'ya hoş geldiniz!"
+msgstr "Yeni Osekai'ye hoş geldiniz!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
@@ -2425,9 +2445,8 @@ msgid ""
 msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
-#, fuzzy
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr "Henüz bir biyografi yazmadınız, eklemek için düzenle'ye tıklayınız!"
+msgstr "Henüz bir biyografi yazmadınız, eklemek için \"düzenle\"ye tıklayınız!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
@@ -2435,7 +2454,7 @@ msgstr "Bu sıralamayı görmeniz için oturum açmanız gerekiyor!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "Kaybolmuş gibi görünüyorsun!"
 
 #: frontend/src/js/layout/navbar.js:247
 #, fuzzy
