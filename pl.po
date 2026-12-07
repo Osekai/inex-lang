@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 10:36+0000\n"
+"PO-Revision-Date: 2026-12-07 12:36+0000\n"
 "Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -46,6 +46,8 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {zdobądź <0>#</0> odznakę} few {zdobądź <0>#</0> odznaki}"
+" many {zdobądź <0>#</0> odznak} other {zdobądź <0>#</0> odznaki}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -59,6 +61,8 @@ msgstr ""
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# dzień po wydaniu)} few {(# dni po wydaniu)} many {(# "
+"dni po wydaniu)} other {(# dnia po wydaniu)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
@@ -97,22 +101,30 @@ msgstr ""
 #: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
 msgstr ""
+"{mapsCount, plural, one {# mapa} few {# mapy} many {# map} other {# mapy}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
 msgstr ""
+"{medalCount, plural, one {# medal} few {# medale} many {# medali} other {# "
+"medalu}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medal</0> ({percentage}%)} few {<0># medale</"
+"0> ({percentage}%)} many {<0># medali</0> ({percentage}%)} other {<0># "
+"medalu</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
+"{medalCount, plural, one {<0>#</0> nowy medal} few {<0>#</0> nowe medale} "
+"many {<0>#</0> nowych medali} other {<0>#</0> nowego medalu}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
@@ -131,12 +143,18 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {# medal do dołączenia do klubu {clubRank}%!} few {#"
+" medale do dołączenia do klubu {clubRank}%!} many {# medali do dołączenia do "
+"klubu {clubRank}%!} other {# medalu do dołączenia do klubu {clubRank}%!}}"
 
 #: frontend/src/js/views/profiles.js:424
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> medal do <1/> <2/>} few {<0>#</0> medale "
+"do <1/> <2/>} many {<0>#</0> medali do <1/> <2/>} other {<0>#</0> medalu do <"
+"1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
@@ -155,18 +173,29 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
 msgstr ""
+"{rankedCount, plural, one {# rankingowa mapa} few {# rankingowe mapy} one {# "
+"rankingowych map} other {# rankingowej mapy}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Nie zdobyto medali, w czasie gdy # nowa seria "
+"medali została wydana} few {Nie zdobyto medali, w czasie gdy # nowe serie "
+"medali zostały wydane} many {Nie zdobyto medali, w czasie gdy # nowych serii "
+"medali zostało wydanych} other {Nie zdobyto medali, w czasie gdy # nowej "
+"serii medali została wydana}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {osiągnięto <0>{achieved}</0> z <1>#</1> medali} "
+"few {osiągnięto <0>{achieved}</0> z <1>#</1> medali} many {osiągnięto "
+"<0>{achieved}</0> z <1>#</1> medali} other {osiągnięto <0>{achieved}</0> z "
+"<1>#</1> medali}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -185,6 +214,8 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr ""
+"{subscriberCount, plural, one {# obserwujący} few {# obserwujących} many {# "
+"obserwujących} other {# obserwującego}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
@@ -199,12 +230,18 @@ msgstr ""
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
 msgstr ""
+"{userCount, plural, one {# użytkownik} few {# użytkowników} many {# "
+"użytkowników} other {# użytkownika}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage}%</0> użytkowników · # użytkownik} "
+"few {<0>{percentage}%</0> użytkowników · # użytkowników} many "
+"{<0>{percentage}%</0> użytkowników · # użytkowników} other "
+"{<0>{percentage}%</0> użytkowników · # użytkownika}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
