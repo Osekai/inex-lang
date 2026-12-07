@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:52+0000\n"
+"PO-Revision-Date: 2026-12-08 00:04+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -460,6 +460,9 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"И вот мы подошли к тому моменту, когда вы заглянули на нашу главную! Мы "
+"надеемся что вам понравится пользоваться нашим сайтом, впереди нас ждёт ещё "
+"множество новых и замечательных вещей!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -628,6 +631,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Загляните на наш <0>Github</0> или присоединитесь к нашему Discord-серверу "
+"по обсуждению разработки <1>здесь</1>!"
 
 #: views/profiles.php:22
 msgid ""
@@ -729,10 +734,8 @@ msgid "Core Contributors"
 msgstr "Основные участники"
 
 #: views/home_saros.php:153
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Присоединился к Osekai"
+msgstr "Основная команда Osekai"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -826,7 +829,7 @@ msgstr "Отменить внесённые изменения?"
 
 #: views/home_saros.php:146
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Не умеете писать код?"
 
 #: views/404.php:28
 msgid ""
@@ -961,6 +964,9 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Наконец, в 2024 началась разработка последней версии, «Inex», при этом Tanza "
+"возглавлял большую часть разработки и дизайна, и лишь в конце 2026 все "
+"приложения были портированы!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -999,6 +1005,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Затем, после масштабной переработки сайта «Eclipse», появились Osekai "
+"Profiles, а позже - ещё и Snapshots и Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1742,10 +1750,8 @@ msgid "Our Future & How to help!"
 msgstr "Наше будущее и как нам помочь!"
 
 #: views/home_saros.php:136
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "Наша команда"
+msgstr "Наше прошлое"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -2617,10 +2623,8 @@ msgid "Welcome to Goals"
 msgstr "Добро пожаловать в «Цели»"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Добро пожаловать в новый Osekai!"
+msgstr "Добро пожаловать в Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
