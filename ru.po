@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 10:36+0000\n"
+"PO-Revision-Date: 2026-12-07 14:36+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -452,7 +452,7 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
-"Полный анализ вашего профиля osu!, с медалями, временной шкалой, целями и "
+"Полный анализ вашего профиля в osu!, с медалями, временной шкалой, целями и "
 "прочим - теперь на INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
@@ -507,7 +507,7 @@ msgstr "арт от {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr "На вершине."
+msgstr "Лучше всех."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
@@ -618,7 +618,7 @@ msgid ""
 "more, for every single osu! user!"
 msgstr ""
 "Загляните в Osekai Profiles! Здесь вы найдёте статистику, медали, цели, "
-"временную шкалу и многое другое для каждого игрока osu!"
+"временную шкалу и многое другое для каждого игрока в osu!"
 
 #: views/profiles.php:22
 msgid ""
@@ -900,7 +900,7 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr "Изучить награды osu!"
+msgstr "Изучить награды в osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
@@ -924,7 +924,7 @@ msgstr "Отзыв отправлен!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr "Сначала с наименьшим количеством игроков"
+msgstr "Сначала редкие"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -1411,7 +1411,7 @@ msgstr "Подробнее"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr "Сначала частые"
+msgstr "Сначала распространённые"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
@@ -1419,7 +1419,7 @@ msgstr "Самые скачиваемые"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr "Сначала с наибольшим количеством игроков"
+msgstr "Сначала распространённые"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
@@ -1616,7 +1616,7 @@ msgstr ""
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr "Osekai Rankings • Лучший альтернативный рейтинг для osu!"
+msgstr "Osekai Rankings • Лучшие альтернативные рейтинги для osu!"
 
 #: views/rankings_home.php:14
 msgid ""
@@ -1838,7 +1838,7 @@ msgstr "дата выхода"
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr "Дата Релиза"
+msgstr "Дата выхода"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
@@ -2402,7 +2402,7 @@ msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
-"Мы постепенно обновляем данные osu! для всех, начиная с лучших игроков. "
+"Мы постепенно обновляем данные из osu! для всех, начиная с лучших игроков. "
 "Здесь показывается, когда наступит ваша очередь. Изменения могут "
 "отобразиться через несколько часов."
 
@@ -2536,8 +2536,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Вы можете использовать это для добавления недостающих наград в раздел "
-"«Награды» или для повышения точности наших данных!"
+"Вы можете сделать это для добавления недостающих наград в раздел «Награды» "
+"или для повышения точности наших данных!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
@@ -2589,7 +2589,7 @@ msgstr "Вы не находитесь в очереди."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr "Ваша {goalValue} {typeName} цель будет удалена."
+msgstr "Ваша цель {goalValue} {typeName} будет удалена."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
