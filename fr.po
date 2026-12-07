@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 18:36+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-07 19:58+0000\n"
+"Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
 "Language: fr\n"
@@ -917,7 +917,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr "Suivez nous !"
+msgstr "Suivez-nous !"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1876,7 +1876,7 @@ msgstr ""
 
 #: views/archive.php:50 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "rechercher"
 
 #: views/rankings.php:77
 msgid "Search"
@@ -2230,7 +2230,7 @@ msgstr "Nom d'utilisateur"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Nom d'utilisateur ou ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
