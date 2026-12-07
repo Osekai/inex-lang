@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 23:43+0000\n"
+"PO-Revision-Date: 2026-12-08 00:04+0000\n"
 "Last-Translator: lalalalalala <sgabuzzino104@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/it/>\n"
@@ -398,6 +398,12 @@ msgid ""
 "beatmap page.\n"
 "<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
 msgstr ""
+"PFC una mappa qualsiasi con un tempo di gioco di almeno 8:41 (prima di "
+"applicare mod).\n"
+"<solution-note>Fai attenzione a controllare il tempo di gioco, non la durata "
+"totale! Puoi vedere il tempo di gioco soffermandoti sulla durata totale "
+"nella pagina della beatmap.\n"
+"<br>(Si, è di 8:41, non ne sappiamo il motivo lol)</solution-note>"
 
 #. Jack of All Trades
 msgctxt "medal 45"
@@ -407,6 +413,10 @@ msgid ""
 "<br><solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
+"Raggiungi oltre 5,000 partite su ogni modalità di gioco (Standard / Taiko / "
+"Mania / Catch the Beat).\n"
+"<br><solution-note>Il tuo profilo sul sito di osu! ti mostrerà quante "
+"partite hai fatto finora.</solution-note>"
 
 #. 40,000 Keys
 msgctxt "medal 46"
@@ -414,6 +424,8 @@ msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"raggiungi 40,000 note colpite. Il tuo profilo sul sito di osu! ti mostrerà "
+"quante note hai colpito finora."
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -421,6 +433,8 @@ msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"raggiungi 400,000 note colpite. Il tuo profilo sul sito di osu! ti mostrerà "
+"quante note hai colpito finora."
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -428,31 +442,41 @@ msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"raggiungi 4,000,000 note colpite. Il tuo profilo sul sito di osu! ti "
+"mostrerà quante note hai colpito finora."
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
+"Raggiungi la posizione 50,000 nella classifica dei pp per una qualsiasi "
+"modalità di gioco."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
 msgstr ""
+"Raggiungi la posizione 10,000 nella classifica dei pp per una qualsiasi "
+"modalità di gioco."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
 msgstr ""
+"Raggiungi la posizione 5,000 nella classifica dei pp per una qualsiasi "
+"modalità di gioco."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr ""
+"Raggiungi la posizione 1,000 nella classifica dei pp per una qualsiasi "
+"modalità di gioco."
 
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "Passa una qualsiasi mappa Classificata di mania con 100 combo o più."
 
 #. Rising Star
 msgctxt "medal 55"
