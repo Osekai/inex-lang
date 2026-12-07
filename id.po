@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 06:36+0000\n"
-"Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 21:51+0000\n"
+"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -1191,15 +1191,15 @@ msgstr "Lisensi"
 
 #: frontend/src/js/layout/navbar.js:136
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Hubungkan untuk mendapatkan kredit atas terjemahanmu"
 
 #: frontend/src/js/layout/navbar.js:137
 msgid "Link Weblate"
-msgstr ""
+msgstr "Hubungkan Weblate"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Terhubung dengan {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1952,10 +1952,8 @@ msgid "Show All"
 msgstr "Tampilkan semua"
 
 #: frontend/src/js/layout/navbar.js:297
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "Eksperimental"
+msgstr "Perlihatkan eksperimental"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2233,7 +2231,7 @@ msgstr "Pengguna tidak diketahui"
 
 #: frontend/src/js/layout/navbar.js:145
 msgid "Unlink"
-msgstr ""
+msgstr "Lepaskan"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2440,7 +2438,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:113
 msgid "Weblate account"
-msgstr ""
+msgstr "Akun Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
