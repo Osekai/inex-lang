@@ -1,15 +1,20 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-07 21:22+0000\n"
+"Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
+"Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
+"eo/>\n"
 "Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: views/badges.php:15
 msgid ", +{count} more"
-msgstr ""
+msgstr ", +{count} pliaj"
 
 #: views/licences.php:53
 msgid "(license text not found)"
@@ -2298,7 +2303,7 @@ msgstr ""
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Benvenon al la nova Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
