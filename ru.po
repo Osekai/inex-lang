@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 03:36+0000\n"
+"PO-Revision-Date: 2026-12-07 10:36+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1900,7 +1900,7 @@ msgstr "Сообщить об ошибке с {readableType}"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr "Сообщить об ошибках"
+msgstr "Сообщить об ошибке"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
@@ -1938,15 +1938,15 @@ msgstr "Поиск"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr "Найти награды"
+msgstr "Поиск по наградам"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr "Найти игрока..."
+msgstr "Поиск по игрокам..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr "Найти ваши медали..."
+msgstr "Поиск по вашим медалям..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
@@ -2026,22 +2026,22 @@ msgstr "Персонал"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr "разброс точности"
+msgstr "нормированная точность"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr "разброс уровня"
+msgstr "нормированный уровень"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr "разброс pp"
+msgstr "нормированные pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr "Разброс"
+msgstr "Нормировано"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2301,7 +2301,7 @@ msgstr "Игроки"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr "игроки отсортированные по точности - общей и её разбросу!"
+msgstr "игроки, отсортированные по точности - общей и нормированной!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
@@ -2313,23 +2313,23 @@ msgstr "игроки, отсортированные по количеству �
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr "игроки отсортированные по уровню - общему и его разбросу!"
+msgstr "игроки, отсортированные по уровню - общему и нормированному!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr "игроки отсортированные по картам"
+msgstr "игроки, отсортированные по картам"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr "игроки отсортированные по pp - общим и их разбросу!"
+msgstr "игроки, отсортированные по pp - общим и нормированным!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr "игроки отсортированные по просмотрам записей игр"
+msgstr "игроки, отсортированные по просмотрам записей игр"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr "игроки отсортированные по подписчикам"
+msgstr "игроки, отсортированные по подписчикам"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
