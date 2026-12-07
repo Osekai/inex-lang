@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 03:36+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 07:36+0000\n"
+"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1522,7 +1522,7 @@ msgstr ""
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "¡Parece que nos hemos perdido!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
@@ -1534,7 +1534,7 @@ msgstr "uups, ¡lugar equivocado!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "¡Uy! Eso no existe."
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
@@ -1594,7 +1594,7 @@ msgstr ""
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, lanzada el {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
