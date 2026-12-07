@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 19:58+0000\n"
-"Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-07 21:22+0000\n"
+"Last-Translator: Kevin Jansen <kevjacko52@googlemail.com>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/de/>\n"
 "Language: de\n"
@@ -1737,6 +1737,9 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Schließe <i>Cranky - T&J</i> mit 80%+ Genauigkeit ab.\n"
+"<stable-difference>In osu! stable, kannst du alle Ranglisten Key-Mods "
+"nutzen, nicht wie in osu! lazer.</stable-difference>"
 
 #. Any%
 msgctxt "medal 194"
@@ -1744,6 +1747,8 @@ msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
 msgstr ""
+"Schließe auf einen beliebigen Schwierigkeitsgrad<i>LukHash - GLITCH</i> ab, "
+"unter Verwendung der unten genannten Mods."
 
 #. Mirage
 msgctxt "medal 195"
@@ -1752,6 +1757,10 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) <i>Culprate - Relucent feat. "
+"ZES</i> ab.\n"
+"<stable-difference>In osu! stable, kannst du alle Ranglisten Key-Mods "
+"nutzen, nicht wie in osu! lazer.</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
@@ -1759,6 +1768,9 @@ msgid ""
 "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</"
 "i>, using the mods below."
 msgstr ""
+"Absolviere (Pass) mit <star-rating>4+</star-rating> auf dem "
+"Schwierigkeitsgrad <i>Phonetic - Journey</i>, unter Verwendung der unten "
+"aufgeführten Mods."
 
 #. Senseless
 msgctxt "medal 197"
@@ -1766,6 +1778,9 @@ msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i> that is <star-"
 "rating>4+</star-rating> (after mods), using the mod below."
 msgstr ""
+"Absolviere (Pass) einen beliebigen Schwierigkeitsgrad von <i>Gourski x "
+"Himmes - Silence</i> im Bereich <star-rating>4+</star-rating> (nach mods), "
+"unter Verwendung der unten genannten Mods."
 
 #. Aeon
 msgctxt "medal 199"
@@ -1774,6 +1789,9 @@ msgid ""
 "map must be <star-rating>4+</star-rating> and at least 3 minutes long (after "
 "mods)."
 msgstr ""
+"Erziele eine vollständige perfekte Combo (PFC) <b> vor oder während </b> "
+"2011, nutze die unten genannten Mods. Die Map muss <star-rating>4+</star-"
+"rating> und mindestens 3 Minuten lang sein (nach Verwendung von Mods)."
 
 #. Upon The Wind
 msgctxt "medal 200"
@@ -1781,11 +1799,14 @@ msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
 "star-rating> (after mods), using the mod below."
 msgstr ""
+"Absolviere (Pass) eine beliebige Schwierigkeit von <i>Cranky - Hanaarashi</"
+"i> die <star-rating>4+</star-rating> ist (nach mods), unter Verwendung der "
+"untenstehenden Mods."
 
 #. Vantage
 msgctxt "medal 201"
 msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
-msgstr ""
+msgstr "Absolviere (Pass) <i>Culprate & Au5 - Impulse</i> mit 70%+ Genauigkeit."
 
 #. Quick Maths
 msgctxt "medal 202"
@@ -1793,12 +1814,16 @@ msgid ""
 "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable</"
 "i>."
 msgstr ""
+"Habe exakt 34 Fehler auf irgendeiner Schwierigkeit von <i>Function Phantom - "
+"Variable</i>."
 
 #. Efflorescence
 msgctxt "medal 204"
 msgid ""
 "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 msgstr ""
+"Absolviere (Pass) <i>sakuraburst - cherry blossoms explode across the dying "
+"horizon</i>."
 
 #. Summer 2018 Beatmap Spotlights
 msgctxt "medal 205"
@@ -1806,6 +1831,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Spiele alle Beatmaps im Beatmap-Paket. Jeder Spielmodus und jede Mod-"
+"Kombination funktionieren."
 
 #. Culprate
 msgctxt "medal 206"
@@ -1823,6 +1850,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Spiele alle Beatmaps im Beatmap-Paket. Jeder Spielmodus und jede Mod-"
+"Kombination funktionieren."
 
 #. HyuN
 msgctxt "medal 208"
@@ -1840,6 +1869,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Spiele alle Beatmaps im Beatmap-Paket. Jeder Spielmodus und jede Mod-"
+"Kombination funktionieren."
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
@@ -1847,6 +1878,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Spiele alle Beatmaps im Beatmap-Paket. Jeder Spielmodus und jede Mod-"
+"Kombination funktionieren."
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
@@ -1874,6 +1907,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Spiele alle Beatmaps im Beatmap-Paket. Jeder Spielmodus und jede Mod-"
+"Kombination funktionieren."
 
 #. Inundate
 msgctxt "medal 216"
@@ -1969,6 +2004,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Spiele alle Beatmaps im Beatmap-Paket. Jeder Spielmodus und jede Mod-"
+"Kombination funktionieren."
 
 #. Afterparty
 msgctxt "medal 229"
@@ -2096,6 +2133,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Spiele alle Beatmaps im Beatmap-Paket. Jeder Spielmodus und jede Mod-"
+"Kombination funktionieren."
 
 #. Event Horizon
 msgctxt "medal 242"
