@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 19:58+0000\n"
+"PO-Revision-Date: 2026-12-07 21:22+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -247,6 +247,9 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {archivage de <0>#</0> version d’osu! depuis "
+"{oldestYear}} other {archivage de <0>#</0> versions d’osu! depuis "
+"{oldestYear}}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -2513,7 +2516,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:147
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Vous êtes #{position} dans la file d’attente."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
