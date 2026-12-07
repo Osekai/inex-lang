@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 23:30+0000\n"
+"PO-Revision-Date: 2026-12-07 23:43+0000\n"
 "Last-Translator: lalalalalala <sgabuzzino104@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/it/>\n"
@@ -375,6 +375,8 @@ msgstr ""
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
 msgstr ""
+"Sii il primo a inviare un punteggio su una qualsiasi mappa Classificata o "
+"Qualificata."
 
 #. Obsessed
 msgctxt "medal 43"
@@ -383,6 +385,9 @@ msgid ""
 "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
 "count as a play.</solution-note>"
 msgstr ""
+"Riprova una mappa 100 o più volte e poi passala, tutto entro 24 ore.\n"
+"<br><solution-note>Ogni tentativo deve raggiungere almeno un punteggio di "
+"10,000 per essere contato come tentativo.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
