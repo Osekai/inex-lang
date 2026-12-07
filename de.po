@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 16:36+0000\n"
+"PO-Revision-Date: 2026-12-07 21:22+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
-"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/"
-">\n"
+"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
+"\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -833,12 +833,12 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
-"Erkunde interaktive Spieler-Ranglisten bzgl. Medaillen, Mapping, pp aller "
+"Erkunde interaktive Spieler-Ranglisten für Medaillen, Mapping, pp aller "
 "Spielmodi und mehr"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr "Erkunde die osu!-Ranglisten"
+msgstr "Erkunde die Ranglisten von osu!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
@@ -1951,8 +1951,6 @@ msgid "Show All"
 msgstr "Alle anzeigen"
 
 #: frontend/src/js/layout/navbar.js:197
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
 msgstr "Experimentell"
 
