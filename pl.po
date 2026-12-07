@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 22:23+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 10:36+0000\n"
+"Last-Translator: axermnok <miyobit@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -75,7 +75,7 @@ msgstr "{duration} temu"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} więcej"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
@@ -122,7 +122,7 @@ msgstr "{medalName} · Osiągnięto {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
-msgstr ""
+msgstr "{medalName} film"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
@@ -347,7 +347,7 @@ msgstr "Dodaj użytkownika"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "Dodaj kolejny"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
@@ -373,7 +373,7 @@ msgstr "Dodaj punkt na osi czasu"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Dodano Beatmapę!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
@@ -414,11 +414,11 @@ msgstr "archiwum"
 
 #: views/archive.php:53
 msgid "Archive Home"
-msgstr ""
+msgstr "Strona główna archiwum"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
 msgid "archived by"
-msgstr ""
+msgstr "zarchiwizowane przez"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
@@ -426,15 +426,15 @@ msgstr "zarchiwizowane przez {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 msgid "archived by <0/>"
-msgstr ""
+msgstr "zarchiwizowane przez <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "archiwizator nieznany"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "archiwizatory"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
@@ -464,11 +464,11 @@ msgstr ""
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "Powrót"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "Powrót do banerów"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
@@ -514,7 +514,7 @@ msgstr "Błędy?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "Nie można znaleźć tego medalu!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
@@ -547,7 +547,7 @@ msgstr "Zmień ulubiony medal"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "Zmień motyw"
 
 #: views/archive.php:188
 msgid "Changelog"
@@ -575,11 +575,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Sprawdzanie twoich najlepszych wyników..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Sprawdzanie twoich najgorszych wyników..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -678,11 +678,11 @@ msgstr "Ranking krajowy"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Utwórz baner"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Utwórz Baner"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -779,7 +779,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "pobrania"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
@@ -807,7 +807,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "Eksperymentalny"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -1427,7 +1427,7 @@ msgstr ""
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Nie jesteś zalogowany"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
@@ -1436,19 +1436,19 @@ msgstr ""
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Nic nie ma tutaj na razie"
 
 #: templates/page.php:123
 msgid "notifications"
-msgstr "Powiadomienia"
+msgstr "powiadomienia"
 
 #: templates/page.php:141
 msgid "Notifications"
-msgstr ""
+msgstr "Powiadomienia"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "o nie, ta strona nie istnieje!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
@@ -1464,7 +1464,7 @@ msgstr "Najstarsze najpierw"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "najstarsza wersja"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1481,7 +1481,7 @@ msgstr "na profilu {titlePossessive}"
 
 #: views/archive.php:122
 msgid "On This Day"
-msgstr ""
+msgstr "W tym dniu"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
@@ -1489,7 +1489,7 @@ msgstr ""
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "ups, ta strona nie istnieje!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
@@ -1497,11 +1497,11 @@ msgstr ""
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "ups! to nie istnieje!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "upsi, ta strona nie istnieje >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
