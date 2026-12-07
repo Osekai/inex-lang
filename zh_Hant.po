@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 14:36+0000\n"
+"PO-Revision-Date: 2026-12-07 16:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -686,19 +686,19 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "正在刪除"
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "捨棄"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "捨棄變更？"
 
 #: views/404.php:28
 msgid "Don't worry, we've got your back. Explore some of our popular sections below and find your way back on track."
@@ -706,7 +706,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "完成"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
@@ -752,7 +752,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "實驗性"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -772,7 +772,7 @@ msgstr ""
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "探索快照"
 
 #: views/home.php:36
 msgid "Explore solutions, leave comments, and suggest beatmaps on every medal across osu!, all in one place!"
@@ -789,7 +789,7 @@ msgstr "探索成就"
 #: frontend/src/js/views/medals/SolutionElements.js:62
 #: views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "額外資訊"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
@@ -1161,7 +1161,7 @@ msgstr "製圖者"
 #: frontend/src/js/views/rankings/RankingsUtils.js:32
 #: views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "圖譜集"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
@@ -1250,11 +1250,11 @@ msgstr ""
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "更多資訊"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "最常見優先"
 
 #: views/archive.php:110
 msgid "Most Downloaded"
@@ -1284,7 +1284,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "最新優先"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
@@ -1588,25 +1588,25 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "最稀有優先"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "最稀有的成就"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "最稀有的成就"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27
 #: views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "稀有度"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
-msgstr ""
+msgstr "原始連結"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
