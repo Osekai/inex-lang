@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 17:29+0000\n"
-"Last-Translator: Luong Xuan Phong <xuanphongofficial@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 16:36+0000\n"
+"Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
 "Language: vi\n"
@@ -1269,16 +1269,24 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"PFC bất kỳ map nào, phải đạt các điều kiện sau: Sử dụng DTHR; Ít nhất AR10, "
+"OD10, HP10 chỉ tính HR; Ít nhất 240BPM với DT\n"
+"<solution-note advice><b>ĐƯỢC PHÉP SỬ DỤNG thay đổi tốc độ DT</b> trên "
+"osu!lazer, miễn sao các điều kiện trên vẫn thỏa mãn sau khi bạn áp dụng thay "
+"đổi tốc độ.</solution-note>\n"
+"<solution-note>Beatmap bạn chọn cần ít nhất AR7.2, OD7.2, HP7.2, và ít nhất "
+"160BPM trước khi sử dụng mods. Bạn bắt buộc phải dùng các mods bên dưới, "
+"được phép sử dụng các mods khác như HD.</solution-note>"
 
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "PFC bất kỳ map nào, sử dụng các mods sau."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
-msgstr ""
+msgstr "\"PFC\" bất kỳ map nào, nhưng miss note cuối hoặc note đầu."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1286,11 +1294,13 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map bất kỳ có độ khó <star-rating>3+</star-rating> (sau khi xài mods), "
+"dùng mod bên dưới."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "PFC bất kỳ độ khó nào của map <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1298,6 +1308,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map bất kỳ có độ khó <star-rating>3+</star-rating> (sau khi xài mods), "
+"dùng mod bên dưới."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1306,6 +1318,9 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"PFC map bất kỳ có độ dài 30 giây hoặc ngắn hơn (sau khi xài mods), dùng mod "
+"bên dưới.\n"
+"<solution-note advice>Sử dụng DT hoặc NC đều được.</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1313,6 +1328,8 @@ msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
 msgstr ""
+"Qua <i>LeaF - Evanescent</i>, sử dụng các mods bên dưới. NF và các mods giảm "
+"độ khó khác đều được cho phép."
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
