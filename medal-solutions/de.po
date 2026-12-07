@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 21:22+0000\n"
+"PO-Revision-Date: 2026-12-07 21:35+0000\n"
 "Last-Translator: Kevin Jansen <kevjacko52@googlemail.com>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/de/>\n"
@@ -1914,6 +1914,8 @@ msgstr ""
 msgctxt "medal 216"
 msgid "Pass <i>tieff - Waterflow</i> with 85%+ accuracy, using the mod below."
 msgstr ""
+"Absolviere (Pass) <i>tieff - Waterflow</i> mit 85%+ Genauigkeit, unter "
+"Verwendung der unten stehenden Mods."
 
 #. Not Bluffing
 msgctxt "medal 217"
@@ -2142,6 +2144,8 @@ msgid ""
 "Pass any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Absolviere (Pass) eine beliebige gerankte <star-rating>9</star-rating> Map "
+"ab (nach mods) ohne verwendung von EZ/NF/HT mods."
 
 #. Chosen
 msgctxt "medal 243"
@@ -2149,6 +2153,9 @@ msgid ""
 "PFC any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erreiche eine vollständig perfekte Combo (PFC) einer beliebig gerankten "
+"<star-rating>9</star-rating> Map ab (nach mods) ohne verwendung von EZ/NF/HT "
+"mods."
 
 #. Phantasm
 msgctxt "medal 244"
@@ -2156,6 +2163,8 @@ msgid ""
 "Pass any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Absolviere (Pass) eine beliebige gerankte <star-rating>10</star-rating> Map "
+"ab (nach mods) ohne verwendung von EZ/NF/HT mods."
 
 #. Unfathomable
 msgctxt "medal 245"
@@ -2163,6 +2172,9 @@ msgid ""
 "PFC any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Erreiche eine vollständig perfekte Comobo (PFC) einer beliebig gerankten "
+"<star-rating>10</star-rating> Map ab (nach mods) ohne verwendung von EZ/NF/"
+"HT mods."
 
 #. Camellia I
 msgctxt "medal 246"
