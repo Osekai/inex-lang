@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-07 23:43+0000\n"
 "Last-Translator: lalalalalala <sgabuzzino104@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -31,7 +31,7 @@ msgstr "{badgeCount, plural, one {# distintivo} other {# distintivi}}"
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
-msgstr "{bannerName}scomparirà, tutti i link ad esso non funzioneranno più"
+msgstr "{bannerName}scomparirà, tutti i link ad esso non funzioneranno più."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
