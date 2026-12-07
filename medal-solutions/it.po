@@ -1,34 +1,40 @@
 msgid ""
 msgstr ""
+"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"Last-Translator: lalalalalala <sgabuzzino104@gmail.com>\n"
+"Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/it/>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Ottieni almeno 500 Combo in una qualsiasi beatmap con qualsiasi mod."
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Ottieni almeno 750 Combo in una qualsiasi beatmap con qualsiasi mod."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Ottieni almeno 1000 Combo in una qualsiasi beatmap con qualsiasi mod."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Ottieni almeno 2000 Combo in una qualsiasi beatmap con qualsiasi mod."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
-msgstr ""
+msgstr "PFC una qualsiasi difficoltà di<i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -36,6 +42,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Video Game Pack vol. 1\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
@@ -43,6 +51,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Rhythm Game Pack vol. 1\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -53,6 +63,11 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-"
 "luv-my-computer-friends.gif\">"
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Internet Pack vol. 1\" lmao. Puoi usare qualsiasi mod inclusa NF.\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
@@ -60,6 +75,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Anime Pack vol. 1\" uwu. Puoi usare qualsiasi mod inclusa NF."
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
@@ -67,6 +84,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Video Game Pack vol. 2\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
@@ -74,6 +93,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Anime Pack vol. 2\" <...<. Puoi usare qualsiasi mod inclusa NF."
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
@@ -81,6 +102,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Raccogli 20,000 frutti. Il tuo profilo sul sito di osu! ti mostrerà quanti "
+"frutti hai raccolto finora."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -91,6 +114,11 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Video Game Pack vol. 3\" <...<. Puoi usare qualsiasi mod inclusa NF.\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -99,6 +127,9 @@ msgid ""
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"Ottieni cinque gradi S (o SS) su mappe diverse in 24 ore.\n"
+"<solution-note advice>gradi S argentata (S+) e SS argentata (SS+), che sono "
+"ottenibili usando HD o FL, funzionano.</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -107,6 +138,10 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Ottieni un grado D con un punteggio di oltre 100,000, poi ottieni un grado A "
+"o superiore sulla stessa mappa entro 24 ore da quel punteggio.\n"
+"<solution-note advice>Mod di riduzione di difficoltà sono permesse"
+".</solution-note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -116,6 +151,10 @@ msgid ""
 "<stable-difference>In osu! stable, you need over 3,000,000 score.</stable-"
 "difference>"
 msgstr ""
+"Passa <i>Yoko Ishida - paraparaMAX I</i> con un punteggio di oltre 100,000.\n"
+"<solution-note advice>No-Fail <b>non</b> è permessa.</solution-note>\n"
+"<stable-difference>Su osu! stable, devi ottenere un punteggio di oltre "
+"3,000,000.</stable-difference>"
 
 #. Internet! Pack vol.2
 msgctxt "medal 18"
@@ -123,6 +162,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Internet Pack vol. 2\" roflcopter. Puoi usare qualsiasi mod inclusa NF."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -130,6 +171,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Rhythm Game Pack vol. 2\". Puoi usare qualsiasi mod inclusa NF."
 
 #. 5,000 Plays
 msgctxt "medal 20"
@@ -137,6 +180,8 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Gioca 5,000 partite. Il tuo profilo sul sito di osu! ti mostrerà quante "
+"partite hai fatto finora."
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -144,6 +189,8 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Gioca 15,000 partite. Il tuo profilo sul sito di osu! ti mostrerà quante "
+"partite hai fatto finora."
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -151,6 +198,8 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Gioca 25,000 partite. Il tuo profilo sul sito di osu! ti mostrerà quante "
+"partite hai fatto finora."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -158,6 +207,8 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Raccogli 200,000 frutti. Il tuo profilo sul sito di osu! ti mostrerà quanti "
+"frutti hai raccolto finora."
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
@@ -165,6 +216,8 @@ msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Raccogli 2,000,000 frutti. Il tuo profilo sul sito di osu! ti mostrerà "
+"quanti frutti hai raccolto finora."
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
@@ -172,6 +225,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 3\" ^_^. You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Anime Pack vol. 3\" ^_^. Puoi usare qualsiasi mod inclusa NF."
 
 #. Rhythm Game Pack vol.3
 msgctxt "medal 26"
@@ -179,6 +234,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 3\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Rhythm Game Pack vol. 3\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Internet! Pack vol.3
 msgctxt "medal 27"
@@ -186,6 +243,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 3\" XD. You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Internet Pack vol. 3\" XD. Puoi usare qualsiasi mod inclusa NF."
 
 #. 50,000 Plays
 msgctxt "medal 28"
@@ -193,6 +252,8 @@ msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Gioca 50,000 partite. Il tuo profilo sul sito di osu! ti mostrerà quante "
+"partite hai fatto finora."
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -200,6 +261,8 @@ msgid ""
 "Reach 30,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Raggiungi 30,000 colpi di tamburo. Il tuo profilo sul sito di osu! ti "
+"mostrerà quanti colpi di tamburo hai fatto finora."
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
@@ -207,6 +270,8 @@ msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Raggiungi 300,000 colpi di tamburo. Il tuo profilo sul sito di osu! ti "
+"mostrerà quanti colpi di tamburo hai fatto finora."
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
@@ -214,6 +279,8 @@ msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
 msgstr ""
+"Raggiungi 3,000,000 colpi di tamburo. Il tuo profilo sul sito di osu! ti "
+"mostrerà quanti colpi di tamburo hai fatto finora."
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
@@ -221,6 +288,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 4\" OwO. You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Anime Pack vol. 4\" OwO. Puoi usare qualsiasi mod inclusa NF."
 
 #. Rhythm Game Pack vol.4
 msgctxt "medal 35"
@@ -228,6 +297,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Rhythm Game Pack vol. 4\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Internet! Pack vol.4
 msgctxt "medal 36"
@@ -235,6 +306,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Internet Pack vol. 4\" Holy Guacamole. Puoi usare qualsiasi mod inclusa NF."
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
@@ -242,6 +315,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su qualsiasi difficoltà di ogni mappa nel beatmap pack "
+"\"Video Game Pack vol. 4\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -252,6 +327,11 @@ msgid ""
 "osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal "
 "beforehand.</stable-difference>"
 msgstr ""
+"Ottieni un grado D su una qualsiasi mappa con un punteggio di oltre 100,000. "
+"<br>Non puoi usare alcuna mod.\n"
+"<stable-difference>Su osu! stable, devi prima ottenere la medaglia<a href="
+"\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a"
+">.</stable-difference>"
 
 #. Challenge Accepted
 msgctxt "medal 39"
