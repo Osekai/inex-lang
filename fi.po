@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 19:36+0000\n"
+"PO-Revision-Date: 2026-12-07 07:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -494,7 +494,7 @@ msgstr "Bannerit"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "Rytmikarttasuositusten tykkäykset"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
@@ -634,11 +634,11 @@ msgstr "Kompakti"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Suoritettu"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Suoritettu <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -646,7 +646,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "Ota yhteyttä"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
