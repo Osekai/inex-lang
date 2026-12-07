@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
-"Last-Translator: axermnok <miyobit@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 23:30+0000\n"
+"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -1044,10 +1044,12 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Pomóż nam podtrzymać historię osu!. Jeśli posiadasz wersję, której jeszcze "
+"nie mamy, prześlij nam ją!"
 
 #: templates/page.php:109
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Pomóż nam ulepszyć Osekai"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1701,7 +1703,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "Poprzednia zarchiwizowana wersja: {previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
@@ -1803,7 +1805,7 @@ msgstr ""
 
 #: views/archive.php:131
 msgid "Recently Added"
-msgstr ""
+msgstr "Niedawno dodane"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
@@ -2138,6 +2140,8 @@ msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Ten klient pierwotnie aktualizował się automatycznie. Wprowadziliśmy plik "
+"typu _staging, aby temu zapobiec."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
