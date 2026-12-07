@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-07 23:23+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
+"Last-Translator: axermnok <miyobit@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -446,8 +446,8 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
-"Dokładne przyjrzenie się swojemu profilowi osu! profil, z medalami, linią "
-"czasową, celami i znacznie więcej - teraz na INEX!"
+"Dokładny wgląd na twój profil osu!, z medalami, osią czasu, celami i "
+"znacznie więcej - teraz na INEX!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -608,12 +608,16 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Zapoznaj się z profilami Osekai! Zawierają statystyki, medale, cele, oś "
+"czasu, oraz więcej dla każdego gracza osu!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Zobacz stronę profili Osekai gracza {username}! Zawiera statystyki, medale, "
+"cele, oś czasu, oraz więcej!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
@@ -660,7 +664,7 @@ msgstr "Komentarze"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr "Zasady społeczności"
+msgstr "Wytyczne społeczności"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
@@ -729,11 +733,11 @@ msgstr "Utwórz Baner"
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Krytyczny"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Obecnie zaznaczone"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -782,7 +786,7 @@ msgstr "Czy chcesz usunąć ten punkt na osi czasu?"
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Usuwanie"
 
 #: views/archive.php:195
 msgid "Description"
@@ -801,10 +805,12 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Nie martw się, możesz na nas liczyć. Zapoznaj się z popularnymi sekcjami "
+"poniżej i powróć na właściwą drogę."
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Zrobione"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
@@ -817,7 +823,7 @@ msgstr "Pobierz z serwerów Osekai"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Link do pobrania"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
@@ -825,7 +831,7 @@ msgstr "pobrania"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Przeciągnij zdjęcie tutaj"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
