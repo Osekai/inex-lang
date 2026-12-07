@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 03:36+0000\n"
+"PO-Revision-Date: 2026-12-07 18:36+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
@@ -566,6 +566,8 @@ msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
+"Découvrez tous les badges dans l’entièreté d’osu!, ainsi que les joueurs qui "
+"les possèdent et quand ils les ont obtenus !"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -805,7 +807,7 @@ msgstr "Éditer"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Éditer le point de chronologie"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -1097,7 +1099,7 @@ msgstr "Il semblerait que vous êtes tombé sur une page qui n'existe pas !"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Il sera supprimé pour de bon."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
@@ -1647,6 +1649,8 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Merci de ne pas spammer de nombreux utilisateurs ! Si vous avez beaucoup de "
+"personnes à ajouter, contactez-nous !"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
@@ -1686,7 +1690,7 @@ msgstr "Politique de confidentialité"
 
 #: templates/page.php:108
 msgid "process state"
-msgstr ""
+msgstr "état du traitement"
 
 #: views/profiles.php:80
 msgid "Profile"
@@ -1884,7 +1888,7 @@ msgstr ""
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "Rechercher un utilisateur..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
@@ -2396,7 +2400,7 @@ msgstr "Bon retour sur Osekai Medals !"
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Bienvenue sur"
 
 #: views/archive.php:91
 msgid "Welcome to <0/>"
@@ -2499,7 +2503,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr ""
-"Vous n'avez pas encore écrit de bio, cliquez sur éditer pour en ajouter une!"
+"Vous n'avez pas encore écrit de bio, cliquez sur éditer pour en ajouter une !"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
