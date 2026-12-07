@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-07 19:58+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
-"\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
+">\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -420,7 +420,7 @@ msgstr "Autre chose à ajouter ? (optionnel)"
 msgid "archive"
 msgstr "archive"
 
-#: views/archive.php:53
+#: views/archive.php:60
 msgid "Archive Home"
 msgstr "Accueil d'Archive"
 
@@ -470,7 +470,7 @@ msgstr "Au sommet."
 msgid "Automatically Updated"
 msgstr ""
 
-#: views/archive.php:131 views/medals.php:124
+#: views/archive.php:145 views/medals.php:124
 msgid "Back"
 msgstr "Retour"
 
@@ -508,7 +508,7 @@ msgstr "URL de la beatmap"
 msgid "Beatmaps"
 msgstr "Beatmaps"
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:149
 msgid "Best case you'll be processed <0/>"
 msgstr "Dans le meilleur cas vous serez traité <0/>"
 
@@ -557,7 +557,7 @@ msgstr "Changer de médaille favorite"
 msgid "Change theme"
 msgstr "Changer le thème"
 
-#: views/archive.php:188
+#: views/archive.php:202
 msgid "Changelog"
 msgstr "Journal des modifications"
 
@@ -623,7 +623,7 @@ msgstr "Colonne"
 msgid "Coming Soon!"
 msgstr "Arrive bientôt !"
 
-#: views/archive.php:170 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Commentaires"
@@ -754,7 +754,7 @@ msgstr "Supprimer cet élément chronologique ?"
 msgid "Deleting"
 msgstr "En cours de suppression"
 
-#: views/archive.php:181
+#: views/archive.php:195
 msgid "Description"
 msgstr "Description"
 
@@ -817,10 +817,6 @@ msgstr "Une erreur est survenue pendant l'envoi du signalement de bug"
 msgid "Every medal obtained!"
 msgstr "Chaque médaille obtenue !"
 
-#: frontend/src/js/layout/navbar.js:198
-msgid "Experimental"
-msgstr "Expérimental"
-
 #: views/home.php:31
 msgid "Explore INEX"
 msgstr "Explorer INEX"
@@ -871,7 +867,7 @@ msgstr "Info supplémentaire"
 msgid "Favourite Medal"
 msgstr "Médaille favorite"
 
-#: templates/page.php:118
+#: templates/page.php:111
 msgid "Feature request / Other feedback"
 msgstr ""
 
@@ -970,11 +966,11 @@ msgstr ""
 "votre progression à jour et le marquerons comme complété lorsque vous "
 "l'aurez fait !"
 
-#: views/archive.php:55
+#: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Vous avez une version qu'on a pas ? Envoyez-la nous !"
 
-#: views/archive.php:101
+#: views/archive.php:115
 msgid "Got an old osu! version?"
 msgstr "Vous avez une ancienne version d'osu! ?"
 
@@ -1013,7 +1009,7 @@ msgstr ""
 msgid "held by"
 msgstr ""
 
-#: views/archive.php:102
+#: views/archive.php:116
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1021,7 +1017,7 @@ msgstr ""
 "Aidez nous à garder l'historique osu! en vie. Si vous avez une version qu'on "
 "a pas encore, envoyez-la nous !"
 
-#: templates/page.php:116
+#: templates/page.php:109
 msgid "Help us make Osekai better"
 msgstr "Aidez-nous à améliorer Osekai"
 
@@ -1109,15 +1105,15 @@ msgstr "A rejoint Osekai"
 msgid "Joined osu!"
 msgstr "A rejoint osu!"
 
-#: views/archive.php:149
+#: views/archive.php:163
 msgid "Jump to a screenshot"
 msgstr ""
 
-#: templates/page.php:94
+#: templates/page.php:87
 msgid "language"
 msgstr "langue"
 
-#: templates/page.php:100
+#: templates/page.php:93
 msgid "Language"
 msgstr "Langue"
 
@@ -1125,7 +1121,7 @@ msgstr "Langue"
 msgid "Last processed"
 msgstr "Dernier traitement"
 
-#: frontend/src/js/layout/navbar.js:152
+#: frontend/src/js/layout/navbar.js:156
 msgid "Last processed <0/>"
 msgstr "Dernier traitement <0/>"
 
@@ -1197,7 +1193,7 @@ msgstr "Charger plus"
 msgid "load more?"
 msgstr "charger plus ?"
 
-#: views/archive.php:171 views/medals.php:263
+#: views/archive.php:185 views/medals.php:263
 msgid "loading"
 msgstr "en cours de chargement"
 
@@ -1229,11 +1225,11 @@ msgstr "Connectez-vous pour avoir des recommendations de médailles !"
 msgid "Log in to see if you have this medal!"
 msgstr "Connectez-vous pour voir si vous avez cette médaille !"
 
-#: views/archive.php:106
+#: views/archive.php:120
 msgid "Log in to submit a version"
 msgstr "Connectez-vous pour envoyer une version"
 
-#: views/archive.php:57
+#: views/archive.php:64
 msgid "Log in to submit versions"
 msgstr "Connectez-vous pour envoyer des versions"
 
@@ -1249,11 +1245,11 @@ msgstr "Connectez-vous pour utiliser cette fonctionnalité"
 msgid "Log in to view & edit your profile"
 msgstr "Connectez-vous pour voir et éditer votre profil"
 
-#: templates/page.php:199
+#: templates/page.php:192
 msgid "Log in with osu!"
 msgstr "Se connecter avec osu!"
 
-#: templates/page.php:196
+#: templates/page.php:189
 msgid "Log Out"
 msgstr "Se déconnecter"
 
@@ -1354,7 +1350,7 @@ msgstr "Médailles pour accomplir"
 msgid "Medium"
 msgstr "Moyen"
 
-#: views/archive.php:197
+#: views/archive.php:211
 msgid "Mirrors"
 msgstr "Miroirs"
 
@@ -1370,7 +1366,7 @@ msgstr "Plus d'informations"
 msgid "Most common first"
 msgstr "Les plus communs en premier"
 
-#: views/archive.php:110
+#: views/archive.php:124
 msgid "Most Downloaded"
 msgstr "Les plus téléchargées"
 
@@ -1466,11 +1462,11 @@ msgstr "Note (optionnel)"
 msgid "Nothing here yet"
 msgstr ""
 
-#: templates/page.php:123
+#: templates/page.php:116
 msgid "notifications"
 msgstr ""
 
-#: templates/page.php:141
+#: templates/page.php:134
 msgid "Notifications"
 msgstr ""
 
@@ -1507,7 +1503,7 @@ msgstr "sur {title} dans Archive"
 msgid "on {titlePossessive} profile"
 msgstr "sur le profil de {titlePossessive}"
 
-#: views/archive.php:122
+#: views/archive.php:136
 msgid "On This Day"
 msgstr ""
 
@@ -1688,7 +1684,7 @@ msgstr ""
 msgid "Privacy Policy"
 msgstr "Politique de confidentialité"
 
-#: templates/page.php:108
+#: templates/page.php:101
 msgid "process state"
 msgstr "état du traitement"
 
@@ -1770,7 +1766,7 @@ msgstr "Atteindre rang global <0>#{value}</0>"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Atteindre niveau <0>{value}</0>"
 
-#: views/archive.php:117
+#: views/archive.php:131
 msgid "Recently Added"
 msgstr "Ajoutés récemment"
 
@@ -1799,7 +1795,7 @@ msgstr "sortie le {releaseDate}"
 msgid "Remove"
 msgstr "Retirer"
 
-#: templates/page.php:228 views/elements/footer-inner.php:36
+#: templates/page.php:221 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "Généré en {time} / Révision de l’application {revision}"
 
@@ -1832,11 +1828,11 @@ msgstr "Signaler le commentaire de {reportedUsername}"
 msgid "Report {songTitle}"
 msgstr "Signaler {songTitle}"
 
-#: templates/page.php:148
+#: templates/page.php:141
 msgid "report a bug"
 msgstr "signaler un bug"
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:117
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:110
 msgid "Report a bug"
 msgstr "Signaler un bug"
 
@@ -1874,7 +1870,7 @@ msgstr ""
 msgid "Screenshot {screenshotNumber}"
 msgstr ""
 
-#: views/archive.php:50 views/medals.php:32
+#: views/archive.php:57 views/medals.php:32
 msgid "search"
 msgstr "rechercher"
 
@@ -1912,17 +1908,23 @@ msgid ""
 "device."
 msgstr ""
 
-#: templates/page.php:120
+#: templates/page.php:113
 msgid "settings"
 msgstr "paramètres"
 
-#: templates/page.php:36 templates/page.php:158
+#: templates/page.php:29 templates/page.php:151
 msgid "Settings"
 msgstr ""
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
 msgstr ""
+
+#: frontend/src/js/layout/navbar.js:197
+#, fuzzy
+#| msgid "Experimental"
+msgid "Show experimental"
+msgstr "Expérimental"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -1932,7 +1934,7 @@ msgstr "Faites briller celle dont vous êtes le plus fier"
 msgid "Show trace"
 msgstr ""
 
-#: templates/page.php:48
+#: templates/page.php:41
 msgid "Skip to content"
 msgstr ""
 
@@ -1993,12 +1995,12 @@ msgstr "Commencé <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:55
-#: views/archive.php:57
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
+#: views/archive.php:64
 msgid "Submit"
 msgstr "Envoyer"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:104
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
 msgstr "Envoyer une version"
 
@@ -2022,7 +2024,7 @@ msgstr "Abonnés"
 msgid "Suggestion / Feedback"
 msgstr "Suggestion / Retour"
 
-#: templates/page.php:112
+#: templates/page.php:105
 msgid "suggestions / bugs"
 msgstr ""
 
@@ -2120,10 +2122,6 @@ msgstr "C'est difficile..."
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
 msgstr "Ce joueur n'est pas classé ici"
-
-#: frontend/src/js/layout/navbar.js:197
-msgid "This translation is still in progress"
-msgstr ""
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
@@ -2285,7 +2283,7 @@ msgstr ""
 msgid "versions archived"
 msgstr "versions archivées"
 
-#: views/archive.php:206 views/medals.php:184
+#: views/archive.php:220 views/medals.php:184
 msgid "Video"
 msgstr "Vidéo"
 
@@ -2293,7 +2291,7 @@ msgstr "Vidéo"
 msgid "view (almost) all of osu!'s badges"
 msgstr "voir (quasiment) tous les badges d'osu!"
 
-#: views/archive.php:189 views/profiles.php:91
+#: views/archive.php:203 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Voir sur osu!"
 
@@ -2402,7 +2400,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Bienvenue sur"
 
-#: views/archive.php:91
+#: views/archive.php:105
 msgid "Welcome to <0/>"
 msgstr ""
 
@@ -2438,7 +2436,7 @@ msgstr "Quel est le problème ?"
 msgid "What's your idea?"
 msgstr "Quelle est votre idée ?"
 
-#: templates/page.php:160
+#: templates/page.php:153
 msgid "Where to go when clicking on a profile?"
 msgstr ""
 
@@ -2458,7 +2456,7 @@ msgstr ""
 msgid "where've you gotten yourself to?"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:152
 msgid "Worst case you'll be processed <0/>"
 msgstr ""
 
@@ -2513,7 +2511,7 @@ msgstr ""
 msgid "you seem to be lost!"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:147
 msgid "You're #{position} in the queue."
 msgstr ""
 
@@ -2537,7 +2535,7 @@ msgstr "Votre bio peut contenir {maxLength} caractères au plus"
 msgid "Your medal date awaits..."
 msgstr ""
 
-#: templates/page.php:193
+#: templates/page.php:186
 msgid "Your profile"
 msgstr "Votre profil"
 
@@ -2545,11 +2543,11 @@ msgstr "Votre profil"
 msgid "Your Profile"
 msgstr "Votre profil"
 
-#: templates/page.php:195
+#: templates/page.php:188
 msgid "Your profile on osu!"
 msgstr "Votre profil sur osu!"
 
-#: templates/page.php:174 templates/page.php:184
+#: templates/page.php:167 templates/page.php:177
 msgid "Your Profile Picture"
 msgstr "Votre photo de profil"
 

@@ -423,7 +423,7 @@ msgstr "Apakah ada hal lainnya yang perlu kami ketahui? (opsional)"
 msgid "archive"
 msgstr "arsip"
 
-#: views/archive.php:53
+#: views/archive.php:60
 msgid "Archive Home"
 msgstr "Beranda Arsip"
 
@@ -473,7 +473,7 @@ msgstr "Sudah di atas."
 msgid "Automatically Updated"
 msgstr "Diperbarui secara otomatis"
 
-#: views/archive.php:131 views/medals.php:124
+#: views/archive.php:145 views/medals.php:124
 msgid "Back"
 msgstr "Kembali"
 
@@ -511,7 +511,7 @@ msgstr "URL Beatmap"
 msgid "Beatmaps"
 msgstr "Beatmap"
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:149
 msgid "Best case you'll be processed <0/>"
 msgstr "Secepat-cepatnya, data kamu akan diproses <0/>"
 
@@ -560,7 +560,7 @@ msgstr "Ubah medali favorit"
 msgid "Change theme"
 msgstr "Ubah tema"
 
-#: views/archive.php:188
+#: views/archive.php:202
 msgid "Changelog"
 msgstr "Riwayat perubahan"
 
@@ -626,7 +626,7 @@ msgstr "Kolom"
 msgid "Coming Soon!"
 msgstr "Segera hadir!"
 
-#: views/archive.php:170 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Komentar"
@@ -757,7 +757,7 @@ msgstr "Hapus titik linimasa ini?"
 msgid "Deleting"
 msgstr "Sedang menghapus"
 
-#: views/archive.php:181
+#: views/archive.php:195
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -822,10 +822,6 @@ msgstr "Terdapat kesalahan dalam mengirimkan laporan bug"
 msgid "Every medal obtained!"
 msgstr "Semua medali telah didapatkan!"
 
-#: frontend/src/js/layout/navbar.js:198
-msgid "Experimental"
-msgstr "Eksperimental"
-
 #: views/home.php:31
 msgid "Explore INEX"
 msgstr "Telusuri INEX"
@@ -874,7 +870,7 @@ msgstr "Info Tambahan"
 msgid "Favourite Medal"
 msgstr "Medali Favorit"
 
-#: templates/page.php:118
+#: templates/page.php:111
 msgid "Feature request / Other feedback"
 msgstr "Permintaan fitur / Masukan lain"
 
@@ -976,11 +972,11 @@ msgstr ""
 "jenis tujuan, tetapkan target, lalu tekan tombol tambah; kami akan terus "
 "memperbarui progresmu dan menandainya sebagai selesai saat kamu mencapainya!"
 
-#: views/archive.php:55
+#: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Punya versi yang tidak kami miliki? Kirimkan versi ini kepada kami!"
 
-#: views/archive.php:101
+#: views/archive.php:115
 msgid "Got an old osu! version?"
 msgstr "Punya osu! versi lama?"
 
@@ -1021,7 +1017,7 @@ msgstr "Grup"
 msgid "held by"
 msgstr "dipegang oleh"
 
-#: views/archive.php:102
+#: views/archive.php:116
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1029,7 +1025,7 @@ msgstr ""
 "Bantu kami menjaga sejarah osu!. Jika kamu memiliki versi yang belum kami "
 "miliki, kirimkan pada kami!"
 
-#: templates/page.php:116
+#: templates/page.php:109
 msgid "Help us make Osekai better"
 msgstr "Bantu kami membuat Osekai menjadi lebih baik"
 
@@ -1115,15 +1111,15 @@ msgstr "Telah bergabung Osekai"
 msgid "Joined osu!"
 msgstr "Telah bergabung osu!"
 
-#: views/archive.php:149
+#: views/archive.php:163
 msgid "Jump to a screenshot"
 msgstr "Lompat ke screenshot"
 
-#: templates/page.php:94
+#: templates/page.php:87
 msgid "language"
 msgstr "bahasa"
 
-#: templates/page.php:100
+#: templates/page.php:93
 msgid "Language"
 msgstr "Bahasa"
 
@@ -1131,7 +1127,7 @@ msgstr "Bahasa"
 msgid "Last processed"
 msgstr "Terakhir diproses"
 
-#: frontend/src/js/layout/navbar.js:152
+#: frontend/src/js/layout/navbar.js:156
 msgid "Last processed <0/>"
 msgstr "Terakhir diproses <0/>"
 
@@ -1204,7 +1200,7 @@ msgstr "Muat lebih banyak"
 msgid "load more?"
 msgstr "muat lebih banyak?"
 
-#: views/archive.php:171 views/medals.php:263
+#: views/archive.php:185 views/medals.php:263
 msgid "loading"
 msgstr "memuat"
 
@@ -1236,11 +1232,11 @@ msgstr "Silakan masuk untuk mendapatkan rekomendasi medali!"
 msgid "Log in to see if you have this medal!"
 msgstr "Login untuk melihat apakah kamu memiliki medali ini!"
 
-#: views/archive.php:106
+#: views/archive.php:120
 msgid "Log in to submit a version"
 msgstr "Login untuk mengirimkan versi"
 
-#: views/archive.php:57
+#: views/archive.php:64
 msgid "Log in to submit versions"
 msgstr "Login untuk mengirimkan versi-versi"
 
@@ -1256,11 +1252,11 @@ msgstr "Login untuk menggunakan fitur ini"
 msgid "Log in to view & edit your profile"
 msgstr "Silakan masuk untuk melihat dan menyunting profilmu"
 
-#: templates/page.php:199
+#: templates/page.php:192
 msgid "Log in with osu!"
 msgstr "Login dengan osu!"
 
-#: templates/page.php:196
+#: templates/page.php:189
 msgid "Log Out"
 msgstr "Logout"
 
@@ -1361,7 +1357,7 @@ msgstr "Medali yang harus dicapai"
 msgid "Medium"
 msgstr "Sedang"
 
-#: views/archive.php:197
+#: views/archive.php:211
 msgid "Mirrors"
 msgstr "Mirror"
 
@@ -1377,7 +1373,7 @@ msgstr "Info Lain"
 msgid "Most common first"
 msgstr "Paling umum terlebih dahulu"
 
-#: views/archive.php:110
+#: views/archive.php:124
 msgid "Most Downloaded"
 msgstr "Paling banyak diunduh"
 
@@ -1473,11 +1469,11 @@ msgstr "Catatan (opsional)"
 msgid "Nothing here yet"
 msgstr "Belum ada hal apa pun di sini"
 
-#: templates/page.php:123
+#: templates/page.php:116
 msgid "notifications"
 msgstr "notifikasi"
 
-#: templates/page.php:141
+#: templates/page.php:134
 msgid "Notifications"
 msgstr "Notifikasi"
 
@@ -1514,7 +1510,7 @@ msgstr "pada {title} di Arsip"
 msgid "on {titlePossessive} profile"
 msgstr "di profil {titlePossessive}"
 
-#: views/archive.php:122
+#: views/archive.php:136
 msgid "On This Day"
 msgstr "Pada hari ini"
 
@@ -1708,7 +1704,7 @@ msgstr "Prioritas"
 msgid "Privacy Policy"
 msgstr "Kebijakan Privasi"
 
-#: templates/page.php:108
+#: templates/page.php:101
 msgid "process state"
 msgstr "status pemrosesan"
 
@@ -1790,7 +1786,7 @@ msgstr "Raih Peringkat <0>#{value}</0> Global"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Raih Level <0>{value}</0>"
 
-#: views/archive.php:117
+#: views/archive.php:131
 msgid "Recently Added"
 msgstr "Baru saja ditambahkan"
 
@@ -1819,7 +1815,7 @@ msgstr "dirilis pada {releaseDate}"
 msgid "Remove"
 msgstr "Hapus"
 
-#: templates/page.php:228 views/elements/footer-inner.php:36
+#: templates/page.php:221 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "Dirender dalam {time} / Revisi Aplikasi {revision}"
 
@@ -1852,11 +1848,11 @@ msgstr "Laporkan komentar {reportedUsername}"
 msgid "Report {songTitle}"
 msgstr "Laporkan {songTitle}"
 
-#: templates/page.php:148
+#: templates/page.php:141
 msgid "report a bug"
 msgstr "laporkan bug"
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:117
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:110
 msgid "Report a bug"
 msgstr "Laporkan bug"
 
@@ -1894,7 +1890,7 @@ msgstr "Menyimpan perubahan!"
 msgid "Screenshot {screenshotNumber}"
 msgstr "Tangkapan layar {screenshotNumber}"
 
-#: views/archive.php:50 views/medals.php:32
+#: views/archive.php:57 views/medals.php:32
 msgid "search"
 msgstr "cari"
 
@@ -1934,17 +1930,23 @@ msgstr ""
 "Pengiriman laporan ini akan mencakup informasi seputar browser, OS, dan "
 "perangkatmu."
 
-#: templates/page.php:120
+#: templates/page.php:113
 msgid "settings"
 msgstr "pengaturan"
 
-#: templates/page.php:36 templates/page.php:158
+#: templates/page.php:29 templates/page.php:151
 msgid "Settings"
 msgstr "Pengaturan"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
 msgstr "Tampilkan semua"
+
+#: frontend/src/js/layout/navbar.js:197
+#, fuzzy
+#| msgid "Experimental"
+msgid "Show experimental"
+msgstr "Eksperimental"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -1954,7 +1956,7 @@ msgstr "Pamerkan yang paling kamu banggakan"
 msgid "Show trace"
 msgstr "Tampilkan jejak"
 
-#: templates/page.php:48
+#: templates/page.php:41
 msgid "Skip to content"
 msgstr "Langsung ke isi"
 
@@ -2015,12 +2017,12 @@ msgstr "Dimulai <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:55
-#: views/archive.php:57
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
+#: views/archive.php:64
 msgid "Submit"
 msgstr "Kirim"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:104
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
 msgstr "Kirimkan versi"
 
@@ -2044,7 +2046,7 @@ msgstr "Pengikut Mapping"
 msgid "Suggestion / Feedback"
 msgstr "Saran / Masukan"
 
-#: templates/page.php:112
+#: templates/page.php:105
 msgid "suggestions / bugs"
 msgstr "saran / bug"
 
@@ -2146,10 +2148,6 @@ msgstr "Susah sekali yah..."
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
 msgstr "Pemain ini tidak memiliki peringkat di sini"
-
-#: frontend/src/js/layout/navbar.js:197
-msgid "This translation is still in progress"
-msgstr "Penerjemahan ini masih sedang berlangsung"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
@@ -2313,7 +2311,7 @@ msgstr "Versi (misalnya b20140127)"
 msgid "versions archived"
 msgstr "versi yang diarsip"
 
-#: views/archive.php:206 views/medals.php:184
+#: views/archive.php:220 views/medals.php:184
 msgid "Video"
 msgstr "Video"
 
@@ -2321,7 +2319,7 @@ msgstr "Video"
 msgid "view (almost) all of osu!'s badges"
 msgstr "lihat (hampir) semua lencana osu!"
 
-#: views/archive.php:189 views/profiles.php:91
+#: views/archive.php:203 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Lihat di osu!"
 
@@ -2440,7 +2438,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Selamat datang di"
 
-#: views/archive.php:91
+#: views/archive.php:105
 msgid "Welcome to <0/>"
 msgstr "Selamat datang di <0/>"
 
@@ -2478,7 +2476,7 @@ msgstr "Masalah apa yang kamu temui?"
 msgid "What's your idea?"
 msgstr "Apa idemu?"
 
-#: templates/page.php:160
+#: templates/page.php:153
 msgid "Where to go when clicking on a profile?"
 msgstr "Situs mana yang akan dibuka pada saat mengeklik profil?"
 
@@ -2498,7 +2496,7 @@ msgstr "kamu nyasar kemana?"
 msgid "where've you gotten yourself to?"
 msgstr "Kamu abis dari mana aja, sih?"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:152
 msgid "Worst case you'll be processed <0/>"
 msgstr "Selambat-lambatnya, data kamu akan diproses <0/>"
 
@@ -2554,7 +2552,7 @@ msgstr "Kamu harus login untuk melihat peringkat ini!"
 msgid "you seem to be lost!"
 msgstr "kayaknya kamu nyasar!"
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:147
 msgid "You're #{position} in the queue."
 msgstr "Kamu berada pada posisi ke-{position} di dalam antrean."
 
@@ -2578,7 +2576,7 @@ msgstr "Bio-mu dapat ditulis sebanyak {maxLength} karakter"
 msgid "Your medal date awaits..."
 msgstr "Momen penerimaan medalimu sudah menanti..."
 
-#: templates/page.php:193
+#: templates/page.php:186
 msgid "Your profile"
 msgstr "Profilmu"
 
@@ -2586,17 +2584,20 @@ msgstr "Profilmu"
 msgid "Your Profile"
 msgstr "Profilmu"
 
-#: templates/page.php:195
+#: templates/page.php:188
 msgid "Your profile on osu!"
 msgstr "Profilmu di osu!"
 
-#: templates/page.php:174 templates/page.php:184
+#: templates/page.php:167 templates/page.php:177
 msgid "Your Profile Picture"
 msgstr "Foto profilmu"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z ke A"
+
+#~ msgid "This translation is still in progress"
+#~ msgstr "Penerjemahan ini masih sedang berlangsung"
 
 #, fuzzy
 #~| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
