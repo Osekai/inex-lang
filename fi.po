@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 18:36+0000\n"
-"Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 21:35+0000\n"
+"Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
 "Language: fi\n"
@@ -244,13 +244,13 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
-"{versionCount, plural, one {arkistoimme <0>#</0> osu!-version {oldestYear}"
-"sta nykyhetkeen} other {arkistoimme <0>#</0> osu!-versiota {oldestYear}sta "
+"{versionCount, plural, one {arkistoimme <0>#</0> osu!-version {oldestYear}:"
+"sta nykyhetkeen} other {arkistoimme <0>#</0> osu!-versiota {oldestYear}:sta "
 "nykyhetkeen}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr "#<0/> Maailmanlaajuinen"
+msgstr "#<0/> Maailmanlaajuinen sijoitus"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
@@ -2347,7 +2347,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:113
 msgid "Weblate account"
-msgstr ""
+msgstr "Weblate-tili"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
