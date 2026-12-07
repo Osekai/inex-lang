@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 10:36+0000\n"
+"PO-Revision-Date: 2026-12-07 14:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -715,7 +715,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Oletus"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -731,28 +731,28 @@ msgstr "Poista"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Poista tavoite"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Poistetaanko tämä banneri?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Poistetaanko tämä tavoite?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Poistetaanko tämä aikajanapiste?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Poistetaan"
 
 #: views/archive.php:181
 msgid "Description"
-msgstr ""
+msgstr "Kuvaus"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
@@ -775,23 +775,23 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Lataa"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Lataa Osekain palvelimelta"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Latauslinkki"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "lataukset"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Raahaa kuva tähän"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
@@ -799,11 +799,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Muokkaa"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Muokkaa pistettä aikajanalla"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -811,11 +811,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Kaikki mitalit ansaittu!"
 
 #: frontend/src/js/layout/navbar.js:198
 msgid "Experimental"
-msgstr ""
+msgstr "Kokeellinen"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -859,7 +859,7 @@ msgstr "Lisäinfo"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Lempimitali"
 
 #: templates/page.php:118
 msgid "Feature request / Other feedback"
@@ -867,7 +867,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Palaute lähetetty!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -879,7 +879,7 @@ msgstr ""
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Etsi profiili"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
@@ -907,7 +907,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Seuraa meitä!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -915,7 +915,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Pelimuoto"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -929,7 +929,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Lähetä palautetta"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
@@ -941,11 +941,11 @@ msgstr ""
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Maailmanlaajuinen sijoitus"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Tavoitteet"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -957,11 +957,11 @@ msgstr ""
 
 #: views/archive.php:55
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Onko sinulla versio, jota meillä ei ole? Lähetä se meille!"
 
 #: views/archive.php:101
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Onko sinulla vanha osu!-versio?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
@@ -981,7 +981,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Sain ensimmäisen 727pp pelaukseni!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -989,7 +989,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Ryhmä"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
@@ -1003,7 +1003,7 @@ msgstr ""
 
 #: templates/page.php:116
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Auta meitä parantamaan Osekaita"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1011,7 +1011,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Piilota ansaitut"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1028,7 +1028,7 @@ msgstr ""
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Kuinka auttaa"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1038,6 +1038,7 @@ msgstr ""
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Yritän parhaani löytääkseni missä olet, mutta minulla ei ole mitään hajua..."
 
 #: views/home.php:193
 msgid ""
