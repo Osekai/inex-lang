@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-07 21:22+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"Last-Translator: aleph <albertotroko@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1291,7 +1291,7 @@ msgstr "Marcar obtenidas"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "Emparejando Hexágonos..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
@@ -1361,7 +1361,7 @@ msgstr "Medio"
 
 #: views/archive.php:211
 msgid "Mirrors"
-msgstr ""
+msgstr "Mirrors"
 
 #: views/home.php:162
 msgid "Moderators"
@@ -1485,7 +1485,7 @@ msgstr "¡Vaya! Esa página no existe."
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "¡Oh no! ¡No pudimos encontrar lo que estabas buscando!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
@@ -1505,7 +1505,7 @@ msgstr "en {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "en {title} del Archivo"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
@@ -1514,7 +1514,7 @@ msgstr "en el perfil de {title}"
 
 #: views/archive.php:136
 msgid "On This Day"
-msgstr ""
+msgstr "En Este Día"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
@@ -1534,7 +1534,7 @@ msgstr "¡Uy! Eso no existe."
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "upsi, esta página no existe >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
@@ -1625,6 +1625,8 @@ msgstr "Escoge una medalla favorita"
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
 msgstr ""
+"¡elige un lugar de nuestra estupenda selección que te ofrecemos a "
+"continuación!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
