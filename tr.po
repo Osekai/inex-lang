@@ -1,11 +1,16 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
+"PO-Revision-Date: 2026-12-07 21:22+0000\n"
+"Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
+"Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
+">\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: @lingui/cli\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #: views/badges.php:15
 msgid ", +{count} more"
@@ -13,11 +18,11 @@ msgstr ""
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(lisans yazısı bulunamadı)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr ""
+msgstr "(yayınlandığı günde!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
@@ -58,7 +63,7 @@ msgstr ""
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr ""
+msgstr "{duration} önce"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -99,15 +104,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · oyuncuların {percentage}% kadarı buna sahip"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · {obtainedDate} tarihinde elde edildi"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
-msgstr ""
+msgstr "{medalName} video"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
@@ -201,11 +206,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr ""
+msgstr "{value} isabet"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
-msgstr ""
+msgstr "seviye {value}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid ""
@@ -216,53 +221,54 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "#<0/> Küresel"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
 msgstr ""
 
 #: views/profiles.php:192
+#, fuzzy
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/> Başarıldı"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> bir madalyaya yorum bıraktı"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> Arşiv'de bir versiyona yorum bıraktı"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> profiline yorum bıraktı"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> bir yoruma yanıt verdi"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> yorumunuza yanıt verdi"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "kullanıcıların <0/>{percentage}%<0/> kadarı"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0/>#{countryRank}<0/> Ülke"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0/>#{globalRank}<0/> Küresel"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0/>#{stdevCountry}<0/> Ülke"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
@@ -2178,60 +2184,66 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "kullanılan tema \" {themeName} \""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Versiyon (ör. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "arşivlenmiş versiyonlar"
 
 #: views/archive.php:220 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "Osu!'daki (neredeyse) bütün rozetlere göz at"
 
 #: views/archive.php:203 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Osu!'da göster!"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Bu versiyona bak!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Profilleri ziyaret et!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Aynı zamanda bu hatayı raporlayan kullanıcıyı da kayıt ediyoruz."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
-msgstr ""
+msgstr "Bu madalyaya sahip olan birini tanımıyoruz, daha sonra tekrar gel!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Eğer bu sorun ile ilgili daha fazla bilgiye ihtiyacımız olursa Discord, e-"
+"mail yada farklı yollardan iletişime geçmeye çalışabiliriz!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"Eğer bunun ile ilgili daha fazla bilgiye ihtiyacımız olursa Discord, e-mail "
+"yada farklı yollardan iletişime geçmeye çalışabiliriz!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Sadece 80 bin civarında oyuncuyu takip ediyoruz, yani {rankCutoff} sonrası "
+"verilerde sapma olabilir"
 
 #: frontend/src/js/layout/navbar.js:124
 msgid ""
@@ -2244,6 +2256,8 @@ msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"Hangi madalyalara sahip olduğunu kontrol edeceğiz ve sırada hangisini "
+"hedeflemen gerektiğini öğreneceğiz"
 
 #: views/home.php:190
 msgid ""
@@ -2262,26 +2276,31 @@ msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
+"Şu an osu!'dan bu oyuncunun verilerini alıyoruz, birkaç dakika sonra tekrar "
+"gel"
 
 #: views/profiles.php:48
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Hala profilini hazırladığımız için bazı özellikler kullanılamayabilir, "
+"birkaç dakika sonra tekrar gel!"
 
 #: views/home.php:24
+#, fuzzy
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
-msgstr ""
+msgstr "Bütün siteyi baştan aşağı yeniden yazıyoruz ve"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Osekai Madalyaları'na hoş geldin {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Osekai Madalyaları'na hoş geldiniz!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
@@ -2298,7 +2317,7 @@ msgstr ""
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Yeni Osekai'ya hoş geldiniz!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
@@ -2366,15 +2385,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Henüz bu madalyaya sahip değilsiniz."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Şuan bildiriminiz yok!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Bu madalyaya sahipsiniz!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
@@ -2383,24 +2402,26 @@ msgid ""
 msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
+#, fuzzy
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "Henüz bir biyografi yazmadınız, eklemek için düzenle'ye tıklayınız!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Bu sıralamayı görmeniz için oturum açmanız gerekiyor!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
 msgstr ""
 
 #: frontend/src/js/layout/navbar.js:147
+#, fuzzy
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "{position}. sıradasınız."
 
 #: frontend/src/js/layout/navbar.js:117
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Sırada değilsiniz."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2408,11 +2429,11 @@ msgstr ""
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Hesabınızın şu an bu eylemi gerçekleştirmeye izni yok."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Biyografiniz en fazla {maxLength} karakter içerebilir"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
@@ -2420,20 +2441,20 @@ msgstr ""
 
 #: templates/page.php:186
 msgid "Your profile"
-msgstr ""
+msgstr "Profiliniz"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Profiliniz"
 
 #: templates/page.php:188
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Osu! profiliniz"
 
 #: templates/page.php:167 templates/page.php:177
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Profil Fotoğrafınız"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "Z'den A'ya"
