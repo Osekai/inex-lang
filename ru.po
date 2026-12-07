@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-07 23:52+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -837,10 +837,8 @@ msgstr ""
 "разделов ниже - они помогут вам вернуться в нужное русло."
 
 #: views/home_saros.php:185
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Старые донатеры"
+msgstr "Донатеры"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -888,12 +886,10 @@ msgid "Every medal obtained!"
 msgstr "Все медали получены!"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "Изучите наш архив версий osu! с 2007 по настоящее время!"
+msgstr "Изучите и скачайте архивные версии osu! с 2007 по настоящее время!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -1742,10 +1738,8 @@ msgid "Our Apps!"
 msgstr ""
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "Как я могу помочь"
+msgstr "Наше будущее и как нам помочь!"
 
 #: views/home_saros.php:136
 #, fuzzy
