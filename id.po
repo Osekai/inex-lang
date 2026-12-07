@@ -427,15 +427,12 @@ msgstr "arsip"
 msgid "Archive Home"
 msgstr "Beranda Arsip"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr "diarsipkan oleh"
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "diarsipkan oleh {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "diarsipkan oleh <0/>"
 
@@ -2615,6 +2612,9 @@ msgstr "Foto profilmu"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z ke A"
+
+#~ msgid "archived by"
+#~ msgstr "diarsipkan oleh"
 
 #~ msgid "This translation is still in progress"
 #~ msgstr "Penerjemahan ini masih sedang berlangsung"

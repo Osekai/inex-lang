@@ -467,15 +467,12 @@ msgstr "архив"
 msgid "Archive Home"
 msgstr "Главная архива"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr "архивировано"
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "архивировано {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "архивировано <0/>"
 
@@ -2638,6 +2635,9 @@ msgstr "Ваша фотография профиля"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "от Z до A"
+
+#~ msgid "archived by"
+#~ msgstr "архивировано"
 
 #~ msgid "This translation is still in progress"
 #~ msgstr "Этот перевод всё ещё в процессе"

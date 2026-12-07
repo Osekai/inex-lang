@@ -434,15 +434,12 @@ msgstr "archívum"
 msgid "Archive Home"
 msgstr "Archívum Kezdőlap"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr "archiválta:"
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "{archiverName} által archiválva"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "<0/> által archiválva"
 
@@ -2528,3 +2525,6 @@ msgstr ""
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr ""
+
+#~ msgid "archived by"
+#~ msgstr "archiválta:"

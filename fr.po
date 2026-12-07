@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-07 21:35+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
-"\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
+">\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -427,15 +427,12 @@ msgstr "archive"
 msgid "Archive Home"
 msgstr "Accueil d'Archive"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr "archivé par"
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "archivé par {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "archivé par <0/>"
 
@@ -2577,3 +2574,6 @@ msgstr "Votre photo de profil"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z à A"
+
+#~ msgid "archived by"
+#~ msgstr "archivé par"

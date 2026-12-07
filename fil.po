@@ -392,15 +392,12 @@ msgstr ""
 msgid "Archive Home"
 msgstr ""
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr ""
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr ""
 

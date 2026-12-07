@@ -244,9 +244,9 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
-"{versionCount, plural, one {arkistoimme <0>#</0> osu!-version {oldestYear}:"
-"sta nykyhetkeen} other {arkistoimme <0>#</0> osu!-versiota {oldestYear}:sta "
-"nykyhetkeen}}"
+"{versionCount, plural, one {arkistoimme <0>#</0> osu!-version "
+"{oldestYear}:sta nykyhetkeen} other {arkistoimme <0>#</0> osu!-versiota "
+"{oldestYear}:sta nykyhetkeen}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -425,15 +425,12 @@ msgstr "arkisto"
 msgid "Archive Home"
 msgstr ""
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr ""
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "{archiverName}:n arkistoima"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr ""
 

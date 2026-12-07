@@ -424,15 +424,12 @@ msgstr "archief"
 msgid "Archive Home"
 msgstr "Archiefmenu"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr "gearchiveerd door"
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "gearchiveerd door {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "gearchiveerd door <0/>"
 
@@ -2550,3 +2547,6 @@ msgstr ""
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr ""
+
+#~ msgid "archived by"
+#~ msgstr "gearchiveerd door"

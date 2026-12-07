@@ -429,15 +429,12 @@ msgstr "arxiu"
 msgid "Archive Home"
 msgstr "Inici de l'arxiu"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:24
-msgid "archived by"
-msgstr "arxivat per"
-
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "arxivat per {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "arxivat per <0/>"
 
@@ -2502,3 +2499,6 @@ msgstr ""
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr ""
+
+#~ msgid "archived by"
+#~ msgstr "arxivat per"
