@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:22+0000\n"
+"PO-Revision-Date: 2026-12-07 21:35+0000\n"
 "Last-Translator: aleph <albertotroko@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1650,7 +1650,7 @@ msgstr "Comentario fijado"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
-msgstr ""
+msgstr "Planificando tu escapada para recoger la medalla"
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
