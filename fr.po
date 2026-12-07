@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 20:56+0000\n"
+"PO-Revision-Date: 2026-12-07 03:36+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
@@ -472,7 +472,7 @@ msgstr ""
 
 #: views/archive.php:131 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "Retour"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
