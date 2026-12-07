@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-06 16:36+0000\n"
+"PO-Revision-Date: 2026-12-07 14:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -841,7 +841,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "追蹤我們！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -849,7 +849,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "遊戲模式"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -861,7 +861,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "意見回饋"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
@@ -913,7 +913,7 @@ msgstr "圖表"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "分類"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
@@ -950,7 +950,7 @@ msgstr ""
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "如何協助"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -999,7 +999,7 @@ msgstr ""
 
 #: views/archive.php:149
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "跳至截圖"
 
 #: templates/page.php:94
 msgid "language"
@@ -1023,11 +1023,11 @@ msgstr "排行榜"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "發表留言"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "發表回覆"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1084,11 +1084,11 @@ msgstr "載入中"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "正在載入編輯器"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "正在載入編輯器..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
@@ -1132,7 +1132,7 @@ msgstr ""
 
 #: templates/page.php:199
 msgid "Log in with osu!"
-msgstr ""
+msgstr "使用 osu! 登入"
 
 #: templates/page.php:196
 msgid "Log Out"
@@ -1141,7 +1141,7 @@ msgstr "登出"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "社群喜愛圖譜"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
@@ -1156,7 +1156,7 @@ msgstr "由 {mapperName} 製作"
 #: views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr "譜師"
+msgstr "製圖者"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32
 #: views/rankings.php:38
