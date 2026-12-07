@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 16:36+0000\n"
+"PO-Revision-Date: 2026-12-07 18:36+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -1059,7 +1059,7 @@ msgstr "¿Qué tan importante es esto para ti?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr "Como ayudar"
+msgstr "Cómo ayudar"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
