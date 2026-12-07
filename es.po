@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 18:36+0000\n"
+"PO-Revision-Date: 2026-12-07 21:22+0000\n"
 "Last-Translator: g <gaby.salvadorw@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -42,7 +42,7 @@ msgstr "{count, plural, one {# jugador} other {# jugadores}}: {users}"
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
-"{count, plural, one {Ganar <0>#</0> insignia} other {Ganar <0>#</0> "
+"{count, plural, one {Obtener <0>#</0> insignia} other {Obtener <0>#</0> "
 "insignias}}"
 
 #. SS is an osu! rank, keep it in English
@@ -116,7 +116,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr "{medalName} · {percentage} % de los usuarios tienen esta medalla"
+msgstr "{medalName} · {percentage}% de los usuarios tienen esta medalla"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -1792,7 +1792,7 @@ msgstr "fecha de salida"
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr "Fecha de salida"
+msgstr "Fecha de lanzamiento"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
