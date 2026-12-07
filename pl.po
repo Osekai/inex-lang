@@ -539,7 +539,7 @@ msgstr ""
 msgid "Beatmaps"
 msgstr "Beatmapy"
 
-#: frontend/src/js/layout/navbar.js:149
+#: frontend/src/js/layout/navbar.js:249
 msgid "Best case you'll be processed <0/>"
 msgstr ""
 
@@ -1133,11 +1133,11 @@ msgstr "język"
 msgid "Language"
 msgstr "Język"
 
-#: frontend/src/js/layout/navbar.js:112
+#: frontend/src/js/layout/navbar.js:212
 msgid "Last processed"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:156
+#: frontend/src/js/layout/navbar.js:256
 msgid "Last processed <0/>"
 msgstr ""
 
@@ -1195,6 +1195,18 @@ msgstr "Poziom"
 #: views/licences.php:79
 msgid "Licences"
 msgstr "Licencje"
+
+#: frontend/src/js/layout/navbar.js:136
+msgid "Link it to get credited for your translations"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:137
+msgid "Link Weblate"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:143
+msgid "Linked to {username}"
+msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1706,7 +1718,7 @@ msgstr "stan procesu"
 msgid "Profile"
 msgstr "Profil"
 
-#: frontend/src/js/layout/navbar.js:21
+#: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
 msgstr ""
 
@@ -1934,7 +1946,7 @@ msgstr "Ustawienia"
 msgid "Show All"
 msgstr "Pokaż wszystko"
 
-#: frontend/src/js/layout/navbar.js:197
+#: frontend/src/js/layout/navbar.js:297
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2205,6 +2217,10 @@ msgstr ""
 msgid "Unknown User"
 msgstr ""
 
+#: frontend/src/js/layout/navbar.js:145
+msgid "Unlink"
+msgstr ""
+
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
 msgstr ""
@@ -2341,7 +2357,7 @@ msgstr ""
 "Śledzimy jedynie około 80 tys. graczy, więc pozycje poniżej #{rankCutoff} "
 "nie są dokładne"
 
-#: frontend/src/js/layout/navbar.js:124
+#: frontend/src/js/layout/navbar.js:224
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2388,6 +2404,10 @@ msgid ""
 msgstr ""
 "Pracowaliśmy nad przepisaniem całej strony od zera. Na ten moment "
 "przepisaliśmy Medale, Rankingi i Odznaki!"
+
+#: frontend/src/js/layout/navbar.js:113
+msgid "Weblate account"
+msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2442,7 +2462,7 @@ msgstr "Jaki masz pomysł?"
 msgid "Where to go when clicking on a profile?"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:22
+#: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
 msgstr ""
 
@@ -2458,7 +2478,7 @@ msgstr ""
 msgid "where've you gotten yourself to?"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:152
+#: frontend/src/js/layout/navbar.js:252
 msgid "Worst case you'll be processed <0/>"
 msgstr ""
 
@@ -2510,11 +2530,11 @@ msgstr "Aby wyświetlić ten ranking, musisz się zalogować!"
 msgid "you seem to be lost!"
 msgstr "wydajesz się na zagubionego!"
 
-#: frontend/src/js/layout/navbar.js:147
+#: frontend/src/js/layout/navbar.js:247
 msgid "You're #{position} in the queue."
 msgstr "Jesteś {position} w kolejce."
 
-#: frontend/src/js/layout/navbar.js:117
+#: frontend/src/js/layout/navbar.js:217
 msgid "You're not in the queue."
 msgstr "Nie jesteś w kolejce."
 

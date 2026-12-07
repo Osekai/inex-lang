@@ -511,7 +511,7 @@ msgstr "URL Beatmap"
 msgid "Beatmaps"
 msgstr "Beatmap"
 
-#: frontend/src/js/layout/navbar.js:149
+#: frontend/src/js/layout/navbar.js:249
 msgid "Best case you'll be processed <0/>"
 msgstr "Secepat-cepatnya, data kamu akan diproses <0/>"
 
@@ -1123,11 +1123,11 @@ msgstr "bahasa"
 msgid "Language"
 msgstr "Bahasa"
 
-#: frontend/src/js/layout/navbar.js:112
+#: frontend/src/js/layout/navbar.js:212
 msgid "Last processed"
 msgstr "Terakhir diproses"
 
-#: frontend/src/js/layout/navbar.js:156
+#: frontend/src/js/layout/navbar.js:256
 msgid "Last processed <0/>"
 msgstr "Terakhir diproses <0/>"
 
@@ -1191,6 +1191,18 @@ msgstr "Level"
 #: views/licences.php:79
 msgid "Licences"
 msgstr "Lisensi"
+
+#: frontend/src/js/layout/navbar.js:136
+msgid "Link it to get credited for your translations"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:137
+msgid "Link Weblate"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:143
+msgid "Linked to {username}"
+msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1712,7 +1724,7 @@ msgstr "status pemrosesan"
 msgid "Profile"
 msgstr "Profil"
 
-#: frontend/src/js/layout/navbar.js:21
+#: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
 msgstr "Tautan profil"
 
@@ -1942,7 +1954,7 @@ msgstr "Pengaturan"
 msgid "Show All"
 msgstr "Tampilkan semua"
 
-#: frontend/src/js/layout/navbar.js:197
+#: frontend/src/js/layout/navbar.js:297
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2222,6 +2234,10 @@ msgstr "Negara tidak diketahui"
 msgid "Unknown User"
 msgstr "Pengguna tidak diketahui"
 
+#: frontend/src/js/layout/navbar.js:145
+msgid "Unlink"
+msgstr ""
+
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
 msgstr "Tidak Ranked"
@@ -2366,7 +2382,7 @@ msgstr ""
 "Kami hanya melacak sekitar 80 ribu pemain, sehingga data untuk pemain dengan "
 "peringkat di atas {rankCutoff} akan tidak akurat"
 
-#: frontend/src/js/layout/navbar.js:124
+#: frontend/src/js/layout/navbar.js:224
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2425,6 +2441,10 @@ msgstr ""
 "Kami sedang membangun ulang seluruh situs dari nol! Versi terbaru saat ini "
 "sudah menghadirkan fitur Medali, Peringkat, dan Lencana!"
 
+#: frontend/src/js/layout/navbar.js:113
+msgid "Weblate account"
+msgstr ""
+
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
 msgstr "Selamat datang kembali di Osekai Medals, {name}!"
@@ -2480,7 +2500,7 @@ msgstr "Apa idemu?"
 msgid "Where to go when clicking on a profile?"
 msgstr "Situs mana yang akan dibuka pada saat mengeklik profil?"
 
-#: frontend/src/js/layout/navbar.js:22
+#: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
 msgstr "Situs mana yang akan dibuka pada saat mengunjungi tautan pemain"
 
@@ -2496,7 +2516,7 @@ msgstr "kamu nyasar kemana?"
 msgid "where've you gotten yourself to?"
 msgstr "Kamu abis dari mana aja, sih?"
 
-#: frontend/src/js/layout/navbar.js:152
+#: frontend/src/js/layout/navbar.js:252
 msgid "Worst case you'll be processed <0/>"
 msgstr "Selambat-lambatnya, data kamu akan diproses <0/>"
 
@@ -2552,11 +2572,11 @@ msgstr "Kamu harus login untuk melihat peringkat ini!"
 msgid "you seem to be lost!"
 msgstr "kayaknya kamu nyasar!"
 
-#: frontend/src/js/layout/navbar.js:147
+#: frontend/src/js/layout/navbar.js:247
 msgid "You're #{position} in the queue."
 msgstr "Kamu berada pada posisi ke-{position} di dalam antrean."
 
-#: frontend/src/js/layout/navbar.js:117
+#: frontend/src/js/layout/navbar.js:217
 msgid "You're not in the queue."
 msgstr "Kamu tidak berada di dalam antrean."
 

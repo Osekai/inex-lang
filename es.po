@@ -513,7 +513,7 @@ msgstr "URL del mapa"
 msgid "Beatmaps"
 msgstr "Mapas"
 
-#: frontend/src/js/layout/navbar.js:149
+#: frontend/src/js/layout/navbar.js:249
 msgid "Best case you'll be processed <0/>"
 msgstr "En el mejor de los casos, tus datos se procesarán <0/>"
 
@@ -1125,11 +1125,11 @@ msgstr "idioma"
 msgid "Language"
 msgstr "Idioma"
 
-#: frontend/src/js/layout/navbar.js:112
+#: frontend/src/js/layout/navbar.js:212
 msgid "Last processed"
 msgstr "Procesado por última vez"
 
-#: frontend/src/js/layout/navbar.js:156
+#: frontend/src/js/layout/navbar.js:256
 msgid "Last processed <0/>"
 msgstr "Última vez procesado <0/>"
 
@@ -1193,6 +1193,18 @@ msgstr "Nivel"
 #: views/licences.php:79
 msgid "Licences"
 msgstr "Licencias"
+
+#: frontend/src/js/layout/navbar.js:136
+msgid "Link it to get credited for your translations"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:137
+msgid "Link Weblate"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:143
+msgid "Linked to {username}"
+msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1706,7 +1718,7 @@ msgstr "estado del proceso"
 msgid "Profile"
 msgstr "Perfil"
 
-#: frontend/src/js/layout/navbar.js:21
+#: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
 msgstr "Enlaces del perfil"
 
@@ -1936,7 +1948,7 @@ msgstr "Opciones"
 msgid "Show All"
 msgstr "Mostrar todo"
 
-#: frontend/src/js/layout/navbar.js:197
+#: frontend/src/js/layout/navbar.js:297
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2215,6 +2227,10 @@ msgstr "País desconocido"
 msgid "Unknown User"
 msgstr "Usuario desconocido"
 
+#: frontend/src/js/layout/navbar.js:145
+msgid "Unlink"
+msgstr ""
+
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
 msgstr "Sin clasificar"
@@ -2358,7 +2374,7 @@ msgstr ""
 "Solo hacemos un seguimiento de unos 80 mil jugadores, así que los puestos "
 "posteriores al #{rankCutoff} no son precisos"
 
-#: frontend/src/js/layout/navbar.js:124
+#: frontend/src/js/layout/navbar.js:224
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2415,6 +2431,10 @@ msgstr ""
 "Hemos estado trabajando en reescribir el sitio en su totalidad desde cero, "
 "¡y la nueva versión ya cuenta con Medallas, Clasificaciones, e Insignias!"
 
+#: frontend/src/js/layout/navbar.js:113
+msgid "Weblate account"
+msgstr ""
+
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
 msgstr "¡Bienvenido(a) de vuelta a Osekai Medals, {name}!"
@@ -2468,7 +2488,7 @@ msgstr "¿Cuál es tu idea?"
 msgid "Where to go when clicking on a profile?"
 msgstr "¿A dónde quieres ir al hacer clic en un perfil?"
 
-#: frontend/src/js/layout/navbar.js:22
+#: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
 msgstr "A donde ir al visitar el enlace de un jugador"
 
@@ -2484,7 +2504,7 @@ msgstr "¿dónde has terminado?"
 msgid "where've you gotten yourself to?"
 msgstr "¿dónde te has metido?"
 
-#: frontend/src/js/layout/navbar.js:152
+#: frontend/src/js/layout/navbar.js:252
 msgid "Worst case you'll be processed <0/>"
 msgstr ""
 
@@ -2541,11 +2561,11 @@ msgstr "¡Tienes que iniciar sesión para ver esta clasificación!"
 msgid "you seem to be lost!"
 msgstr "¡parece que te has perdido!"
 
-#: frontend/src/js/layout/navbar.js:147
+#: frontend/src/js/layout/navbar.js:247
 msgid "You're #{position} in the queue."
 msgstr "Tu posición en la cola es #{position}."
 
-#: frontend/src/js/layout/navbar.js:117
+#: frontend/src/js/layout/navbar.js:217
 msgid "You're not in the queue."
 msgstr "No estás en la cola."
 

@@ -500,7 +500,7 @@ msgstr "谱面 URL"
 msgid "Beatmaps"
 msgstr "谱面"
 
-#: frontend/src/js/layout/navbar.js:149
+#: frontend/src/js/layout/navbar.js:249
 msgid "Best case you'll be processed <0/>"
 msgstr "最好的情况下，处理将在<0/>"
 
@@ -1091,11 +1091,11 @@ msgstr "语言"
 msgid "Language"
 msgstr "语言"
 
-#: frontend/src/js/layout/navbar.js:112
+#: frontend/src/js/layout/navbar.js:212
 msgid "Last processed"
 msgstr "上次处理于"
 
-#: frontend/src/js/layout/navbar.js:156
+#: frontend/src/js/layout/navbar.js:256
 msgid "Last processed <0/>"
 msgstr "上次处理于 <0/>"
 
@@ -1153,6 +1153,18 @@ msgstr "等级"
 #: views/licences.php:79
 msgid "Licences"
 msgstr "许可协议"
+
+#: frontend/src/js/layout/navbar.js:136
+msgid "Link it to get credited for your translations"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:137
+msgid "Link Weblate"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:143
+msgid "Linked to {username}"
+msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1658,7 +1670,7 @@ msgstr "处理状态"
 msgid "Profile"
 msgstr "资料"
 
-#: frontend/src/js/layout/navbar.js:21
+#: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
 msgstr "个人资料链接"
 
@@ -1886,7 +1898,7 @@ msgstr "设置"
 msgid "Show All"
 msgstr "显示所有"
 
-#: frontend/src/js/layout/navbar.js:197
+#: frontend/src/js/layout/navbar.js:297
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2154,6 +2166,10 @@ msgstr "未知地区"
 msgid "Unknown User"
 msgstr "未知用户"
 
+#: frontend/src/js/layout/navbar.js:145
+msgid "Unlink"
+msgstr ""
+
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
 msgstr "无排名"
@@ -2292,7 +2308,7 @@ msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr "我们仅追踪约8万名玩家，因此 #{rankCutoff} 后的数据并不准确"
 
-#: frontend/src/js/layout/navbar.js:124
+#: frontend/src/js/layout/navbar.js:224
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2337,6 +2353,10 @@ msgid ""
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
 "我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部分！"
+
+#: frontend/src/js/layout/navbar.js:113
+msgid "Weblate account"
+msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2391,7 +2411,7 @@ msgstr "你的想法？"
 msgid "Where to go when clicking on a profile?"
 msgstr "点击资料时该跳转到？"
 
-#: frontend/src/js/layout/navbar.js:22
+#: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
 msgstr "在哪里访问玩家链接"
 
@@ -2407,7 +2427,7 @@ msgstr "你到哪去了？"
 msgid "where've you gotten yourself to?"
 msgstr "前面的区域，以后再来探索吧！"
 
-#: frontend/src/js/layout/navbar.js:152
+#: frontend/src/js/layout/navbar.js:252
 msgid "Worst case you'll be processed <0/>"
 msgstr "最坏的情况下，处理将在<0/>"
 
@@ -2457,11 +2477,11 @@ msgstr "需要登录才能查看排行榜！"
 msgid "you seem to be lost!"
 msgstr "迷途知返！"
 
-#: frontend/src/js/layout/navbar.js:147
+#: frontend/src/js/layout/navbar.js:247
 msgid "You're #{position} in the queue."
 msgstr "你目前排第 {position} 位。"
 
-#: frontend/src/js/layout/navbar.js:117
+#: frontend/src/js/layout/navbar.js:217
 msgid "You're not in the queue."
 msgstr "你不在队列里。"
 

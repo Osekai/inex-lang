@@ -501,7 +501,7 @@ msgstr "ビートマップのURL"
 msgid "Beatmaps"
 msgstr "ビートマップ"
 
-#: frontend/src/js/layout/navbar.js:149
+#: frontend/src/js/layout/navbar.js:249
 msgid "Best case you'll be processed <0/>"
 msgstr "問題がなければ<0/>に更新されます"
 
@@ -1106,11 +1106,11 @@ msgstr "言語"
 msgid "Language"
 msgstr "言語"
 
-#: frontend/src/js/layout/navbar.js:112
+#: frontend/src/js/layout/navbar.js:212
 msgid "Last processed"
 msgstr "最終更新"
 
-#: frontend/src/js/layout/navbar.js:156
+#: frontend/src/js/layout/navbar.js:256
 msgid "Last processed <0/>"
 msgstr "最終更新：<0/>"
 
@@ -1170,6 +1170,18 @@ msgstr "レベル"
 #: views/licences.php:79
 msgid "Licences"
 msgstr "ライセンス"
+
+#: frontend/src/js/layout/navbar.js:136
+msgid "Link it to get credited for your translations"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:137
+msgid "Link Weblate"
+msgstr ""
+
+#: frontend/src/js/layout/navbar.js:143
+msgid "Linked to {username}"
+msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1685,7 +1697,7 @@ msgstr "更新状況"
 msgid "Profile"
 msgstr "プロフィール"
 
-#: frontend/src/js/layout/navbar.js:21
+#: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
 msgstr "プロフィールリンク"
 
@@ -1915,7 +1927,7 @@ msgstr "設定"
 msgid "Show All"
 msgstr "すべて表示"
 
-#: frontend/src/js/layout/navbar.js:197
+#: frontend/src/js/layout/navbar.js:297
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2191,6 +2203,10 @@ msgstr "不明な国"
 msgid "Unknown User"
 msgstr "不明なユーザー"
 
+#: frontend/src/js/layout/navbar.js:145
+msgid "Unlink"
+msgstr ""
+
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
 msgstr "Unranked"
@@ -2333,7 +2349,7 @@ msgstr ""
 "追跡対象のプレイヤー数は約8万人に限られるため、{rankCutoff}位より下の順位は正"
 "確ではありません"
 
-#: frontend/src/js/layout/navbar.js:124
+#: frontend/src/js/layout/navbar.js:224
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2386,6 +2402,10 @@ msgid ""
 msgstr ""
 "サイト全体をリニューアルし、現バージョンでは現在メダル、ランキング、バッジに"
 "対応しています！"
+
+#: frontend/src/js/layout/navbar.js:113
+msgid "Weblate account"
+msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2440,7 +2460,7 @@ msgstr "ご意見をお聞かせください"
 msgid "Where to go when clicking on a profile?"
 msgstr "プロフィールをクリックした際の移動先"
 
-#: frontend/src/js/layout/navbar.js:22
+#: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
 msgstr "プレイヤーのリンクをクリックした際の移動先"
 
@@ -2456,7 +2476,7 @@ msgstr "おや、ここはどこでしょう？"
 msgid "where've you gotten yourself to?"
 msgstr "おっと、どこに迷い込んだのでしょう？"
 
-#: frontend/src/js/layout/navbar.js:152
+#: frontend/src/js/layout/navbar.js:252
 msgid "Worst case you'll be processed <0/>"
 msgstr "最も遅い場合<0/>に更新されます"
 
@@ -2511,11 +2531,11 @@ msgstr "このランキングを見るには、ログインが必要です！"
 msgid "you seem to be lost!"
 msgstr "どうやら道に迷ってしまったようです！"
 
-#: frontend/src/js/layout/navbar.js:147
+#: frontend/src/js/layout/navbar.js:247
 msgid "You're #{position} in the queue."
 msgstr "あなたはキューの#{position}番目です。"
 
-#: frontend/src/js/layout/navbar.js:117
+#: frontend/src/js/layout/navbar.js:217
 msgid "You're not in the queue."
 msgstr "キューに登録されていません。"
 
