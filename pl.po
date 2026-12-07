@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 14:36+0000\n"
-"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
-"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/"
-">\n"
+"PO-Revision-Date: 2026-12-07 21:51+0000\n"
+"Last-Translator: axermnok <miyobit@gmail.com>\n"
+"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
+"\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -433,7 +433,7 @@ msgstr "Ewentualnie, możesz mi też wysłać e-mail na archie@untone.uk"
 #: php/Data/Home/Member.php:64
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: views/profiles_home.php:21
 msgid ""
@@ -445,7 +445,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Czy jest jeszcze coś, o czym powinniśmy wiedzieć? (opcjonalnie)"
 
 #: views/404.php:49
 msgid "archive"
@@ -474,7 +474,7 @@ msgstr "archiwizatory"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "archiwizacja wersji osu! od 2007 roku do dziś"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -496,7 +496,7 @@ msgstr "Na szczycie."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
-msgstr ""
+msgstr "Zaktualizowane automatycznie"
 
 #: views/archive.php:145 views/medals.php:124
 msgid "Back"
@@ -530,7 +530,7 @@ msgstr "Sugestie Beatmap"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
-msgstr ""
+msgstr "URL beatmapy"
 
 #: views/medals.php:172
 msgid "Beatmaps"
@@ -538,7 +538,7 @@ msgstr "Beatmapy"
 
 #: frontend/src/js/layout/navbar.js:249
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "W najlepszym przypadku będziesz rozpatrzony <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -587,7 +587,7 @@ msgstr "Zmień motyw"
 
 #: views/archive.php:202
 msgid "Changelog"
-msgstr ""
+msgstr "Dziennik zdarzeń"
 
 #: views/home.php:52
 msgid ""
