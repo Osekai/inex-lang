@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:51+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"Last-Translator: Eto <mack.jpop@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1193,15 +1193,15 @@ msgstr "Licencias"
 
 #: frontend/src/js/layout/navbar.js:136
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Vincúlalo para recibir crédito por tus traducciones"
 
 #: frontend/src/js/layout/navbar.js:137
 msgid "Link Weblate"
-msgstr ""
+msgstr "Vincular Weblate"
 
 #: frontend/src/js/layout/navbar.js:143
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Vinculado a {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1690,6 +1690,8 @@ msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"¡Por favor, selecciona una sección de la página para reportar un fallo! Si "
+"no puedes, solo envíalo con «Ninguno» e intenta describir el problema."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
 msgid "Previous archived version: {previousVersion}"
