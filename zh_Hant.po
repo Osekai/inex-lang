@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"PO-Revision-Date: 2026-12-08 14:05+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -1530,7 +1530,7 @@ msgstr ""
 
 #: views/archive.php:136
 msgid "On This Day"
-msgstr ""
+msgstr "歷史上的今天"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
