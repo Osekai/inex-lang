@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:58+0000\n"
+"PO-Revision-Date: 2026-12-08 02:04+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -626,7 +626,7 @@ msgstr "Ni kontrolas viajn plej malbonajn poentarojn..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Klasikaj/Eclipse Aplikaĵoj"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
