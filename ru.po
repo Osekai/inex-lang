@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 00:08+0000\n"
+"PO-Revision-Date: 2026-12-08 00:15+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -599,10 +599,8 @@ msgid "Category"
 msgstr "Категория"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Список изменений"
+msgstr "Изменить"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -1535,6 +1533,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf создал Osekai ещё в 2020 - изначально как сайт со списками лидеров по "
+"медалям и всем игровым режимам. В 2021, когда к команде присоединились новые "
+"участники, мы выпустили первое приложение - Osekai Medals: место, где "
+"собраны способы получения всех медалей."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1722,6 +1724,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai - это набор приложений для osu!, предназначенный в первую очередь для "
+"охотников за медалями и игроков, предпочитающих разные игровые режимы!"
 
 #: views/licences.php:80
 msgid ""
@@ -1737,6 +1741,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai - проект с полностью открытым исходным кодом. Это значит, что если вы "
+"разбираетесь в PHP, JavaScript или чём-то подобном, вы можете присоединиться "
+"к нам и помочь сделать Osekai ещё лучше!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1760,7 +1767,7 @@ msgstr "Решения для медалей в osu!"
 
 #: views/home_saros.php:80
 msgid "Our Apps!"
-msgstr ""
+msgstr "Наши приложения!"
 
 #: views/home_saros.php:143
 msgid "Our Future & How to help!"
@@ -2066,7 +2073,7 @@ msgstr "Скриншот {screenshotNumber}"
 
 #: views/home_saros.php:65
 msgid "scroll!"
-msgstr ""
+msgstr "прокрутите вниз!"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
