@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 06:36+0000\n"
+"PO-Revision-Date: 2026-12-08 08:27+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -1039,7 +1039,7 @@ msgstr "Ĉu vi havas version, kiun ni ne havas? Sendu ĝin al ni!"
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr "Ĉu vi havas malnovan version de osu!?"
+msgstr "Ĉu vi havas malnovan version de osu!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
@@ -1601,64 +1601,64 @@ msgstr "Sciigoj"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "Ho, tiu paĝo ne ekziestas!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Ho ne! Ni ne provis trovi tion, kion vi serĉis!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "Bone"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Plej malnovaj unue"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "plej malnova versio"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "en {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "en{title} en Archive"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "en la profilo de {title}"
 
 #: views/archive.php:136
 msgid "On This Day"
-msgstr ""
+msgstr "En ĉi tiu tago"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Oops, ŝajnas, ke ni erare iris ien!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "oops, tiu paĝo ne ekzistas!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "oops, malĝusta loko!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "oops! tio ne ekzistas!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "oopsies, ĉi tiu paĝo ne ekzistas >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "aŭ klaku ĉi tie por alŝuti"
 
 #: views/medals.php:248
 msgid ""
@@ -1666,10 +1666,13 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai povas spuri la datumojn de nur tiom da uzantoj, ke la prilaboraj "
+"tempoj ne eksplodu. Pro tio ni ne ĉiam povas montri ĉiun uzanton, kiu havas "
+"medalon."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Kontribuoj al Osekai"
 
 #: views/home.php:139
 msgid ""
@@ -1677,6 +1680,9 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai estas en konstanta disvolviĝo ekde 2019, kaj multaj diversaj mirindaj "
+"homoj laboris pri ĝi tra la jaroj! Ni klopodis dokumenti ĉiujn, kiuj "
+"kontribuis ĉi tie."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
