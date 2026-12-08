@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 04:36+0000\n"
+"PO-Revision-Date: 2026-12-08 06:36+0000\n"
 "Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
@@ -1389,8 +1389,8 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
-"Pass bất kỳ map có độ khó <star-rating>4+</star-rating> (sau khi sử dụng mod)"
-", sử dụng những mod dưới đây.\n"
+"Pass bất kỳ map nào có độ khó <star-rating>4+</star-rating> (sau khi sử dụng "
+"mod), sử dụng những mod dưới đây.\n"
 "<solution-note advice>DT và NC có thể sử dụng thay cho nhau.</solution-note>"
 
 #. Elite
@@ -1522,15 +1522,20 @@ msgstr ""
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "SS <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
+#, fuzzy
 msgctxt "medal 193"
 msgid ""
 "Pass <i>Cranky - T&J</i> with 80%+ accuracy.\n"
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Pass <i>Cranky - T&J</i> với độ chính xác 80%+ .\n"
+"<stable-difference>Trong osu! stable, bạn có thể sử dụng các mod đổi phím ("
+"key mods) được xếp hạng trong mania convert, không giống như osu! lazer"
+".</stable-difference>"
 
 #. Any%
 msgctxt "medal 194"
@@ -1538,6 +1543,8 @@ msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
 msgstr ""
+"Pass bất kỳ độ khó nào của <i>LukHash - GLITCH</i>, sử dụng 1 TRONG 2 mod "
+"dưới đây."
 
 #. Mirage
 msgctxt "medal 195"
