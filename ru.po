@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
+"PO-Revision-Date: 2026-12-09 00:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -83,7 +83,7 @@ msgstr "{duration} назад"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr "{firstName} и ещё {otherCount}"
+msgstr "{firstName} + ещё {otherCount}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
@@ -197,8 +197,8 @@ msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
-"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> медали получено} few "
-"{<0>{achieved}</0>/<1>#</1> медалей получено} many {<0>{achieved}</0>/<1>#</"
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> медаль получена} few "
+"{<0>{achieved}</0>/<1>#</1> медали получено} many {<0>{achieved}</0>/<1>#</"
 "1> медалей получено} other {<0>{achieved}</0>/<1>#</1> медалей получено}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
@@ -418,8 +418,8 @@ msgstr "Добавить на {tipDate}"
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
-"Добавьте кого-нибудь в Osekai - потребуется от 1 до 5 дней, чтобы игрок "
-"появился в рейтинге!"
+"Добавьте кого-нибудь в Osekai - игрок появится в рейтингах в течение 1-5 "
+"дней!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
@@ -477,11 +477,11 @@ msgstr "архив"
 
 #: views/archive.php:60
 msgid "Archive Home"
-msgstr "Главная архива"
+msgstr "На главную архива"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr "архивировано {archiverName}"
+msgstr "заархивировал {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
@@ -570,7 +570,7 @@ msgstr "Карты"
 
 #: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
-msgstr "В лучшем случае ваши данные обновят <0/>"
+msgstr "В лучшем случае ваши данные будут обновлены <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -1081,7 +1081,7 @@ msgstr "У вас есть версия, которой нет у нас? Отп
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr "У вас есть старая версия osu!?"
+msgstr "У вас есть старая версия osu! ?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
@@ -1836,7 +1836,7 @@ msgstr "время игры"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr "Время игры"
+msgstr "Время в игре"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
@@ -2005,7 +2005,7 @@ msgstr "Убрать"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr "Отображено за {time} / Версия приложения: {revision}"
+msgstr "Страница отрисована за {time} / Версия приложения: {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -2084,7 +2084,7 @@ msgstr "прокрутите вниз!"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
-msgstr "найти"
+msgstr "поиск"
 
 #: views/rankings.php:77
 msgid "Search"
@@ -2459,7 +2459,7 @@ msgstr "Имя игрока"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr "Имя игрока или ID"
+msgstr "Никнейм или ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2585,9 +2585,9 @@ msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
-"Мы постепенно обновляем данные из osu! для всех, начиная с лучших игроков. "
-"Здесь показывается, когда наступит ваша очередь. Изменения могут "
-"отобразиться через несколько часов."
+"Мы постепенно обновляем данные из osu! у всех пользователей, начиная с "
+"лучших в рейтинге. Здесь показано, когда наступит ваша очередь. Изменения "
+"могут отображаться с задержкой в несколько часов."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
@@ -2724,7 +2724,7 @@ msgstr "куда вы забрели?"
 
 #: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
-msgstr "В худшем случае вы будете обработаны <0/>"
+msgstr "В худшем случае ваши данные будут обновлены <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
@@ -2780,7 +2780,7 @@ msgstr "похоже, вы заблудились!"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
-msgstr "Ваша позиция в очереди: {position}."
+msgstr "Вы #{position} в очереди."
 
 #: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
