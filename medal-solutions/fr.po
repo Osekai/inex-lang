@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 11:36+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-08 01:36+0000\n"
+"Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
 "Language: fr\n"
@@ -43,6 +43,8 @@ msgstr ""
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
+"Obtenez un PFC sur n'importe quelle difficulté de <i>Chatmonchy - Make Up! "
+"Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
