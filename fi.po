@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
+"PO-Revision-Date: 2026-12-08 21:00+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -592,18 +592,24 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Tutustu Osekai Profilessiin! Mukana statistiikat, mitalit, tavioitteet, "
+"aikajana, ja kaikkea muuta kiinnostavaa!"
 
 #: views/home_saros.php:117
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Tustustu meidän <0>Github</0>iin tai liity Discord-palvelimelle, jossa "
+"puhumme sivuston kehityksestä! Liity <1>tästä</1>!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Tutustu {username}:n Osekai Profileen! Mukana statistiikat, mitalit, "
+"tavioitteet, aikajana, ja kaikkea muuta kiinnostavaa!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
@@ -695,7 +701,7 @@ msgstr "Kopioi linkki"
 
 #: views/home_saros.php:127 views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Ydinkehittäjät"
 
 #: views/home_saros.php:125
 #, fuzzy
@@ -802,6 +808,8 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Älä huoli, pidämme sinusta huolen. Tutustu suosituimpiin sivun osioihin alla "
+"ja palaa takaisin oikealle polulle."
 
 #: views/home_saros.php:202
 #, fuzzy
@@ -811,7 +819,7 @@ msgstr "Moderaattorit"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Valmis"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:80
 #: frontend/src/js/views/archive/ArchiveUI.js:96
@@ -864,7 +872,7 @@ msgstr "arkistoimme osu!n versioita vuodesta 2007 nykyhetkeen"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Selaa INEXiä"
 
 #: views/home_saros.php:71 views/home.php:44
 msgid ""
@@ -874,15 +882,15 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Selaa osu!n sijoituksia"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Selaa arkistoamme osu!n versioista, vuodesta 2007 nykypäivään!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Selaa Snapshots"
 
 #: views/home_saros.php:61 views/home.php:36
 msgid ""
@@ -908,7 +916,7 @@ msgstr "Lempimitali"
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Toimintopyyntö / Muu palaute"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
@@ -920,7 +928,7 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Suodata"
 
 #: views/home_saros.php:111
 msgid ""
@@ -939,11 +947,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Etsitään tylsimpiä mitaleja..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "ansaittu ensimmäistä kertaa <0>2 vuotta sitten</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
@@ -951,11 +959,11 @@ msgstr "Ensimmäinen saavuttaja"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "ansaittu ensimmäistä kertaa {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Ansaittu ensimmäistä kertaa {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -969,7 +977,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Hauskuus odottaa!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
@@ -991,11 +999,11 @@ msgstr "Lähetä palautetta"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Anna palautetta aiheesta {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Maailma <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
@@ -1035,7 +1043,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Ymmärretty"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
@@ -1043,7 +1051,7 @@ msgstr "Sain ensimmäisen 727pp pelaukseni!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Kuvaaja"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
@@ -1065,7 +1073,7 @@ msgstr "Auta meitä parantamaan Osekaita"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Hei! Haluaisitko ottaa yhteyttä?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1074,7 +1082,7 @@ msgstr "Piilota ansaitut"
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Korkea"
 
 #: views/404.php:44
 msgid "home"
@@ -1082,7 +1090,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Kuinka tärkeää tämä on sinulle?"
 
 #: views/home.php:189
 msgid "How to help"
@@ -1090,7 +1098,7 @@ msgstr "Kuinka auttaa"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Mikä oli kokemuksenne kun käytitte {readableType}?"
 
 #: views/404.php:26
 msgid ""
@@ -1111,6 +1119,8 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Jos löydätte bugeja, ilmiantakaa ne github-repositoriossamme osoitteessa "
+"<0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1128,12 +1138,12 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Tärkeä"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "{duration} päästä"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
