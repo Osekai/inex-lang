@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -155,8 +155,8 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
-"Απόκτησε μια D-rank κατάταξη με σκορ μεγαλύτερο από 100.000 και στη συνέχεια "
-"απόκτησε μια A-rank κατάταξη ή καλύτερη στο ίδιο beatmap μέσα σε 24 ώρες.\n"
+"Κάνε μια κατάταξη D με σκορ μεγαλύτερο από 100.000 και στη συνέχεια κάνε μια "
+"κατάταξη A ή καλύτερη στο ίδιο beatmap μέσα σε 24 ώρες.\n"
 "<solution-note advice>Τα mods μείωσης δυσκολίας επιτρέπονται.</solution-note>"
 
 #. Non-stop Dancer
