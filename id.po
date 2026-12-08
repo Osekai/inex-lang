@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:47+0000\n"
+"PO-Revision-Date: 2026-12-08 01:52+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -815,10 +815,8 @@ msgstr ""
 "di bawah ini dan temukan jalan untuk kembali ke tujuanmu."
 
 #: views/home_saros.php:229
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Donatur Terdahulu"
+msgstr "Para Donatur"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -866,12 +864,12 @@ msgid "Every medal obtained!"
 msgstr "Semua medali telah didapatkan!"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "Telusuri arsip versi-versi osu! kami, mulai dari 2007 hingga sekarang!"
+msgstr ""
+"Telusuri dan unduh arsip versi-versi terdahulu osu! kami, mulai dari 2007 "
+"hingga sekarang!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -943,6 +941,9 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Akhirnya, pada tahun 2024, versi terbaru “Inex” mulai dikembangkan dengan "
+"Tanza memimpin sebagian besar proses pengembangan dan desainnya hingga "
+"akhirnya pada akhir tahun 2026 semua aplikasinya telah berhasil diporting!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -981,6 +982,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Setelah itu, menyusul perombakan besar-besaran pada situs bernama “Eclipse”, "
+"muncullah Osekai Profiles, kemudian Snapshots dan Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
