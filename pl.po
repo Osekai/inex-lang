@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 00:08+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
-"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/"
-">\n"
+"PO-Revision-Date: 2026-12-08 08:27+0000\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
+"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
+"\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -891,7 +891,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Wszystkie medale zdobyte!"
 
 #: views/home_saros.php:129
 #, fuzzy
@@ -1853,7 +1853,7 @@ msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
-msgstr ""
+msgstr "linki do profili"
 
 #: views/404.php:48
 msgid "profiles"
@@ -2629,15 +2629,15 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Gdzie przekierowywać po otwarciu linku do profilu"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "Gdzie to my się wpakowaliśmy?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "Dokąd Cię poniosło?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
@@ -2705,7 +2705,7 @@ msgstr "Nie jesteś w kolejce."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Twój {goalValue} {typeName} cel zostanie usunięty na zawsze."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
@@ -2713,7 +2713,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Twój biogram może zawierać maksymalnie {maxLength} znaków"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
