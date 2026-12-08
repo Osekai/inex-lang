@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-08 10:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
-"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/"
-">\n"
+"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
+"\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -564,10 +564,8 @@ msgid "Category"
 msgstr "Kategorie"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Änderungsprotokoll"
+msgstr "Ändern"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -704,10 +702,8 @@ msgid "Core Contributors"
 msgstr "Kernmitwirkende"
 
 #: views/home_saros.php:153
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Osekai beigetreten"
+msgstr "Osekai Kernteam"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -812,10 +808,8 @@ msgstr ""
 "beliebtesten Bereiche und finde zurück auf den richtigen Weg."
 
 #: views/home_saros.php:229
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Ehemalige Spender"
+msgstr "Spender"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -863,12 +857,11 @@ msgid "Every medal obtained!"
 msgstr "Alle Medaillen freigeschaltet!"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "Erkunde unser Archiv an osu!-Versionen, von 2007 bis heute!"
+msgstr ""
+"Erkunde und lade unser Archiv an osu!-Versionen herunter; von 2007 bis heute!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -1725,16 +1718,12 @@ msgid "Our Apps!"
 msgstr ""
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "So kannst du helfen"
+msgstr "Unsere Zukunft & wie du helfen kannst!"
 
 #: views/home_saros.php:136
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "Unser Team"
+msgstr "Unsere Vergangenheit"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -2481,10 +2470,8 @@ msgid "View on osu!"
 msgstr "Ansehen auf osu!"
 
 #: views/home_saros.php:211
-#, fuzzy
-#| msgid "Link Weblate"
 msgid "View on Weblate"
-msgstr "Weblate verlinken"
+msgstr "Auf Weblate ansehen"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2617,10 +2604,8 @@ msgid "Welcome to Goals"
 msgstr "Willkommen bei Ziele"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Willkommen zum neuen Osekai!"
+msgstr "Willkommen bei Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
