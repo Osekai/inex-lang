@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 08:27+0000\n"
-"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
+"Last-Translator: CloneWith <clonewith@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -408,7 +408,8 @@ msgstr "深度分析你的 osu! 资料，成就、时间线、目标等等——
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
-msgstr ""
+msgstr "就这样，你现在正在浏览我们的主页！希望你喜欢使用我们的网站，期待未来能带来更"
+"多精彩内容！"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -447,7 +448,8 @@ msgstr "保存从 2007 年至今的 osu! 版本"
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
-msgstr ""
+msgstr "你是翻译者吗？在设置弹窗（看看导航栏）中关联 Weblate 账户！"
+"如果你翻译的字符串数超过 100 条，就会在这里显示出来。"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -551,10 +553,8 @@ msgid "Category"
 msgstr "分类"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "更新日志"
+msgstr "更改"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -586,7 +586,8 @@ msgstr ""
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
-msgstr ""
+msgstr "来看看我们的 <0>GitHub</0>，也可以加入 Discord "
+"服务器，在<1>这里</1>交流开发工作！"
 
 #: views/profiles.php:22
 msgid ""
@@ -784,7 +785,7 @@ msgstr "放弃更改？"
 
 #: views/home_saros.php:146
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "不知道如何开发？"
 
 #: views/404.php:28
 msgid ""
@@ -842,12 +843,10 @@ msgid "Every medal obtained!"
 msgstr "所有成就均已获得！"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "探索我们的 osu! 版本存档，从 2007 年至今！"
+msgstr "探索并下载我们的 osu! 旧版本存档，从 2007 年至今！"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -914,7 +913,8 @@ msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
-msgstr ""
+msgstr "最终在 2024 年，最新版本“Inex”开发启动，Tanza 领导了多数开发与设计工作，并在 "
+"2026 年末移植了所有应用！"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -952,7 +952,8 @@ msgstr "关注我们！"
 msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
-msgstr ""
+msgstr "从那开始，对名为“Eclipse”的网站大幅重写后，Osekai Profiles 上线了，"
+"随后又有了 Snapshots 与 Badges！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1095,6 +1096,9 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"如果你想要在经济上支持 Osekai，你可以<0>亲自支持我本人 "
+"(Tanza)</0>！过去两年里，我几乎是一人独力开发这个网站，而且大部分基础设施费用"
+"都是自掏腰包支付的，因此无论什么形式的帮助我都非常感激！"
 
 #: views/home.php:193
 msgid ""
@@ -1118,7 +1122,8 @@ msgid ""
 "If you're particularly knowledgeable about Medals, old osu! versions, or "
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
-msgstr ""
+msgstr "如果你对成就、osu! 旧版本之类的东西稍有了解，可以用 Discord "
+"与我们联系，我们一直在寻找更多人协助网站运营，并使其一切向好！"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1222,15 +1227,15 @@ msgstr "许可协议"
 
 #: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "关联账户来表彰你的翻译贡献"
 
 #: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
-msgstr ""
+msgstr "关联 Weblate"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
-msgstr ""
+msgstr "已关联 {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1312,7 +1317,7 @@ msgstr "低"
 
 #: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "由 Osekai 团队用 ❤️ 制作。"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1409,6 +1414,10 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"在消息中提一下你的 osu! "
+"用户名（如果你想的话也可以匿名），我就会给你的资料页点亮小红心，并将你加入捐"
+"赠者名单！（可能要几天我才会注意到，耐心一点，或者戳戳我）——但请记住，捐赠不"
+"会奖励任何附加功能或福利，只是用于支持而已！"
 
 #: views/archive.php:211
 msgid "Mirrors"
@@ -1445,6 +1454,9 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"一路回到 2020 年，Mulraf 创建了 Osekai，还只是个成就与全模式的排行榜网站。"
+"2021 年更多团队成员加入之后，我们发布了首个新应用：Osekai "
+"Medals，所有成就解决方案的处所。"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1629,7 +1641,7 @@ msgstr "Osekai INEX 是 Osekai 的下一代版本。了解更多"
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
-msgstr ""
+msgstr "Osekai 是一批 osu! 应用的集合，主要面向成就猎手与全模式玩家！"
 
 #: views/licences.php:80
 msgid ""
@@ -1642,7 +1654,8 @@ msgid ""
 "Osekai is entirely open-source, which means if you're any good at PHP, "
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
-msgstr ""
+msgstr "Osekai 完全开源，因此如果你擅长使用 PHP、Javascript "
+"或者类似的语言，尽可以加入进来，帮助我们让 Osekai 变得更棒！"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1664,19 +1677,15 @@ msgstr "osu! 成就解决方案"
 
 #: views/home_saros.php:80
 msgid "Our Apps!"
-msgstr ""
+msgstr "我们的应用！"
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "如何提供帮助"
+msgstr "我们的未来 & 如何提供帮助！"
 
 #: views/home_saros.php:136
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "我们的团队"
+msgstr "我们的过去"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1966,7 +1975,7 @@ msgstr "截图 {screenshotNumber}"
 
 #: views/home_saros.php:65
 msgid "scroll!"
-msgstr ""
+msgstr "滚动！"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
@@ -2019,10 +2028,8 @@ msgid "Show All"
 msgstr "显示所有"
 
 #: frontend/src/js/layout/navbar.js:338
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "实验性"
+msgstr "显示实验性功能"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2156,7 +2163,8 @@ msgstr "谢谢！我们很快会看看的。"
 msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
-msgstr ""
+msgstr "那也没关系！如果发现了问题，可以使用导航栏中的问题报告工具告诉我们，或者在 "
+"<0>GitHub</0> 报告它们！"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2263,7 +2271,7 @@ msgstr "总 pp"
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr ""
+msgstr "翻译者"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2298,7 +2306,7 @@ msgstr "未知用户"
 
 #: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
-msgstr ""
+msgstr "取消关联"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2403,7 +2411,7 @@ msgstr "在 osu! 查看"
 
 #: views/home_saros.php:211
 msgid "View on Weblate"
-msgstr ""
+msgstr "在 Weblate 查看"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2485,7 +2493,8 @@ msgstr "我们还在准备你的资料，若干功能可能还不可用，过几
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
-msgstr ""
+msgstr "我们从 2020 年开始就在开发 Osekai "
+"了，每年都在与社区紧密合作、不断添加新功能！"
 
 #: views/home.php:24
 msgid ""
@@ -2496,7 +2505,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
-msgstr ""
+msgstr "Weblate 账户"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
