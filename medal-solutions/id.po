@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 08:27+0000\n"
+"PO-Revision-Date: 2026-12-08 22:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
@@ -1384,16 +1384,20 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"PFC tingkat kesulitan mana pun pada <i>cYsmix - House With Legs</i>, dengan "
+"menggunakan mod-mod di bawah ini.\n"
+"<solution-note advice>DT dan NC sama-sama boleh digunakan.</solution-note>"
 
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "Tuntaskan <i>LeaF - Evanescent</i> dengan akurasi 90%+."
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
 msgstr ""
+"Tuntaskan <i>Traktion - The Near Distant Future</i> dengan akurasi 85%+."
 
 #. Meticulous
 msgctxt "medal 157"
@@ -1440,11 +1444,17 @@ msgid ""
 "requirement; check Bathbot / osu!api or the map's .osu file to find the "
 "\"AR\" of the map you are trying to play.</solution-note>"
 msgstr ""
+"Dapatkan 1337 kombo pada map mana pun yang setidaknya 3.5*, AR8, dan OD8 "
+"<b>SEBELUM</b> mod, serta memiliki kombo maksimal setidaknya 1500 kombo.\n"
+"\n"
+"<solution-note>Apabila kamu bermain taiko atau mania, AR map ini tetap "
+"berlaku sebagai syarat; periksa Bathbot / osu!api atau berkas .osu dari map "
+"ini untuk menemukan \"AR\" dari map yang kamu coba mainkan.</solution-note>"
 
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Dapatkan 50x 50 di map mana pun."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1458,13 +1468,15 @@ msgstr ""
 "<i>cYsmix - Classic Pursuit </i> (setelah mod), dengan menggunakan mod-mod "
 "di bawah ini.\n"
 "<solution-note>DT dan NC sama-sama boleh digunakan, dan menggunakan mod "
-"lainnya di samping DT/NC (mis. HDSDDT, SDNCHR) juga dibolehkan.</solution-"
+"lainnya di samping DT/NC (mis. HDSDDT, SDNCHR) juga diperkenankan.</solution-"
 "note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
 msgstr ""
+"Dapatkan kombo maksimal 151 kombo dan akurasi 95%+ pada <i>S3RL - Pika "
+"Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
@@ -1477,6 +1489,7 @@ msgstr ""
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
 msgstr ""
+"Tuntaskan <i>Helblinde - The Solace of Oblivion</i> dengan akurasi 70%+."
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1590,7 +1603,7 @@ msgstr ""
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "SS <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
 msgctxt "medal 193"
@@ -1599,6 +1612,10 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Tuntaskan <i>Cranky - T&J</i> dengan akurasi 80%+.\n"
+"<stable-difference>Pada osu! stable, kamu bisa menggunakan mod untuk "
+"mengubah jumlah key pada saat memainkan convert mania dari map ini, tidak "
+"seperti pada osu! lazer.</stable-difference>"
 
 #. Any%
 msgctxt "medal 194"
@@ -1606,6 +1623,8 @@ msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
 msgstr ""
+"Tuntaskan tingkat kesulitan mana pun pada <i>LukHash - GLITCH</i>, dengan "
+"menggunakan SALAH SATU dari mod-mod di bawah ini."
 
 #. Mirage
 msgctxt "medal 195"
@@ -1614,6 +1633,10 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"PFC <i>Culprate - Relucent feat. ZES</i>.\n"
+"<stable-difference>Pada osu! stable, kamu bisa menggunakan mod untuk "
+"mengubah jumlah key pada saat memainkan convert mania dari map ini, tidak "
+"seperti pada osu! lazer.</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
@@ -1679,6 +1702,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Mainkan semua beatmap pada paket beatmap ini. Semua mode dan kombinasi mod "
+"bisa digunakan."
 
 #. Culprate
 msgctxt "medal 206"
@@ -1695,6 +1720,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Mainkan semua beatmap pada paket beatmap ini. Semua mode dan kombinasi mod "
+"bisa digunakan."
 
 #. HyuN
 msgctxt "medal 208"
@@ -1711,6 +1738,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Mainkan semua beatmap pada paket beatmap ini. Semua mode dan kombinasi mod "
+"bisa digunakan."
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
@@ -1718,6 +1747,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Mainkan semua beatmap pada paket beatmap ini. Semua mode dan kombinasi mod "
+"bisa digunakan."
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
@@ -1744,6 +1775,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Mainkan semua beatmap pada paket beatmap ini. Semua mode dan kombinasi mod "
+"bisa digunakan."
 
 #. Inundate
 msgctxt "medal 216"
@@ -1800,7 +1833,7 @@ msgid ""
 msgstr ""
 "Tuntaskan map mana pun dengan tingkat kesulitan <star-rating>4+</star-"
 "rating> (setelah mod) dengan permainan yang di mana jumlah 300 kamu adalah "
-"kelipatan dari 20."
+"kelipatan 20."
 
 #. Kaleidoscope
 msgctxt "medal 223"
@@ -1856,6 +1889,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Mainkan semua beatmap pada paket beatmap ini. Semua mode dan kombinasi mod "
+"bisa digunakan."
 
 #. Afterparty
 msgctxt "medal 229"
@@ -1973,6 +2008,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Mainkan semua beatmap pada paket beatmap ini. Semua mode dan kombinasi mod "
+"bisa digunakan."
 
 #. Event Horizon
 msgctxt "medal 242"
@@ -2360,7 +2397,7 @@ msgid ""
 msgstr ""
 "PFC map Ranked atau Loved mana pun dengan HT yang tingkat kesulitannya <star-"
 "rating>6+</star-rating> (setelah mod).\n"
-"<solution-note advice>Menggunakan mod-mod tambahan (mis. HTHR) diperbolehkan"
+"<solution-note advice>Menggunakan mod-mod tambahan (mis. HTHR) dibolehkan"
 "..</solution-note>"
 
 #. Lightless
@@ -2369,6 +2406,10 @@ msgid ""
 "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the mod below.\n"
 "<solution-note>You can do this in any mode.</solution-note>"
 msgstr ""
+"Tuntaskan <i>LeaF - MEPHISTO [Extra]</i>, dengan menggunakan mod di bawah "
+"ini.\n"
+"<solution-note>Kamu bisa membuka medali ini di mode mana pun..</solution-"
+"note>"
 
 #. When You See It
 msgctxt "medal 287"
@@ -2990,6 +3031,20 @@ msgid ""
 "These values correspond to the launch date of the VOSTOK-1 (12/04/1961) in "
 "DMY."
 msgstr ""
+"Tuntaskan map-map berikut secara berturut-turut, dengan akurasi yang "
+"berakhir dengan digit-digit berikut:\n"
+"<!-- NOTE: this styling should really be applied site-wide but i don't want "
+"to deploy a change right now. I'll update it later.) !-->\n"
+"<div style=\"padding-left: 20px; padding-top: 5px;\">\n"
+"\n"
+"1. **II-L feat. amelie xoxo - THE EARTH** dengan akurasi *XX.12%*\n"
+"2. **Camellia - Exit This Earth's Atomosphere** dengan akurasi *XX.04%*\n"
+"3. **False Noise - Space Angel** dengan akurasi *XX.61%*\n"
+"\n"
+"</div>\n"
+"<br>\n"
+"Angka-angka ini mengacu pada tanggal peluncuran satelit VOSTOK-1 (12/04/1961)"
+" dalam format Hari/Bulan/Tahun."
 
 #. Overcooked?
 msgctxt "medal 343"
@@ -2997,6 +3052,8 @@ msgid ""
 "Pass <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-Anu "
 "Remix)</i> with 95%+ accuracy."
 msgstr ""
+"Tuntaskan <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-"
+"Anu Remix)</i> dengan akurasi 95%+."
 
 #. Stargazer
 msgctxt "medal 344"
@@ -3006,6 +3063,11 @@ msgid ""
 "<solution-note important>The plays must be set more than 24h apart from each "
 "other to count as the \"next day\".</solution-note>"
 msgstr ""
+"PFC tingkat kesulitan yang berbeda-beda pada <i>Tenchio - 3 day observer</i> "
+"setiap harinya selama 3 hari berturut-turut.\n"
+"<solution-note important>Masing-masing permainan harus dicatatkan dalam "
+"kurun waktu lebih dari 24 jam antar satu sama lain untuk bisa dihitung "
+"sebagai \"hari selanjutnya\".</solution-note>"
 
 #. Candescence
 msgctxt "medal 345"
@@ -3015,6 +3077,11 @@ msgid ""
 "<solution-note advice>Toggling on \"<b>Snaking out sliders</b>\" under "
 "Ruleset settings may drastically help with the fast sliders.</solution-note>"
 msgstr ""
+"Tuntaskan <i>Halozy - Kikoku Doukoku Jigokuraku</i>dengan akurasi 95%+ dan "
+"mod Strict Tracking.\n"
+"<solution-note advice>Mengaktifkan \"<b>Slider yang memudar keluar</b>\" "
+"pada pengaturan Ruleset mungkin akan sangat membantu untuk membaca slider-"
+"slider yang cepat.</solution-note>"
 
 #. By The Skin Of The Teeth
 msgctxt "medal 346"
