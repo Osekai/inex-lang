@@ -1998,12 +1998,12 @@ msgstr ""
 msgid "tes4t "
 msgstr ""
 
-#: views/home_saros.php:249
-msgid "tes5e"
+#: views/home_saros.php:248
+msgid "tes52"
 msgstr ""
 
-#: views/home_saros.php:248
-msgid "tes5t"
+#: views/home_saros.php:249
+msgid "tes5e"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
