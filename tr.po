@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -75,7 +75,7 @@ msgstr ""
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# saat} other {# saat}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
@@ -187,11 +187,13 @@ msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {kullanıcıların <0>{percentage}% kadarı · # "
+"kullanıcı} other {kullanıcıların <0>{percentage}%</0> kadarı · # kullanıcı}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
-msgstr ""
+msgstr "{userCount, plural, one {<0>#</0> kulanıcı} other {<0>#</0> kullanıcı}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
@@ -199,14 +201,18 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Bu liste bu madalyaya sahip olan <1>#</1> "
+"kullanıcıdan <0>{maxAdoption}</0> kadarını kapsıyor.} other {Bu liste bu "
+"madalyaya sahip olan <1>#</1> kullanıcıdan <0>{maxAdoption}</0> kadarını "
+"kapsıyor.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# saat} other {# saat}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr "{value} isabet"
+msgstr "{value} isabeti"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
@@ -344,6 +350,7 @@ msgstr ""
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
+"Osekai'ye birini ekleyin - sıralamalarda görünmeleri 1 ila 5 gün sürecektir!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
@@ -380,12 +387,17 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Madalyalar, zaman çizelgesi, hedefler ve daha fazlasını içeren osu! "
+"profilinize derinlemesine bir bakış - şimdi INEX'te!"
 
 #: views/home_saros.php:140
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Ve bunların hepsi bizi bugüne, yani ana sayfamıza baktığınız ana getirdi! "
+"Sitemizi kullanmaktan keyif alacağınızı umuyoruz; önümüzde daha pek çok "
+"harika yenilik olacak!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -401,12 +413,12 @@ msgstr "Arşiv Evi"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr "arşivleyen: {archiverName}"
+msgstr "{archiverName} tarafından arşivlendi"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
-msgstr "tarafından arşivlendi <0/>"
+msgstr "arşivleyen <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
@@ -583,7 +595,7 @@ msgstr "En kötü skorlarını kontrol ediyoruz..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Classic/Eclipse Uygulamaları"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
@@ -834,6 +846,8 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Madalyalar, haritalandırma, her-mod pp ve daha fazlası genelinde interaktif "
+"oyuncu sıralamalarını keşfedin"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
@@ -1311,8 +1325,9 @@ msgid "Mappers"
 msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
+#, fuzzy
 msgid "Mapsets"
-msgstr ""
+msgstr "Harita Setleri"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
@@ -1368,7 +1383,7 @@ msgstr ""
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "nadirlik üzerinden sıralanmış madalyalar"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
@@ -1432,6 +1447,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf, Osekai'yi 2020 yılında, madalyalar ve her-mod için bir liderlik "
+"tablosu sitesi olarak oluşturdu. Ekibimize daha fazla kişinin katılması ile "
+"2021'de ilk yeni uygulamayı çıkardık: Osekai Medals, tüm madalya çözümleri "
+"için bir yuva."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1469,7 +1488,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Henüz öneri yok"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
@@ -1477,7 +1496,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Kullanıcı bulunamadı"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
@@ -1504,7 +1523,7 @@ msgstr "Bir Osekai kullanıcısı değil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Önerileri göstermeye yetecek kadar madalyan yok"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
@@ -1618,7 +1637,7 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
-"Osekai; öncelikli olarak madalya avcıları ve all-mode oyuncularına yönelik, "
+"Osekai; öncelikli olarak madalya avcıları ve her-mod oyuncularına yönelik, "
 "osu! için bir uygulama koleksiyonudur!"
 
 #: views/licences.php:80
@@ -1673,7 +1692,7 @@ msgstr ""
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Sana önerdiklerimiz"
 
 #: views/home.php:138
 msgid "Our Team"
@@ -1685,6 +1704,10 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Yıllar içinde, \"Eclipse\" olarak bilinen önceki Osekai sürümü aşırı büyüdü "
+"ve üzerinde değişiklik yapılması imkânsız bir hâle geldi; bu durum "
+"karşısında, sistemi baştan yazmanın harcanacak çabaya değeceğine karar "
+"verdik!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -1716,11 +1739,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "oynama süresi"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Oynama Süresi"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
@@ -1766,7 +1789,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Gizlilik Politikası"
 
 #: templates/page.php:90
 msgid "process state"
@@ -1824,7 +1847,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Nadirlik"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
@@ -2101,11 +2124,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "abone sayısı"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Abone Sayısı"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
@@ -2325,16 +2348,16 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "kullanıcılar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Kullanıcılar"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "isabet üzerinden sıralanmış oyuncular - toplam ve standart sapmalı!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
@@ -2349,8 +2372,9 @@ msgid "users ranked by level - total and standard deviated!"
 msgstr ""
 
 #: views/rankings.php:39
+#, fuzzy
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "harita setleri üzerinden sıralanan oyuncular"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
@@ -2362,7 +2386,7 @@ msgstr ""
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "abone sayısına göre sıralanmış kullanıcılar"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
@@ -2500,7 +2524,7 @@ msgstr "Osekai Medals'a hoş geldin {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr "Osekai Madalyaları'na hoş geldiniz!"
+msgstr "Osekai Madals'a hoş geldiniz!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
@@ -2627,8 +2651,9 @@ msgid "You're not in the queue."
 msgstr "Sırada değilsiniz."
 
 #: frontend/src/js/views/profiles/Goals.js:340
+#, fuzzy
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "{goalValue}{typeName} hedefiniz sonsuza dek yok olacak."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
