@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 17:38+0000\n"
+"PO-Revision-Date: 2026-12-08 19:01+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -221,7 +221,7 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "全球排名 #<0/>"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
@@ -1940,7 +1940,7 @@ msgstr "正在傳送錯誤回報"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr "正在傳送意見回饋"
+msgstr "正在傳送回饋"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
@@ -1950,15 +1950,15 @@ msgstr ""
 
 #: templates/page.php:98
 msgid "settings"
-msgstr ""
+msgstr "設定"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "顯示全部"
 
 #: frontend/src/js/layout/navbar.js:338
 msgid "Show experimental"
@@ -2036,47 +2036,47 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
 #: views/archive.php:64
 msgid "Submit"
-msgstr ""
+msgstr "提交"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
-msgstr ""
+msgstr "提交版本"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "由 <0/> 提交"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "提交中"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "訂閱者"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "訂閱者"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr "建議 / 意見回饋"
+msgstr "建議 / 回饋"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "建議 / 回報錯誤"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "系統錯誤"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "目標"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "文字"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
@@ -2120,7 +2120,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "主題"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
@@ -2173,39 +2173,39 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "時間軸"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "總準確率"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "總等級"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "總 pp"
 
 #: views/home_saros.php:148
 msgid "Translators"
-msgstr ""
+msgstr "翻譯者"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "在此輸入..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
@@ -2220,7 +2220,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "未知"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
@@ -2228,19 +2228,19 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "未知國家"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "未知使用者"
 
 #: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
-msgstr ""
+msgstr "解除連結"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "無排名"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
