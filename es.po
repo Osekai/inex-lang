@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
-"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
+"Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -2757,7 +2757,7 @@ msgstr "No estás en la cola."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr "Tu {goalValue} {typeName} objetivo desaparecerá para siempre."
+msgstr "Tu objectivo de {goalValue} {typeName} desaparecerá para siempre."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
