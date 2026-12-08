@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 00:04+0000\n"
+"PO-Revision-Date: 2026-12-08 00:08+0000\n"
 "Last-Translator: lalalalalala <sgabuzzino104@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/it/>\n"
@@ -34,7 +34,9 @@ msgstr "Ottieni almeno 2000 Combo in una qualsiasi beatmap con qualsiasi mod."
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
-msgstr "PFC una qualsiasi difficoltà di<i>Chatmonchy - Make Up! Make Up!</i>."
+msgstr ""
+"Ottieni PFC su una qualsiasi difficoltà di<i>Chatmonchy - Make Up! Make "
+"Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -358,7 +360,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr "PFC una qualsiasi mappa con meno di 85% di precisione."
+msgstr "Ottieni PFC su una qualsiasi mappa con meno di 85% di precisione."
 
 #. Jackpot
 msgctxt "medal 41"
@@ -398,8 +400,8 @@ msgid ""
 "beatmap page.\n"
 "<br>(Yes, it is actually 8:41, we do not know why lol)</solution-note>"
 msgstr ""
-"PFC una mappa qualsiasi con un tempo di gioco di almeno 8:41 (prima di "
-"applicare mod).\n"
+"Ottieni PFC su una mappa qualsiasi con un tempo di gioco di almeno 8:41 (mod "
+"escluse).\n"
 "<solution-note>Fai attenzione a controllare il tempo di gioco, non la durata "
 "totale! Puoi vedere il tempo di gioco soffermandoti sulla durata totale "
 "nella pagina della beatmap.\n"
@@ -484,6 +486,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>1</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -491,6 +495,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>2</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -498,6 +504,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>3</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -505,6 +513,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>4</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -512,6 +522,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>5</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -519,6 +531,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>6</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -526,6 +540,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>7</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -533,6 +549,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>8</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -540,6 +558,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa <star-rating>1</star-rating> Classificata "
+"(mod incluse) senza usare le mod EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
