@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"PO-Revision-Date: 2026-12-08 14:05+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -995,17 +995,20 @@ msgstr ""
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Har du en version som vi inte har? Skicka den till oss!"
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Har du en gammal osu! version?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Har du en osu! version som vi inte har än? Skicka en länk till oss så tar vi "
+"en titt. Var snäll att inkludera så mycket information som du kan om var den "
+"kommer ifrån!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
@@ -2467,24 +2470,24 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
-msgstr ""
+msgstr "Weblate konto"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Välkommen tillbaka till Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Välkommen tillbaka till Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Välkommen till"
 
 #: views/archive.php:105
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Välkommen till <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
