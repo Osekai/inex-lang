@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:54+0000\n"
+"PO-Revision-Date: 2026-12-08 01:58+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -268,7 +268,7 @@ msgstr "<0/> komentis pri medalo"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr "<0/> komentis pri versio en Arkivo"
+msgstr "arkivo"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
@@ -428,7 +428,7 @@ msgstr "Ĉu io alia, kion ni devus scii? (laŭvola)"
 
 #: views/404.php:49
 msgid "archive"
-msgstr "arkivo"
+msgstr "archive"
 
 #: views/archive.php:60
 msgid "Archive Home"
@@ -622,7 +622,7 @@ msgstr "Ni kontrolas viajn plej bonajn poentarojn..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Ni kontrolas viajn plej malbonajn poentarojn..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
