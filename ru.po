@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 00:04+0000\n"
+"PO-Revision-Date: 2026-12-08 00:08+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1157,6 +1157,11 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Если у вас есть желание финансово поддержать Osekai, вы можете поддержать "
+"меня (Tanza) лично <0>здесь</0>! Последние 2 года я практически в одиночку "
+"занимаюсь разработкой сайта, а также оплачиваю большую часть расходов на "
+"инфраструктуру из собственного кармана, поэтому буду очень признателен за "
+"любую помощь!"
 
 #: views/home.php:193
 msgid ""
@@ -1182,6 +1187,9 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Если вы хорошо разбираетесь в медалях, старых версиях osu! или чем-то "
+"подобном - смело пишите нам в Discord, мы всегда рады помощи в развитии и "
+"поддержании работы сайта!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1383,7 +1391,7 @@ msgstr "Низкий"
 
 #: views/home_saros.php:254
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Сделано с ❤️ командой Osekai."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1482,6 +1490,12 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"Укажите в сообщении свой никнейм в osu! (можете сделать это в приватном "
+"сообщении, если хотите), и я поставлю сердечко в вашем профиле и добавлю вас "
+"в список спонсоров! (может пройти несколько дней, прежде чем я замечу - "
+"наберитесь терпения или напомните мне о себе). Пожалуйста, имейте в виду: "
+"донат не дает никаких дополнительных функций или преимуществ - это просто "
+"способ поддержать меня!"
 
 #: views/archive.php:211
 msgid "Mirrors"
