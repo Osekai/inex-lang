@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 04:36+0000\n"
+"PO-Revision-Date: 2026-12-08 06:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
@@ -140,8 +140,8 @@ msgid ""
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
-"Dapatkan lima peringkat S (atau SS) pada map yang berbeda dalam waktu 24 jam."
-"\n"
+"Dapatkan lima peringkat S (atau SS) pada map yang berbeda dalam kurun waktu "
+"24 jam.\n"
 "<solution-note advice> Peringkat S Perak (S+) dan SS Perak (SS+), yang "
 "diperoleh pada saat menggunakan HD or FL, juga ikut dihitung.</solution-note>"
 
@@ -153,7 +153,7 @@ msgid ""
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
 "Dapatkan peringkat D dengan skor di atas 100.000, lalu dapatkan peringkat A "
-"atau lebih baik pada map yang sama dalam rentang waktu 24 jam dari skor yang "
+"atau lebih baik pada map yang sama dalam kurun waktu 24 jam dari skor yang "
 "pertama.\n"
 "<solution-note advice>Mod-mod pengurang kesulitan boleh digunakan.</solution-"
 "note>"
@@ -412,7 +412,7 @@ msgid ""
 "count as a play.</solution-note>"
 msgstr ""
 "Ulangi suatu map 100 kali atau lebih dan lalu tuntaskan map ini, semua dalam "
-"rentang waktu 24 jam.\n"
+"kurun waktu 24 jam.\n"
 "<br><solution-note>Masing-masing 'pengulangan' harus memliki skor setidaknya "
 "10.000 untuk bisa dihitung sebagai permainan yang valid.</solution-note>"
 
@@ -1093,6 +1093,8 @@ msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
+"Tuntaskan map Ranked, Qualified, Loved, atau Approved mana pun dengan "
+"<b>hanya</b> menggunakan PF."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
@@ -1147,16 +1149,18 @@ msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
+"Tuntaskan map Ranked, Qualified, Loved, atau Approved mana pun dengan <b> "
+"hanya</b> menggunakan SO."
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Tuntaskan map mana pun yang berdurasi 7+ menit."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "PFC map mana pun yang berdurasi 7+ menit."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -1170,16 +1174,28 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
+"Tuntaskan map mana pun yang berdurasi 8 menit atau lebih (setelah mod), "
+"dengan menggunakan salah satu mod di bawah ini.\n"
+"NF tidak dibolehkan, tapi mod-mod pengurang kesulitan lainnya boleh "
+"digunakan.\n"
+"<solution-note advice>Hal ini berarti map ini harus setidaknya berdurasi 12 "
+"menit sebelum dipasangi DT/NC.</solution-note>\n"
+"<solution-note>Pastikan kamu memeriksa durasi bersih dari map ini, bukan "
+"durasi totalnya! Kamu bisa melihat durasi bersih ini dengan melayangkan "
+"kursormu di atas keterangan durasi yang ada pada halaman beatmap.</solution-"
+"note>"
 
 #. Just One Second
 msgctxt "medal 135"
 msgid "Pass any map with AR8.5+, using the mods below."
 msgstr ""
+"Tuntaskan map mana pun dengan AR8.5+, dengan menggunakan mod-mod di bawah "
+"ini."
 
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
-msgstr ""
+msgstr "Tuntaskan map mana pun, dengan hanya menggunakan mod-mod di bawah ini."
 
 #. To The Core
 msgctxt "medal 137"
@@ -1187,16 +1203,18 @@ msgid ""
 "Pass any map that contains 'Nightcore' in the title or artist name, using "
 "either of the mods below."
 msgstr ""
+"Tuntaskan map mana pun yang memiliki 'Nightcore' pada judul lagu atau nama "
+"artisnya, dengan menggunakan salah satu mod di bawah ini."
 
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "PFC map mana pun, dengan menggunakan mod-mod di bawah ini."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Tuntaskan map mana pun, dengan menggunakan mod-mod di bawah ini."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -1218,6 +1236,14 @@ msgid ""
 "spinners must be at least 400. Only god knows why this is a requirement.</"
 "solution-note>"
 msgstr ""
+"Tuntaskan map Ranked, Loved, atau Approved mana pun dengan menggunakan FL, "
+"tanpa memperoleh 200+ kombo.\n"
+"<solution-note advice>Mod-mod pengurang kesulitan boleh digunakan.</solution-"
+"note>\n"
+"<solution-note>Pada map yang kamu gunakan untuk mendapatkan medali ini, "
+"jumlah dari keseluruhan circle, dua kali slider, dan tiga kali spinner yang "
+"ada harus mencapai setidaknya 400. Hanya Tuhan yang tahu mengapa sampai ada "
+"persyaratan yang seperti ini.</solution-note>"
 
 #. Behold No Deception
 msgctxt "medal 142"
@@ -1231,12 +1257,12 @@ msgstr ""
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
-msgstr ""
+msgstr "PFC map mana pun dengan AR10+, OD10+, dan HP10+."
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Tuntaskan map mana pun, dengan menggunakan mod-mod di bawah ini."
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1250,6 +1276,14 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"Tuntaskan map mana pun dengan menggunakan DTHR, yang setidaknya AR10, OD10, "
+"dan HP10 dengan hanya HR dan setidaknya 240BPM dengan DT.\n"
+"<solution-note advice><b>Perubahan laju kecepatan (rate change) DT "
+"DIPERBOLEHKAN</b> di osu!lazer, selama semua kriteria di atas terpenuhi "
+"setelah perubahan ini diterapkan.</solution-note>\n"
+"<solution-note>Map ini harus setidaknya AR7.2, OD7.2, HP7.2m, dan 160BPM "
+"sebelum mod. Kamu harus menggunakan mod-mod di bawah ini; mod-mod lain "
+"seperti HD juga diperbolehkan.</solution-note>"
 
 #. Is This Real Life?
 msgctxt "medal 146"
@@ -1263,16 +1297,26 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"PFC map mana pun dengan menggunakan DTHR, yang setidaknya AR10, OD10, dan "
+"HP10 dengan hanya HR dan setidaknya 240BPM dengan DT.\n"
+"<solution-note advice><b>Perubahan laju kecepatan (rate change) DT "
+"DIPERBOLEHKAN</b> di osu!lazer, selama semua kriteria di atas terpenuhi "
+"setelah perubahan ini diterapkan.</solution-note>\n"
+"<solution-note>Map ini harus setidaknya AR7.2, OD7.2, HP7.2m, dan 160BPM "
+"sebelum mod. Kamu harus menggunakan mod-mod di bawah ini; mod-mod lain "
+"seperti HD juga diperbolehkan.</solution-note>"
 
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "PFC map mana pun, dengan menggunakan mod-mod di bawah ini."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
 msgstr ""
+"\"PFC\" map mana pun, namun dengan miss di kombo yang paling pertama atau "
+"terakhir."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1286,7 +1330,7 @@ msgstr ""
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "PFC tingkat kesulitan mana pun pada <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1304,6 +1348,10 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"PFC map mana pun yang berdurasi 30 detik atau kurang (setelah mod), dengan "
+"menggunakan mod-mod di bawah ini.\n"
+"<solution-note advice>DT dan NC sama-sama bisa saling digunakan.</solution-"
+"note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1311,6 +1359,8 @@ msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
 msgstr ""
+"Tuntaskan <i>LeaF - Evanescent</i> dengan menggunakan mod-mod di bawah ini. "
+"NF dan mod-mod pengurang kesulitan lainnya boleh digunakan."
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -1437,6 +1487,8 @@ msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
 "below. HD can be used."
 msgstr ""
+"Tuntaskan tingkat kesulitan mana pun pada <i>cYsmix - Fright March</i>, "
+"dengan menggunakan salah satu mod di bawah ini. Mod HD boleh digunakan."
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -1507,8 +1559,7 @@ msgid ""
 "Music\". You can use any mods including NF."
 msgstr ""
 "Catatkan skor pada tingkat kesulitan mana pun di semua map dalam paket "
-"beatmap \"MHigh Tea Music\". Kamu boleh menggunakan mod apa saja, termasuk "
-"NF."
+"beatmap \"High Tea Music\". Kamu boleh menggunakan mod apa saja, termasuk NF."
 
 #. Skylord
 msgctxt "medal 192"
@@ -2147,6 +2198,14 @@ msgid ""
 "runtime! You can view the drain time by hovering over the runtime on the "
 "beatmap page.</solution-note>"
 msgstr ""
+"Tuntaskan map yang berdurasi 10 menit atau lebih, dan lalu tuntaskan map "
+"yang berdurasi 1 menit atau kurang\n"
+"<br><solution-note advice>DT dan NC boleh digunakan. Pastikan map ini lebih "
+"panjang dari 10 menit sebelum kamu menerapkan mod.</solution-note>\n"
+"<solution-note>Pastikan kamu memeriksa durasi bersih dari map ini, bukan "
+"durasi totalnya! Kamu bisa melihat durasi bersih ini dengan melayangkan "
+"kursormu di atas keterangan durasi yang ada pada halaman beatmap.</solution-"
+"note>"
 
 #. Exquisite
 msgctxt "medal 269"
@@ -2258,7 +2317,7 @@ msgstr ""
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
-msgstr ""
+msgstr "coba tebak"
 
 #. Deliberation
 msgctxt "medal 285"
@@ -2354,7 +2413,7 @@ msgstr ""
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
 msgid "Don't guess"
-msgstr ""
+msgstr "Jangan coba tebak"
 
 #. Omoi Pack
 msgctxt "medal 295"
@@ -3074,4 +3133,4 @@ msgstr ""
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
 msgid "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
-msgstr ""
+msgstr "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
