@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 14:05+0000\n"
+"PO-Revision-Date: 2026-12-08 14:56+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -26,7 +26,7 @@ msgstr "(dagen den kom ut!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# märke} other {# märken}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -39,13 +39,14 @@ msgstr "{count, plural, one {# spelare} other {# spelare}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
-msgstr ""
+msgstr "{count, plural, one {Få <0>#</0> Märke} other {Få <0>#</0> Märken}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Få <0>#</0> SS Rank} other {Få <0>#</0> SS Ranker}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -82,7 +83,7 @@ msgstr "{hours, plural, one {# timme} other {# timmar}}"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# loved beatmap} other {# loved beatmaps}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
 #, fuzzy
@@ -152,7 +153,7 @@ msgstr "{playerCount, plural, one {# spelare} other {# spelare}}"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# ranked beatmap} other {# ranked beatmaps}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
@@ -182,13 +183,15 @@ msgstr "{stdevHours, plural, one {# timme} other {# timmar}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# följare} other {# följare}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# användare (+{earnedCount})} other {# användare "
+"(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -237,6 +240,9 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {har arkiverat <0>#</0> osu! version från "
+"{oldestYear} till nu} other {har arkiverat <0>#</0> osu! versioner från "
+"{oldestYear} till nu}}"
 
 #: views/profiles.php:57
 #, fuzzy
@@ -313,7 +319,7 @@ msgstr "A till Ö"
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "Om"
 
 #: views/profiles.php:99
 msgid "Account"
@@ -343,7 +349,7 @@ msgstr "Lägg till en användare"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr "Lägg till en till"
+msgstr "Lägg till fler"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
@@ -741,11 +747,11 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Radera"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Radera mål"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -785,35 +791,37 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Ingen fara, vi fixar det. Utforska några av våra populära sidor nedan för "
+"att komma på rätt spår igen."
 
 #: views/home_saros.php:201
 msgid "Donators"
-msgstr ""
+msgstr "Donatorer"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Avklarad"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:81
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Ladda ner"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:76
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Ladda ner från Osekai servrar"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Nedladdnings länk"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "nedladdningar"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Dra bild hit"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
@@ -821,11 +829,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Redigera"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Redigera tidslinje punkt"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -1671,7 +1679,7 @@ msgstr ""
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Vårat Lag"
 
 #: views/home.php:25
 msgid ""
@@ -2511,7 +2519,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Vad hände?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
@@ -2564,18 +2572,20 @@ msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Du har inte lagt till något på din tidslinje än, klicka någonstans längst "
+"linjen för att lägga till något!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Du har inte den här medaljen än."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Du har inga notifikationer!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Du har den här medaljen!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
@@ -2585,7 +2595,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "Du har inte skrivit en biografi, klicka redigera för att lägga till en!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
