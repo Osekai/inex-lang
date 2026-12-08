@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 21:00+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
+"Last-Translator: Tenexxt <tenexxt2009@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -1366,15 +1366,15 @@ msgstr "Zaloguj się aby przesłać wersję"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Zaloguj się aby użyć filtrów"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Zaloguj się aby użyć tej funkcji"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Zaloguj się aby wyświetlić i edytować swój profil"
 
 #: templates/page.php:190
 msgid "Log in with osu!"
@@ -1392,7 +1392,7 @@ msgstr "mapy loved"
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Niski"
 
 #: views/home_saros.php:239
 msgid "Made with ❤️ by the Osekai team."
@@ -1413,15 +1413,16 @@ msgstr "Mapsety"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Oznacz zdobyte"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "Dopasowywanie sześciokątów..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
 msgstr ""
+"Maksymalny rozmiar <0>{maxSize}MB</0> | Maksymalna ilość plików {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
@@ -1465,25 +1466,25 @@ msgstr "Medale"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "medale sortowane według rzadkości"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Medale wymagane do"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Medale wymagane do Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Medale do osiągnięcia"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Średnie"
 
 #: views/home_saros.php:227
 msgid ""
@@ -1493,10 +1494,15 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"Wspomnij swoją nazwe w osu! w wiadomości (lub wyślij anonimowo jeśli chcesz)"
+", a dodam małe serduszko na twój profil i dodam cię do listy donatorów! ("
+"może potrwać kilka dni zanim zauważe, bądź cierpliwy lub mnie szturchnij) - "
+"Prosze weź pod uwagę, że donatowanie nie przychodzi z dodatkowymi funkcjami "
+"lub korzyśćmi, jest tylko dla wsparcia!"
 
 #: views/archive.php:210
 msgid "Mirrors"
-msgstr ""
+msgstr "Mirrory"
 
 #: views/home_saros.php:139 views/home.php:162
 msgid "Moderators"
@@ -1508,7 +1514,7 @@ msgstr "Więcej informacji"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Najpierw najczęstsze"
 
 #: views/archive.php:124
 msgid "Most Downloaded"
