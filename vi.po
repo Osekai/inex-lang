@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 04:36+0000\n"
-"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 06:36+0000\n"
+"Last-Translator: Dương Phúc Thiện Nhân <duongphucthiennhan.8@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
 "Language: vi\n"
@@ -18,7 +18,7 @@ msgstr ", +{count} mục nữa"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr "(Không tìm thấy văn bản giấy phép)"
+msgstr "(không tìm thấy văn bản giấy phép)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
