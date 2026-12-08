@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-08 10:36+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -364,7 +364,7 @@ msgstr "Öneri"
 
 #: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
-msgstr "mahlaslar> {names}"
+msgstr "diğer adıyla {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
@@ -555,13 +555,12 @@ msgstr ""
 "edildiğine göz at!"
 
 #: views/profiles_home.php:11
-#, fuzzy
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
 "Her osu! oyuncusunun istatistiklerini, madalyalarını, hedeflerini, zaman "
-"çizelgelerini ve daha fazlasını içeren Osekai profillerine göz at!"
+"çizelgelerini ve daha fazlasını içeren Osekai Profiles'a göz at!"
 
 #: views/home_saros.php:145
 msgid ""
@@ -575,7 +574,7 @@ msgid ""
 "goals, timeline, and more!"
 msgstr ""
 "{username} kullanıcısının istatistiklerini, madalyalarını, hedeflerini, "
-"zaman çizelgesini ve daha fazlasını içeren Osekai profil sayfasına göz at!"
+"zaman çizelgesini ve daha fazlasını içeren Osekai Profiles sayfasına göz at!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
@@ -673,7 +672,7 @@ msgstr "Temel Katkıda Bulunanlar"
 #, fuzzy
 #| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Osekai'ye Katıldı"
+msgstr "Temel Osekai Ekibi"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1083,13 +1082,18 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Eğer Osekai'yi finansal olarak desteklemek istersen <0>buradan</0> beni "
+"(Tanza) doğrudan destekleyebilirsin! Bu web sitesini 2 yıldır neredeyse tek "
+"başıma geliştiriyorum ve aynı zamanda site altyapısının masraflarının büyük "
+"bir kısmını kendi cebimden karşılıyorum; bu yüzden yapılacak her türlü katkı "
+"büyük bir memnuniyetle karşılanacaktır!"
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
-"Eğer bir hata ile karşılaşırsanız <0>https://github.com/osekai/inex/issues</"
+"Eğer bir hata ile karşılaşırsanız, <0>https://github.com/osekai/inex/issues</"
 "0>! bağlantısından github depomuza rapor gönderin!"
 
 #: views/home.php:191
@@ -1098,7 +1102,7 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
-"Katkıda bulunmak istiyorsanız <0>https://github.com/osekai/inex</0> "
+"Katkıda bulunmak istiyorsanız, <0>https://github.com/osekai/inex</0> "
 "bağlantısından Github depomuza veya <1>discord.gg/zJY3W5smpU</1> "
 "bağlantısından geliştirici Discord sunucumuza göz atabilirsiniz"
 
@@ -1304,7 +1308,7 @@ msgstr ""
 
 #: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Osekaai ekibi tarafından ❤️ ile yapıldı."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1491,6 +1495,8 @@ msgstr ""
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr ""
+"Şu an Osekai kullanıcılarının hiç biri bu madalyaya sahip değil, daha sonra "
+"tekrar kontrol et!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1503,7 +1509,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Bir Osekai kullanıcısı değil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
@@ -1600,18 +1606,23 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Osekai'ye Katkıları"
 
 #: views/home.php:139
+#, fuzzy
 msgid ""
 "Osekai has been in constant development since 2019, and has had lots of "
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai, 2019'dan beri sürekli geliştiriliyor ve yıllar boyunca pek çok "
+"farklı harika insanın emeği geçti! Katkıları olan herkesi buraya toplamaya "
+"çalıştık."
 
 #: views/home.php:6
+#, fuzzy
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai'nin yeni jenerasyonu, Osekai INEX. Daha fazla"
 
 #: views/home_saros.php:75
 msgid ""
@@ -2486,7 +2497,7 @@ msgstr ""
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr "Osekai Madalyaları'na hoş geldin {name}!"
+msgstr "Osekai Medals'a hoş geldin {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
