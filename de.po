@@ -798,7 +798,7 @@ msgstr ""
 "Keine Sorge, wir sind für dich da. Entdecke untenstehend einige unserer "
 "beliebtesten Bereiche und finde zurück auf den richtigen Weg."
 
-#: views/home_saros.php:205
+#: views/home_saros.php:227
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1113,7 +1113,7 @@ msgstr ""
 "Ich gebe mein Bestes, um herauszufinden, wo du bist, aber ich habe einfach "
 "keine Ahnung..."
 
-#: views/home_saros.php:220
+#: views/home_saros.php:242
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1350,7 +1350,7 @@ msgstr "Loved Beatmaps"
 msgid "Low"
 msgstr "Niedrig"
 
-#: views/home_saros.php:232
+#: views/home_saros.php:254
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1442,7 +1442,7 @@ msgstr "Zu erreichende Medaillen"
 msgid "Medium"
 msgstr "Medium"
 
-#: views/home_saros.php:221
+#: views/home_saros.php:243
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -2467,9 +2467,15 @@ msgstr "Video"
 msgid "view (almost) all of osu!'s badges"
 msgstr "schau dir (fast) alle osu!-Abzeichen an"
 
-#: views/archive.php:203 views/profiles.php:91
+#: views/archive.php:203 views/home_saros.php:210 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Ansehen auf osu!"
+
+#: views/home_saros.php:211
+#, fuzzy
+#| msgid "Link Weblate"
+msgid "View on Weblate"
+msgstr "Weblate verlinken"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"

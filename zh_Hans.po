@@ -781,7 +781,7 @@ msgid ""
 "and find your way back on track."
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
-#: views/home_saros.php:205
+#: views/home_saros.php:227
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1079,7 +1079,7 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
-#: views/home_saros.php:220
+#: views/home_saros.php:242
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1305,7 +1305,7 @@ msgstr "社区喜爱谱面"
 msgid "Low"
 msgstr "低"
 
-#: views/home_saros.php:232
+#: views/home_saros.php:254
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1396,7 +1396,7 @@ msgstr "待达成成就"
 msgid "Medium"
 msgstr "中"
 
-#: views/home_saros.php:221
+#: views/home_saros.php:243
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -2392,9 +2392,13 @@ msgstr "视频"
 msgid "view (almost) all of osu!'s badges"
 msgstr "查看 osu! 的（几乎）所有主页徽章"
 
-#: views/archive.php:203 views/profiles.php:91
+#: views/archive.php:203 views/home_saros.php:210 views/profiles.php:91
 msgid "View on osu!"
 msgstr "在 osu! 查看"
+
+#: views/home_saros.php:211
+msgid "View on Weblate"
+msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
