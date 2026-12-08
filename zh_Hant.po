@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 18:36+0000\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -524,10 +524,8 @@ msgid "Category"
 msgstr ""
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "更新日誌"
+msgstr "變更"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -1387,15 +1385,15 @@ msgstr "最常見優先"
 
 #: views/archive.php:124
 msgid "Most Downloaded"
-msgstr ""
+msgstr "下載次數最多"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "最多玩家優先"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "瀏覽次數最多"
 
 #: views/home_saros.php:137
 msgid ""
@@ -1408,7 +1406,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "名稱"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
@@ -1429,31 +1427,31 @@ msgstr "下一頁"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "找不到符合條件的成就"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "未獲得成就"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "還沒有成就！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "目前沒有推薦"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "找不到結果"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "找不到使用者"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
-msgstr ""
+msgstr "這裡還沒有版本！"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
@@ -1470,7 +1468,7 @@ msgstr "標準"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "不是 Osekai 成員"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
@@ -1482,12 +1480,12 @@ msgstr "未登入"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "備註（選填）"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "這裡還沒有內容"
 
 #: templates/page.php:114
 msgid "notifications"
@@ -1622,10 +1620,8 @@ msgid "Our Apps!"
 msgstr ""
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "如何協助"
+msgstr "我們的未來 & 如何提供幫助！"
 
 #: views/home_saros.php:136
 msgid "Our Past"
@@ -1969,10 +1965,8 @@ msgid "Show All"
 msgstr ""
 
 #: frontend/src/js/layout/navbar.js:338
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "實驗性"
+msgstr "顯示實驗性功能"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
