@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 13:40+0000\n"
+"PO-Revision-Date: 2026-12-08 14:05+0000\n"
 "Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
@@ -1600,7 +1600,7 @@ msgstr ""
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "Consigue una SS en <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
 msgctxt "medal 193"
@@ -1616,6 +1616,8 @@ msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
 msgstr ""
+"Pasa cualquier dificultad de <i>LukHash - GLITCH</i>, usando uno de los mods "
+"que aparecen abajo."
 
 #. Mirage
 msgctxt "medal 195"
@@ -1624,6 +1626,9 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Haz PFC al mapa <i>Culprate - Relucent feat. ZES</i>\n"
+"<stable-difference>En osu! stable puedes usar los mods de teclas, ya que "
+"estan clasificados, al contrario que en osu! lazer.</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
