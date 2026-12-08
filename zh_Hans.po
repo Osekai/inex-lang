@@ -445,7 +445,7 @@ msgstr "存档者"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "保存从 2007 年至今的 osu! 版本"
 
-#: views/home_saros.php:193
+#: views/home_saros.php:194
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
@@ -796,7 +796,7 @@ msgid ""
 "and find your way back on track."
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
-#: views/home_saros.php:201
+#: views/home_saros.php:202
 msgid "Donators"
 msgstr "捐赠者"
 
@@ -1094,7 +1094,7 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
-#: views/home_saros.php:225
+#: views/home_saros.php:226
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1317,7 +1317,7 @@ msgstr "社区喜爱谱面"
 msgid "Low"
 msgstr "低"
 
-#: views/home_saros.php:238
+#: views/home_saros.php:239
 msgid "Made with ❤️ by the Osekai team."
 msgstr "由 Osekai 团队用 ❤️ 制作。"
 
@@ -1408,7 +1408,7 @@ msgstr "待达成成就"
 msgid "Medium"
 msgstr "中"
 
-#: views/home_saros.php:226
+#: views/home_saros.php:227
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -2423,6 +2423,12 @@ msgstr "查看该版本！"
 #: views/home.php:62
 msgid "Visit Profiles!"
 msgstr "查看个人资料！"
+
+#: views/home_saros.php:195
+msgid ""
+"Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
+"#translator-signup channel!"
+msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."

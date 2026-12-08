@@ -457,7 +457,7 @@ msgstr "archiveurs"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "archivage des versions osu! de 2007 à maintenant"
 
-#: views/home_saros.php:193
+#: views/home_saros.php:194
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
@@ -814,7 +814,7 @@ msgstr ""
 "d'oeil à nos sections les plus populaires en dessous et vous retournerez sur "
 "le bon chemin."
 
-#: views/home_saros.php:201
+#: views/home_saros.php:202
 msgid "Donators"
 msgstr "Donateurs"
 
@@ -1135,7 +1135,7 @@ msgstr ""
 "Je fais de mon mieux pour comprendre où vous êtes, mais j'en ai aucune "
 "idée..."
 
-#: views/home_saros.php:225
+#: views/home_saros.php:226
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1369,7 +1369,7 @@ msgstr "maps loved"
 msgid "Low"
 msgstr "Faible"
 
-#: views/home_saros.php:238
+#: views/home_saros.php:239
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Créé avec ❤️ par l’équipe Osekai."
 
@@ -1461,7 +1461,7 @@ msgstr "Médailles pour accomplir"
 msgid "Medium"
 msgstr "Moyen"
 
-#: views/home_saros.php:226
+#: views/home_saros.php:227
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -2511,6 +2511,12 @@ msgstr "Voir cette version !"
 #: views/home.php:62
 msgid "Visit Profiles!"
 msgstr "Visiter Profiles !"
+
+#: views/home_saros.php:195
+msgid ""
+"Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
+"#translator-signup channel!"
+msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
