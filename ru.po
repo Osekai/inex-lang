@@ -1396,7 +1396,7 @@ msgstr "любимые карты"
 msgid "Low"
 msgstr "Низкий"
 
-#: views/home_saros.php:258
+#: views/home_saros.php:259
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Сделано с ❤️ командой Osekai."
 
@@ -2249,6 +2249,10 @@ msgstr "Цель"
 
 #: views/home_saros.php:247
 msgid "tes4t "
+msgstr ""
+
+#: views/home_saros.php:249
+msgid "tes5e"
 msgstr ""
 
 #: views/home_saros.php:248

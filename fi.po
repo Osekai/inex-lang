@@ -1314,7 +1314,7 @@ msgstr ""
 msgid "Low"
 msgstr ""
 
-#: views/home_saros.php:258
+#: views/home_saros.php:259
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -2136,6 +2136,10 @@ msgstr ""
 
 #: views/home_saros.php:247
 msgid "tes4t "
+msgstr ""
+
+#: views/home_saros.php:249
+msgid "tes5e"
 msgstr ""
 
 #: views/home_saros.php:248
