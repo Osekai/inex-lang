@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 01:36+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
-"\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
+">\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -457,9 +457,13 @@ msgstr "archiveurs"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "archivage des versions osu! de 2007 à maintenant"
 
-#: views/home_saros.php:217
+#: views/home_saros.php:221
+#, fuzzy
+#| msgid ""
+#| "Are you a trnaslator? Link your Weblate account in the settings in the "
+#| "top right to get listed here!"
 msgid ""
-"Are you a trnaslator? Link your Weblate account in the settings in the top "
+"Are you a translator? Link your Weblate account in the settings in the top "
 "right to get listed here!"
 msgstr ""
 "Vous êtes traducteur ? Liez votre compte Weblate dans les paramètres en haut "
@@ -813,7 +817,7 @@ msgstr ""
 "d'oeil à nos sections les plus populaires en dessous et vous retournerez sur "
 "le bon chemin."
 
-#: views/home_saros.php:228
+#: views/home_saros.php:229
 msgid "Donators"
 msgstr "Donateurs"
 
@@ -1134,7 +1138,7 @@ msgstr ""
 "Je fais de mon mieux pour comprendre où vous êtes, mais j'en ai aucune "
 "idée..."
 
-#: views/home_saros.php:243
+#: views/home_saros.php:244
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1143,8 +1147,8 @@ msgid ""
 msgstr ""
 "Si vous souhaitez soutenir financièrement Osekai, vous pouvez me soutenir "
 "personnellement (Tanza) <0>ici</0> ! Je développe pratiquement seul le site "
-"depuis 2 ans et je paie de ma poche la majeure partie des frais d’"
-"infrastructure, donc le moindre soutien est grandement apprécié !"
+"depuis 2 ans et je paie de ma poche la majeure partie des frais "
+"d’infrastructure, donc le moindre soutien est grandement apprécié !"
 
 #: views/home.php:193
 msgid ""
@@ -1373,7 +1377,7 @@ msgstr "maps loved"
 msgid "Low"
 msgstr "Faible"
 
-#: views/home_saros.php:255
+#: views/home_saros.php:256
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Créé avec ❤️ par l’équipe Osekai."
 
@@ -1465,7 +1469,7 @@ msgstr "Médailles pour accomplir"
 msgid "Medium"
 msgstr "Moyen"
 
-#: views/home_saros.php:244
+#: views/home_saros.php:245
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "

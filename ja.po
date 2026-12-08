@@ -444,9 +444,9 @@ msgstr "アーカイブ者"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "2007年から現在までのosu!のバージョンをアーカイブしています"
 
-#: views/home_saros.php:217
+#: views/home_saros.php:221
 msgid ""
-"Are you a trnaslator? Link your Weblate account in the settings in the top "
+"Are you a translator? Link your Weblate account in the settings in the top "
 "right to get listed here!"
 msgstr ""
 
@@ -797,7 +797,7 @@ msgstr ""
 "ご安心ください。以下のおすすめページから、お探しの情報を見つけられるかもしれ"
 "ません。"
 
-#: views/home_saros.php:228
+#: views/home_saros.php:229
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1106,7 +1106,7 @@ msgid ""
 msgstr ""
 "どこに迷い込んだのか、一生懸命探しているのですが、さっぱり分かりません..."
 
-#: views/home_saros.php:243
+#: views/home_saros.php:244
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1331,7 +1331,7 @@ msgstr "lovedマップ数"
 msgid "Low"
 msgstr "低い"
 
-#: views/home_saros.php:255
+#: views/home_saros.php:256
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1422,7 +1422,7 @@ msgstr "未獲得のメダル"
 msgid "Medium"
 msgstr "普通"
 
-#: views/home_saros.php:244
+#: views/home_saros.php:245
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
