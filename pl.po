@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 08:27+0000\n"
-"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
+"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -597,10 +597,8 @@ msgid "Category"
 msgstr "Kategoria"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Dziennik zdarzeń"
+msgstr "Zmiana"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -737,10 +735,8 @@ msgid "Core Contributors"
 msgstr "Główni kontrybutorzy"
 
 #: views/home_saros.php:153
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Dołączył/a do Osekai"
+msgstr "Główny zespół Osekai"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -894,12 +890,12 @@ msgid "Every medal obtained!"
 msgstr "Wszystkie medale zdobyte!"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "Przeglądaj nasze archiwum wersji osu! od 2007 aż do teraz!"
+msgstr ""
+"Przeglądaj i pobieraj z dedykowanego archiwum starsze wersje osu! od 2007 "
+"roku aż po dziś!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -1251,11 +1247,11 @@ msgstr ""
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "wróćmy na właściwe tory!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "wróćmy na właściwe tory."
 
 #: views/404.php:27
 msgid ""
@@ -1305,15 +1301,15 @@ msgstr "ładowanie"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Ładowanie edytora"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Ładowanie edytora..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "Ładowanie..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
@@ -1371,11 +1367,11 @@ msgstr ""
 
 #: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Stworzone z ❤️ przez zespół Osekai."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "zmapowane przez {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
@@ -1603,11 +1599,11 @@ msgstr "o nie, ta strona nie istnieje!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "O nie! Nie mogliśmy znaleźć czego szukasz!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "Okej"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
@@ -1730,16 +1726,12 @@ msgid "Our Apps!"
 msgstr ""
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "Jak pomóc"
+msgstr "Nasza prżyszłość i jak pomóc!"
 
 #: views/home_saros.php:136
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "Nasz zespół"
+msgstr "Nasza przeszłość"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -2470,10 +2462,8 @@ msgid "View on osu!"
 msgstr "Wyświetl na osu!"
 
 #: views/home_saros.php:211
-#, fuzzy
-#| msgid "Link Weblate"
 msgid "View on Weblate"
-msgstr "Powiąż Weblate"
+msgstr "Wyświetl na Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2590,10 +2580,8 @@ msgid "Welcome to Goals"
 msgstr "Witamy w celach"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Witamy w nowym Osekai!"
+msgstr "Witamy w Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
