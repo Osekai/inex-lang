@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 01:36+0000\n"
+"PO-Revision-Date: 2026-12-08 01:54+0000\n"
 "Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
@@ -118,6 +118,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Attrapez 20 000 fruits. Votre profile sur le site web d'osu! vous montre "
+"combien de fruits vous avez attrapés jusqu'à maintenant."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
