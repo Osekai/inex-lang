@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 20:36+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -162,6 +162,8 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Inga medaljer införskaffade, medans # ny grupp "
+"kom ut} other {Inga medaljer införskaffade, medans # nya grupper kom ut}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -265,7 +267,7 @@ msgstr "<0/> kommenterade på en medalj"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> kommenterade på en version på Arkiv"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
@@ -314,6 +316,8 @@ msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
+"En lista av alla medaljer som krävs för \"Retro Achiever\" medaljen i osu! "
+"Medal Hunters Discord Server!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
