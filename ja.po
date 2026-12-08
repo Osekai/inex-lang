@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 14:56+0000\n"
+"PO-Revision-Date: 2026-12-08 16:36+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -410,6 +410,8 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"こうして、今皆さんがご覧になっているOsekaiへと至りました！これからもOsekaiを"
+"楽しんでいただければ嬉しいです。今後の新たな展開にも、ぜひご期待ください！"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -449,6 +451,8 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"翻訳者の方はナビゲーションバーにある設定から、Weblateアカウントを連携してくだ"
+"さい！100件以上の文字列を翻訳すると、ここに表示されるようになります。"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -552,10 +556,8 @@ msgid "Category"
 msgstr "カテゴリー順"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "変更履歴"
+msgstr "変更"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -587,7 +589,8 @@ msgstr ""
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
-msgstr ""
+msgstr "<0>GitHub</0>をご覧いただくか、開発について話し合っているDiscordサーバーに<1>"
+"こちら</1>からご参加ください！"
 
 #: views/profiles.php:22
 msgid ""
@@ -690,10 +693,8 @@ msgid "Core Contributors"
 msgstr "主要な貢献者"
 
 #: views/home_saros.php:125
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Osekai登録日"
+msgstr "Osekaiチーム"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -787,7 +788,7 @@ msgstr "変更を破棄しますか？"
 
 #: views/home_saros.php:118
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "開発経験がない方へ"
 
 #: views/404.php:28
 msgid ""
@@ -798,8 +799,6 @@ msgstr ""
 "ません。"
 
 #: views/home_saros.php:201
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
 msgstr "支援者"
 
@@ -849,12 +848,11 @@ msgid "Every medal obtained!"
 msgstr "すべてのメダルを獲得しました！"
 
 #: views/home_saros.php:101
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "2007年から現在までの歴代osu!バージョンのアーカイブを閲覧できます！"
+msgstr "過去のosu!バージョン（2007年～現在）のアーカイブを閲覧・ダウンロードできます"
+"！"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -925,6 +923,8 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"そして2024年、最新バージョン「Inex」の開発がスタートしました。Tanzaが開発と設"
+"計の大部分を主導し、2026年後半にはすべてのアプリの移植が完了しました！"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -963,6 +963,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"そこから、「Eclipse」と呼ばれるサイトの大規模な改修を経て「Osekai "
+"Profiles」が誕生し、その後さらに「Snapshots」や「Badges」も登場しました！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1113,6 +1115,9 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Osekaiへの金銭的な支援は、<0>こちら</0>から私（Tanza）へ直接行えます！この2年"
+"間、ほぼ一人でサイトの開発を続け、インフラの維持費も大部分を自費で負担してき"
+"ました。少しでもご支援いただけると、とても嬉しいです！"
 
 #: views/home.php:193
 msgid ""
@@ -1138,6 +1143,8 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"メダルやosu!の旧バージョンなどに詳しい方も大歓迎です！Osekaiの運営を一緒に支"
+"えてくださる方を常に募集していますので、お気軽にDiscordでご連絡ください！"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1243,15 +1250,15 @@ msgstr "ライセンス"
 
 #: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "翻訳者としてクレジットされるためには、アカウントを連携してください"
 
 #: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
-msgstr ""
+msgstr "Weblateアカウントと連携する"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
-msgstr ""
+msgstr "{username}と連携済み"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1333,7 +1340,7 @@ msgstr "低い"
 
 #: views/home_saros.php:238
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Osekaiチームが心を込めて制作しました ❤️"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1430,6 +1437,11 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"支援時のメッセージにosu!のユーザー名を記載していただければ（メッセージは非公"
+"開でも構いません）、Osekaiのプロフィールにハートマークを付け、支援者一覧に追"
+"加します！（気付くまでに数日かかることもあるので、気長にお待ちいただくか、私"
+"に直接ご連絡ください。）なお、支援によって追加機能や特典が得られるわけではあ"
+"りません。あくまでOsekaiを応援するためのものです！"
 
 #: views/archive.php:211
 msgid "Mirrors"
@@ -1466,6 +1478,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"2020年、Mulrafによってメダルおよび全モード合計のリーダーボードサイトとして「O"
+"sekai」が立ち上げられました。その後2021年にはチームメンバーが増員され、新たな"
+"アプリの第一弾として、メダル獲得の攻略情報を集約した「Osekai "
+"Medals」がリリースされました。"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1652,7 +1668,7 @@ msgstr "Osekai INEXは、新しく生まれ変わったOsekaiです。詳しく�
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
-msgstr ""
+msgstr "Osekaiは主にメダルハンターや全モードのプレイヤー向けのosu!関連アプリです！"
 
 #: views/licences.php:80
 msgid ""
@@ -1668,6 +1684,8 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekaiは完全にオープンソースです。PHPやJavaScriptなどの知識をお持ちの方は、ぜ"
+"ひ開発にご協力ください。一緒にOsekaiをより良いサービスにしていきましょう！"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1690,19 +1708,15 @@ msgstr "osu!メダル獲得方法"
 
 #: views/home_saros.php:52
 msgid "Our Apps!"
-msgstr ""
+msgstr "Osekaiの機能"
 
 #: views/home_saros.php:115
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "ご協力ください"
+msgstr "Osekaiの今後＆みなさんの協力方法"
 
 #: views/home_saros.php:108
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "開発チーム"
+msgstr "Osekaiのこれまで"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1997,7 +2011,7 @@ msgstr "スクリーンショット{screenshotNumber}"
 
 #: views/home_saros.php:37
 msgid "scroll!"
-msgstr ""
+msgstr "スクロールしてください！"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
@@ -2052,10 +2066,8 @@ msgid "Show All"
 msgstr "すべて表示"
 
 #: frontend/src/js/layout/navbar.js:338
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "翻訳中"
+msgstr "翻訳中の言語を表示"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2190,6 +2202,8 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"もちろん、開発経験がなくても大丈夫です！バグを見つけた際は、上部にある「提案 "
+"/ バグ」ボタンか、<0>こちら</0>のGitHubからご報告ください！"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2440,11 +2454,11 @@ msgstr "osu!の（ほぼ）すべてのバッジを見る"
 
 #: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
-msgstr "osu!で見る"
+msgstr "osu!上で見る"
 
 #: views/home_saros.php:183
 msgid "View on Weblate"
-msgstr ""
+msgstr "Weblate上で見る"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2537,7 +2551,8 @@ msgstr ""
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
-msgstr ""
+msgstr "Osekaiは2020年に開発を始めて以来、コミュニティと協力しながら新たな機能を追加"
+"し続けています！"
 
 #: views/home.php:24
 msgid ""
@@ -2573,10 +2588,8 @@ msgid "Welcome to Goals"
 msgstr "目標へようこそ"
 
 #: views/home_saros.php:46
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "新しいOsekaiへようこそ！"
+msgstr "Osekaiへようこそ！"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
