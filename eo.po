@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:47+0000\n"
+"PO-Revision-Date: 2026-12-08 01:52+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -605,12 +605,16 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Esploru Nian <0>Github</0> aŭ aliĝu al nia Discord-servilo kie ni diskutas "
+"pri evoluigado <1>ĉi tie</1>!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Esploru la paĝon de Osekai Profiloj por {username}! Ĝi inkluzivas "
+"statistikojn, medalojn, celojn, tempolinion, kaj pli!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
