@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 00:15+0000\n"
+"PO-Revision-Date: 2026-12-08 00:17+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -2264,6 +2264,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Ничего страшного! Если вы столкнётесь с какими-либо ошибками, вы можете "
+"сообщить нам о них через кнопку на панели навигации или на нашем GitHub "
+"<0>здесь</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2377,7 +2380,7 @@ msgstr "всего pp"
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr ""
+msgstr "Переводчики"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2517,10 +2520,8 @@ msgid "View on osu!"
 msgstr "Посмотреть в osu!"
 
 #: views/home_saros.php:211
-#, fuzzy
-#| msgid "Link Weblate"
 msgid "View on Weblate"
-msgstr "Привязать Weblate"
+msgstr "Посмотреть на Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
