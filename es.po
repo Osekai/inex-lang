@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:52+0000\n"
-"Last-Translator: Agatem <agaatem@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 10:36+0000\n"
+"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1490,6 +1490,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf creó Osekai en 2020 como una simple página web de clasificaciones "
+"para las medallas y pp de todos los modos de juego combinados. En 2021, con "
+"más miembros en el equipo, lanzamos nuestra primera app: Osekai Medals, un "
+"lugar donde encontrar las soluciones de las medallas."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1724,10 +1728,8 @@ msgid "Our Future & How to help!"
 msgstr "Cómo ayudar"
 
 #: views/home_saros.php:136
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "Nuestro equipo"
+msgstr "Nuestro pasado"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
