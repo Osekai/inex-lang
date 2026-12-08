@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:54+0000\n"
+"PO-Revision-Date: 2026-12-08 01:58+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -1468,6 +1468,12 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"Sebutkan username osu!-mu dalam pesan (dan atur agar pesan tersebut bersifat "
+"pribadi jika mau), dan saya akan memberi tanda hati kecil di profilmu serta "
+"menambahkanmu ke daftar donatur! (Mungkin butuh beberapa hari sampai aku "
+"memeriksanya, jadi harap bersabar atau ingatkan aku) - Harap diingat bahwa "
+"berdonasi tidak memberikan fitur atau keuntungan tambahan apa pun, ini "
+"semata-mata sebagai bentuk dukungan!"
 
 #: views/archive.php:211
 msgid "Mirrors"
@@ -1504,6 +1510,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf mendirikan Osekai pada tahun 2020 sebagai situs papan peringkat untuk "
+"medali dan semua mode. Pada tahun 2021, seiring bertambahnya jumlah anggota "
+"tim, kami merilis aplikasi baru pertama: Osekai Medals, yang menjadi wadah "
+"bagi semua solusi medali."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1692,6 +1702,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai adalah kumpulan aplikasi untuk osu!, yang terutama ditujukan bagi "
+"para pemburu medali dan pemain yang memainkan semua mode!"
 
 #: views/licences.php:80
 msgid ""
@@ -1708,6 +1720,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai sepenuhnya bersifat open-source, yang berarti jika kamu mahir dalam "
+"PHP, JavaScript, atau bahasa pemrograman sejenisnya, kamu bisa langsung ikut "
+"serta dan membantu kami menjadikan Osekai semakin keren!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1731,13 +1746,11 @@ msgstr "solusi medali osu!"
 
 #: views/home_saros.php:80
 msgid "Our Apps!"
-msgstr ""
+msgstr "Aplikasi kami!"
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "Cara membantu kami"
+msgstr "Masa depan kami & cara membantu kami!"
 
 #: views/home_saros.php:136
 #, fuzzy
