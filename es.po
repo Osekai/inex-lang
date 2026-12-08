@@ -2196,11 +2196,11 @@ msgid "Target"
 msgstr "Objetivo"
 
 #: views/home_saros.php:247
-msgid "tes2t"
+msgid "tes4t "
 msgstr ""
 
 #: views/home_saros.php:248
-msgid "tes3t"
+msgid "tes5t"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79

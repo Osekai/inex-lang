@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 01:59+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
-"\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
+">\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2224,11 +2224,11 @@ msgid "Target"
 msgstr "Cible"
 
 #: views/home_saros.php:247
-msgid "tes2t"
+msgid "tes4t "
 msgstr ""
 
 #: views/home_saros.php:248
-msgid "tes3t"
+msgid "tes5t"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
