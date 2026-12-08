@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 02:08+0000\n"
+"PO-Revision-Date: 2026-12-08 02:10+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -658,11 +658,11 @@ msgstr "Baldaŭ venos!"
 #: views/archive.php:184 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "Komentoj"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "Komunumaj Gvidlinioj"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
