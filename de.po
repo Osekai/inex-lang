@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 10:36+0000\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -422,6 +422,10 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Und damit sind wir in der Gegenwart angekommen, in der du dir unsere "
+"Startseite ansiehst! Wir hoffen, dass dir die Nutzung unserer Website "
+"gefällt und freuen uns auf viele weitere großartige Neuerungen in der "
+"Zukunft!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -461,6 +465,9 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Bist du Übersetzer/in? Verlinke deinen Weblate-Account im Einstellungs-Pop-"
+"Up (siehe Navigationsleiste)! Wenn du mehr als 100 Textbausteine übersetzt "
+"hast, wirst du hier angezeigt."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -600,6 +607,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Schau auf unserem <0>Github</0> vorbei oder tritt unserem Discord-Server "
+"<1>hier</1> bei, auf dem wir uns über die Entwicklung austauschen!"
 
 #: views/profiles.php:22
 msgid ""
@@ -797,7 +806,7 @@ msgstr "Änderungen verwerfen?"
 
 #: views/home_saros.php:146
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Du hast keine Ahnung von Entwicklung?"
 
 #: views/404.php:28
 msgid ""
@@ -933,6 +942,10 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"In 2024 begann schließlich die Entwicklung der neuesten Version namens „Inex“"
+", bei der Tanza den Großteil der Entwicklung und des Designs übernahm. Erst "
+"kürzlich, Ende 2026, wurden nun auch alle Apps in die neue Version "
+"übernommen!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -971,6 +984,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Darauf folgten nach umfassender Überarbeitung der Website namens „Eclipse“ "
+"zunächst die Osekai Profiles und später Osekai Snapshots und Osekai Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1126,6 +1141,11 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Wenn du Osekai finanziell unterstützen möchtest, kannst du mich (Tanza) "
+"<0>hier</0> persönlich unterstützen! Ich entwickle die Website seit "
+"mittlerweile 2 Jahren nahezu im Alleingang und trage den Großteil der "
+"Infrastrukturkosten selbst. Daher weiß ich jede Unterstützung sehr zu "
+"schätzen!"
 
 #: views/home.php:193
 msgid ""
@@ -1151,6 +1171,10 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Wenn du dich besonders gut mit Medaillen, älteren osu!-Versionen oder "
+"Ähnlichem auskennst, kannst du dich gerne über unseren Discord-Server bei "
+"uns melden. Wir freuen uns immer über weitere Unterstützung bei der "
+"Verwaltung und dem Betrieb der Website!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1354,7 +1378,7 @@ msgstr "Niedrig"
 
 #: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Mit ❤️ gemacht vom Osekai team."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
