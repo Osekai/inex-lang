@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 02:08+0000\n"
+"PO-Revision-Date: 2026-12-08 02:14+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
@@ -509,6 +509,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map ranked <star-rating>1</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -516,6 +518,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan Ranked map apa pun dengan <star-rating>2</star-rating> (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
