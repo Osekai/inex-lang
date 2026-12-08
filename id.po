@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 02:01+0000\n"
+"PO-Revision-Date: 2026-12-08 02:55+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -458,16 +458,12 @@ msgid "archiving osu! versions from 2007 to now"
 msgstr "mengarsipkan versi-versi osu! dari 2007 hingga saat ini"
 
 #: views/home_saros.php:221
-#, fuzzy
-#| msgid ""
-#| "Are you a translator? Link your Weblate account in the settings in the "
-#| "top right to get listed here!"
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
 "Apakah kamu seorang penerjemah? Tautkan akun Weblate-mu di dalam pengaturan "
-"di bagian kanan atas agar namamu tercantum disini!"
+"di bagian kanan atas agar namamu tercantum disini."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
