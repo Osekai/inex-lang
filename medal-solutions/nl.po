@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"PO-Revision-Date: 2026-12-08 17:38+0000\n"
 "Last-Translator: jo shua <joshuastoopen@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/nl/>\n"
@@ -100,11 +100,14 @@ msgstr ""
 "''Anime Pack vol. 1'' <...<. Je kan alle modificaties gebruiken inclusief NF."
 
 #. Catch 20,000 fruits
+#, fuzzy
 msgctxt "medal 13"
 msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
+"Vang 20,000 fruit. Jouw profiel op de osu! website laat zien hoeveel fruit "
+"je tot nu toe hebt gevangen."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -115,6 +118,12 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
+"Zet een score op een moeilijkheidsgraad van elke map in de beatmap pack "
+"''Video Game Pack vol. 3''. Je kan alle modificaties gebruiken inclusief NF."
+"\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -123,6 +132,9 @@ msgid ""
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"Haal vijf S (of SS) rangen op verschillende mappen binnen 24 uur.\n"
+"<solution-note advice>Zilveren S (S+) en Zilveren SS (SS+) rangen, die "
+"gekregen worden door HD of FL te gebruiken, werken ook.</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -131,6 +143,10 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Haal een D rang met meer dan 100,000 score, en haal dan een A rang of beter "
+"op dezelfde map binnen 24 uur van die score.\n"
+"<solution-note advice>Modificaties die de moeilijkheid verlagen zijn "
+"toegestaan.</solution-note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -140,6 +156,10 @@ msgid ""
 "<stable-difference>In osu! stable, you need over 3,000,000 score.</stable-"
 "difference>"
 msgstr ""
+"Haal <i>Yoko Ishida - paraparaMAX I</i> met meer dan 100,000 score.\n"
+"<solution-note advice> No-Fail is <b>niet</b> toegestaan.</solution-note>\n"
+"<stable-difference>In osu! stable, heb je meer dan 3,000,000 score nodig"
+".</stable-difference>"
 
 #. Internet! Pack vol.2
 msgctxt "medal 18"
@@ -147,6 +167,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgstr ""
+"Zet een score op een moeilijkheidsgraad van elke map in de beatmap pack "
+"''Internet! Pack vol. 2'' roflcopter. Je kan alle modificaties gebruiken "
+"inclusief NF."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -154,6 +177,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Zet een score op een moeilijkheidsgraad van elke map in de beatmap pack "
+"''Rhythm Game Pack vol. 2''. Je kan alle modificaties gebruiken inclusief NF."
 
 #. 5,000 Plays
 msgctxt "medal 20"
@@ -161,6 +186,8 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Bereik 5,000 plays. Jouw profiel op de osu! website laat zien hoeveel play "
+"count je hebt tot nu toe."
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -168,6 +195,8 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Bereik 15,000 plays. Jouw profiel op de osu! website laat zien hoeveel play "
+"count je hebt tot nu toe."
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -175,6 +204,8 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Bereik 25,000 plays. Jouw profiel op de osu! website laat zien hoeveel play "
+"count je hebt tot nu toe."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -182,6 +213,8 @@ msgid ""
 "Catch 200,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Vang 200,000 fruit. Jouw profiel op de osu! website laat zien hoeveel fruit "
+"je tot nu toe hebt gevangen."
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
@@ -189,6 +222,8 @@ msgid ""
 "Catch 2,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Vang 2,000,000 fruit. Jouw profiel op de osu! website laat zien hoeveel "
+"fruit je hebt gevangen tot nu toe."
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
@@ -196,6 +231,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 3\" ^_^. You can use any mods including NF."
 msgstr ""
+"Zet een score op een moeilijkheidsgraad van elke map in de beatmap pack "
+"''Anime Pack vol. 3'' ^_^. Je kan alle modificaties gebruiken inclusief NF."
 
 #. Rhythm Game Pack vol.3
 msgctxt "medal 26"
@@ -203,6 +240,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 3\". You can use any mods including NF."
 msgstr ""
+"Zet een score op een moeilijkheidsgraad van elke map in de beatmap pack "
+"''Rhythm Game Pack vol. 3''. Je kan alle modificaties gebruiken inclusief NF."
 
 #. Internet! Pack vol.3
 msgctxt "medal 27"
@@ -210,6 +249,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 3\" XD. You can use any mods including NF."
 msgstr ""
+"Zet een score op een moeilijkheidsgraad van elke map in de beatmap pack "
+"''Internet! Pack vol. 3'' XD. Je kan alle modificaties gebruiken inclusief "
+"NF."
 
 #. 50,000 Plays
 msgctxt "medal 28"
@@ -217,6 +259,8 @@ msgid ""
 "Reach 50,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Bereik 50,000 plays. Jouw profiel op de osu! website laat zien hoeveel play "
+"count je hebt tot nu toe."
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
