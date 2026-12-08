@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 08:27+0000\n"
+"PO-Revision-Date: 2026-12-09 00:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -373,7 +373,7 @@ msgstr "Ditambah pada {tipDate}"
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
-"Tambahkan pengguna lain ke Osekai - dan nama mereka akan muncul di papan "
+"Tambahkan pengguna lain ke Osekai - dan nama mereka akan muncul pada papan "
 "peringkat dalam 1-5 hari!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
@@ -2150,22 +2150,22 @@ msgstr "Staf"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr "penyimpangan akurasi standar"
+msgstr "akurasi tersimpang baku"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr "penyimpangan level standar"
+msgstr "level tersimpang baku"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr "penyimpangan pp standar"
+msgstr "pp tersimpang baku"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr "Deviasi Standar"
+msgstr "Simpangan Baku"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2442,7 +2442,7 @@ msgstr "Pengguna"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr "pengguna diurutkan berdasarkan akurasi — total dan deviasi standar!"
+msgstr "pengguna diurutkan berdasarkan akurasi - total dan tersimpang baku!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
@@ -2454,7 +2454,7 @@ msgstr "pengguna diurutkan berdasarkan banyak medali yang mereka miliki!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr "pengguna diurutkan berdasarkan level — total dan deviasi standar!"
+msgstr "pengguna diurutkan berdasarkan level — total dan tersimpang baku!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
@@ -2462,11 +2462,11 @@ msgstr "pengguna diurutkan berdasarkan mapset"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr "pengguna diurutkan berdasarkan pp — total dan deviasi standar!"
+msgstr "pengguna diurutkan berdasarkan pp — total dan tersimpang baku!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr "pengguna diurutkan berdasarkan replay yang ditonton"
+msgstr "pengguna diurutkan berdasarkan tayangan ulang yang ditonton"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
@@ -2513,6 +2513,8 @@ msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Ingin membantu menerjemahkan Osekai? Bergabunglah ke server <0>Discord</0> "
+"kami dan ajukan permintaanmu di kanal #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
