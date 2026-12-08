@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 13:40+0000\n"
-"Last-Translator: Agatem <agaatem@gmail.com>\n"
+"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -590,8 +590,8 @@ msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
-"¡Explora todas las insignias de osu! y descubre qué jugadores las poseen y "
-"cuándo las obtuvieron!"
+"¡Echa un vistazo a todas las insignias de osu! y descubre qué jugadores las "
+"poseen y cuándo las obtuvieron!"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -2114,7 +2114,7 @@ msgstr "Presume de la que más te enorgullezca"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "Ver traza"
 
 #: templates/page.php:41
 msgid "Skip to content"
