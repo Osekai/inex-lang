@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:52+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Catalan <http://weblate.untone.uk/projects/osekai-inex/web/ca/"
 ">\n"
@@ -415,7 +415,7 @@ msgid ""
 "more - now on INEX!"
 msgstr ""
 "Una anàlisi detallat al teu perfil d'osu!, amb medalles, línia de temps, "
-"metes i més - ara en INEX!"
+"objectius i més - ara en INEX!"
 
 #: views/home_saros.php:140
 msgid ""
@@ -564,10 +564,8 @@ msgid "Category"
 msgstr "Categoria"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Change theme"
 msgid "Change"
-msgstr "Canviar tema"
+msgstr "Canviar"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -579,7 +577,7 @@ msgstr "Canviar tema"
 
 #: views/archive.php:202
 msgid "Changelog"
-msgstr ""
+msgstr "Registre de canvis"
 
 #: views/home_saros.php:109 views/home.php:52
 msgid ""
@@ -592,6 +590,8 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Fes un cop d'ull a Osekai Profiles! Inclou estadístiques, medalles, "
+"objectius, cronologia i molt més per a cada usuari d'osu!"
 
 #: views/home_saros.php:145
 msgid ""
@@ -604,37 +604,39 @@ msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Fes un cop d'ull a la pàgina de Osekai Profiles per {username}! Inclou "
+"estadístiques, medalles, objectius, cronologia i molt més!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Comprovant les teves millors puntuacions..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Comprovant les teves pitjors puntuacions..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Aplicacions clàssiques/Eclipse"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Fes clic aquí per veure quina informació s'envia."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "tancar"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
 #: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "Tancar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Club"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -655,96 +657,96 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Compacte"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Completat"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Completat <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmar"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "Contacte amb nosaltres"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Continuar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "Enllaç del bàner copiat!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "copiat!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Copiar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Copiar enllaç"
 
 #: views/home_saros.php:155 views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Contribuidors principals"
 
 #: views/home_saros.php:153
 msgid "Core Osekai Team"
-msgstr ""
+msgstr "Equip principal d'Osekai"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "País"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "País <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "classificació nacional"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Crear un bàner"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Crear bàner"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Crític"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Actualment seleccionat"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Data d'assoliment"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Data de publicació"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Per defecte"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -756,19 +758,19 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Esborrar"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Esborrar objectiu"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Esborrar aquest bànner?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Esborrar aquest objectiu?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -980,6 +982,8 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Aconsegueix informació detallada sobre el teu perfil d'osu!, dibuixa el teu "
+"passat en una línia temporal, i crea objectius futurs!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
@@ -999,7 +1003,7 @@ msgstr ""
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Objectius"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -1008,6 +1012,11 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Els objectius són una manera de fer seguiment de què t'has proposat "
+"aconseguir a osu!, des del nombre de medalles i els pp fins a les insígnies "
+"i la classificació. Tria un tipus d'objectiu, tria una meta i prem «afegir», "
+"i farem un seguiment del teu progrés actualitzat i el marcarem com a "
+"completat un cop l'assoleixis!"
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
@@ -2213,7 +2222,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Aquest usuari no te cap objectiu encara."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
@@ -2221,7 +2230,7 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Línia de temps"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2495,7 +2504,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Benvingut a Objectius"
 
 #: views/home_saros.php:74
 msgid "Welcome to Osekai!"
@@ -2507,7 +2516,7 @@ msgstr ""
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Què són els objectius?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2609,7 +2618,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "El teu objectiu de {goalValue} {typeName} desapareixerà per sempre."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
