@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:59+0000\n"
-"Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"PO-Revision-Date: 2026-12-08 10:36+0000\n"
+"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -458,16 +458,13 @@ msgid "archiving osu! versions from 2007 to now"
 msgstr "archivage des versions osu! de 2007 à maintenant"
 
 #: views/home_saros.php:221
-#, fuzzy
-#| msgid ""
-#| "Are you a translator? Link your Weblate account in the settings in the "
-#| "top right to get listed here!"
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
 "Vous êtes traducteur ? Liez votre compte Weblate dans les paramètres en haut "
-"à droite pour apparaître ici !"
+"à droite dans les paramètres ! Si vous avez plus de 100 chaînes de "
+"caractères traduites vous apparaîtrez ici."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
