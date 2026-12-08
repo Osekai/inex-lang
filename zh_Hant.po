@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"PO-Revision-Date: 2026-12-08 17:38+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -529,11 +529,11 @@ msgstr "變更"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
-msgstr ""
+msgstr "變更最喜歡的成就"
 
 #: frontend/src/js/views/profiles/Banners.js:140
 msgid "Change theme"
-msgstr ""
+msgstr "變更主題"
 
 #: views/archive.php:202
 msgid "Changelog"
@@ -856,7 +856,7 @@ msgstr "額外資訊"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "最喜歡的成就"
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
@@ -864,7 +864,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "已傳送回饋！"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -939,11 +939,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr "意見回饋"
+msgstr "提供意見回饋"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "針對 {readableType} 提供意見回饋"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
@@ -1870,33 +1870,33 @@ msgstr "檢舉 {songTitle}"
 
 #: templates/page.php:139
 msgid "report a bug"
-msgstr ""
+msgstr "回報錯誤"
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
-msgstr ""
+msgstr "回報錯誤"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "回報 {readableType} 的錯誤"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "回報錯誤"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
-msgstr ""
+msgstr "需要伺服器"
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "重試"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
@@ -1904,11 +1904,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "正在儲存變更！"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:225
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "截圖 {screenshotNumber}"
 
 #: views/home_saros.php:37
 msgid "scroll!"
@@ -1916,11 +1916,11 @@ msgstr ""
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "搜尋"
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "搜尋"
 
 #: views/badges.php:37
 msgid "Search Badges"
@@ -1928,23 +1928,23 @@ msgstr ""
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "搜尋使用者..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr ""
+msgstr "搜尋你的成就..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "傳送"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "正在傳送錯誤回報"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "正在傳送意見回饋"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
@@ -2064,7 +2064,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "建議 / 意見回饋"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
@@ -2085,7 +2085,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "感謝你的回饋！"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
