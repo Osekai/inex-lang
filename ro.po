@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 21:00+0000\n"
+"PO-Revision-Date: 2026-12-08 22:36+0000\n"
 "Last-Translator: Gabriel C <gabydev14@gmail.com>\n"
 "Language-Team: Romanian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ro/>\n"
@@ -405,42 +405,45 @@ msgstr "Adaugă pe {tipDate}"
 #: views/rankings_home.php:20
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
-msgstr ""
+msgstr "Adaugă pe cineva pe Osekai - va apărea în clasamente în 1-5 zile!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Adaugă un punct pe cronologie"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Beatmap adăugat!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Utilizator adăugat în clasament"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Sfat"
 
 #: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
-msgstr ""
+msgstr "cunoscut și ca {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "Alternativ, îmi poți trimite un e-mail la archie@untone.uk"
 
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
+#, fuzzy
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: views/profiles_home.php:21
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Profilul tău de osu! în detaliu: medalii, cronologie, obiective și multe "
+"altele - acum pe INEX!"
 
 #: views/home_saros.php:112
 msgid ""
