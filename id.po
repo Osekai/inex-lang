@@ -1369,7 +1369,7 @@ msgstr "map loved"
 msgid "Low"
 msgstr "Rendah"
 
-#: views/home_saros.php:257
+#: views/home_saros.php:258
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Dibuat dengan ❤️ oleh tim Osekai."
 
@@ -2211,6 +2211,10 @@ msgstr "Sasaran"
 
 #: views/home_saros.php:247
 msgid "tes2t"
+msgstr ""
+
+#: views/home_saros.php:248
+msgid "tes3t"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79

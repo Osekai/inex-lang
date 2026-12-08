@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 01:54+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
-"\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
+">\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1372,7 +1372,7 @@ msgstr "maps loved"
 msgid "Low"
 msgstr "Faible"
 
-#: views/home_saros.php:257
+#: views/home_saros.php:258
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Créé avec ❤️ par l’équipe Osekai."
 
@@ -2225,6 +2225,10 @@ msgstr "Cible"
 
 #: views/home_saros.php:247
 msgid "tes2t"
+msgstr ""
+
+#: views/home_saros.php:248
+msgid "tes3t"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79

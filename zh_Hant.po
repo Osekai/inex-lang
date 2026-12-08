@@ -1269,7 +1269,7 @@ msgstr "社群喜愛圖譜"
 msgid "Low"
 msgstr "低"
 
-#: views/home_saros.php:257
+#: views/home_saros.php:258
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -2086,6 +2086,10 @@ msgstr ""
 
 #: views/home_saros.php:247
 msgid "tes2t"
+msgstr ""
+
+#: views/home_saros.php:248
+msgid "tes3t"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
