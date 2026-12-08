@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 15:36+0000\n"
+"PO-Revision-Date: 2026-12-08 14:56+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -2304,7 +2304,7 @@ msgstr "合計pp"
 
 #: views/home_saros.php:148
 msgid "Translators"
-msgstr ""
+msgstr "翻訳者"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2339,7 +2339,7 @@ msgstr "不明なユーザー"
 
 #: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
-msgstr ""
+msgstr "リンク解除"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2549,7 +2549,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
-msgstr ""
+msgstr "Weblateアカウント"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
