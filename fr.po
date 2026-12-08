@@ -813,7 +813,7 @@ msgstr ""
 "d'oeil à nos sections les plus populaires en dessous et vous retournerez sur "
 "le bon chemin."
 
-#: views/home_saros.php:229
+#: views/home_saros.php:230
 msgid "Donators"
 msgstr "Donateurs"
 
@@ -1134,7 +1134,7 @@ msgstr ""
 "Je fais de mon mieux pour comprendre où vous êtes, mais j'en ai aucune "
 "idée..."
 
-#: views/home_saros.php:244
+#: views/home_saros.php:245
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1372,7 +1372,7 @@ msgstr "maps loved"
 msgid "Low"
 msgstr "Faible"
 
-#: views/home_saros.php:257
+#: views/home_saros.php:258
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Créé avec ❤️ par l’équipe Osekai."
 
@@ -1464,7 +1464,7 @@ msgstr "Médailles pour accomplir"
 msgid "Medium"
 msgstr "Moyen"
 
-#: views/home_saros.php:245
+#: views/home_saros.php:246
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -2222,6 +2222,10 @@ msgstr "Erreur système"
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
 msgstr "Cible"
+
+#: views/home_saros.php:227
+msgid "test2"
+msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"

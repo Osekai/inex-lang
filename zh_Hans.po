@@ -794,7 +794,7 @@ msgid ""
 "and find your way back on track."
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
-#: views/home_saros.php:229
+#: views/home_saros.php:230
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1092,7 +1092,7 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
-#: views/home_saros.php:244
+#: views/home_saros.php:245
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1314,7 +1314,7 @@ msgstr "社区喜爱谱面"
 msgid "Low"
 msgstr "低"
 
-#: views/home_saros.php:257
+#: views/home_saros.php:258
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1405,7 +1405,7 @@ msgstr "待达成成就"
 msgid "Medium"
 msgstr "中"
 
-#: views/home_saros.php:245
+#: views/home_saros.php:246
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -2137,6 +2137,10 @@ msgstr "系统错误"
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
 msgstr "目标"
+
+#: views/home_saros.php:227
+msgid "test2"
+msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"

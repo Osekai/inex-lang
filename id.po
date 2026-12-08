@@ -812,7 +812,7 @@ msgstr ""
 "Jangan khawatir, kami siap membantu. Jelajahi beberapa bagian populer kami "
 "di bawah ini dan temukan jalan untuk kembali ke tujuanmu."
 
-#: views/home_saros.php:229
+#: views/home_saros.php:230
 msgid "Donators"
 msgstr "Para Donatur"
 
@@ -1129,7 +1129,7 @@ msgid ""
 msgstr ""
 "Kami mencoba mencari keberadaanmu, tapi kami tidak tahu kamu di mana..."
 
-#: views/home_saros.php:244
+#: views/home_saros.php:245
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1367,7 +1367,7 @@ msgstr "map loved"
 msgid "Low"
 msgstr "Rendah"
 
-#: views/home_saros.php:257
+#: views/home_saros.php:258
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Dibuat dengan ❤️ oleh tim Osekai."
 
@@ -1458,7 +1458,7 @@ msgstr "Medali yang harus dicapai"
 msgid "Medium"
 msgstr "Sedang"
 
-#: views/home_saros.php:245
+#: views/home_saros.php:246
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -2217,6 +2217,10 @@ msgstr "Kesalahan Sistem"
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
 msgstr "Sasaran"
+
+#: views/home_saros.php:227
+msgid "test2"
+msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
