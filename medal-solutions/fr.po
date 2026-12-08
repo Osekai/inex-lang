@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 02:14+0000\n"
+"PO-Revision-Date: 2026-12-08 02:55+0000\n"
 "Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
@@ -118,8 +118,8 @@ msgid ""
 "Catch 20,000 fruits. Your profile on the osu! website will show you how many "
 "fruits you have caught so far."
 msgstr ""
-"Attrapez 20 000 fruits. Votre profile sur le site web d'osu! vous montre "
-"combien de fruits vous avez attrapés jusqu'à maintenant."
+"Attrapez 20 000 fruits. Votre profil sur le site web d'osu! vous montre "
+"combien de fruits vous avez attrapés jusqu'à présent."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -172,7 +172,7 @@ msgstr ""
 "<solution-note advice>Le mod No Fail <b>n'est pas</b> permis.</solution-note>"
 "\n"
 "<stable-difference>Dans osu! stable, il faut 3 000 000 score.</stable-"
-"difference>No Fail"
+"difference>"
 
 #. Internet! Pack vol.2
 msgctxt "medal 18"
@@ -180,6 +180,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgstr ""
+"Obtenez un score sur n'importe quelle difficulté de chaque map dans le pack "
+"de beatmaps « Video Game Pack vol. 1 ». Vous pouvez utiliser n'importe "
+"quel(s) mod(s), y compris NF."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -187,6 +190,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Obtenez un score sur n'importe quelle difficulté de chaque map dans le pack "
+"de beatmaps « Rhythm Game Pack vol. 2 ». Vous pouvez utiliser n'importe "
+"quel(s) mod(s), y compris NF."
 
 #. 5,000 Plays
 msgctxt "medal 20"
@@ -194,6 +200,8 @@ msgid ""
 "Reach 5,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Atteignez 5 000 parties. Votre profil sur le site web osu! vous montre votre "
+"nombre de parties jusqu'à présent."
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -201,6 +209,8 @@ msgid ""
 "Reach 15,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Atteignez 15 000 parties. Votre profil sur le site web osu! vous montre "
+"votre nombre de parties jusqu'à présent."
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -208,6 +218,8 @@ msgid ""
 "Reach 25,000 plays. Your profile on the osu! website will show you how much "
 "playcount you have so far."
 msgstr ""
+"Atteignez 25 000 parties. Votre profil sur le site web osu! vous montre "
+"votre nombre de parties jusqu'à présent."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
