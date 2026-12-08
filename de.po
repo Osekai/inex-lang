@@ -1359,7 +1359,7 @@ msgstr "Loved Beatmaps"
 msgid "Low"
 msgstr "Niedrig"
 
-#: views/home_saros.php:256
+#: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -2199,6 +2199,10 @@ msgstr "Systemfehler"
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
 msgstr "Ziel"
+
+#: views/home_saros.php:247
+msgid "test"
+msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"

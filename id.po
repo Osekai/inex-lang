@@ -1357,7 +1357,7 @@ msgstr "map loved"
 msgid "Low"
 msgstr "Rendah"
 
-#: views/home_saros.php:256
+#: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -2196,6 +2196,10 @@ msgstr "Kesalahan Sistem"
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
 msgstr "Sasaran"
+
+#: views/home_saros.php:247
+msgid "test"
+msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"

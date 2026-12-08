@@ -1331,7 +1331,7 @@ msgstr "lovedマップ数"
 msgid "Low"
 msgstr "低い"
 
-#: views/home_saros.php:256
+#: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -2166,6 +2166,10 @@ msgstr "システムエラー"
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
 msgstr "目標"
+
+#: views/home_saros.php:247
+msgid "test"
+msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
