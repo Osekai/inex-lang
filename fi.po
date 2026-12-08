@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -457,6 +457,8 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Oletko sivun kääntäjä? Linkitä Weblate-tilisi asetuksissa (oikea yläkulma)! "
+"Jos sinulla on yli 100 käännettyä tekstikappaletta, näyt tässä."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -1139,7 +1141,7 @@ msgstr ""
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Olet päätynyt sivulle, jota ei ole olemassa!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1159,27 +1161,27 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
-msgstr ""
+msgstr "Kieli"
 
 #: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
-msgstr ""
+msgstr "Viimeksi prosessoitu"
 
 #: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Viimeksi prosessoitu <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Sijoitukset"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Jätä kommentti"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Vastaa"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1217,12 +1219,12 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Taso"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Lisenssit"
 
 #: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
@@ -1230,11 +1232,11 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
-msgstr ""
+msgstr "Linkitä Weblate"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Linkitetty {username}:n"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1246,31 +1248,31 @@ msgstr ""
 
 #: views/archive.php:185 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "ladataan"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Ladataan muokkaustyökalua"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Ladataan muokkaustyökalua..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "Ladataan..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Kirjaudu sisään"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Kirjaudu sisään"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Kirjaudu sisään saadaksesi mitalisuosituksia!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
@@ -1298,7 +1300,7 @@ msgstr ""
 
 #: templates/page.php:190
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Kirjaudu sisään osu!lla"
 
 #: templates/page.php:187
 msgid "Log Out"
@@ -1307,7 +1309,7 @@ msgstr "Kirjaudu Ulos"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "loved-kartat"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
