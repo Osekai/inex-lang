@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 03:36+0000\n"
+"PO-Revision-Date: 2026-12-08 08:27+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -85,19 +85,22 @@ msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
+#, fuzzy
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# map} other {# maps}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {# medalj} other {# medaljer}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medalj</0> ({percentage}%)} other {<0># "
+"medaljer</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -107,11 +110,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · {percentage}% av användare har den"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · uppnådd {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 #, fuzzy
@@ -162,6 +165,8 @@ msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
+"other {<0>{achieved}</0>/<1>#</1> medaljer uppnådda}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -188,18 +193,21 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, one {# användare} other {# användare}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage}%</0> av användare · # användare} "
+"other {<0>{percentage}%</0> av användare · # användare}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
+"{userCount, plural, one {<0>#</0> användare} other {<0>#</0> användare}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
@@ -207,6 +215,9 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Denna lista innehåller <0>{maxAdoption}</0> av "
+"<1>#</1> användare som har medaljen.} other {Denna lista innehåller "
+"<0>{maxAdoption}</0> av <1>#</1> användare som har medaljen.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
@@ -238,11 +249,11 @@ msgstr "% Medaljer"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/> Uppnådda"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> kommenterade på en medalj"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
@@ -264,7 +275,7 @@ msgstr "<0/> svarade på din kommentar"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage}%</0> av användare"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
@@ -1817,7 +1828,7 @@ msgstr "Uppnå <0>#{value}</0> Nationell Rank"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr "Reach <0>#{value}</0> Global Rank"
+msgstr "Uppnå <0>#{value}</0> Global Rank"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
@@ -2050,7 +2061,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Påbörjad <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2194,11 +2205,11 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Tidslinje"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Idag"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
@@ -2211,7 +2222,7 @@ msgstr "total träffsäkerhet"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "toal nivå"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
