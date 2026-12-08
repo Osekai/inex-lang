@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 21:00+0000\n"
+"PO-Revision-Date: 2026-12-08 22:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1195,7 +1195,7 @@ msgstr ""
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "mennäänkö takaisin etusivulle... tai muualle, saat valita:"
 
 #: views/404.php:30
 msgid ""
@@ -1214,7 +1214,7 @@ msgstr ""
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
-msgstr ""
+msgstr "Ei vielä menetetä toivoa. Valitse alta jokin kiva sivun osio."
 
 #: views/404.php:29
 msgid ""
