@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:58+0000\n"
+"PO-Revision-Date: 2026-12-08 01:59+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -1753,10 +1753,8 @@ msgid "Our Future & How to help!"
 msgstr "Masa depan kami & cara membantu kami!"
 
 #: views/home_saros.php:136
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "Tim Kami"
+msgstr "Masa lalu kami"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -2054,7 +2052,7 @@ msgstr "Tangkapan layar {screenshotNumber}"
 
 #: views/home_saros.php:65
 msgid "scroll!"
-msgstr ""
+msgstr "gulir!"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
@@ -2253,6 +2251,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Tidak apa-apa juga! Jika kamu menemukan bug, kamu bisa menggunakan fitur "
+"laporan bug di bilah navigasi untuk memberi tahu kami, atau melaporkannya di "
+"GitHub kami <0>di sini</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2369,7 +2370,7 @@ msgstr "pp total"
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr ""
+msgstr "Para penerjemah"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
