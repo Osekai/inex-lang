@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
+"PO-Revision-Date: 2026-12-08 22:36+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -1625,9 +1625,8 @@ msgstr "en{title} en Archive"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
-#, fuzzy
 msgid "on {titlePossessive} profile"
-msgstr "on {title} profile"
+msgstr "sur la profilo de {title}"
 
 #: views/archive.php:136
 msgid "On This Day"
@@ -2262,44 +2261,48 @@ msgstr "Temo"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
-msgstr ""
+msgstr "Okazis eraro dum sendado de via cimraporto. Bonvolu provi denove poste."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr ""
+msgstr "Ĉi tiu taktmapo estis sendita {submittedAgo}. Ĝi eble ne plu funkcias!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Tion ne eblas malfari!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "Tiu kliento ne povas esti malfermita sen konektiĝi al privata servilo."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Tiu kliento origine aŭtomate ĝisdatiĝis. Ni aplikis _staging-dosieron por "
+"malhelpi tion."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Ĉi tiu informo estas sendita por helpi nin sencimigi kaj ripari cimojn. Ĝi "
+"ne inkluzivas ajnan personan informon."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr ""
+msgstr "Ĉi tio estas malfacila..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Ĉi tiu ludante ne estas rangigita ĉi tie"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Ĉi tiu uzanto ne ekzistas"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
