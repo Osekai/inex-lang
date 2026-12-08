@@ -1311,7 +1311,7 @@ msgstr ""
 msgid "Low"
 msgstr ""
 
-#: views/home_saros.php:259
+#: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -2120,18 +2120,6 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
-
-#: views/home_saros.php:247
-msgid "tes4t "
-msgstr ""
-
-#: views/home_saros.php:248
-msgid "tes52"
-msgstr ""
-
-#: views/home_saros.php:249
-msgid "tes5e"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
