@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 13:40+0000\n"
+"PO-Revision-Date: 2026-12-08 14:05+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -1711,44 +1711,49 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai estas tute malfermkoda, kio signifas, ke se vi iom kapables pri PHP, "
+"Javascript aŭ io simila, vi povas aliĝi kaj helpi nin fari Osekai eĉ pli "
+"bonega!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Rankings • La plej bona alternativa rangolisto por osu!"
 
 #: views/rankings_home.php:14
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings estas loko por trovi alternativajn rangolistojn por medaloj "
+"de osu!, rangigitaj mapoj kaj pli!"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, eldonita {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "Solvoj por medaloj de osu!"
 
 #: views/home_saros.php:80
 msgid "Our Apps!"
-msgstr ""
+msgstr "Niaj aplikaĵoj!"
 
 #: views/home_saros.php:143
 msgid "Our Future & How to help!"
-msgstr ""
+msgstr "Nia estonteco kaj kiel helpi!"
 
 #: views/home_saros.php:136
 msgid "Our Past"
-msgstr ""
+msgstr "Nia estonteco"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Niaj rekomendoj por vi"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Nia teamo"
 
 #: views/home.php:25
 msgid ""
@@ -1762,59 +1767,63 @@ msgstr ""
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Efikeco"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Elektu ŝatatan medalon"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "Elektu lokon el nia bela elekto sube!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Elektu vian ŝatatan medalon"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Alpinglita komento"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
-msgstr ""
+msgstr "Planante vian medalan eskapadon"
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Ludannombro"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "ludtempo"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Ludtempo"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Bonvolu priskribi la cimon kiel eble plej detale"
 
 #: views/rankings_home.php:30
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Bonvolu ne spami multajn uzantojn! Se vi havas multajn homojn por aldoni, "
+"kontaktu nin!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "Bonvolu certigi, ke la URL estas ĝusta"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr ""
+"Bonvolu elekti sekcion de la paĝo por doni prirespondon! Se vi ne povas, "
+"simple sendu kun 'Neniu' kaj provu klarigi!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
