@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:47+0000\n"
+"PO-Revision-Date: 2026-12-08 01:52+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2127,7 +2127,7 @@ msgstr "Aller au contenu"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
-msgstr "Doucement ! Vous êtes limité en requêtes !"
+msgstr "Doucement ! Vous êtes limité en requêtes."
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
