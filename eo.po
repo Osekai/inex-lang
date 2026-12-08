@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:36+0000\n"
+"PO-Revision-Date: 2026-12-08 01:47+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -582,19 +582,23 @@ msgstr "Ŝanĝi etoson"
 
 #: views/archive.php:202
 msgid "Changelog"
-msgstr ""
+msgstr "Ŝanĝoprotokolo"
 
 #: views/home_saros.php:109 views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
+"Esploru ĉiun badĝon en la tuta osu!, kune kun kiuj ludantoj havas ilin, kaj "
+"kiam ili akiris ilin!"
 
 #: views/profiles_home.php:11
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Esploru Osekai Profilojn! Ĝi montras statistikojn, medalojn, celojn, "
+"tempolinion, kaj pli por ĉiu unuopa osu!-uzanto!"
 
 #: views/home_saros.php:145
 msgid ""
