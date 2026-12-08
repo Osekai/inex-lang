@@ -514,7 +514,7 @@ msgstr "URL Beatmap"
 msgid "Beatmaps"
 msgstr "Beatmap"
 
-#: frontend/src/js/layout/navbar.js:249
+#: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
 msgstr "Secepat-cepatnya, data kamu akan diproses <0/>"
 
@@ -554,6 +554,12 @@ msgstr "Batal"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
 msgstr "Kategori"
+
+#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#, fuzzy
+#| msgid "Changelog"
+msgid "Change"
+msgstr "Riwayat perubahan"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -619,7 +625,8 @@ msgstr "tutup"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
+#: frontend/src/js/layout/bug-reporter.js:264
+#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
 msgstr "Tutup"
 
@@ -903,7 +910,7 @@ msgstr "Info Tambahan"
 msgid "Favourite Medal"
 msgstr "Medali Favorit"
 
-#: templates/page.php:111
+#: templates/page.php:112
 msgid "Feature request / Other feedback"
 msgstr "Permintaan fitur / Masukan lain"
 
@@ -1071,7 +1078,7 @@ msgstr ""
 "Bantu kami menjaga sejarah osu!. Jika kamu memiliki versi yang belum kami "
 "miliki, kirimkan pada kami!"
 
-#: templates/page.php:109
+#: templates/page.php:110
 msgid "Help us make Osekai better"
 msgstr "Bantu kami membuat Osekai menjadi lebih baik"
 
@@ -1176,19 +1183,15 @@ msgstr "Telah bergabung osu!"
 msgid "Jump to a screenshot"
 msgstr "Lompat ke screenshot"
 
-#: templates/page.php:87
-msgid "language"
-msgstr "bahasa"
-
-#: templates/page.php:93
+#: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "Bahasa"
 
-#: frontend/src/js/layout/navbar.js:212
+#: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
 msgstr "Terakhir diproses"
 
-#: frontend/src/js/layout/navbar.js:256
+#: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
 msgstr "Terakhir diproses <0/>"
 
@@ -1253,15 +1256,15 @@ msgstr "Level"
 msgid "Licences"
 msgstr "Lisensi"
 
-#: frontend/src/js/layout/navbar.js:136
+#: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
 msgstr "Hubungkan untuk mendapatkan kredit atas terjemahanmu"
 
-#: frontend/src/js/layout/navbar.js:137
+#: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
 msgstr "Hubungkan Weblate"
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
 msgstr "Terhubung dengan {username}"
 
@@ -1325,11 +1328,11 @@ msgstr "Login untuk menggunakan fitur ini"
 msgid "Log in to view & edit your profile"
 msgstr "Silakan masuk untuk melihat dan menyunting profilmu"
 
-#: templates/page.php:192
+#: templates/page.php:190
 msgid "Log in with osu!"
 msgstr "Login dengan osu!"
 
-#: templates/page.php:189
+#: templates/page.php:187
 msgid "Log Out"
 msgstr "Logout"
 
@@ -1563,11 +1566,11 @@ msgstr "Catatan (opsional)"
 msgid "Nothing here yet"
 msgstr "Belum ada hal apa pun di sini"
 
-#: templates/page.php:116
+#: templates/page.php:114
 msgid "notifications"
 msgstr "notifikasi"
 
-#: templates/page.php:134
+#: templates/page.php:132
 msgid "Notifications"
 msgstr "Notifikasi"
 
@@ -1827,7 +1830,7 @@ msgstr "Prioritas"
 msgid "Privacy Policy"
 msgstr "Kebijakan Privasi"
 
-#: templates/page.php:101
+#: templates/page.php:90
 msgid "process state"
 msgstr "status pemrosesan"
 
@@ -1938,7 +1941,7 @@ msgstr "dirilis pada {releaseDate}"
 msgid "Remove"
 msgstr "Hapus"
 
-#: templates/page.php:221 views/elements/footer-inner.php:36
+#: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "Dirender dalam {time} / Revisi Aplikasi {revision}"
 
@@ -1971,11 +1974,11 @@ msgstr "Laporkan komentar {reportedUsername}"
 msgid "Report {songTitle}"
 msgstr "Laporkan {songTitle}"
 
-#: templates/page.php:141
+#: templates/page.php:139
 msgid "report a bug"
 msgstr "laporkan bug"
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:110
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
 msgstr "Laporkan bug"
 
@@ -2057,11 +2060,11 @@ msgstr ""
 "Pengiriman laporan ini akan mencakup informasi seputar browser, OS, dan "
 "perangkatmu."
 
-#: templates/page.php:113
+#: templates/page.php:98
 msgid "settings"
 msgstr "pengaturan"
 
-#: templates/page.php:29 templates/page.php:151
+#: templates/page.php:29 templates/page.php:149
 msgid "Settings"
 msgstr "Pengaturan"
 
@@ -2069,7 +2072,7 @@ msgstr "Pengaturan"
 msgid "Show All"
 msgstr "Tampilkan semua"
 
-#: frontend/src/js/layout/navbar.js:297
+#: frontend/src/js/layout/navbar.js:338
 msgid "Show experimental"
 msgstr "Perlihatkan eksperimental"
 
@@ -2171,7 +2174,7 @@ msgstr "Pengikut Mapping"
 msgid "Suggestion / Feedback"
 msgstr "Saran / Masukan"
 
-#: templates/page.php:105
+#: templates/page.php:106
 msgid "suggestions / bugs"
 msgstr "saran / bug"
 
@@ -2357,7 +2360,7 @@ msgstr "Negara tidak diketahui"
 msgid "Unknown User"
 msgstr "Pengguna tidak diketahui"
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
 msgstr "Lepaskan"
 
@@ -2511,7 +2514,7 @@ msgstr ""
 "Kami hanya melacak sekitar 80 ribu pemain, sehingga data untuk pemain dengan "
 "peringkat di atas {rankCutoff} akan tidak akurat"
 
-#: frontend/src/js/layout/navbar.js:224
+#: frontend/src/js/layout/navbar.js:229
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2576,7 +2579,7 @@ msgstr ""
 "Kami sedang membangun ulang seluruh situs dari nol! Versi terbaru saat ini "
 "sudah menghadirkan fitur Medali, Peringkat, dan Lencana!"
 
-#: frontend/src/js/layout/navbar.js:113
+#: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
 msgstr "Akun Weblate"
 
@@ -2637,7 +2640,7 @@ msgstr "Masalah apa yang kamu temui?"
 msgid "What's your idea?"
 msgstr "Apa idemu?"
 
-#: templates/page.php:153
+#: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
 msgstr "Situs mana yang akan dibuka pada saat mengeklik profil?"
 
@@ -2657,7 +2660,7 @@ msgstr "kamu nyasar kemana?"
 msgid "where've you gotten yourself to?"
 msgstr "Kamu abis dari mana aja, sih?"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
 msgstr "Selambat-lambatnya, data kamu akan diproses <0/>"
 
@@ -2713,11 +2716,11 @@ msgstr "Kamu harus login untuk melihat peringkat ini!"
 msgid "you seem to be lost!"
 msgstr "kayaknya kamu nyasar!"
 
-#: frontend/src/js/layout/navbar.js:247
+#: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
 msgstr "Kamu berada pada posisi ke-{position} di dalam antrean."
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
 msgstr "Kamu tidak berada di dalam antrean."
 
@@ -2737,7 +2740,7 @@ msgstr "Bio-mu dapat ditulis sebanyak {maxLength} karakter"
 msgid "Your medal date awaits..."
 msgstr "Momen penerimaan medalimu sudah menanti..."
 
-#: templates/page.php:186
+#: templates/page.php:184
 msgid "Your profile"
 msgstr "Profilmu"
 
@@ -2745,17 +2748,20 @@ msgstr "Profilmu"
 msgid "Your Profile"
 msgstr "Profilmu"
 
-#: templates/page.php:188
+#: templates/page.php:186
 msgid "Your profile on osu!"
 msgstr "Profilmu di osu!"
 
-#: templates/page.php:167 templates/page.php:177
+#: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
 msgstr "Foto profilmu"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z ke A"
+
+#~ msgid "language"
+#~ msgstr "bahasa"
 
 #~ msgid "archived by"
 #~ msgstr "diarsipkan oleh"

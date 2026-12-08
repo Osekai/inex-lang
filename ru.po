@@ -557,7 +557,7 @@ msgstr "URL-адрес карты"
 msgid "Beatmaps"
 msgstr "Карты"
 
-#: frontend/src/js/layout/navbar.js:249
+#: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
 msgstr "В лучшем случае ваши данные обновят <0/>"
 
@@ -597,6 +597,12 @@ msgstr "Отменить"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
 msgstr "Категория"
+
+#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#, fuzzy
+#| msgid "Changelog"
+msgid "Change"
+msgstr "Список изменений"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -664,7 +670,8 @@ msgstr "закрыть"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
+#: frontend/src/js/layout/bug-reporter.js:264
+#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
 msgstr "Закрыть"
 
@@ -942,7 +949,7 @@ msgstr "Информация"
 msgid "Favourite Medal"
 msgstr "Любимая медаль"
 
-#: templates/page.php:111
+#: templates/page.php:112
 msgid "Feature request / Other feedback"
 msgstr "Запросить функцию / Оставить отзыв"
 
@@ -1112,7 +1119,7 @@ msgstr ""
 "Помогите нам сохранить историю osu!. Если у вас есть версия, которой нет у "
 "нас - отправьте её нам!"
 
-#: templates/page.php:109
+#: templates/page.php:110
 msgid "Help us make Osekai better"
 msgstr "Помогите нам сделать Osekai лучше"
 
@@ -1224,19 +1231,15 @@ msgstr "Присоединился к osu!"
 msgid "Jump to a screenshot"
 msgstr "Перейти к скриншоту"
 
-#: templates/page.php:87
-msgid "language"
-msgstr "язык"
-
-#: templates/page.php:93
+#: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "Язык"
 
-#: frontend/src/js/layout/navbar.js:212
+#: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
 msgstr "Обновлено"
 
-#: frontend/src/js/layout/navbar.js:256
+#: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
 msgstr "Обновлено <0/>"
 
@@ -1299,15 +1302,15 @@ msgstr "Уровень"
 msgid "Licences"
 msgstr "Лицензии"
 
-#: frontend/src/js/layout/navbar.js:136
+#: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
 msgstr "Привяжите его, для указания вас как переводчика"
 
-#: frontend/src/js/layout/navbar.js:137
+#: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
 msgstr "Привязать Weblate"
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
 msgstr "Привязан к {username}"
 
@@ -1371,11 +1374,11 @@ msgstr "Войдите в аккаунт, чтобы использовать э
 msgid "Log in to view & edit your profile"
 msgstr "Войдите в аккаунт, чтобы просматривать и редактировать свой профиль"
 
-#: templates/page.php:192
+#: templates/page.php:190
 msgid "Log in with osu!"
 msgstr "Войти через osu!"
 
-#: templates/page.php:189
+#: templates/page.php:187
 msgid "Log Out"
 msgstr "Выйти"
 
@@ -1617,11 +1620,11 @@ msgstr "Описание (необязательно)"
 msgid "Nothing here yet"
 msgstr "Пока ничего нет"
 
-#: templates/page.php:116
+#: templates/page.php:114
 msgid "notifications"
 msgstr "уведомления"
 
-#: templates/page.php:134
+#: templates/page.php:132
 msgid "Notifications"
 msgstr "Уведомления"
 
@@ -1875,7 +1878,7 @@ msgstr "Приоритет"
 msgid "Privacy Policy"
 msgstr "Политика конфиденциальности"
 
-#: templates/page.php:101
+#: templates/page.php:90
 msgid "process state"
 msgstr "статус обновления"
 
@@ -1986,7 +1989,7 @@ msgstr "вышла {releaseDate}"
 msgid "Remove"
 msgstr "Убрать"
 
-#: templates/page.php:221 views/elements/footer-inner.php:36
+#: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "Отображено за {time} / Версия приложения: {revision}"
 
@@ -2019,11 +2022,11 @@ msgstr "Пожаловаться на комментарий {reportedUsername}"
 msgid "Report {songTitle}"
 msgstr "Пожаловаться на {songTitle}"
 
-#: templates/page.php:141
+#: templates/page.php:139
 msgid "report a bug"
 msgstr "сообщить об ошибке"
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:110
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
 msgstr "Сообщить об ошибке"
 
@@ -2105,11 +2108,11 @@ msgstr ""
 "При отправке этого отчёта об ошибке он будет включать в себя информацию о "
 "вашем браузере, ОС и устройстве."
 
-#: templates/page.php:113
+#: templates/page.php:98
 msgid "settings"
 msgstr "настройки"
 
-#: templates/page.php:29 templates/page.php:151
+#: templates/page.php:29 templates/page.php:149
 msgid "Settings"
 msgstr "Настройки"
 
@@ -2117,7 +2120,7 @@ msgstr "Настройки"
 msgid "Show All"
 msgstr "Показать все"
 
-#: frontend/src/js/layout/navbar.js:297
+#: frontend/src/js/layout/navbar.js:338
 msgid "Show experimental"
 msgstr "Показать экспериментальные"
 
@@ -2219,7 +2222,7 @@ msgstr "Подписчики"
 msgid "Suggestion / Feedback"
 msgstr "Предложение / Отзыв"
 
-#: templates/page.php:105
+#: templates/page.php:106
 msgid "suggestions / bugs"
 msgstr "предложения / ошибки"
 
@@ -2401,7 +2404,7 @@ msgstr "Неизвестная страна"
 msgid "Unknown User"
 msgstr "Неизвестный игрок"
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
 msgstr "Отвязать"
 
@@ -2554,7 +2557,7 @@ msgstr ""
 "Мы отслеживаем только около 80 тысяч игроков, поэтому места от #{rankCutoff} "
 "неточны"
 
-#: frontend/src/js/layout/navbar.js:224
+#: frontend/src/js/layout/navbar.js:229
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2617,7 +2620,7 @@ msgstr ""
 "Мы работали над переписыванием всего сайта с нуля, и сейчас новая версия "
 "поддерживает медали, рейтинги и награды!"
 
-#: frontend/src/js/layout/navbar.js:113
+#: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
 msgstr "Аккаунт Weblate"
 
@@ -2674,7 +2677,7 @@ msgstr "В чём проблема?"
 msgid "What's your idea?"
 msgstr "Какая у вас идея?"
 
-#: templates/page.php:153
+#: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
 msgstr "Куда нужно перейти, если вы нажали на профиль?"
 
@@ -2694,7 +2697,7 @@ msgstr "где вы оказались?"
 msgid "where've you gotten yourself to?"
 msgstr "куда вы забрели?"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
 msgstr "В худшем случае вы будете обработаны <0/>"
 
@@ -2750,11 +2753,11 @@ msgstr "Войдите в аккаунт, чтобы просматривать 
 msgid "you seem to be lost!"
 msgstr "похоже, вы заблудились!"
 
-#: frontend/src/js/layout/navbar.js:247
+#: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
 msgstr "Ваша позиция в очереди: {position}."
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
 msgstr "Вы не находитесь в очереди."
 
@@ -2774,7 +2777,7 @@ msgstr "Раздел «О себе» должен содержать не бол
 msgid "Your medal date awaits..."
 msgstr "Вас ждёт дата получения медали..."
 
-#: templates/page.php:186
+#: templates/page.php:184
 msgid "Your profile"
 msgstr "Ваш профиль"
 
@@ -2782,17 +2785,20 @@ msgstr "Ваш профиль"
 msgid "Your Profile"
 msgstr "Ваш профиль"
 
-#: templates/page.php:188
+#: templates/page.php:186
 msgid "Your profile on osu!"
 msgstr "Ваш профиль в osu!"
 
-#: templates/page.php:167 templates/page.php:177
+#: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
 msgstr "Ваша фотография профиля"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "от Z до A"
+
+#~ msgid "language"
+#~ msgstr "язык"
 
 #~ msgid "archived by"
 #~ msgstr "архивировано"

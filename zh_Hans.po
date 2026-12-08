@@ -503,7 +503,7 @@ msgstr "谱面 URL"
 msgid "Beatmaps"
 msgstr "谱面"
 
-#: frontend/src/js/layout/navbar.js:249
+#: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
 msgstr "最好的情况下，处理将在<0/>"
 
@@ -543,6 +543,12 @@ msgstr "取消"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
 msgstr "分类"
+
+#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#, fuzzy
+#| msgid "Changelog"
+msgid "Change"
+msgstr "更新日志"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -606,7 +612,8 @@ msgstr "关闭"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
+#: frontend/src/js/layout/bug-reporter.js:264
+#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
 msgstr "关闭"
 
@@ -884,7 +891,7 @@ msgstr "额外信息"
 msgid "Favourite Medal"
 msgstr "最喜爱成就"
 
-#: templates/page.php:111
+#: templates/page.php:112
 msgid "Feature request / Other feedback"
 msgstr "请求功能 / 其他反馈"
 
@@ -1041,7 +1048,7 @@ msgid ""
 "yet, send it our way!"
 msgstr "请帮助我们延续 osu! 的历史。如果你有我们尚未收录的版本，请发送给我们！"
 
-#: templates/page.php:109
+#: templates/page.php:110
 msgid "Help us make Osekai better"
 msgstr "帮助我们让 Osekai 变得更好"
 
@@ -1144,19 +1151,15 @@ msgstr "加入 osu! 于"
 msgid "Jump to a screenshot"
 msgstr "跳转到截图"
 
-#: templates/page.php:87
-msgid "language"
-msgstr "语言"
-
-#: templates/page.php:93
+#: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "语言"
 
-#: frontend/src/js/layout/navbar.js:212
+#: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
 msgstr "上次处理于"
 
-#: frontend/src/js/layout/navbar.js:256
+#: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
 msgstr "上次处理于 <0/>"
 
@@ -1215,15 +1218,15 @@ msgstr "等级"
 msgid "Licences"
 msgstr "许可协议"
 
-#: frontend/src/js/layout/navbar.js:136
+#: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:137
+#: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
 msgstr ""
 
@@ -1287,11 +1290,11 @@ msgstr "登录以使用该功能"
 msgid "Log in to view & edit your profile"
 msgstr "登录以查看 & 编辑你的资料"
 
-#: templates/page.php:192
+#: templates/page.php:190
 msgid "Log in with osu!"
 msgstr "用 osu! 登录"
 
-#: templates/page.php:189
+#: templates/page.php:187
 msgid "Log Out"
 msgstr "登出"
 
@@ -1525,11 +1528,11 @@ msgstr "备注（可选）"
 msgid "Nothing here yet"
 msgstr "这里还什么都没有"
 
-#: templates/page.php:116
+#: templates/page.php:114
 msgid "notifications"
 msgstr "通知"
 
-#: templates/page.php:134
+#: templates/page.php:132
 msgid "Notifications"
 msgstr "通知"
 
@@ -1773,7 +1776,7 @@ msgstr "优先级"
 msgid "Privacy Policy"
 msgstr "隐私政策"
 
-#: templates/page.php:101
+#: templates/page.php:90
 msgid "process state"
 msgstr "处理状态"
 
@@ -1884,7 +1887,7 @@ msgstr "发布于 {releaseDate}"
 msgid "Remove"
 msgstr "移除"
 
-#: templates/page.php:221 views/elements/footer-inner.php:36
+#: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "用时 {time} 渲染 / 应用版本 {revision}"
 
@@ -1917,11 +1920,11 @@ msgstr "举报 {reportedUsername} 的评论"
 msgid "Report {songTitle}"
 msgstr "举报 {songTitle}"
 
-#: templates/page.php:141
+#: templates/page.php:139
 msgid "report a bug"
 msgstr "报告问题"
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:110
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
 msgstr "报告异常"
 
@@ -2001,11 +2004,11 @@ msgid ""
 "device."
 msgstr "发送报告将包含你的浏览器、系统和设备信息。"
 
-#: templates/page.php:113
+#: templates/page.php:98
 msgid "settings"
 msgstr "设置"
 
-#: templates/page.php:29 templates/page.php:151
+#: templates/page.php:29 templates/page.php:149
 msgid "Settings"
 msgstr "设置"
 
@@ -2013,7 +2016,7 @@ msgstr "设置"
 msgid "Show All"
 msgstr "显示所有"
 
-#: frontend/src/js/layout/navbar.js:297
+#: frontend/src/js/layout/navbar.js:338
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2117,7 +2120,7 @@ msgstr "关注者数量"
 msgid "Suggestion / Feedback"
 msgstr "建议 / 反馈"
 
-#: templates/page.php:105
+#: templates/page.php:106
 msgid "suggestions / bugs"
 msgstr "建议 / 报告异常"
 
@@ -2291,7 +2294,7 @@ msgstr "未知地区"
 msgid "Unknown User"
 msgstr "未知用户"
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
 msgstr ""
 
@@ -2437,7 +2440,7 @@ msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr "我们仅追踪约8万名玩家，因此 #{rankCutoff} 后的数据并不准确"
 
-#: frontend/src/js/layout/navbar.js:224
+#: frontend/src/js/layout/navbar.js:229
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2489,7 +2492,7 @@ msgid ""
 msgstr ""
 "我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部分！"
 
-#: frontend/src/js/layout/navbar.js:113
+#: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
 msgstr ""
 
@@ -2548,7 +2551,7 @@ msgstr "发生了什么问题？"
 msgid "What's your idea?"
 msgstr "你的想法？"
 
-#: templates/page.php:153
+#: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
 msgstr "点击资料时该跳转到？"
 
@@ -2568,7 +2571,7 @@ msgstr "你到哪去了？"
 msgid "where've you gotten yourself to?"
 msgstr "前面的区域，以后再来探索吧！"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
 msgstr "最坏的情况下，处理将在<0/>"
 
@@ -2618,11 +2621,11 @@ msgstr "需要登录才能查看排行榜！"
 msgid "you seem to be lost!"
 msgstr "迷途知返！"
 
-#: frontend/src/js/layout/navbar.js:247
+#: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
 msgstr "你目前排第 {position} 位。"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
 msgstr "你不在队列里。"
 
@@ -2642,7 +2645,7 @@ msgstr "个人简介最长 {maxLength} 字符"
 msgid "Your medal date awaits..."
 msgstr "等着和成就约会..."
 
-#: templates/page.php:186
+#: templates/page.php:184
 msgid "Your profile"
 msgstr "你的个人资料"
 
@@ -2650,17 +2653,20 @@ msgstr "你的个人资料"
 msgid "Your Profile"
 msgstr "你的个人资料"
 
-#: templates/page.php:188
+#: templates/page.php:186
 msgid "Your profile on osu!"
 msgstr "你的 osu! 个人资料"
 
-#: templates/page.php:167 templates/page.php:177
+#: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
 msgstr "你的个人资料图片"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "字母表倒序"
+
+#~ msgid "language"
+#~ msgstr "语言"
 
 #~ msgid "archived by"
 #~ msgstr "存档者："

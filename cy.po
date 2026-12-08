@@ -3,7 +3,7 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "Language: cy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
 
@@ -24,7 +24,8 @@ msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
-msgid "{bannerName} will be gone for good, and any links to it will stop working."
+msgid ""
+"{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
 
 #: views/badges.php:20
@@ -37,11 +38,13 @@ msgstr ""
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
-msgid "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
+msgid ""
+"{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
-msgid "{days, plural, one {(# day after release)} other {(# days after release)}}"
+msgid ""
+"{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
 
 #: frontend/src/js/utils/time.js:28
@@ -84,11 +87,14 @@ msgid "{medalCount, plural, one {# medal} other {# medals}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:345
-msgid "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># medals</0> ({percentage}%)}}"
+msgid ""
+"{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
+"medals</0> ({percentage}%)}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
-msgid "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
+msgid ""
+"{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
@@ -104,11 +110,15 @@ msgid "{medalName} video"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:355
-msgid "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} other {# medals to go until you get to {clubRank}% club!}}"
+msgid ""
+"{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
+"other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:424
-msgid "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> medals until <1/> <2/>}}"
+msgid ""
+"{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
+"medals until <1/> <2/>}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:354
@@ -129,11 +139,15 @@ msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
-msgid "{releaseCount, plural, one {No medals obtained, while # new batch came out} other {No medals obtained, while # new batches came out}}"
+msgid ""
+"{releaseCount, plural, one {No medals obtained, while # new batch came out} "
+"other {No medals obtained, while # new batches came out}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:438
-msgid "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
+msgid ""
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
+"other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
@@ -153,7 +167,9 @@ msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
-msgid "{userCount, plural, one {# user (+{earnedCount})} other {# users (+{earnedCount})}}"
+msgid ""
+"{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
+"{earnedCount})}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:477
@@ -162,7 +178,9 @@ msgid "{userCount, plural, one {# user} other {# users}}"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:615
-msgid "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other {<0>{percentage}%</0> of users · # users}}"
+msgid ""
+"{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
+"{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
 
 #: frontend/src/js/views/badges.js:55
@@ -171,7 +189,10 @@ msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
-msgid "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of <1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}</0> out of <1>#</1> users who have this medal.}}"
+msgid ""
+"{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
+"<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
+"</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
@@ -187,7 +208,10 @@ msgid "{value} level"
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
-msgid "{versionCount, plural, one {archiving <0>#</0> osu! version from {oldestYear} to now} other {archiving <0>#</0> osu! versions from {oldestYear} to now}}"
+msgid ""
+"{versionCount, plural, one {archiving <0>#</0> osu! version from "
+"{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
+"{oldestYear} to now}}"
 msgstr ""
 
 #: views/profiles.php:57
@@ -253,7 +277,9 @@ msgid "<0>#{totalGlobal}</0> Global"
 msgstr ""
 
 #: views/retro_achiever.php:6
-msgid "A list of every medal required for the \"Retro Achiever\" medal on the osu! Medal Hunters Discord server!"
+msgid ""
+"A list of every medal required for the \"Retro Achiever\" medal on the osu! "
+"Medal Hunters Discord server!"
 msgstr ""
 
 #: frontend/src/js/views/badges.js:101
@@ -268,13 +294,11 @@ msgstr ""
 msgid "Account"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:30
-#: views/rankings.php:28
+#: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
 msgid "Accuracy"
 msgstr ""
 
-#: frontend/src/js/views/profiles.js:481
-#: frontend/src/js/views/profiles.js:618
+#: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
 msgstr ""
 
@@ -284,8 +308,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
-#: frontend/src/js/views/profiles/Timeline.js:395
-#: views/rankings_home.php:28
+#: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
 msgstr ""
 
@@ -310,7 +333,8 @@ msgid "Add on {tipDate}"
 msgstr ""
 
 #: views/rankings_home.php:20
-msgid "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
+msgid ""
+"Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
@@ -329,8 +353,7 @@ msgstr ""
 msgid "Advice"
 msgstr ""
 
-#: php/Data/Home/Member.php:61
-#: php/Data/Home/Member.php:97
+#: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
 msgstr ""
 
@@ -338,18 +361,21 @@ msgstr ""
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
 msgstr ""
 
-#: php/Data/Home/Member.php:64
-#: php/Data/Home/Member.php:116
+#: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
 msgid "Alumni"
 msgstr ""
 
 #: views/profiles_home.php:21
-msgid "An in-depth look at your osu! profile, with medals, timeline, goals, and more - now on INEX!"
+msgid ""
+"An in-depth look at your osu! profile, with medals, timeline, goals, and "
+"more - now on INEX!"
 msgstr ""
 
 #: views/home_saros.php:140
-msgid "And that brings us to now, with you looking at our homepage! We hope you enjoy using our site, and here's to many new awesome things to come!"
+msgid ""
+"And that brings us to now, with you looking at our homepage! We hope you "
+"enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
@@ -407,8 +433,7 @@ msgstr ""
 msgid "Automatically Updated"
 msgstr ""
 
-#: views/archive.php:145
-#: views/medals.php:124
+#: views/archive.php:145 views/medals.php:124
 msgid "Back"
 msgstr ""
 
@@ -416,15 +441,13 @@ msgstr ""
 msgid "Back to banners"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:447
-#: views/404.php:46
+#: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
 msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
-#: php/Data/Profiles/Goals.php:128
-#: views/rankings.php:48
+#: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
 msgstr ""
 
@@ -448,7 +471,7 @@ msgstr ""
 msgid "Beatmaps"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:249
+#: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
 msgstr ""
 
@@ -489,6 +512,10 @@ msgstr ""
 msgid "Category"
 msgstr ""
 
+#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+msgid "Change"
+msgstr ""
+
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
 msgstr ""
@@ -501,21 +528,28 @@ msgstr ""
 msgid "Changelog"
 msgstr ""
 
-#: views/home_saros.php:109
-#: views/home.php:52
-msgid "Check out every badge across the entirety of osu!, along with which players have them, and when they got them!"
+#: views/home_saros.php:109 views/home.php:52
+msgid ""
+"Check out every badge across the entirety of osu!, along with which players "
+"have them, and when they got them!"
 msgstr ""
 
 #: views/profiles_home.php:11
-msgid "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and more, for every single osu! user!"
+msgid ""
+"Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
+"more, for every single osu! user!"
 msgstr ""
 
 #: views/home_saros.php:145
-msgid "Check out our <0>Github</0> or join our Discord server where we discuss development <1>here</1>!"
+msgid ""
+"Check out our <0>Github</0> or join our Discord server where we discuss "
+"development <1>here</1>!"
 msgstr ""
 
 #: views/profiles.php:22
-msgid "Check out the Osekai Profiles page for {username}! Including stats, medals, goals, timeline, and more!"
+msgid ""
+"Check out the Osekai Profiles page for {username}! Including stats, medals, "
+"goals, timeline, and more!"
 msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
@@ -541,7 +575,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: views/badges.php:55
+#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
 msgstr ""
 
@@ -553,14 +587,11 @@ msgstr ""
 msgid "Column"
 msgstr ""
 
-#: views/profiles_home.php:6
-#: views/profiles.php:3
+#: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
 msgstr ""
 
-#: views/archive.php:184
-#: views/medals.php:262
-#: views/profiles.php:113
+#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr ""
@@ -609,8 +640,7 @@ msgstr ""
 msgid "Copy Link"
 msgstr ""
 
-#: views/home_saros.php:155
-#: views/home.php:142
+#: views/home_saros.php:155 views/home.php:142
 msgid "Core Contributors"
 msgstr ""
 
@@ -713,7 +743,9 @@ msgid "Don't know how to develop?"
 msgstr ""
 
 #: views/404.php:28
-msgid "Don't worry, we've got your back. Explore some of our popular sections below and find your way back on track."
+msgid ""
+"Don't worry, we've got your back. Explore some of our popular sections below "
+"and find your way back on track."
 msgstr ""
 
 #: views/home_saros.php:227
@@ -749,8 +781,7 @@ msgstr ""
 msgid "Drop to upload?"
 msgstr ""
 
-#: frontend/src/js/views/profiles/Timeline.js:295
-#: views/profiles.php:143
+#: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
 msgstr ""
 
@@ -767,16 +798,19 @@ msgid "Every medal obtained!"
 msgstr ""
 
 #: views/home_saros.php:129
-msgid "Explore and download a dedicated archive of past osu! versions, from 2007 to now!"
+msgid ""
+"Explore and download a dedicated archive of past osu! versions, from 2007 to "
+"now!"
 msgstr ""
 
 #: views/home.php:31
 msgid "Explore INEX"
 msgstr ""
 
-#: views/home_saros.php:99
-#: views/home.php:44
-msgid "Explore interactive player rankings across medals, mapping, all-mode pp, and more"
+#: views/home_saros.php:99 views/home.php:44
+msgid ""
+"Explore interactive player rankings across medals, mapping, all-mode pp, and "
+"more"
 msgstr ""
 
 #: views/home.php:45
@@ -791,9 +825,10 @@ msgstr ""
 msgid "Explore Snapshots"
 msgstr ""
 
-#: views/home_saros.php:89
-#: views/home.php:36
-msgid "Explore solutions, leave comments, and suggest beatmaps on every medal across osu!, all in one place!"
+#: views/home_saros.php:89 views/home.php:36
+msgid ""
+"Explore solutions, leave comments, and suggest beatmaps on every medal "
+"across osu!, all in one place!"
 msgstr ""
 
 #: views/home.php:53
@@ -804,8 +839,7 @@ msgstr ""
 msgid "Explore the Medals"
 msgstr ""
 
-#: frontend/src/js/views/medals/SolutionElements.js:62
-#: views/medals.php:194
+#: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
 msgstr ""
 
@@ -813,7 +847,7 @@ msgstr ""
 msgid "Favourite Medal"
 msgstr ""
 
-#: templates/page.php:111
+#: templates/page.php:112
 msgid "Feature request / Other feedback"
 msgstr ""
 
@@ -830,7 +864,10 @@ msgid "Filter"
 msgstr ""
 
 #: views/home_saros.php:139
-msgid "Finally, in 2024, the latest version, \"Inex\", began development with Tanza leading most the development and design, with it just recently in late 2026 getting all the apps ported!"
+msgid ""
+"Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
+"leading most the development and design, with it just recently in late 2026 "
+"getting all the apps ported!"
 msgstr ""
 
 #: views/profiles_home.php:49
@@ -866,7 +903,9 @@ msgid "Follow us!"
 msgstr ""
 
 #: views/home_saros.php:138
-msgid "From there, after a large rewrite of the site called \"Eclipse\", came Osekai Profiles, and later even Snapshots and Badges!"
+msgid ""
+"From there, after a large rewrite of the site called \"Eclipse\", came "
+"Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
@@ -881,9 +920,10 @@ msgstr ""
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
 
-#: views/home_saros.php:119
-#: views/home.php:61
-msgid "Get in-depth information about your osu! profile, map out your past in a timeline, and create future goals!"
+#: views/home_saros.php:119 views/home.php:61
+msgid ""
+"Get in-depth information about your osu! profile, map out your past in a "
+"timeline, and create future goals!"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
@@ -907,7 +947,11 @@ msgid "Goals"
 msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:14
-msgid "Goals are a way to keep track of what you're working towards in osu!, from medal counts and pp to badges and rank. Pick a goal type, set a target and hit add, and we'll keep your progress updated and mark it complete once you get there!"
+msgid ""
+"Goals are a way to keep track of what you're working towards in osu!, from "
+"medal counts and pp to badges and rank. Pick a goal type, set a target and "
+"hit add, and we'll keep your progress updated and mark it complete once you "
+"get there!"
 msgstr ""
 
 #: views/archive.php:62
@@ -919,11 +963,15 @@ msgid "Got an old osu! version?"
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
-msgid "Got an osu! version we don't have yet? Send us a link and we'll take a look. Please include as much info as you can about where it's from!"
+msgid ""
+"Got an osu! version we don't have yet? Send us a link and we'll take a look. "
+"Please include as much info as you can about where it's from!"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:174
-msgid "Got ideas for a feature that could go here, a way to improve the ui, or just want to say hi? We'd love to hear from you!"
+msgid ""
+"Got ideas for a feature that could go here, a way to improve the ui, or just "
+"want to say hi? We'd love to hear from you!"
 msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
@@ -947,10 +995,12 @@ msgid "held by"
 msgstr ""
 
 #: views/archive.php:116
-msgid "Help us keep osu!'s history alive. If you've got a version we don't have yet, send it our way!"
+msgid ""
+"Help us keep osu!'s history alive. If you've got a version we don't have "
+"yet, send it our way!"
 msgstr ""
 
-#: templates/page.php:109
+#: templates/page.php:110
 msgid "Help us make Osekai better"
 msgstr ""
 
@@ -984,23 +1034,36 @@ msgid "How was your experience using {readableType}?"
 msgstr ""
 
 #: views/404.php:26
-msgid "I'm trying my best to figure out where you are, but I just have no clue..."
+msgid ""
+"I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
 
 #: views/home_saros.php:242
-msgid "If you feel like financially supporting Osekai, you can support me (Tanza) personally <0>here</0>! I've been pretty much single handedly developing the site for the past 2 years, along with paying for most the infrastructure out of pocket, so anything is greatly appreciated!"
+msgid ""
+"If you feel like financially supporting Osekai, you can support me (Tanza) "
+"personally <0>here</0>! I've been pretty much single handedly developing the "
+"site for the past 2 years, along with paying for most the infrastructure out "
+"of pocket, so anything is greatly appreciated!"
 msgstr ""
 
 #: views/home.php:193
-msgid "If you find any bugs, please report them on our github repository at <0>https://github.com/osekai/inex/issues</0>!"
+msgid ""
+"If you find any bugs, please report them on our github repository at "
+"<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
 
 #: views/home.php:191
-msgid "If you're interested in contributing, please check out the github repository at <0>https://github.com/osekai/inex</0> or join our development discord at <1>discord.gg/zJY3W5smpU</1>"
+msgid ""
+"If you're interested in contributing, please check out the github repository "
+"at <0>https://github.com/osekai/inex</0> or join our development discord at "
+"<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
 
 #: views/home_saros.php:148
-msgid "If you're particularly knowledgeable about Medals, old osu! versions, or anything like that, feel free to get in touch on our Discord, we're always looking for more help running the site and keeping it going!"
+msgid ""
+"If you're particularly knowledgeable about Medals, old osu! versions, or "
+"anything like that, feel free to get in touch on our Discord, we're always "
+"looking for more help running the site and keeping it going!"
 msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
@@ -1036,19 +1099,15 @@ msgstr ""
 msgid "Jump to a screenshot"
 msgstr ""
 
-#: templates/page.php:87
-msgid "language"
-msgstr ""
-
-#: templates/page.php:93
+#: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:212
+#: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:256
+#: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
 msgstr ""
 
@@ -1073,7 +1132,8 @@ msgid "let's get you back home... or another app, your choice:"
 msgstr ""
 
 #: views/404.php:30
-msgid "Let's get you back on the right path with some of our suggested pages below."
+msgid ""
+"Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
 
 #: views/404.php:25
@@ -1085,34 +1145,36 @@ msgid "let's get you back on track."
 msgstr ""
 
 #: views/404.php:27
-msgid "Let's not give up hope just yet. Take a look at some of our recommended pages below."
+msgid ""
+"Let's not give up hope just yet. Take a look at some of our recommended "
+"pages below."
 msgstr ""
 
 #: views/404.php:29
-msgid "Let's try not to get too upset about it. Check out some of our other pages below and see if we can find what you're looking for."
+msgid ""
+"Let's try not to get too upset about it. Check out some of our other pages "
+"below and see if we can find what you're looking for."
 msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
-#: php/Data/Profiles/Goals.php:87
-#: views/rankings.php:23
+#: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
 msgstr ""
 
-#: views/elements/footer-inner.php:23
-#: views/licences.php:5
+#: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:136
+#: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:137
+#: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
 msgstr ""
 
@@ -1124,8 +1186,7 @@ msgstr ""
 msgid "load more?"
 msgstr ""
 
-#: views/archive.php:185
-#: views/medals.php:263
+#: views/archive.php:185 views/medals.php:263
 msgid "loading"
 msgstr ""
 
@@ -1177,11 +1238,11 @@ msgstr ""
 msgid "Log in to view & edit your profile"
 msgstr ""
 
-#: templates/page.php:192
+#: templates/page.php:190
 msgid "Log in with osu!"
 msgstr ""
 
-#: templates/page.php:189
+#: templates/page.php:187
 msgid "Log Out"
 msgstr ""
 
@@ -1203,14 +1264,12 @@ msgstr ""
 msgid "mapped by {mapperName}"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:17
-#: views/rankings.php:38
+#: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:32
-#: views/rankings.php:38
+#: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
 msgstr ""
 
@@ -1261,11 +1320,8 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
 #: frontend/src/js/views/rankings/RankingsUtils.js:130
-#: php/Data/Profiles/Goals.php:57
-#: views/profiles_home.php:80
-#: views/profiles.php:84
-#: views/rankings.php:8
-#: views/rankings.php:13
+#: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
+#: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
 msgstr ""
 
@@ -1292,15 +1348,19 @@ msgid "Medium"
 msgstr ""
 
 #: views/home_saros.php:243
-msgid "Mention your osu! username in the message (and make it private if you want), and I'll give you a little heart on your profile and add you to the donators list! (might take a few days until i notice, be patient or poke me) - Please keep in mind that donating does not come with any extra features or benefits, it's just for support!"
+msgid ""
+"Mention your osu! username in the message (and make it private if you want), "
+"and I'll give you a little heart on your profile and add you to the donators "
+"list! (might take a few days until i notice, be patient or poke me) - Please "
+"keep in mind that donating does not come with any extra features or "
+"benefits, it's just for support!"
 msgstr ""
 
 #: views/archive.php:211
 msgid "Mirrors"
 msgstr ""
 
-#: views/home_saros.php:167
-#: views/home.php:162
+#: views/home_saros.php:167 views/home.php:162
 msgid "Moderators"
 msgstr ""
 
@@ -1325,7 +1385,11 @@ msgid "Most Viewed"
 msgstr ""
 
 #: views/home_saros.php:137
-msgid "Mulraf created Osekai all the way back in 2020 as just a leaderboard site for medals and all-mode. In 2021, with more team members on board, we released the first new app: Osekai Medals, a home for all the medal solutions."
+msgid ""
+"Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
+"for medals and all-mode. In 2021, with more team members on board, we "
+"released the first new app: Osekai Medals, a home for all the medal "
+"solutions."
 msgstr ""
 
 #: frontend/src/js/views/badges.js:422
@@ -1412,11 +1476,11 @@ msgstr ""
 msgid "Nothing here yet"
 msgstr ""
 
-#: templates/page.php:116
+#: templates/page.php:114
 msgid "notifications"
 msgstr ""
 
-#: templates/page.php:134
+#: templates/page.php:132
 msgid "Notifications"
 msgstr ""
 
@@ -1482,7 +1546,10 @@ msgid "or click here to upload"
 msgstr ""
 
 #: views/medals.php:248
-msgid "Osekai can only track the data of so many users without processing times going through the roof. Beacuse of this, we can't always show every user which has a medal."
+msgid ""
+"Osekai can only track the data of so many users without processing times "
+"going through the roof. Beacuse of this, we can't always show every user "
+"which has a medal."
 msgstr ""
 
 #: views/profiles.php:110
@@ -1490,7 +1557,10 @@ msgid "Osekai Contributions"
 msgstr ""
 
 #: views/home.php:139
-msgid "Osekai has been in constant development since 2019, and has had lots of various amazing people working on it over the years! We've tried to document everyone who's contributed here."
+msgid ""
+"Osekai has been in constant development since 2019, and has had lots of "
+"various amazing people working on it over the years! We've tried to document "
+"everyone who's contributed here."
 msgstr ""
 
 #: views/home.php:6
@@ -1498,15 +1568,22 @@ msgid "Osekai INEX is the next generation of Osekai. Learn More"
 msgstr ""
 
 #: views/home_saros.php:75
-msgid "Osekai is a collection of apps for osu!, primarily oriented towards medal hunters and all-mode players!"
+msgid ""
+"Osekai is a collection of apps for osu!, primarily oriented towards medal "
+"hunters and all-mode players!"
 msgstr ""
 
 #: views/licences.php:80
-msgid "Osekai is built on top of a lot of open source software. Thank you to everyone who works on these!"
+msgid ""
+"Osekai is built on top of a lot of open source software. Thank you to "
+"everyone who works on these!"
 msgstr ""
 
 #: views/home_saros.php:144
-msgid "Osekai is entirely open-source, which means if you're any good at PHP, Javascript, or anything like that, you can hop in and help us make Osekai even awesomer!"
+msgid ""
+"Osekai is entirely open-source, which means if you're any good at PHP, "
+"Javascript, or anything like that, you can hop in and help us make Osekai "
+"even awesomer!"
 msgstr ""
 
 #: views/rankings_home.php:5
@@ -1514,7 +1591,9 @@ msgid "Osekai Rankings • The best alternative ranking for osu!"
 msgstr ""
 
 #: views/rankings_home.php:14
-msgid "Osekai Rankings is a place to find alternative rankings for osu! medals, ranked maps, and more!"
+msgid ""
+"Osekai Rankings is a place to find alternative rankings for osu! medals, "
+"ranked maps, and more!"
 msgstr ""
 
 #: views/archive.php:18
@@ -1546,7 +1625,10 @@ msgid "Our Team"
 msgstr ""
 
 #: views/home.php:25
-msgid "Over the years, the previous version of Osekai, known as \"Eclipse\", grew large and unmaintainable, and in such a state we felt a rewrite was worth the effort!"
+msgid ""
+"Over the years, the previous version of Osekai, known as \"Eclipse\", grew "
+"large and unmaintainable, and in such a state we felt a rewrite was worth "
+"the effort!"
 msgstr ""
 
 #: views/profiles_home.php:79
@@ -1590,7 +1672,9 @@ msgid "Please describe the bug in as much detail as possible"
 msgstr ""
 
 #: views/rankings_home.php:30
-msgid "Please do not spam lots of users! If you have lots of people to add, contact us!"
+msgid ""
+"Please do not spam lots of users! If you have lots of people to add, contact "
+"us!"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:100
@@ -1598,11 +1682,15 @@ msgid "Please make sure the URL is correct"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:312
-msgid "Please select a section of the page to give feedback on! If you can't, just submit with 'None' and try explain!"
+msgid ""
+"Please select a section of the page to give feedback on! If you can't, just "
+"submit with 'None' and try explain!"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:310
-msgid "Please select a section of the page to report a bug on! If you can't, just submit with 'None' and try explain."
+msgid ""
+"Please select a section of the page to report a bug on! If you can't, just "
+"submit with 'None' and try explain."
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:192
@@ -1613,8 +1701,7 @@ msgstr ""
 msgid "Previous page"
 msgstr ""
 
-#: php/Data/Home/Member.php:72
-#: php/Data/Home/Member.php:103
+#: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
 msgstr ""
 
@@ -1626,7 +1713,7 @@ msgstr ""
 msgid "Privacy Policy"
 msgstr ""
 
-#: templates/page.php:101
+#: templates/page.php:90
 msgid "process state"
 msgstr ""
 
@@ -1680,8 +1767,7 @@ msgstr ""
 msgid "Rarest Medals"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:27
-#: views/rankings.php:13
+#: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
 msgstr ""
 
@@ -1738,13 +1824,11 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: templates/page.php:221
-#: views/elements/footer-inner.php:36
+#: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:31
-#: views/rankings.php:33
+#: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
 msgstr ""
 
@@ -1773,12 +1857,11 @@ msgstr ""
 msgid "Report {songTitle}"
 msgstr ""
 
-#: templates/page.php:141
+#: templates/page.php:139
 msgid "report a bug"
 msgstr ""
 
-#: frontend/src/js/layout/bug-reporter.js:308
-#: templates/page.php:110
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
 msgstr ""
 
@@ -1820,8 +1903,7 @@ msgstr ""
 msgid "scroll!"
 msgstr ""
 
-#: views/archive.php:57
-#: views/medals.php:32
+#: views/archive.php:57 views/medals.php:32
 msgid "search"
 msgstr ""
 
@@ -1854,15 +1936,16 @@ msgid "Sending feedback"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:95
-msgid "Sending this report will include information about your browser, OS, and device."
+msgid ""
+"Sending this report will include information about your browser, OS, and "
+"device."
 msgstr ""
 
-#: templates/page.php:113
+#: templates/page.php:98
 msgid "settings"
 msgstr ""
 
-#: templates/page.php:29
-#: templates/page.php:151
+#: templates/page.php:29 templates/page.php:149
 msgid "Settings"
 msgstr ""
 
@@ -1870,7 +1953,7 @@ msgstr ""
 msgid "Show All"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:297
+#: frontend/src/js/layout/navbar.js:338
 msgid "Show experimental"
 msgstr ""
 
@@ -1890,8 +1973,7 @@ msgstr ""
 msgid "Slow down! You are being rate limited."
 msgstr ""
 
-#: views/medals.php:151
-#: views/medals.php:152
+#: views/medals.php:151 views/medals.php:152
 msgid "Solution"
 msgstr ""
 
@@ -1915,8 +1997,7 @@ msgstr ""
 msgid "Stable Differences"
 msgstr ""
 
-#: views/home_saros.php:161
-#: views/home.php:152
+#: views/home_saros.php:161 views/home.php:152
 msgid "Staff"
 msgstr ""
 
@@ -1945,14 +2026,12 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37
-#: views/archive.php:62
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
 #: views/archive.php:64
 msgid "Submit"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21
-#: views/archive.php:118
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
 msgstr ""
 
@@ -1968,8 +2047,7 @@ msgstr ""
 msgid "subscribers"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:33
-#: views/rankings.php:43
+#: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
 msgstr ""
 
@@ -1977,7 +2055,7 @@ msgstr ""
 msgid "Suggestion / Feedback"
 msgstr ""
 
-#: templates/page.php:105
+#: templates/page.php:106
 msgid "suggestions / bugs"
 msgstr ""
 
@@ -2008,11 +2086,15 @@ msgid "Thanks! We'll take a look soon."
 msgstr ""
 
 #: views/home_saros.php:147
-msgid "That's fine as well! If you run into any bugs, you can use the bug reporter in the navbar to let us know, or report them on our Github <0>here</0>!"
+msgid ""
+"That's fine as well! If you run into any bugs, you can use the bug reporter "
+"in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
 
 #: views/rankings_home.php:6
-msgid "the best place to find alternative osu! rankings for medals, ranked maps, and more!"
+msgid ""
+"the best place to find alternative osu! rankings for medals, ranked maps, "
+"and more!"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:103
@@ -2024,7 +2106,9 @@ msgid "The open source software Osekai is built with"
 msgstr ""
 
 #: views/contact.php:5
-msgid "The quickest way is to join the <0>Osekai Discord server</0> or contact me (Tanza) directly on Discord at @tanza3d!"
+msgid ""
+"The quickest way is to join the <0>Osekai Discord server</0> or contact me "
+"(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
@@ -2049,11 +2133,15 @@ msgid "This client cannot be opened without connecting to a private server."
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
-msgid "This client originally auto-updated. We've applied a _staging file to prevent this."
+msgid ""
+"This client originally auto-updated. We've applied a _staging file to "
+"prevent this."
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:102
-msgid "This information is sent to help us debug and fix bugs. It does not include any personal information."
+msgid ""
+"This information is sent to help us debug and fix bugs. It does not include "
+"any personal information."
 msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
@@ -2139,7 +2227,7 @@ msgstr ""
 msgid "Unknown User"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
 msgstr ""
 
@@ -2183,8 +2271,7 @@ msgstr ""
 msgid "users"
 msgstr ""
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26
-#: views/badges.php:77
+#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
 msgstr ""
@@ -2233,8 +2320,7 @@ msgstr ""
 msgid "versions archived"
 msgstr ""
 
-#: views/archive.php:220
-#: views/medals.php:184
+#: views/archive.php:220 views/medals.php:184
 msgid "Video"
 msgstr ""
 
@@ -2242,9 +2328,7 @@ msgstr ""
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 
-#: views/archive.php:203
-#: views/home_saros.php:210
-#: views/profiles.php:91
+#: views/archive.php:203 views/home_saros.php:210 views/profiles.php:91
 msgid "View on osu!"
 msgstr ""
 
@@ -2269,50 +2353,71 @@ msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:123
-msgid "We might try get in contact through Discord, e-mail, or other methods if we need more information or have updates for this issue!"
+msgid ""
+"We might try get in contact through Discord, e-mail, or other methods if we "
+"need more information or have updates for this issue!"
 msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:240
-msgid "We might try get in contact through Discord, e-mail, or other methods if we need more information or have updates for this!"
+msgid ""
+"We might try get in contact through Discord, e-mail, or other methods if we "
+"need more information or have updates for this!"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:70
-msgid "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
+msgid ""
+"We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:224
-msgid "We slowly refresh everyone's osu! data, prioritizing top players first. This shows when yours is next. Changes can take a few hours to appear."
+#: frontend/src/js/layout/navbar.js:229
+msgid ""
+"We slowly refresh everyone's osu! data, prioritizing top players first. This "
+"shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
-msgid "We'll check what medals you have, and find which ones would be best to go for next"
+msgid ""
+"We'll check what medals you have, and find which ones would be best to go "
+"for next"
 msgstr ""
 
 #: views/home.php:190
-msgid "We're always looking for new contributors to help us out with the site, and we're always looking for new ideas to implement!"
+msgid ""
+"We're always looking for new contributors to help us out with the site, and "
+"we're always looking for new ideas to implement!"
 msgstr ""
 
 #: views/home.php:26
-msgid "We're hoping to bring over Snapshots soon, but we don't feel right doing it without doing it properly, so it'll be a little while longer for those!"
+msgid ""
+"We're hoping to bring over Snapshots soon, but we don't feel right doing it "
+"without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
 
 #: frontend/src/js/views/profiles.js:66
-msgid "We're still grabbing this player's data from osu!, check back in a few minutes"
+msgid ""
+"We're still grabbing this player's data from osu!, check back in a few "
+"minutes"
 msgstr ""
 
 #: views/profiles.php:48
-msgid "We're still preparing your profile so a few features may be unavailable, check back in a few minutes!"
+msgid ""
+"We're still preparing your profile so a few features may be unavailable, "
+"check back in a few minutes!"
 msgstr ""
 
 #: views/home_saros.php:76
-msgid "We've been making Osekai since 2020, and continue to add new features and work closely with the community every year!"
+msgid ""
+"We've been making Osekai since 2020, and continue to add new features and "
+"work closely with the community every year!"
 msgstr ""
 
 #: views/home.php:24
-msgid "We've been working on rewriting the entire site from the ground up, and the rewrite currently features Medals, Rankings, and Badges!"
+msgid ""
+"We've been working on rewriting the entire site from the ground up, and the "
+"rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:113
+#: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
 msgstr ""
 
@@ -2324,8 +2429,7 @@ msgstr ""
 msgid "Welcome back to Osekai Medals!"
 msgstr ""
 
-#: views/profiles_home.php:19
-#: views/rankings_home.php:12
+#: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr ""
@@ -2370,7 +2474,7 @@ msgstr ""
 msgid "What's your idea?"
 msgstr ""
 
-#: templates/page.php:153
+#: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
 msgstr ""
 
@@ -2390,7 +2494,7 @@ msgstr ""
 msgid "where've you gotten yourself to?"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
 msgstr ""
 
@@ -2399,11 +2503,15 @@ msgid "Write something first!"
 msgstr ""
 
 #: views/rankings_home.php:22
-msgid "You can use this to add missing badges to Badges, or improve our data accuracy!"
+msgid ""
+"You can use this to add missing badges to Badges, or improve our data "
+"accuracy!"
 msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:264
-msgid "You don't have any items on your timeline yet, click anywhere along it to add one!"
+msgid ""
+"You don't have any items on your timeline yet, click anywhere along it to "
+"add one!"
 msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
@@ -2419,7 +2527,9 @@ msgid "You have this medal!"
 msgstr ""
 
 #: frontend/src/js/views/profiles/Banners.js:121
-msgid "You have unsaved changes on {bannerName}, opening another banner will lose them."
+msgid ""
+"You have unsaved changes on {bannerName}, opening another banner will lose "
+"them."
 msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
@@ -2434,11 +2544,11 @@ msgstr ""
 msgid "you seem to be lost!"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:247
+#: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
 msgstr ""
 
@@ -2458,7 +2568,7 @@ msgstr ""
 msgid "Your medal date awaits..."
 msgstr ""
 
-#: templates/page.php:186
+#: templates/page.php:184
 msgid "Your profile"
 msgstr ""
 
@@ -2466,12 +2576,11 @@ msgstr ""
 msgid "Your Profile"
 msgstr ""
 
-#: templates/page.php:188
+#: templates/page.php:186
 msgid "Your profile on osu!"
 msgstr ""
 
-#: templates/page.php:167
-#: templates/page.php:177
+#: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
 msgstr ""
 

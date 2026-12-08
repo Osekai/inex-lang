@@ -504,7 +504,7 @@ msgstr "ビートマップのURL"
 msgid "Beatmaps"
 msgstr "ビートマップ"
 
-#: frontend/src/js/layout/navbar.js:249
+#: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
 msgstr "問題がなければ<0/>に更新されます"
 
@@ -544,6 +544,12 @@ msgstr "キャンセル"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
 msgstr "カテゴリー順"
+
+#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#, fuzzy
+#| msgid "Changelog"
+msgid "Change"
+msgstr "変更履歴"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -607,7 +613,8 @@ msgstr "閉じる"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
+#: frontend/src/js/layout/bug-reporter.js:264
+#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
 msgstr "閉じる"
 
@@ -890,7 +897,7 @@ msgstr "補足情報"
 msgid "Favourite Medal"
 msgstr "お気に入りのメダル"
 
-#: templates/page.php:111
+#: templates/page.php:112
 msgid "Feature request / Other feedback"
 msgstr "機能の提案 / その他のフィードバック"
 
@@ -1054,7 +1061,7 @@ msgstr ""
 "osu!の歴史を残すために、ぜひご協力ください。未収録のバージョンをお持ちの方"
 "は、ぜひご提供ください！"
 
-#: templates/page.php:109
+#: templates/page.php:110
 msgid "Help us make Osekai better"
 msgstr "Osekaiをより良くするためにご協力ください"
 
@@ -1159,19 +1166,15 @@ msgstr "osu!登録日"
 msgid "Jump to a screenshot"
 msgstr "スクリーンショットへ移動"
 
-#: templates/page.php:87
-msgid "language"
-msgstr "言語"
-
-#: templates/page.php:93
+#: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "言語"
 
-#: frontend/src/js/layout/navbar.js:212
+#: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
 msgstr "最終更新"
 
-#: frontend/src/js/layout/navbar.js:256
+#: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
 msgstr "最終更新：<0/>"
 
@@ -1232,15 +1235,15 @@ msgstr "レベル"
 msgid "Licences"
 msgstr "ライセンス"
 
-#: frontend/src/js/layout/navbar.js:136
+#: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:137
+#: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
 msgstr ""
 
@@ -1304,11 +1307,11 @@ msgstr "ログインするとこの機能を利用できます"
 msgid "Log in to view & edit your profile"
 msgstr "ログインしてプロフィールを表示・編集する"
 
-#: templates/page.php:192
+#: templates/page.php:190
 msgid "Log in with osu!"
 msgstr "osu!でログイン"
 
-#: templates/page.php:189
+#: templates/page.php:187
 msgid "Log Out"
 msgstr "ログアウト"
 
@@ -1543,11 +1546,11 @@ msgstr "コメント（任意）"
 msgid "Nothing here yet"
 msgstr "ここにはまだ何もありません"
 
-#: templates/page.php:116
+#: templates/page.php:114
 msgid "notifications"
 msgstr "通知"
 
-#: templates/page.php:134
+#: templates/page.php:132
 msgid "Notifications"
 msgstr "通知"
 
@@ -1800,7 +1803,7 @@ msgstr "優先度"
 msgid "Privacy Policy"
 msgstr "プライバシーポリシー"
 
-#: templates/page.php:101
+#: templates/page.php:90
 msgid "process state"
 msgstr "更新状況"
 
@@ -1911,7 +1914,7 @@ msgstr "実装日：{releaseDate}"
 msgid "Remove"
 msgstr "削除"
 
-#: templates/page.php:221 views/elements/footer-inner.php:36
+#: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "描画時間：{time} / バージョン：{revision}"
 
@@ -1944,11 +1947,11 @@ msgstr "{reportedUsername}のコメントを報告する"
 msgid "Report {songTitle}"
 msgstr "{songTitle}を報告"
 
-#: templates/page.php:141
+#: templates/page.php:139
 msgid "report a bug"
 msgstr "バグを報告する"
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:110
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
 msgstr "バグを報告する"
 
@@ -2030,11 +2033,11 @@ msgstr ""
 "この報告を送信すると、お使いのブラウザ、OS、デバイスに関する情報も送信されま"
 "す。"
 
-#: templates/page.php:113
+#: templates/page.php:98
 msgid "settings"
 msgstr "設定"
 
-#: templates/page.php:29 templates/page.php:151
+#: templates/page.php:29 templates/page.php:149
 msgid "Settings"
 msgstr "設定"
 
@@ -2042,7 +2045,7 @@ msgstr "設定"
 msgid "Show All"
 msgstr "すべて表示"
 
-#: frontend/src/js/layout/navbar.js:297
+#: frontend/src/js/layout/navbar.js:338
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2146,7 +2149,7 @@ msgstr "サブスクライブ者数"
 msgid "Suggestion / Feedback"
 msgstr "提案 / フィードバック"
 
-#: templates/page.php:105
+#: templates/page.php:106
 msgid "suggestions / bugs"
 msgstr "提案 / バグ"
 
@@ -2328,7 +2331,7 @@ msgstr "不明な国"
 msgid "Unknown User"
 msgstr "不明なユーザー"
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
 msgstr ""
 
@@ -2478,7 +2481,7 @@ msgstr ""
 "追跡対象のプレイヤー数は約8万人に限られるため、{rankCutoff}位より下の順位は正"
 "確ではありません"
 
-#: frontend/src/js/layout/navbar.js:224
+#: frontend/src/js/layout/navbar.js:229
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2538,7 +2541,7 @@ msgstr ""
 "サイト全体をリニューアルし、現バージョンでは現在メダル、ランキング、バッジに"
 "対応しています！"
 
-#: frontend/src/js/layout/navbar.js:113
+#: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
 msgstr ""
 
@@ -2597,7 +2600,7 @@ msgstr "どのような問題が発生しましたか？"
 msgid "What's your idea?"
 msgstr "ご意見をお聞かせください"
 
-#: templates/page.php:153
+#: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
 msgstr "プロフィールをクリックした際の移動先"
 
@@ -2617,7 +2620,7 @@ msgstr "おや、ここはどこでしょう？"
 msgid "where've you gotten yourself to?"
 msgstr "おっと、どこに迷い込んだのでしょう？"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
 msgstr "最も遅い場合<0/>に更新されます"
 
@@ -2672,11 +2675,11 @@ msgstr "このランキングを見るには、ログインが必要です！"
 msgid "you seem to be lost!"
 msgstr "どうやら道に迷ってしまったようです！"
 
-#: frontend/src/js/layout/navbar.js:247
+#: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
 msgstr "あなたはキューの#{position}番目です。"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
 msgstr "キューに登録されていません。"
 
@@ -2696,7 +2699,7 @@ msgstr "自己紹介は最大{maxLength}文字まで入力できます"
 msgid "Your medal date awaits..."
 msgstr "運命のメダルがあなたを待っています..."
 
-#: templates/page.php:186
+#: templates/page.php:184
 msgid "Your profile"
 msgstr "あなたのプロフィール"
 
@@ -2704,17 +2707,20 @@ msgstr "あなたのプロフィール"
 msgid "Your Profile"
 msgstr "あなたのプロフィール"
 
-#: templates/page.php:188
+#: templates/page.php:186
 msgid "Your profile on osu!"
 msgstr "あなたのosu!のプロフィール"
 
-#: templates/page.php:167 templates/page.php:177
+#: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
 msgstr "あなたのプロフィール画像"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z→A"
+
+#~ msgid "language"
+#~ msgstr "言語"
 
 #~ msgid "archived by"
 #~ msgstr "アーカイブ者"

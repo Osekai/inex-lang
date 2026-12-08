@@ -512,7 +512,7 @@ msgstr "Rytmikartan linkki"
 msgid "Beatmaps"
 msgstr "Rytmikartat"
 
-#: frontend/src/js/layout/navbar.js:249
+#: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
 msgstr "Parhaimmillaan tilisi prosessoidaan <0/>"
 
@@ -552,6 +552,12 @@ msgstr "Peruuta"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
 msgstr "Kategoria"
+
+#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#, fuzzy
+#| msgid "Changelog"
+msgid "Change"
+msgstr "Muutosloki"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -613,7 +619,8 @@ msgstr "sulje"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264 views/badges.php:55
+#: frontend/src/js/layout/bug-reporter.js:264
+#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
 msgstr "Sulje"
 
@@ -891,7 +898,7 @@ msgstr "Lisäinfo"
 msgid "Favourite Medal"
 msgstr "Lempimitali"
 
-#: templates/page.php:111
+#: templates/page.php:112
 msgid "Feature request / Other feedback"
 msgstr ""
 
@@ -1044,7 +1051,7 @@ msgid ""
 "yet, send it our way!"
 msgstr ""
 
-#: templates/page.php:109
+#: templates/page.php:110
 msgid "Help us make Osekai better"
 msgstr "Auta meitä parantamaan Osekaita"
 
@@ -1144,19 +1151,15 @@ msgstr "Liittyi (osu!)"
 msgid "Jump to a screenshot"
 msgstr ""
 
-#: templates/page.php:87
-msgid "language"
-msgstr ""
-
-#: templates/page.php:93
+#: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:212
+#: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:256
+#: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
 msgstr ""
 
@@ -1215,15 +1218,15 @@ msgstr ""
 msgid "Licences"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:136
+#: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:137
+#: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:143
+#: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
 msgstr ""
 
@@ -1287,11 +1290,11 @@ msgstr ""
 msgid "Log in to view & edit your profile"
 msgstr ""
 
-#: templates/page.php:192
+#: templates/page.php:190
 msgid "Log in with osu!"
 msgstr ""
 
-#: templates/page.php:189
+#: templates/page.php:187
 msgid "Log Out"
 msgstr "Kirjaudu Ulos"
 
@@ -1525,11 +1528,11 @@ msgstr ""
 msgid "Nothing here yet"
 msgstr ""
 
-#: templates/page.php:116
+#: templates/page.php:114
 msgid "notifications"
 msgstr ""
 
-#: templates/page.php:134
+#: templates/page.php:132
 msgid "Notifications"
 msgstr ""
 
@@ -1769,7 +1772,7 @@ msgstr ""
 msgid "Privacy Policy"
 msgstr ""
 
-#: templates/page.php:101
+#: templates/page.php:90
 msgid "process state"
 msgstr ""
 
@@ -1880,7 +1883,7 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: templates/page.php:221 views/elements/footer-inner.php:36
+#: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr ""
 
@@ -1913,11 +1916,11 @@ msgstr ""
 msgid "Report {songTitle}"
 msgstr ""
 
-#: templates/page.php:141
+#: templates/page.php:139
 msgid "report a bug"
 msgstr ""
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:110
+#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
 msgstr ""
 
@@ -1997,11 +2000,11 @@ msgid ""
 "device."
 msgstr ""
 
-#: templates/page.php:113
+#: templates/page.php:98
 msgid "settings"
 msgstr ""
 
-#: templates/page.php:29 templates/page.php:151
+#: templates/page.php:29 templates/page.php:149
 msgid "Settings"
 msgstr ""
 
@@ -2009,7 +2012,7 @@ msgstr ""
 msgid "Show All"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:297
+#: frontend/src/js/layout/navbar.js:338
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2113,7 +2116,7 @@ msgstr ""
 msgid "Suggestion / Feedback"
 msgstr ""
 
-#: templates/page.php:105
+#: templates/page.php:106
 msgid "suggestions / bugs"
 msgstr ""
 
@@ -2285,7 +2288,7 @@ msgstr ""
 msgid "Unknown User"
 msgstr "Tuntematon Käyttäjä"
 
-#: frontend/src/js/layout/navbar.js:145
+#: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
 msgstr ""
 
@@ -2432,7 +2435,7 @@ msgstr ""
 "Seuraamme vain noin 80 tuhatta pelaajaa, joten sijoitukset #{rankCutoff} "
 "jälkeen eivät ole tarkkoja"
 
-#: frontend/src/js/layout/navbar.js:224
+#: frontend/src/js/layout/navbar.js:229
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2480,7 +2483,7 @@ msgid ""
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:113
+#: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
 msgstr "Weblate-tili"
 
@@ -2539,7 +2542,7 @@ msgstr "Mikä on vikana?"
 msgid "What's your idea?"
 msgstr "Mikä on ideasi?"
 
-#: templates/page.php:153
+#: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
 msgstr "Mihin haluat mennä, kun painat jonkun profiilia?"
 
@@ -2559,7 +2562,7 @@ msgstr "hups... tätä sivua ei ole olemassa QwQ"
 msgid "where've you gotten yourself to?"
 msgstr "miten tänne päädyit? o.o"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
 msgstr "Pahimmillaan profiilisi prosessoidaan <0/>"
 
@@ -2615,11 +2618,11 @@ msgstr "Sinun on kirjauduttava sisään nähdäksesi tämän sijoituksen!"
 msgid "you seem to be lost!"
 msgstr "o-ou... vaikutat olevan eksyksissä!"
 
-#: frontend/src/js/layout/navbar.js:247
+#: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
 msgstr "Olet #{position} jonossa."
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
 msgstr "Et ole jonossa."
 
@@ -2639,7 +2642,7 @@ msgstr "Biosi saa olla enintään {maxLength} merkkiä"
 msgid "Your medal date awaits..."
 msgstr ""
 
-#: templates/page.php:186
+#: templates/page.php:184
 msgid "Your profile"
 msgstr "Profiilisi"
 
@@ -2647,11 +2650,11 @@ msgstr "Profiilisi"
 msgid "Your Profile"
 msgstr "Profiilisi"
 
-#: templates/page.php:188
+#: templates/page.php:186
 msgid "Your profile on osu!"
 msgstr "Profiilisi osu!ssa"
 
-#: templates/page.php:167 templates/page.php:177
+#: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
 msgstr "Profiilikuvasi"
 
