@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-08 01:36+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -420,6 +420,9 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Et cela nous amène a aujourd’hui, avec vous sur notre page d'accueil ! Nous "
+"espérons que vous aimerez utiliser notre site, et nous vous souhaitons plein "
+"de nouvelles choses géniales à venir !"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -459,6 +462,8 @@ msgid ""
 "Are you a trnaslator? Link your Weblate account in the settings in the top "
 "right to get listed here!"
 msgstr ""
+"Vous êtes traducteur ? Liez votre compte Weblate dans les paramètres en haut "
+"à droite pour apparaître ici !"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -562,10 +567,8 @@ msgid "Category"
 msgstr "Catégorie"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Journal des modifications"
+msgstr "Changer"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -600,6 +603,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Découvrez notre <0>Github</0> ou rejoignez notre serveur Discord où nous "
+"discutons du développement <1>ici</1> !"
 
 #: views/profiles.php:22
 msgid ""
@@ -702,10 +707,8 @@ msgid "Core Contributors"
 msgstr "Contributeurs essentiels"
 
 #: views/home_saros.php:153
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "A rejoint Osekai"
+msgstr "Équipe principale d’Osekai"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -799,7 +802,7 @@ msgstr "Abandonner vos modifications ?"
 
 #: views/home_saros.php:146
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Vous ne savez pas comment développer ?"
 
 #: views/404.php:28
 msgid ""
@@ -811,10 +814,8 @@ msgstr ""
 "le bon chemin."
 
 #: views/home_saros.php:228
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Anciens donateurs"
+msgstr "Donateurs"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -862,14 +863,12 @@ msgid "Every medal obtained!"
 msgstr "Chaque médaille obtenue !"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
 msgstr ""
-"Explorez notre archive des versions d'osu!, datant de 2007 jusqu'à "
-"aujourd'hui !"
+"Explorez et téléchargez une archive dédiée des anciennes versions d’osu!, de "
+"2007 jusqu'à aujourd'hui !"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -943,6 +942,9 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Enfin, en 2024, la dernière version, « Inex », a commencé à être développée, "
+"avec Tanza en tête de la majeure partie du développement et du design, où "
+"récemment en fin 2026, toutes les applications y ont enfin été portées !"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -981,6 +983,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Ensuite, après une réécriture large du site nommé « Eclipse », sont arrivés "
+"Osekai Profiles, puis, plus tard, Snapshots et Badges !"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1137,6 +1141,10 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Si vous souhaitez soutenir financièrement Osekai, vous pouvez me soutenir "
+"personnellement (Tanza) <0>ici</0> ! Je développe pratiquement seul le site "
+"depuis 2 ans et je paie de ma poche la majeure partie des frais d’"
+"infrastructure, donc le moindre soutien est grandement apprécié !"
 
 #: views/home.php:193
 msgid ""
@@ -1162,6 +1170,10 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Si vous vous y connaissez particulièrement bien en médailles, en anciennes "
+"versions d'osu! ou dans autres domaines du genre, n'hésitez pas à nous "
+"contacter sur notre Discord, nous cherchons toujours de l'aide pour gérer le "
+"site et le faire vivre !"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 #, fuzzy
@@ -1363,7 +1375,7 @@ msgstr "Faible"
 
 #: views/home_saros.php:255
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Créé avec ❤️ par l’équipe Osekai."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1461,6 +1473,12 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"Mentionnez votre utilisateur osu! dans le message (et rendez-le privé si "
+"vous le souhaitez), et je vous offrirai un petit cœur sur votre profil et "
+"vous ajouterai à la liste des donateurs ! (Cela peut prendre quelques jours "
+"avant que je m’en aperçoive, merci de patienter ou de me relancer) - Gardez "
+"en tête que faire un don ne donne accès à aucune fonctionnalité ou avantage "
+"supplémentaire, c’est uniquement pour soutenir le projet !"
 
 #: views/archive.php:211
 msgid "Mirrors"
@@ -1497,6 +1515,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf a créé Osekai en 2020, en tant que simple site de classements pour "
+"les médailles et le all-mode. En 2021, avec plus de membres dans l'équipe, "
+"nous avons lancé la première nouvelle application : Osekai Medals, une "
+"maison pour toutes les solutions aux médailles."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1685,6 +1707,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai est une collection d’applications pour osu!, principalement destinée "
+"aux chasseurs de médailles et aux joueurs all-mode !"
 
 #: views/licences.php:80
 msgid ""
@@ -1700,6 +1724,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai est entièrement open-source, ce qui veut dire que si vous vous y "
+"connaissez en PHP, en JavaScript ou autre langage du genre, vous pouvez nous "
+"rejoindre et nous aider à rendre Osekai encore plus génial !"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1723,19 +1750,15 @@ msgstr "Solutions de la médaille osu!"
 
 #: views/home_saros.php:80
 msgid "Our Apps!"
-msgstr ""
+msgstr "Nos applications !"
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "Comment contribuer"
+msgstr "Notre futur et comment aider !"
 
 #: views/home_saros.php:136
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "Notre équipe"
+msgstr "Notre passé"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -2033,7 +2056,7 @@ msgstr "Screenshot {screenshotNumber}"
 
 #: views/home_saros.php:65
 msgid "scroll!"
-msgstr ""
+msgstr "défilez !"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
@@ -2088,10 +2111,8 @@ msgid "Show All"
 msgstr "Afficher Tout"
 
 #: frontend/src/js/layout/navbar.js:338
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "Expérimental"
+msgstr "Afficher expérimental"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2103,7 +2124,7 @@ msgstr "Afficher la trace"
 
 #: templates/page.php:41
 msgid "Skip to content"
-msgstr ""
+msgstr "Aller au contenu"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
@@ -2131,11 +2152,11 @@ msgstr "Code source"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Différences Stable"
 
 #: views/home_saros.php:161 views/home.php:152
 msgid "Staff"
-msgstr "Équipe"
+msgstr "Staff"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
@@ -2226,6 +2247,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"C'est correct aussi ! Si vous encontrez n'importe quel bug, vous pouvez "
+"utiliser notre signaleur de bugs dans la barre de navigation pour nous "
+"avertir, ou les signaler sur notre Github <0>ici</0> !"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2342,7 +2366,7 @@ msgstr "pp total"
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr ""
+msgstr "Traducteurs"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2481,10 +2505,8 @@ msgid "View on osu!"
 msgstr "Voir sur osu!"
 
 #: views/home_saros.php:211
-#, fuzzy
-#| msgid "Link Weblate"
 msgid "View on Weblate"
-msgstr "Lier Weblate"
+msgstr "Voir sur Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2582,6 +2604,9 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Nous développons Osekai depuis 2020 et continuons d’ajouter de nouvelles "
+"fonctionnalités et de travailler main dans la main avec la communauté chaque "
+"année !"
 
 #: views/home.php:24
 msgid ""
@@ -2617,10 +2642,8 @@ msgid "Welcome to Goals"
 msgstr "Bienvenue aux Objectifs"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Bienvenue sur le nouveau Osekai !"
+msgstr "Bienvenue sur Osekai !"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2628,7 +2651,7 @@ msgstr "Bienvenue sur le nouveau Osekai !"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Que sont les objectifs ?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2664,7 +2687,7 @@ msgstr "on s'est embarqués dans quoi là ?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "où avez-vous atterri ?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
