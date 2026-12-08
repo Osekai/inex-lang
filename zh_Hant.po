@@ -399,12 +399,12 @@ msgstr ""
 msgid "archived by {archiverName}"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:60
+#: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
 msgstr ""
 
@@ -440,7 +440,7 @@ msgstr ""
 msgid "At the top."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
 msgstr ""
 
@@ -535,7 +535,7 @@ msgstr "變更最喜歡的成就"
 msgid "Change theme"
 msgstr "變更主題"
 
-#: views/archive.php:202
+#: views/archive.php:201
 msgid "Changelog"
 msgstr "更新日誌"
 
@@ -602,7 +602,7 @@ msgstr ""
 msgid "Coming Soon!"
 msgstr ""
 
-#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "評論"
@@ -737,7 +737,7 @@ msgstr ""
 msgid "Deleting"
 msgstr "正在刪除"
 
-#: views/archive.php:195
+#: views/archive.php:194
 msgid "Description"
 msgstr "描述"
 
@@ -767,12 +767,12 @@ msgstr ""
 msgid "Done"
 msgstr "完成"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:81
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/js/views/archive/ArchiveUI.js:80
+#: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
 msgstr "下載"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:76
+#: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
 msgstr "從 Osekai 伺服器下載"
 
@@ -1106,10 +1106,6 @@ msgstr ""
 msgid "Joined osu!"
 msgstr ""
 
-#: views/archive.php:163
-msgid "Jump to a screenshot"
-msgstr "跳至截圖"
-
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "語言"
@@ -1197,7 +1193,7 @@ msgstr "載入更多"
 msgid "load more?"
 msgstr "載入更多？"
 
-#: views/archive.php:185 views/medals.php:263
+#: views/archive.php:184 views/medals.php:263
 msgid "loading"
 msgstr "載入中"
 
@@ -1209,7 +1205,7 @@ msgstr "正在載入編輯器"
 msgid "Loading editor..."
 msgstr "正在載入編輯器..."
 
-#: frontend/src/js/utils/d2.js:405
+#: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
 msgstr "載入中..."
 
@@ -1367,7 +1363,7 @@ msgid ""
 "benefits, it's just for support!"
 msgstr ""
 
-#: views/archive.php:211
+#: views/archive.php:210
 msgid "Mirrors"
 msgstr ""
 
@@ -1704,7 +1700,7 @@ msgid ""
 "submit with 'None' and try explain."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:192
+#: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
 msgstr ""
 
@@ -1827,7 +1823,7 @@ msgid "released"
 msgstr "發布"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:46
+#: frontend/src/js/views/archive/ArchiveUI.js:45
 msgid "released {releaseDate}"
 msgstr "於 {releaseDate} 發布"
 
@@ -1884,7 +1880,7 @@ msgstr "回報 {readableType} 的錯誤"
 msgid "Report Bugs"
 msgstr "回報錯誤"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Requires Server"
 msgstr "需要伺服器"
 
@@ -1906,7 +1902,7 @@ msgstr ""
 msgid "Saving changes!"
 msgstr "正在儲存變更！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:225
+#: frontend/src/js/views/archive/ArchiveUI.js:224
 msgid "Screenshot {screenshotNumber}"
 msgstr "截圖 {screenshotNumber}"
 
@@ -2139,11 +2135,11 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2331,7 +2327,7 @@ msgstr ""
 msgid "versions archived"
 msgstr ""
 
-#: views/archive.php:220 views/medals.php:184
+#: views/archive.php:219 views/medals.php:184
 msgid "Video"
 msgstr ""
 
@@ -2339,7 +2335,7 @@ msgstr ""
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 
-#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr ""
 
@@ -2598,6 +2594,9 @@ msgstr ""
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr ""
+
+#~ msgid "Jump to a screenshot"
+#~ msgstr "跳至截圖"
 
 #~ msgid "language"
 #~ msgstr "語言"

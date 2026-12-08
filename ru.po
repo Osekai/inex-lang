@@ -480,12 +480,12 @@ msgstr "Главная архива"
 msgid "archived by {archiverName}"
 msgstr "архивировано {archiverName}"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "архивировано <0/>"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:60
+#: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
 msgstr "архивист неизвестен"
 
@@ -521,7 +521,7 @@ msgstr "арт от {artist}"
 msgid "At the top."
 msgstr "Лучше всех."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
 msgstr "Автоматически обновляемый"
 
@@ -616,7 +616,7 @@ msgstr "Изменить любимую медаль"
 msgid "Change theme"
 msgstr "Изменить тему"
 
-#: views/archive.php:202
+#: views/archive.php:201
 msgid "Changelog"
 msgstr "Список изменений"
 
@@ -691,7 +691,7 @@ msgstr "Столбец"
 msgid "Coming Soon!"
 msgstr "Скоро!"
 
-#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Комментарии"
@@ -826,7 +826,7 @@ msgstr "Удалить эту точку на временной шкале?"
 msgid "Deleting"
 msgstr "Производится удаление"
 
-#: views/archive.php:195
+#: views/archive.php:194
 msgid "Description"
 msgstr "Описание"
 
@@ -858,12 +858,12 @@ msgstr "Донатеры"
 msgid "Done"
 msgstr "Готово"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:81
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/js/views/archive/ArchiveUI.js:80
+#: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
 msgstr "Скачать"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:76
+#: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
 msgstr "Скачать с серверов Osekai"
 
@@ -1231,10 +1231,6 @@ msgstr "Присоединился к Osekai"
 msgid "Joined osu!"
 msgstr "Присоединился к osu!"
 
-#: views/archive.php:163
-msgid "Jump to a screenshot"
-msgstr "Перейти к скриншоту"
-
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "Язык"
@@ -1326,7 +1322,7 @@ msgstr "Загрузить ещё"
 msgid "load more?"
 msgstr "загрузить ещё?"
 
-#: views/archive.php:185 views/medals.php:263
+#: views/archive.php:184 views/medals.php:263
 msgid "loading"
 msgstr "загрузка"
 
@@ -1338,7 +1334,7 @@ msgstr "Загружаем редактор"
 msgid "Loading editor..."
 msgstr "Загружаем редактор..."
 
-#: frontend/src/js/utils/d2.js:405
+#: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
 msgstr "Загрузка..."
 
@@ -1504,7 +1500,7 @@ msgstr ""
 "донат не дает никаких дополнительных функций или преимуществ - это просто "
 "способ поддержать меня!"
 
-#: views/archive.php:211
+#: views/archive.php:210
 msgid "Mirrors"
 msgstr "Зеркала"
 
@@ -1871,7 +1867,7 @@ msgstr ""
 "Если не можете, просто укажите «Ничего» и попытайтесь объяснить всё своими "
 "словами."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:192
+#: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
 msgstr "Предыдущая архивированная версия: {previousVersion}"
 
@@ -1994,7 +1990,7 @@ msgid "released"
 msgstr "вышла"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:46
+#: frontend/src/js/views/archive/ArchiveUI.js:45
 msgid "released {releaseDate}"
 msgstr "вышла {releaseDate}"
 
@@ -2051,7 +2047,7 @@ msgstr "Сообщить об ошибке с {readableType}"
 msgid "Report Bugs"
 msgstr "Сообщить об ошибке"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Requires Server"
 msgstr "Требуется сервер"
 
@@ -2073,7 +2069,7 @@ msgstr "Ваш баннер сохранён!"
 msgid "Saving changes!"
 msgstr "Производится сохранение изменений!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:225
+#: frontend/src/js/views/archive/ArchiveUI.js:224
 msgid "Screenshot {screenshotNumber}"
 msgstr "Скриншот {screenshotNumber}"
 
@@ -2316,11 +2312,11 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr "Это действие необратимо!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "Этот клиент невозможно запустить без подключения к приватному серверу."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2513,7 +2509,7 @@ msgstr "Версия (например: b20140127)"
 msgid "versions archived"
 msgstr "версий архивировано"
 
-#: views/archive.php:220 views/medals.php:184
+#: views/archive.php:219 views/medals.php:184
 msgid "Video"
 msgstr "Видео"
 
@@ -2521,7 +2517,7 @@ msgstr "Видео"
 msgid "view (almost) all of osu!'s badges"
 msgstr "посмотрите (почти) все награды в osu!"
 
-#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Посмотреть в osu!"
 
@@ -2810,6 +2806,9 @@ msgstr "Ваша фотография профиля"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "от Z до A"
+
+#~ msgid "Jump to a screenshot"
+#~ msgstr "Перейти к скриншоту"
 
 #~ msgid "language"
 #~ msgstr "язык"

@@ -440,12 +440,12 @@ msgstr "Accueil d'Archive"
 msgid "archived by {archiverName}"
 msgstr "archivé par {archiverName}"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "archivé par <0/>"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:60
+#: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
 msgstr "archiveur inconnu"
 
@@ -484,7 +484,7 @@ msgstr "art réalisé par {artist}"
 msgid "At the top."
 msgstr "Au sommet."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
 msgstr "Mis à jour automatiquement"
 
@@ -579,7 +579,7 @@ msgstr "Changer de médaille favorite"
 msgid "Change theme"
 msgstr "Changer le thème"
 
-#: views/archive.php:202
+#: views/archive.php:201
 msgid "Changelog"
 msgstr "Journal des modifications"
 
@@ -654,7 +654,7 @@ msgstr "Colonne"
 msgid "Coming Soon!"
 msgstr "Arrive bientôt !"
 
-#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Commentaires"
@@ -789,7 +789,7 @@ msgstr "Supprimer cet élément chronologique ?"
 msgid "Deleting"
 msgstr "En cours de suppression"
 
-#: views/archive.php:195
+#: views/archive.php:194
 msgid "Description"
 msgstr "Description"
 
@@ -822,12 +822,12 @@ msgstr "Donateurs"
 msgid "Done"
 msgstr "Accompli"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:81
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/js/views/archive/ArchiveUI.js:80
+#: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
 msgstr "Télécharger"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:76
+#: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
 msgstr "Télécharger depuis les serveurs d'Osekai"
 
@@ -1205,10 +1205,6 @@ msgstr "A rejoint Osekai"
 msgid "Joined osu!"
 msgstr "A rejoint osu!"
 
-#: views/archive.php:163
-msgid "Jump to a screenshot"
-msgstr "Basculer vers une capture d'écran"
-
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "Langue"
@@ -1303,7 +1299,7 @@ msgstr "Charger plus"
 msgid "load more?"
 msgstr "charger plus ?"
 
-#: views/archive.php:185 views/medals.php:263
+#: views/archive.php:184 views/medals.php:263
 msgid "loading"
 msgstr "en cours de chargement"
 
@@ -1315,7 +1311,7 @@ msgstr "Éditeur en cours de chargement"
 msgid "Loading editor..."
 msgstr "Éditeur en cours de chargement..."
 
-#: frontend/src/js/utils/d2.js:405
+#: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
 msgstr "En cours de chargement..."
 
@@ -1480,7 +1476,7 @@ msgstr ""
 "en tête que faire un don ne donne accès à aucune fonctionnalité ou avantage "
 "supplémentaire, c’est uniquement pour soutenir le projet !"
 
-#: views/archive.php:211
+#: views/archive.php:210
 msgid "Mirrors"
 msgstr "Miroirs"
 
@@ -1848,7 +1844,7 @@ msgstr ""
 "Si vous ne pouvez pas, envoyez seulement avec \"Aucun\" et essayez "
 "d'expliquer !"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:192
+#: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
 msgstr "Version archivée précédente : {previousVersion}"
 
@@ -1971,7 +1967,7 @@ msgid "released"
 msgstr "sortie"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:46
+#: frontend/src/js/views/archive/ArchiveUI.js:45
 msgid "released {releaseDate}"
 msgstr "sortie le {releaseDate}"
 
@@ -2028,7 +2024,7 @@ msgstr "Signaler un bug avec {readableType}"
 msgid "Report Bugs"
 msgstr "Signaler des bugs"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Requires Server"
 msgstr "Nécessite un serveur"
 
@@ -2050,7 +2046,7 @@ msgstr "Votre bannière a bien été sauvegardée !"
 msgid "Saving changes!"
 msgstr "Sauvegarde en cours de vos changements !"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:225
+#: frontend/src/js/views/archive/ArchiveUI.js:224
 msgid "Screenshot {screenshotNumber}"
 msgstr "Screenshot {screenshotNumber}"
 
@@ -2295,12 +2291,12 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr "Cette action est irréversible !"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
 msgstr ""
 "Ce client ne peut pas être ouvert sans se connecter à un serveur privé."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2492,7 +2488,7 @@ msgstr "Version (e.g. b20140127)"
 msgid "versions archived"
 msgstr "versions archivées"
 
-#: views/archive.php:220 views/medals.php:184
+#: views/archive.php:219 views/medals.php:184
 msgid "Video"
 msgstr "Vidéo"
 
@@ -2500,7 +2496,7 @@ msgstr "Vidéo"
 msgid "view (almost) all of osu!'s badges"
 msgstr "voir (quasiment) tous les badges d'osu!"
 
-#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Voir sur osu!"
 
@@ -2793,6 +2789,9 @@ msgstr "Votre photo de profil"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z à A"
+
+#~ msgid "Jump to a screenshot"
+#~ msgstr "Basculer vers une capture d'écran"
 
 #~ msgid "language"
 #~ msgstr "langue"

@@ -402,12 +402,12 @@ msgstr ""
 msgid "archived by {archiverName}"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:60
+#: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
 msgstr ""
 
@@ -443,7 +443,7 @@ msgstr ""
 msgid "At the top."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
 msgstr ""
 
@@ -538,7 +538,7 @@ msgstr ""
 msgid "Change theme"
 msgstr ""
 
-#: views/archive.php:202
+#: views/archive.php:201
 msgid "Changelog"
 msgstr ""
 
@@ -605,7 +605,7 @@ msgstr ""
 msgid "Coming Soon!"
 msgstr ""
 
-#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr ""
@@ -740,7 +740,7 @@ msgstr ""
 msgid "Deleting"
 msgstr ""
 
-#: views/archive.php:195
+#: views/archive.php:194
 msgid "Description"
 msgstr ""
 
@@ -770,12 +770,12 @@ msgstr ""
 msgid "Done"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:81
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/js/views/archive/ArchiveUI.js:80
+#: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:76
+#: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
 msgstr ""
 
@@ -1109,10 +1109,6 @@ msgstr ""
 msgid "Joined osu!"
 msgstr ""
 
-#: views/archive.php:163
-msgid "Jump to a screenshot"
-msgstr ""
-
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr ""
@@ -1200,7 +1196,7 @@ msgstr ""
 msgid "load more?"
 msgstr ""
 
-#: views/archive.php:185 views/medals.php:263
+#: views/archive.php:184 views/medals.php:263
 msgid "loading"
 msgstr ""
 
@@ -1212,7 +1208,7 @@ msgstr ""
 msgid "Loading editor..."
 msgstr ""
 
-#: frontend/src/js/utils/d2.js:405
+#: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
 msgstr ""
 
@@ -1370,7 +1366,7 @@ msgid ""
 "benefits, it's just for support!"
 msgstr ""
 
-#: views/archive.php:211
+#: views/archive.php:210
 msgid "Mirrors"
 msgstr ""
 
@@ -1707,7 +1703,7 @@ msgid ""
 "submit with 'None' and try explain."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:192
+#: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
 msgstr ""
 
@@ -1830,7 +1826,7 @@ msgid "released"
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:46
+#: frontend/src/js/views/archive/ArchiveUI.js:45
 msgid "released {releaseDate}"
 msgstr ""
 
@@ -1887,7 +1883,7 @@ msgstr ""
 msgid "Report Bugs"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Requires Server"
 msgstr ""
 
@@ -1909,7 +1905,7 @@ msgstr ""
 msgid "Saving changes!"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:225
+#: frontend/src/js/views/archive/ArchiveUI.js:224
 msgid "Screenshot {screenshotNumber}"
 msgstr ""
 
@@ -2142,11 +2138,11 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2334,7 +2330,7 @@ msgstr ""
 msgid "versions archived"
 msgstr ""
 
-#: views/archive.php:220 views/medals.php:184
+#: views/archive.php:219 views/medals.php:184
 msgid "Video"
 msgstr ""
 
@@ -2342,7 +2338,7 @@ msgstr ""
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 
-#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr ""
 

@@ -440,12 +440,12 @@ msgstr "Beranda Arsip"
 msgid "archived by {archiverName}"
 msgstr "diarsipkan oleh {archiverName}"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "diarsipkan oleh <0/>"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:60
+#: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
 msgstr "pengarsip tidak dikenal"
 
@@ -483,7 +483,7 @@ msgstr "karya oleh {artist}"
 msgid "At the top."
 msgstr "Sudah di atas."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
 msgstr "Diperbarui secara otomatis"
 
@@ -578,7 +578,7 @@ msgstr "Ubah medali favorit"
 msgid "Change theme"
 msgstr "Ubah tema"
 
-#: views/archive.php:202
+#: views/archive.php:201
 msgid "Changelog"
 msgstr "Riwayat perubahan"
 
@@ -653,7 +653,7 @@ msgstr "Kolom"
 msgid "Coming Soon!"
 msgstr "Segera hadir!"
 
-#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Komentar"
@@ -788,7 +788,7 @@ msgstr "Hapus titik linimasa ini?"
 msgid "Deleting"
 msgstr "Sedang menghapus"
 
-#: views/archive.php:195
+#: views/archive.php:194
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -820,12 +820,12 @@ msgstr "Para Donatur"
 msgid "Done"
 msgstr "Selesai"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:81
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/js/views/archive/ArchiveUI.js:80
+#: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
 msgstr "Unduh"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:76
+#: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
 msgstr "Unduh dari Osekai servers"
 
@@ -1200,10 +1200,6 @@ msgstr "Telah bergabung Osekai"
 msgid "Joined osu!"
 msgstr "Telah bergabung osu!"
 
-#: views/archive.php:163
-msgid "Jump to a screenshot"
-msgstr "Lompat ke screenshot"
-
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "Bahasa"
@@ -1297,7 +1293,7 @@ msgstr "Muat lebih banyak"
 msgid "load more?"
 msgstr "muat lebih banyak?"
 
-#: views/archive.php:185 views/medals.php:263
+#: views/archive.php:184 views/medals.php:263
 msgid "loading"
 msgstr "memuat"
 
@@ -1309,7 +1305,7 @@ msgstr "Memuat editor"
 msgid "Loading editor..."
 msgstr "Memuat editor..."
 
-#: frontend/src/js/utils/d2.js:405
+#: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
 msgstr "Memuat..."
 
@@ -1473,7 +1469,7 @@ msgstr ""
 "berdonasi tidak memberikan fitur atau keuntungan tambahan apa pun, ini "
 "semata-mata sebagai bentuk dukungan!"
 
-#: views/archive.php:211
+#: views/archive.php:210
 msgid "Mirrors"
 msgstr "Mirror"
 
@@ -1842,7 +1838,7 @@ msgstr ""
 "tidak bisa memilih, cukup lanjutkan dengan memilih 'Tidak ada' dan jelaskan "
 "bug ini kepada kami."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:192
+#: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
 msgstr "Versi yang diarsipkan sebelumnya: {previousVersion}"
 
@@ -1965,7 +1961,7 @@ msgid "released"
 msgstr "dirilis"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:46
+#: frontend/src/js/views/archive/ArchiveUI.js:45
 msgid "released {releaseDate}"
 msgstr "dirilis pada {releaseDate}"
 
@@ -2022,7 +2018,7 @@ msgstr "Laporkan bug dengan {readableType}"
 msgid "Report Bugs"
 msgstr "Laporkan Masalah"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Requires Server"
 msgstr "Membutuhkan Server"
 
@@ -2044,7 +2040,7 @@ msgstr "Banner-mu telah tersimpan!"
 msgid "Saving changes!"
 msgstr "Menyimpan perubahan!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:225
+#: frontend/src/js/views/archive/ArchiveUI.js:224
 msgid "Screenshot {screenshotNumber}"
 msgstr "Tangkapan layar {screenshotNumber}"
 
@@ -2290,11 +2286,11 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr "Ini tidak bisa dibatalkan!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "Klien ini tidak dapat dibuka tanpa terhubung ke server pribadi."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2488,7 +2484,7 @@ msgstr "Versi (misalnya b20140127)"
 msgid "versions archived"
 msgstr "versi yang diarsip"
 
-#: views/archive.php:220 views/medals.php:184
+#: views/archive.php:219 views/medals.php:184
 msgid "Video"
 msgstr "Video"
 
@@ -2496,7 +2492,7 @@ msgstr "Video"
 msgid "view (almost) all of osu!'s badges"
 msgstr "lihat (hampir) semua lencana osu!"
 
-#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Lihat di osu!"
 
@@ -2792,6 +2788,9 @@ msgstr "Foto profilmu"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z ke A"
+
+#~ msgid "Jump to a screenshot"
+#~ msgstr "Lompat ke screenshot"
 
 #~ msgid "language"
 #~ msgstr "bahasa"

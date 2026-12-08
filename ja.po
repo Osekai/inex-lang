@@ -429,12 +429,12 @@ msgstr "Archiveのホーム"
 msgid "archived by {archiverName}"
 msgstr "アーカイブ者：{archiverName}"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "アーカイブ者：<0/>"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:60
+#: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
 msgstr "不明なアーカイブ者"
 
@@ -472,7 +472,7 @@ msgstr "イラスト：{artist}"
 msgid "At the top."
 msgstr "最高ランク"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
 msgstr "自動更新対応"
 
@@ -567,7 +567,7 @@ msgstr "お気に入りのメダルを変更する"
 msgid "Change theme"
 msgstr "テーマを変更する"
 
-#: views/archive.php:202
+#: views/archive.php:201
 msgid "Changelog"
 msgstr "変更履歴"
 
@@ -589,7 +589,8 @@ msgstr ""
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
-msgstr "<0>GitHub</0>をご覧いただくか、開発について話し合っているDiscordサーバーに<1>"
+msgstr ""
+"<0>GitHub</0>をご覧いただくか、開発について話し合っているDiscordサーバーに<1>"
 "こちら</1>からご参加ください！"
 
 #: views/profiles.php:22
@@ -639,7 +640,7 @@ msgstr "項目"
 msgid "Coming Soon!"
 msgstr "近日公開！"
 
-#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "コメント"
@@ -774,7 +775,7 @@ msgstr "このタイムラインポイントを削除しますか？"
 msgid "Deleting"
 msgstr "削除中"
 
-#: views/archive.php:195
+#: views/archive.php:194
 msgid "Description"
 msgstr "概要"
 
@@ -806,12 +807,12 @@ msgstr "支援者"
 msgid "Done"
 msgstr "達成"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:81
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/js/views/archive/ArchiveUI.js:80
+#: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
 msgstr "ダウンロード"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:76
+#: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
 msgstr "Osekaiサーバーからダウンロードする"
 
@@ -851,8 +852,9 @@ msgstr "すべてのメダルを獲得しました！"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "過去のosu!バージョン（2007年～現在）のアーカイブを閲覧・ダウンロードできます"
-"！"
+msgstr ""
+"過去のosu!バージョン（2007年～現在）のアーカイブを閲覧・ダウンロードできま"
+"す！"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -963,8 +965,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
-"そこから、「Eclipse」と呼ばれるサイトの大規模な改修を経て「Osekai "
-"Profiles」が誕生し、その後さらに「Snapshots」や「Badges」も登場しました！"
+"そこから、「Eclipse」と呼ばれるサイトの大規模な改修を経て「Osekai Profiles」"
+"が誕生し、その後さらに「Snapshots」や「Badges」も登場しました！"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1175,10 +1177,6 @@ msgstr "Osekai登録日"
 msgid "Joined osu!"
 msgstr "osu!登録日"
 
-#: views/archive.php:163
-msgid "Jump to a screenshot"
-msgstr "スクリーンショットへ移動"
-
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "言語"
@@ -1268,7 +1266,7 @@ msgstr "さらに表示"
 msgid "load more?"
 msgstr "さらに表示しますか？"
 
-#: views/archive.php:185 views/medals.php:263
+#: views/archive.php:184 views/medals.php:263
 msgid "loading"
 msgstr "読み込み中"
 
@@ -1280,7 +1278,7 @@ msgstr "エディターを読み込み中"
 msgid "Loading editor..."
 msgstr "エディターを読み込み中..."
 
-#: frontend/src/js/utils/d2.js:405
+#: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
 msgstr "読み込み中..."
 
@@ -1443,7 +1441,7 @@ msgstr ""
 "に直接ご連絡ください。）なお、支援によって追加機能や特典が得られるわけではあ"
 "りません。あくまでOsekaiを応援するためのものです！"
 
-#: views/archive.php:211
+#: views/archive.php:210
 msgid "Mirrors"
 msgstr "ミラー"
 
@@ -1478,10 +1476,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
-"2020年、Mulrafによってメダルおよび全モード合計のリーダーボードサイトとして「O"
-"sekai」が立ち上げられました。その後2021年にはチームメンバーが増員され、新たな"
-"アプリの第一弾として、メダル獲得の攻略情報を集約した「Osekai "
-"Medals」がリリースされました。"
+"2020年、Mulrafによってメダルおよび全モード合計のリーダーボードサイトとして"
+"「Osekai」が立ち上げられました。その後2021年にはチームメンバーが増員され、新"
+"たなアプリの第一弾として、メダル獲得の攻略情報を集約した「Osekai Medals」がリ"
+"リースされました。"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1668,7 +1666,8 @@ msgstr "Osekai INEXは、新しく生まれ変わったOsekaiです。詳しく�
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
-msgstr "Osekaiは主にメダルハンターや全モードのプレイヤー向けのosu!関連アプリです！"
+msgstr ""
+"Osekaiは主にメダルハンターや全モードのプレイヤー向けのosu!関連アプリです！"
 
 #: views/licences.php:80
 msgid ""
@@ -1803,7 +1802,7 @@ msgstr ""
 "バグを報告したいページの箇所を選択してください！選択できない場合は「なし」を"
 "選択して詳細を記入してください。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:192
+#: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
 msgstr "前のアーカイブ済みバージョン：{previousVersion}"
 
@@ -1926,7 +1925,7 @@ msgid "released"
 msgstr "実装日"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:46
+#: frontend/src/js/views/archive/ArchiveUI.js:45
 msgid "released {releaseDate}"
 msgstr "実装日：{releaseDate}"
 
@@ -1983,7 +1982,7 @@ msgstr "バグ報告（対象：{readableType}）"
 msgid "Report Bugs"
 msgstr "バグを報告する"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Requires Server"
 msgstr "サーバー接続が必要"
 
@@ -2005,7 +2004,7 @@ msgstr "バナーを保存しました！"
 msgid "Saving changes!"
 msgstr "変更を保存中！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:225
+#: frontend/src/js/views/archive/ArchiveUI.js:224
 msgid "Screenshot {screenshotNumber}"
 msgstr "スクリーンショット{screenshotNumber}"
 
@@ -2202,8 +2201,8 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
-"もちろん、開発経験がなくても大丈夫です！バグを見つけた際は、上部にある「提案 "
-"/ バグ」ボタンか、<0>こちら</0>のGitHubからご報告ください！"
+"もちろん、開発経験がなくても大丈夫です！バグを見つけた際は、上部にある「提"
+"案 / バグ」ボタンか、<0>こちら</0>のGitHubからご報告ください！"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2248,11 +2247,11 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr "この操作は取り消せません！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "このクライアントはプライベートサーバーへの接続が必要です。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2444,7 +2443,7 @@ msgstr "バージョン（例：b20140127）"
 msgid "versions archived"
 msgstr "アーカイブ済みバージョン数"
 
-#: views/archive.php:220 views/medals.php:184
+#: views/archive.php:219 views/medals.php:184
 msgid "Video"
 msgstr "ビデオ"
 
@@ -2452,7 +2451,7 @@ msgstr "ビデオ"
 msgid "view (almost) all of osu!'s badges"
 msgstr "osu!の（ほぼ）すべてのバッジを見る"
 
-#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "osu!上で見る"
 
@@ -2551,7 +2550,8 @@ msgstr ""
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
-msgstr "Osekaiは2020年に開発を始めて以来、コミュニティと協力しながら新たな機能を追加"
+msgstr ""
+"Osekaiは2020年に開発を始めて以来、コミュニティと協力しながら新たな機能を追加"
 "し続けています！"
 
 #: views/home.php:24
@@ -2737,6 +2737,9 @@ msgstr "あなたのプロフィール画像"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "Z→A"
+
+#~ msgid "Jump to a screenshot"
+#~ msgstr "スクリーンショットへ移動"
 
 #~ msgid "language"
 #~ msgstr "言語"

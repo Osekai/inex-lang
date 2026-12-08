@@ -428,12 +428,12 @@ msgstr "存档首页"
 msgid "archived by {archiverName}"
 msgstr "由 {archiverName} 存档"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:57
+#: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
 msgstr "由 <0/> 存档"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:60
+#: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
 msgstr "未知存档者"
 
@@ -471,7 +471,7 @@ msgstr "由 {artist} 绘制"
 msgid "At the top."
 msgstr "你已登上巅峰。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
 msgstr "自动更新"
 
@@ -566,7 +566,7 @@ msgstr "更改最喜欢的成就"
 msgid "Change theme"
 msgstr "更改主题"
 
-#: views/archive.php:202
+#: views/archive.php:201
 msgid "Changelog"
 msgstr "更新日志"
 
@@ -639,7 +639,7 @@ msgstr "列"
 msgid "Coming Soon!"
 msgstr "即将推出！"
 
-#: views/archive.php:184 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "评论"
@@ -774,7 +774,7 @@ msgstr "删除该时间线节点？"
 msgid "Deleting"
 msgstr "正在删除"
 
-#: views/archive.php:195
+#: views/archive.php:194
 msgid "Description"
 msgstr "描述"
 
@@ -804,12 +804,12 @@ msgstr "捐赠者"
 msgid "Done"
 msgstr "完成"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:81
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/js/views/archive/ArchiveUI.js:80
+#: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
 msgstr "下载"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:76
+#: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
 msgstr "从 Osekai 服务器下载"
 
@@ -1160,10 +1160,6 @@ msgstr "加入 Osekai 于"
 msgid "Joined osu!"
 msgstr "加入 osu! 于"
 
-#: views/archive.php:163
-msgid "Jump to a screenshot"
-msgstr "跳转到截图"
-
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
 msgstr "语言"
@@ -1251,7 +1247,7 @@ msgstr "加载更多"
 msgid "load more?"
 msgstr "加载更多？"
 
-#: views/archive.php:185 views/medals.php:263
+#: views/archive.php:184 views/medals.php:263
 msgid "loading"
 msgstr "加载中"
 
@@ -1263,7 +1259,7 @@ msgstr "正在加载编辑器"
 msgid "Loading editor..."
 msgstr "正在加载编辑器..."
 
-#: frontend/src/js/utils/d2.js:405
+#: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
 msgstr "加载中..."
 
@@ -1424,7 +1420,7 @@ msgstr ""
 "点亮小红心，并将你加入捐赠者名单！（可能要几天我才会注意到，耐心一点，或者戳"
 "戳我）——但请记住，捐赠不会奖励任何附加功能或福利，只是用于支持而已！"
 
-#: views/archive.php:211
+#: views/archive.php:210
 msgid "Mirrors"
 msgstr "镜像站"
 
@@ -1773,7 +1769,7 @@ msgid ""
 msgstr ""
 "请在页面内选择你要报告 Bug 的区域！如果无法选择，请以“无”提交并试着说明。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:192
+#: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
 msgstr "上一个存档版本：{previousVersion}"
 
@@ -1896,7 +1892,7 @@ msgid "released"
 msgstr "发布"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:46
+#: frontend/src/js/views/archive/ArchiveUI.js:45
 msgid "released {releaseDate}"
 msgstr "发布于 {releaseDate}"
 
@@ -1953,7 +1949,7 @@ msgstr "报告 {readableType} 的问题"
 msgid "Report Bugs"
 msgstr "报告异常"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Requires Server"
 msgstr "需要服务器"
 
@@ -1975,7 +1971,7 @@ msgstr "已保存你的横幅！"
 msgid "Saving changes!"
 msgstr "正在保存更改！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:225
+#: frontend/src/js/views/archive/ArchiveUI.js:224
 msgid "Screenshot {screenshotNumber}"
 msgstr "截图 {screenshotNumber}"
 
@@ -2212,11 +2208,11 @@ msgstr "这张谱面提交于{submittedAgo}。它可能已经失效了！"
 msgid "This cannot be undone!"
 msgstr "该操作不可撤销！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:141
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "必须连接到私人服务器才能使用此客户端。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:138
+#: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2404,7 +2400,7 @@ msgstr "版本（例如：b20140127）"
 msgid "versions archived"
 msgstr "个归档版本"
 
-#: views/archive.php:220 views/medals.php:184
+#: views/archive.php:219 views/medals.php:184
 msgid "Video"
 msgstr "视频"
 
@@ -2412,7 +2408,7 @@ msgstr "视频"
 msgid "view (almost) all of osu!'s badges"
 msgstr "查看 osu! 的（几乎）所有主页徽章"
 
-#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "在 osu! 查看"
 
@@ -2681,6 +2677,9 @@ msgstr "你的个人资料图片"
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
 msgstr "字母表倒序"
+
+#~ msgid "Jump to a screenshot"
+#~ msgstr "跳转到截图"
 
 #~ msgid "language"
 #~ msgstr "语言"
