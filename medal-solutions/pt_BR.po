@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
+"PO-Revision-Date: 2026-12-08 22:36+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -1314,11 +1314,13 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Faça PFC de qualquer mapa que é <star-rating>3+</star-rating> (com mods), "
+"usando os mods abaixo."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "Faça PFC de qualquer dificuldade de <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1326,6 +1328,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Faça PFC de qualquer mapa que é <star-rating>3+</star-rating> (com mods), "
+"usando os mods abaixo."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1334,6 +1338,10 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Faça PFC de qualquer mapa que tem duração de 30 segundos ou menos (com mods)"
+", usando os mods abaixo.\n"
+"<solution-note advice>DT e NC podem ser usados de forma intercambiável"
+".</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1341,6 +1349,8 @@ msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
 "difficulty reduction mods are allowed."
 msgstr ""
+"Complete <i>LeaF - Evanescent</i>, usando os mods abaixo. NF e outros mods "
+"de redução de dificuldade são permitidos."
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
