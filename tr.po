@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 10:36+0000\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -157,19 +157,19 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
-msgstr ""
+msgstr "{replayCount, plural, one {# tekrar izlendi} other {# tekrar izlendi}}"
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
-msgstr ""
+msgstr "{replyCount, plural, one {# Yanıt} other {# Yanıtlar}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{stdevHours, plural, one {# saat} other {#saat}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# abone} other {# abone}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
@@ -180,7 +180,7 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, one {# kullanıcı} other {# kullanıcı}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
@@ -228,7 +228,6 @@ msgid "% Medals"
 msgstr ""
 
 #: views/profiles.php:192
-#, fuzzy
 msgid "<0/> Achieved"
 msgstr "<0/> Başarıldı"
 
@@ -260,7 +259,7 @@ msgstr "kullanıcıların <0/>{percentage}%<0/> kadarı"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr "<0/>#{countryRank}<0/> Ülke"
+msgstr "<0/>#{countryRank}<0/> Ülkesel"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
@@ -268,19 +267,19 @@ msgstr "<0/>#{globalRank}<0/> Küresel"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr "<0/>#{stdevCountry}<0/> Ülke"
+msgstr "<0/>#{stdevCountry}<0/> Ülkesel"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{stdevGlobal}</0> Küresel"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{totalCountry}</0> Ülkesel"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> Küresel"
 
 #: views/retro_achiever.php:6
 #, fuzzy
@@ -402,7 +401,7 @@ msgstr "Arşiv Evi"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr "{archiverName} tarafından arşivlendi"
+msgstr "arşivleyen: {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
@@ -415,7 +414,7 @@ msgstr "arşivleyen bilinmiyor"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr "arşivciler"
+msgstr "arşivci"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
@@ -529,10 +528,8 @@ msgid "Category"
 msgstr "Kategori"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Değişiklik günlüğü"
+msgstr "Değiştir"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -669,8 +666,6 @@ msgid "Core Contributors"
 msgstr "Temel Katkıda Bulunanlar"
 
 #: views/home_saros.php:153
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
 msgstr "Temel Osekai Ekibi"
 
@@ -775,10 +770,8 @@ msgid ""
 msgstr ""
 
 #: views/home_saros.php:229
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Eski Bağışçılar"
+msgstr "Bağışcılar"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -799,7 +792,7 @@ msgstr "İndirme Bağlantısı"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr "indirmeler"
+msgstr "indirme"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
@@ -826,12 +819,11 @@ msgid "Every medal obtained!"
 msgstr "Bütün madalyalar kazanıldı!"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "2007'den bugüne kadar osu! versiyonlarını içeren arşivimize göz at!"
+msgstr ""
+"2007'den bugüne kadar olan, geçmiş osu! sürümlerine özel arşivi keşfedin!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -939,7 +931,6 @@ msgid ""
 msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
-#, fuzzy
 msgid "Fun awaits!"
 msgstr "Eğlence bekliyor!"
 
@@ -991,7 +982,7 @@ msgstr "Bizde olmayan bir versiyona mı sahipsin? Ozaman bize yolla!"
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr "Eski bir osu! versiyonunamı sahipsin?"
+msgstr "Eski bir osu! versiyonuna mı sahipsin?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
@@ -1424,7 +1415,7 @@ msgstr ""
 
 #: views/archive.php:124
 msgid "Most Downloaded"
-msgstr ""
+msgstr "En Çok İndirilenler"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1554,7 +1545,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "en eski versiyon"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1609,7 +1600,6 @@ msgid "Osekai Contributions"
 msgstr "Osekai'ye Katkıları"
 
 #: views/home.php:139
-#, fuzzy
 msgid ""
 "Osekai has been in constant development since 2019, and has had lots of "
 "various amazing people working on it over the years! We've tried to document "
@@ -1620,21 +1610,24 @@ msgstr ""
 "çalıştık."
 
 #: views/home.php:6
-#, fuzzy
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr "Osekai'nin yeni jenerasyonu, Osekai INEX. Daha fazla"
+msgstr "Osekai'nin yeni jenerasyonu, Osekai INEX. Daha fazlası"
 
 #: views/home_saros.php:75
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai; öncelikli olarak madalya avcıları ve all-mode oyuncularına yönelik, "
+"osu! için bir uygulama koleksiyonudur!"
 
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai, pek çok açık kaynak yazılımın üzerine inşa edildi. Bu yazılımlar "
+"üzerinde çalışan herkese teşekkürler!"
 
 #: views/home_saros.php:144
 msgid ""
@@ -1642,16 +1635,21 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai tamamen açık kaynaklıdır, yani eğer PHP, Javascript vb. üzerinde "
+"yetenekliyseniz Osekai'yi daha da harika yapmamız için bize yardım "
+"edebilirsiniz!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Rankings • Osu! sıralamaları için in iyi alternatif!"
 
 #: views/rankings_home.php:14
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings; osu! madalyaları, dereceli haritalar ve daha fazlası için "
+"alternatif sıralamalar bulabileceğiniz bir yer!"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
@@ -1666,10 +1664,8 @@ msgid "Our Apps!"
 msgstr ""
 
 #: views/home_saros.php:143
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "Nasıl yardımcı olunur"
+msgstr "Geleceğimiz ve nasıl yardım edebileceğiniz!"
 
 #: views/home_saros.php:136
 msgid "Our Past"
@@ -1848,15 +1844,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr ""
+msgstr "<0>#{value}</0> Küresel Sıralamaya Ulaş"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
-msgstr ""
+msgstr "<0>{value}</0> Seviyeye Ulaş"
 
 #: views/archive.php:131
 msgid "Recently Added"
-msgstr ""
+msgstr "Yeni Eklenenler"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
@@ -1877,11 +1873,12 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:46
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "{releaseDate} tarihinde yayınlandı"
 
 #: frontend/src/js/elements/image-drag-area.js:137
+#, fuzzy
 msgid "Remove"
-msgstr ""
+msgstr "Kaldır"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
@@ -1889,40 +1886,40 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
-msgstr ""
+msgstr "Tekrarlar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
-msgstr ""
+msgstr "izlenen tekrarlar"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Yanıtlar"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Yanıtla"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
-msgstr ""
+msgstr "Raporla"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "{reportedUsername} kullanıcısının yorumunu raporla"
 
 #: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "{songTitle} raporla"
 
 #: templates/page.php:139
 msgid "report a bug"
-msgstr ""
+msgstr "bir hatayı raporla"
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
-msgstr ""
+msgstr "Bir hatayı raporla"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
@@ -1930,7 +1927,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Hata Bildir"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:141
 msgid "Requires Server"
@@ -2050,7 +2047,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "Kaynak Kodu"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
@@ -2253,7 +2250,7 @@ msgstr ""
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr ""
+msgstr "Çevirmenler"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2377,7 +2374,7 @@ msgstr "Versiyon (ör. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr "arşivlenmiş versiyonlar"
+msgstr "arşivlenmiş versiyon"
 
 #: views/archive.php:220 views/medals.php:184
 msgid "Video"
@@ -2392,14 +2389,12 @@ msgid "View on osu!"
 msgstr "Osu!'da göster!"
 
 #: views/home_saros.php:211
-#, fuzzy
-#| msgid "Link Weblate"
 msgid "View on Weblate"
-msgstr "Weblate'i bağla"
+msgstr "Weblate üzerinde görüntüle"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr "Bu versiyona bak!"
+msgstr "Bu versiyona göz at!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
@@ -2483,13 +2478,17 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"2020'den beri Osekai üzerinde çalışıyoruz ve her yıl topluluk ile yakından "
+"çalışarak yeni özellikler ekliyoruz!"
 
 #: views/home.php:24
 #, fuzzy
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
-msgstr "Bütün siteyi baştan aşağı yeniden yazıyoruz ve"
+msgstr ""
+"Tüm siteyi baştan aşağı yeniden yazmak üzerinde çalışıyoruz ve yeni yazım şu "
+"anda Madalyaları, Sıralamaları ve Rozetleri içeriyor!"
 
 #: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
@@ -2517,10 +2516,8 @@ msgid "Welcome to Goals"
 msgstr ""
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Yeni Osekai'ye hoş geldiniz!"
+msgstr "Osekai'ye hoş geldiniz!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2647,11 +2644,11 @@ msgstr ""
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr "Profiliniz"
+msgstr "Profilin"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr "Profiliniz"
+msgstr "Profilin"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
