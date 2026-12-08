@@ -443,6 +443,12 @@ msgstr "存档者"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "保存从 2007 年至今的 osu! 版本"
 
+#: views/home_saros.php:217
+msgid ""
+"Are you a trnaslator? Link your Weblate account in the settings in the top "
+"right to get listed here!"
+msgstr ""
+
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
@@ -788,7 +794,7 @@ msgid ""
 "and find your way back on track."
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
-#: views/home_saros.php:227
+#: views/home_saros.php:228
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1086,7 +1092,7 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
-#: views/home_saros.php:242
+#: views/home_saros.php:243
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1308,7 +1314,7 @@ msgstr "社区喜爱谱面"
 msgid "Low"
 msgstr "低"
 
-#: views/home_saros.php:254
+#: views/home_saros.php:255
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1399,7 +1405,7 @@ msgstr "待达成成就"
 msgid "Medium"
 msgstr "中"
 
-#: views/home_saros.php:243
+#: views/home_saros.php:244
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "

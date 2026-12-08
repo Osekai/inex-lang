@@ -454,6 +454,12 @@ msgstr "pengarsip"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "mengarsipkan versi-versi osu! dari 2007 hingga saat ini"
 
+#: views/home_saros.php:217
+msgid ""
+"Are you a trnaslator? Link your Weblate account in the settings in the top "
+"right to get listed here!"
+msgstr ""
+
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
@@ -803,7 +809,7 @@ msgstr ""
 "Jangan khawatir, kami siap membantu. Jelajahi beberapa bagian populer kami "
 "di bawah ini dan temukan jalan untuk kembali ke tujuanmu."
 
-#: views/home_saros.php:227
+#: views/home_saros.php:228
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -1117,7 +1123,7 @@ msgid ""
 msgstr ""
 "Kami mencoba mencari keberadaanmu, tapi kami tidak tahu kamu di mana..."
 
-#: views/home_saros.php:242
+#: views/home_saros.php:243
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1346,7 +1352,7 @@ msgstr "map loved"
 msgid "Low"
 msgstr "Rendah"
 
-#: views/home_saros.php:254
+#: views/home_saros.php:255
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1437,7 +1443,7 @@ msgstr "Medali yang harus dicapai"
 msgid "Medium"
 msgstr "Sedang"
 
-#: views/home_saros.php:243
+#: views/home_saros.php:244
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
