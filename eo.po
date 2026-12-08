@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 02:55+0000\n"
+"PO-Revision-Date: 2026-12-08 04:36+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -869,63 +869,67 @@ msgstr ""
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Esploru INEX"
 
 #: views/home_saros.php:99 views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Esploru interagajn ludantajn rangotabelojn tra medaloj, mapfarado, ĉia-"
+"reĝima PP, kaj pli"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Esploru osu!'s rankings"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Esploru nian arkivon de osu!, datante de 2007 ĝis nun!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Esploru Snapshots"
 
 #: views/home_saros.php:89 views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Esploru solvojn, lasu komentojn, kaj proponu mapojn por ĉiu medalo tra osu!, "
+"ĉio en unu loko!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Esploru la badges de osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Esploru la Medals"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Kromaj informoj"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Pleja medalo"
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Funkciopeticio / Aliaj reagoj"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Reago sendita!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Malplej multaj ludantoj unue"
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filtro"
 
 #: views/home_saros.php:139
 msgid ""
@@ -933,82 +937,89 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Fine, en 2024, la plej nova versio, \"inex\", komencis evoluadon kun Tanza "
+"gvidanta la plej grandan parton de la evoluado kaj dazajno, kun ĝi ĵus "
+"lastatempe en malfrua 2026 ricevanta ĉiujn havenigitajn aplikaĵojn!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Trovi profilon"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Trovante la plej bonan kongruon por vi..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Trovante viajn malplej ŝatatajn Medals..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "unue atingita <0>antaŭ 2 jaroj</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Unue atingita de"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "unue aljuĝita {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Aljuĝita {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Seku nin!"
 
 #: views/home_saros.php:138
 msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"De tie, post granda reagordado de la retejo nomita \"Eclipse\", venis Osekai "
+"Profiles, kaj poste eĉ Snapshots kaj Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Amuzaĵo atendas!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Ludreĝimo"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "Akiru unue 60 medalojn, kaj tiam ni havos kelkajn por montri al vi!"
 
 #: views/home_saros.php:119 views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Akiru profundajn informojn pri via osu!-profilo, planu vian pasintecon en "
+"tempolinio, kaj kreu estontajn celojn!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Doni reagon"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Doni reagon pri {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Tutmonde <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Tutmonda Rango"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Celoj"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -1017,90 +1028,103 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Celoj estas maniero spuri al kio vi celas en osu!, de medalkalkuloj kaj pp "
+"ĝis insignoj kaj rango. Elektu celtipon, agordu celon kaj alklaku aldoni, "
+"kaj ni tenos vian progresson ĝisdatigita kaj markos ĝin finita kiam vi "
+"atingos tien!"
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Ĉu vi havas version, kiun ni ne havas? Sendu ĝin al ni!"
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Ĉu vi havas malnovan version de osu!?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Ĉu vi havas version de osu!, kiun ni ankoraŭ ne havas? Sendu al ni ligilon "
+"kaj ni rigardos. Bonvolu inkluzivi kiel eble plej multajn informojn pri de "
+"kie ĝi venis!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"Ĉu vi havas ideon por funkcio, kiu povus iri ĉi tien, manieron plibonigi la "
+"uzanto-interfacon, aŭ simple volas saluti? Ni tre ŝatus aŭdi de vi!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Komprenite"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Mi akiris mian unuan ludadon je 727pp!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Grafeo"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Grupo"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "posedita de"
 
 #: views/archive.php:116
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Helpu nin teni la historion de osu! viva. Se vi havas version, kiun ni "
+"ankoraŭ ne havas, sendu ĝin al ni!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Helpu nin plibonigi Osekai"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Saluton! Ĉu vi volas kontakti nin?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Kaŝi atingitajn"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Alta"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "home"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Kiom grava tio estas por vi?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Kiel helpi"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Kiel estis via sperto uzante {readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Mi klopodas kiel eble plej bone por eltrovi, kie vi estas, sed mi simple "
+"tute ne havas ideon..."
 
 #: views/home_saros.php:244
 msgid ""
@@ -1109,12 +1133,18 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Se vi sentas, ke vi volas finance subteni Osekai, vi povas persone subteni "
+"min (Tanza) <0>ĉi tie</0>! Mi preskaŭ unuope disvolvis la retejon dum la "
+"lastaj 2 jaroj, kune kun pagado por la plej granda parto de la "
+"infrastrukturo el propra poŝo, do ŝio ajn estas tre ŝatata!"
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Se vi trovas iujn cimojn, bonvolu raporti ilin en nia Github-deponejo ĉe "
+"<0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1122,6 +1152,9 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Se vi interesiĝas pri kontribuado, bonvolu esplori la Github-deponejon ĉe "
+"<0>https://github.com/osekai/inex</0> aŭ aliĝi al nia disvolva Discord-"
+"servilo ĉe <1>discord.gg/zJY3W5smpU</1>"
 
 #: views/home_saros.php:148
 msgid ""
@@ -1129,257 +1162,267 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Se vi aparte bone konas Medalojn, malnovajn versiojn de osu!, aŭ ion "
+"similian, sentu vin libera kontakti nin en nia Discord-servilo; ni ĉiam "
+"serĉas plian helpon por funkciigi la retejon kaj teni ĝin aktiva!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Grava"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "post {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Informoj senditaj kun cimraportoj"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Ŝajnas, ke vi hazarde trafis paĝon, kiu ne ekzistas!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Ĝi malaperos por ĉiam."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Aliĝis al Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Aliĝis al osu!"
 
 #: views/archive.php:163
 msgid "Jump to a screenshot"
-msgstr ""
+msgstr "Saltu al ekrankopio"
 
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
-msgstr ""
+msgstr "Lingvo"
 
 #: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
-msgstr ""
+msgstr "Laste prilaborita"
 
 #: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Laste prilaborita <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Ranglisto"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Lasu komenton"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Lasu respondon"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Malnovaj donacintoj"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "Ni rekondu vin hejmen... aŭ al alia aplikaĵo, la elekto estas via:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
+"Ni rekondu vin sur la ĝustan vojon per kelkaj el niaj proponitaj paĝoj sube."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "Ni rekondu vin sur la ĝustan vojon!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "Ni rekondu vin sur la ĝustan vojon."
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Ni ankoraŭ ne rezignu pri espero. Rigardu kelkajn el niaj rekomenditaj paĝoj "
+"sube."
 
 #: views/404.php:29
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"Ni provu ne tro ĉagreniĝi pro tio. Rigardu kelkajn el niaj aiaj paĝoj sube "
+"kaj vidu, ĉu ni povas trovi tion, kion vi serĉas."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Nivelo"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Licencoj"
 
 #: frontend/src/js/layout/navbar.js:141
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Ligigu ĝin por ricevi krediton pro viaj tradukoj"
 
 #: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
-msgstr ""
+msgstr "Lgiu Weblate"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Ligita al {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Ŝargu pli"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "Ŝargi pli?"
 
 #: views/archive.php:185 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "Ŝarganta"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Ŝarganta redaktilon"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Ŝarganta redaktilon..."
 
 #: frontend/src/js/utils/d2.js:405
 msgid "Loading..."
-msgstr ""
+msgstr "Ŝarganta..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Ensalutu"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Ensalutu"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Ensalutu por ricevi rekomendojn pri medaloj!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Ensalutu por vidi, ĉu vi havas tiun medalon!"
 
 #: views/archive.php:120
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Ensalutu por sendi version"
 
 #: views/archive.php:64
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "Ensalutu por sendi versiojn"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Ensalutu por uzi Filtrilon"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Ensalutu por uzi tiun funkcion"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Ensalutu por vidi kaj redakti vian profilon"
 
 #: templates/page.php:190
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Ensalutu per osu!"
 
 #: templates/page.php:187
 msgid "Log Out"
-msgstr ""
+msgstr "Elsalutu"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "loved-mapoj"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Malalta"
 
 #: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Farita kun❤️de la Osekai-teamo."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "mapita de {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mapantoj"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Maparoj"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Marku atingita"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "Kongruaj heksagonoj..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
 msgstr ""
+"Maksimuma grandeco <0>{maxSize}MB</0> | Maksimuma nombro da dosieroj "
+"{maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "Eble ie sube estas la loko, kie vi volas esti?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "medalo"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Medalo"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Medala adopto"
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Medala historio"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Medala nomo"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Medalposedantoj"
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "medaloj"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1387,29 +1430,29 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Medaloj"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "Medaloj rangitaj laŭ rareco"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Bezonataj medaloj por"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Bezonataj medaloj por Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Atingindaj medaloj"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Meza"
 
 #: views/home_saros.php:245
 msgid ""
@@ -1419,22 +1462,27 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"Menciu vian osu!-uzantonomon en la mesaĝo (kaj faru ĝin privata, se vi volas)"
+", kaj mi donos al vi koreton sur via profilo kaj aldonos vin al la liston de "
+"donacantoj! (povas daŭri kelkajn tagojn ĝis mi rimarkos, estu pacienca aŭ "
+"piku min) - Bonvolu memori, ke donaci ne alportas iujn ajn kromajn funkciojn "
+"aŭ avantaĝojn, ĝi estas nur por subteno!"
 
 #: views/archive.php:211
 msgid "Mirrors"
-msgstr ""
+msgstr "Speguloj"
 
 #: views/home_saros.php:167 views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderigantoj"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Pliaj informoj"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Plejofte unue"
 
 #: views/archive.php:124
 msgid "Most Downloaded"
