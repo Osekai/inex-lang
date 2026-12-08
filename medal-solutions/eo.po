@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 23:43+0000\n"
+"PO-Revision-Date: 2026-12-08 04:36+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/eo/>\n"
@@ -20,11 +20,13 @@ msgstr "Atingu almenaŭ 500-an kombon en iu ajn taktmapo kun iuj ajn modifoj."
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
 msgstr ""
+"Akiru almenaŭ 750-oblan kombinaĵon en iu ajn beatmap kun iuj ajn modiloj."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
 msgstr ""
+"Akiru almenaŭ 1,000-oblan kombinaĵon en iu ajn beatmap kun iuj ajn modiloj."
 
 #. 2,000 Combo
 msgctxt "medal 5"
