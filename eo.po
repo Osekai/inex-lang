@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 00:04+0000\n"
+"PO-Revision-Date: 2026-12-08 00:08+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -441,29 +441,29 @@ msgstr "arkivita de {archiverName}"
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
-msgstr ""
+msgstr "arkivita de <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:60
 msgid "archiver unknown"
-msgstr ""
+msgstr "nekonata arkivanto"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "arkivanto"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "arkivante versiojn de osu! de 2007 ĝis nun"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Ĉu vi certas, ke vi volas forigi ĉi tiun afiŝon?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "ĉirkaŭ {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
