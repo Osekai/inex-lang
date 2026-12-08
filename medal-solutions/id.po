@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 02:55+0000\n"
-"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 04:36+0000\n"
+"Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
 "Language: id\n"
@@ -500,8 +500,7 @@ msgstr ""
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr ""
-"Selesaikan map mana pun dalam mode Ranked Mania dengan combo 100 atau lebih."
+msgstr "Tuntaskan map osu!mania Ranked mana pun dengan 100 kombo atau lebih."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -509,8 +508,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>1</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -518,8 +517,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>2</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -527,8 +526,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>3</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -536,8 +535,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>4</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -545,8 +544,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>5</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -554,8 +553,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>6</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -563,8 +562,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>7</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -572,8 +571,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan Ranked map apa pun dengan <star-rating>8</star-rating> (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -581,9 +580,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>1</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -591,9 +589,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>2</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -601,9 +598,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>3</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -611,9 +607,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>4</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -621,9 +616,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>5</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -631,9 +625,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>6</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -641,9 +634,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>7</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Aberration
 msgctxt "medal 70"
@@ -651,9 +643,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Mainkan Ranked map apa pun dengan <star-rating>8</star-rating> (setelah "
-"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
-"EZ/NF/HT."
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. My First Don
 msgctxt "medal 71"
@@ -661,8 +652,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>1</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -670,8 +661,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>2</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -679,8 +670,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>3</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -688,8 +679,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>4</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -697,8 +688,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>5</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -706,8 +697,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>6</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -715,8 +706,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>7</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -724,8 +715,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map Ranked <star-rating>8</star-rating> apa pun (setelah "
-"modifikasi) tanpa menggunakan mod EZ/NF/HT."
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -734,8 +725,8 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
-"Selesaikan peta Ranked apa pun dengan peringkat <star-rating>1</star-rating> "
-"(setelah mod) tanpa menggunakan mod EZ/NF/HT.\n"
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT.\n"
 "<solution-note advice>jangan sampai gagal</solution-note>"
 
 #. Dashing Ever Forward
@@ -744,6 +735,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -751,6 +744,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -758,6 +753,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -765,6 +762,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -772,6 +771,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -779,6 +780,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -786,6 +789,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. First Steps
 msgctxt "medal 87"
@@ -793,6 +798,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -800,6 +807,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -807,6 +816,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -814,6 +825,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -821,6 +834,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -828,6 +843,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -835,6 +852,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Maniac
 msgctxt "medal 94"
@@ -842,6 +861,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -849,6 +870,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -856,6 +879,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -863,6 +888,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -870,6 +897,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -877,6 +906,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -884,6 +915,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -891,6 +924,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -898,6 +933,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -905,6 +942,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -912,6 +951,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -919,6 +960,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -926,6 +969,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Addicted
 msgctxt "medal 107"
@@ -933,6 +978,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Quickening
 msgctxt "medal 108"
@@ -940,6 +987,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -947,6 +996,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -954,6 +1005,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -961,6 +1014,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>1</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Keying In
 msgctxt "medal 112"
@@ -968,6 +1023,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>2</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -975,6 +1032,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>3</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -982,6 +1041,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>4</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -989,6 +1050,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>5</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -996,6 +1059,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>6</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Step Up
 msgctxt "medal 117"
@@ -1003,6 +1068,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>7</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -1010,12 +1077,16 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>8</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Finality
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
 msgstr ""
+"Tuntaskan map Ranked, Qualified, Loved, atau Approved mana pun dengan "
+"<b>hanya</b> menggunakan SD."
 
 #. Perfectionist
 msgctxt "medal 120"
@@ -1133,6 +1204,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>3+</star-rating> ("
+"setelah mod), dengan menggunakan mod-mod di bawah ini."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -1152,6 +1225,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>4+</star-rating> ("
+"setelah mod), dengan menggunakan mod-mod di bawah ini."
 
 #. Up For The Challenge
 msgctxt "medal 143"
@@ -1205,6 +1280,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>3+</star-rating> ("
+"setelah mod), dengan menggunakan mod-mod di bawah ini."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
@@ -1217,6 +1294,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>3+</star-rating> ("
+"setelah mod), dengan menggunakan mod-mod di bawah ini."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1257,6 +1336,8 @@ msgid ""
 "Pass any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>3+</star-rating> ("
+"setelah mod), dengan menggunakan mod-mod di bawah ini."
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1280,6 +1361,10 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>4+</star-rating> ("
+"setelah mod), dengan menggunakan mod-mod di bawah ini..\n"
+"<solution-note advice>DT dan NC sama-sama bisa saling digunakan.</solution-"
+"note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1305,6 +1390,12 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"PFC tingkat kesulitan <star-rating>2.5+</star-rating> mana pun pada "
+"<i>cYsmix - Classic Pursuit </i> (setelah mod), dengan menggunakan mod-mod "
+"di bawah ini.\n"
+"<solution-note>DT dan NC sama-sama bisa saling digunakan, dan menggunakan "
+"mod lainnya di samping DT/NC (mis. HDSDDT, SDNCHR) juga diperbolehkan"
+".</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
@@ -1315,6 +1406,8 @@ msgstr ""
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>4+</star-rating>, "
+"dengan menggunakan mod-mod di bawah ini."
 
 #. True Torment
 msgctxt "medal 173"
@@ -1330,6 +1423,13 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
+"Tuntaskan tingkat kesulitan <star-rating>3+</star-rating> mana pun pada "
+"<i>cYsmix - Moonlight Sonata</i> (setelah mod), dengan menggunakan keempat "
+"mod di bawah ini.\n"
+"<solution-note>Kamu bisa mendapatkan medali ini pada map mana pun yang "
+"tertera di bawah ini.</solution-note>\n"
+"<stable-difference>Di osu! stable, kamu hanya perlu menggunakan 3 dari 4 mod "
+"ini.</stable-difference>"
 
 #. Too Fast, Too Furious
 msgctxt "medal 175"
@@ -1444,6 +1544,8 @@ msgid ""
 "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</"
 "i>, using the mods below."
 msgstr ""
+"Tuntaskan tingkat kesulitan <star-rating>4+</star-rating> mana pun pada "
+"<i>Phonetic - Journey</i>, dengan menggunakan mod-mod di bawah ini."
 
 #. Senseless
 msgctxt "medal 197"
@@ -1451,6 +1553,9 @@ msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i> that is <star-"
 "rating>4+</star-rating> (after mods), using the mod below."
 msgstr ""
+"Tuntaskan tingkat kesulitan <star-rating>4+</star-rating> mana pun pada "
+"<i>Gourski x Himmes - Silence</i> (setelah mod), dengan menggunakan mod-mod "
+"di bawah ini."
 
 #. Aeon
 msgctxt "medal 199"
@@ -1459,6 +1564,9 @@ msgid ""
 "map must be <star-rating>4+</star-rating> and at least 3 minutes long (after "
 "mods)."
 msgstr ""
+"PFC map mana pun yang Ranked <b>sebelum atau pada tahun</b> 2011, dengan "
+"menggunakan mod-mod di bawah ini. Map ini harus memiliki tingkat kesulitan "
+"<star-rating>4+</star-rating> dan berdurasi setidaknya 3 menit (setelah mod)."
 
 #. Upon The Wind
 msgctxt "medal 200"
@@ -1466,6 +1574,9 @@ msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
 "star-rating> (after mods), using the mod below."
 msgstr ""
+"Tuntaskan tingkat kesulitan <star-rating>4+</star-rating> mana pun pada "
+"<i>Cranky - Hanaarashi</i> (setelah mod), dengan menggunakan mod-mod di "
+"bawah ini."
 
 #. Vantage
 msgctxt "medal 201"
@@ -1573,6 +1684,8 @@ msgid ""
 "PFC any map with song artist <i>The Flashbulb</i> that is <star-rating>4+</"
 "star-rating> (after mods)."
 msgstr ""
+"PFC map dari artis <i>The Flashbulb</i> mana pun dengan tingkat kesulitan "
+"<star-rating>6+</star-rating> (setelah mod)."
 
 #. Regicide
 msgctxt "medal 219"
@@ -1580,6 +1693,8 @@ msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> (after mods)."
 msgstr ""
+"PFC tingkat kesulitan <star-rating>4+</star-rating> mana pun pada <i>Cranky -"
+" Chandelier - King</i> (setelah mod)."
 
 #. Permadeath
 msgctxt "medal 220"
@@ -1587,6 +1702,9 @@ msgid ""
 "Pass any difficulty of <i>antiPLUR - One Life Left to Live</i> that is <star-"
 "rating>4+</star-rating> (after mods), using either of the mods below."
 msgstr ""
+"Tuntaskan tingkat kesulitan <star-rating>4+</star-rating> mana pun pada "
+"<i>antiPLUR - One Life Left to Live</i> (setelah mod), dengan menggunakan "
+"salah satu mod di bawah ini."
 
 #. The Future Is Now
 msgctxt "medal 221"
@@ -1601,6 +1719,9 @@ msgid ""
 "PFC any map that is <star-rating>5+</star-rating> (after mods) with a play "
 "in which your 300 count is a multiple of 20."
 msgstr ""
+"Tuntaskan map mana pun dengan tingkat kesulitan <star-rating>4+</star-"
+"rating> (setelah mod) dengan permainan di mana jumlah 300-mu adalah "
+"kelipatan dari 20."
 
 #. Kaleidoscope
 msgctxt "medal 223"
@@ -1608,6 +1729,8 @@ msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80%+ accuracy, using the "
 "mods below."
 msgstr ""
+"Tuntaskan <i>The Flashbulb - DIDJ PVC [EX III]</i> dengan akurasi 80%+, "
+"dengan menggunakan mod-mod di bawah ini."
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -1775,6 +1898,8 @@ msgid ""
 "Pass any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>9</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Chosen
 msgctxt "medal 243"
@@ -1782,6 +1907,8 @@ msgid ""
 "PFC any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>9</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Phantasm
 msgctxt "medal 244"
@@ -1789,6 +1916,8 @@ msgid ""
 "Pass any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Tuntaskan map Ranked mana pun dengan tingkat kesulitan <star-rating>10</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Unfathomable
 msgctxt "medal 245"
@@ -1796,6 +1925,8 @@ msgid ""
 "PFC any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC map Ranked mana pun dengan tingkat kesulitan <star-rating>10</star-"
+"rating> (setelah mod) tanpa menggunakan mod EZ/NF/HT."
 
 #. Camellia I
 msgctxt "medal 246"
@@ -2023,6 +2154,8 @@ msgid ""
 "PFC two different <star-rating>3+</star-rating> maps back to back, using "
 "either of the mods below."
 msgstr ""
+"PFC dua map berbeda dengan tingkat kesulitan <star-rating>3+</star-rating> "
+"secara berturut-turut, dengan menggunakan salah satu mod di bawah ini."
 
 #. Persistence Is Key
 msgctxt "medal 270"
@@ -2088,6 +2221,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
 "equal amount of circles and sliders."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>3+</star-rating> ("
+"setelah mod) dan jumlah circle dan slider yang sama."
 
 #. In Memoriam
 msgctxt "medal 277"
@@ -2095,6 +2230,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC map mana pun dengan tingkat kesulitan <star-rating>4+</star-rating> ("
+"setelah mod), dengan menggunakan mod-mod di bawah ini."
 
 #. Sanguine
 msgctxt "medal 278"
@@ -2131,6 +2268,10 @@ msgid ""
 "<solution-note advice>Using additional mods (e.g. HTHR) is allowed.</"
 "solution-note>"
 msgstr ""
+"PFC map Ranked atau Loved mana pun dengan HT yang tingkat kesulitannya <star-"
+"rating>6+</star-rating> (setelah mod).\n"
+"<solution-note advice>Menggunakan mod-mod tambahan (mis. HTHR) diperbolehkan"
+"..</solution-note>"
 
 #. Lightless
 msgctxt "medal 286"
@@ -2275,6 +2416,10 @@ msgid ""
 "<solution-note advice>This medal is doable on converts, as long as the star "
 "rating of the convert is 100+.</solution-note>"
 msgstr ""
+"Tuntaskan map mana pun dengan tingkat kesulitan <star-rating>100+</star-"
+"rating> (setelah mod).\n"
+"<solution-note advice>Medali ini bisa didapatkan pada map convert, selama "
+"star rating map convert ini 100+.</solution-note>"
 
 #. You're Here Forever
 msgctxt "medal 302"
@@ -2315,6 +2460,8 @@ msgid ""
 "PFC any map with song artist <i>II-L</i> that is <star-rating>6+</star-"
 "rating> (after mods)."
 msgstr ""
+"PFC map mana pun dari artis <i>II-L</i> dengan tingkat kesulitan <star-"
+"rating>6+</star-rating> (setelah mod)."
 
 #. Superfan
 msgctxt "medal 306"
@@ -2323,6 +2470,10 @@ msgid ""
 "beatmap sets.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Mainkan 10 map secara berturut-turut dari artis yang sama. Semua permainan "
+"ini harus berasal dari set beatmap yang berbeda.\n"
+"<solution-note advice>Mod-mod pengurang kesulitan diperbolehkan.</solution-"
+"note>"
 
 #. Iron Will
 msgctxt "medal 307"
@@ -2453,6 +2604,10 @@ msgid ""
 "person.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Tuntaskan map mana pun yang di-host oleh adalah artis dari lagu ini sendiri."
+"\n"
+"<solution-note advice>Mod-mod pengurang kesulitan diperbolehkan.</solution-"
+"note>"
 
 #. Star Power
 msgctxt "medal 320"
