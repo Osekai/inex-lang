@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 10:36+0000\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
 "Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -983,7 +983,7 @@ msgstr "Global Rank"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Mål"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -1015,7 +1015,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Uppfattat"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
@@ -1202,7 +1202,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Nivå"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
@@ -1616,6 +1616,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai är en samling av appar för osu!, primärt riktat mot medalj jagande "
+"och alla-speläggen spelare!"
 
 #: views/licences.php:80
 msgid ""
@@ -2486,13 +2488,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Välkommen till Mål"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Välkommen till nya Osekai!"
+msgstr "Välkommen till Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2500,7 +2500,7 @@ msgstr "Välkommen till nya Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Vad är mål?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2590,15 +2590,15 @@ msgstr ""
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr "det ser ut som att vi tappat bort oss!"
+msgstr "det ser ut som att vi har tappat bort oss!"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Du är #{position} i kön."
 
 #: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Du är inte i kön."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
