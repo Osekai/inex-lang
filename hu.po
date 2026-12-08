@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:36+0000\n"
+"PO-Revision-Date: 2026-12-08 16:36+0000\n"
 "Last-Translator: Argyi <xaver.futo@gmail.com>\n"
 "Language-Team: Hungarian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "hu/>\n"
@@ -40,7 +40,6 @@ msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# játékos} other {# játékosok}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
-#, fuzzy
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
 "{count, plural, one {Szerezz <0>#</0> Jelvényt} other {Szerezz <0>#</0> "
@@ -72,7 +71,7 @@ msgstr "{downloads, plural, one {# letöltés} other {# letöltések}}"
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr ""
+msgstr "{simple}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -115,9 +114,8 @@ msgstr ""
 "{medalCount, plural, one {<0>#</0> új medál} other {<0>#</0> új medál}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
-#, fuzzy
 msgid "{medalName} · {percentage}% of users have this"
-msgstr "{medalName} · a felhasználók {percentage}%-a szerezte meg"
+msgstr "{medalName} · {percentage}% szerezte meg"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -136,13 +134,12 @@ msgstr ""
 "klubba!} other {# medál van hátra, hogy bejuss a {clubRank}% klubba!}}"
 
 #: frontend/src/js/views/profiles.js:424
-#, fuzzy
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
-"{medalsToGo, plural, one {<0>#</0> medál amíg <1/> <2/> része leszel} other "
-"{<0>#</0> medál amíg <1/> <2/> része leszel}}"
+"{medalsToGo, plural, one {<0>#</0> medál a <1/> <2/>-ig} other {<0>#</0> "
+"medál a <1/> <2/>-ig}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
@@ -164,13 +161,12 @@ msgstr ""
 "ek}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
-#, fuzzy
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
-"{releaseCount, plural, one {0 medál, amíg # új adag jött ki} other {0 medál, "
-"amíg # új adag jött ki}}"
+"{releaseCount, plural, one {Nem szereztél medált, közben # új adag jött ki} "
+"other {Nem szereztél medált, közben # új adag jött ki}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -226,7 +222,6 @@ msgstr ""
 "{userCount, plural, one {<0>#</0> felhasználó} other {<0>#</0> felhasználó}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
-#, fuzzy
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
@@ -334,7 +329,7 @@ msgstr "A-tól Z-ig"
 
 #: views/profiles.php:142
 msgid "About"
-msgstr ""
+msgstr "Rólam"
 
 #: views/profiles.php:99
 msgid "Account"
@@ -376,7 +371,7 @@ msgstr "Beatmap Hozzáadása"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Hozzáadás ekkor: {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -423,7 +418,6 @@ msgstr ""
 "egyebekkel - most már az INEX-en!"
 
 #: views/home_saros.php:112
-#, fuzzy
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
@@ -469,6 +463,8 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Fordító vagy? Kapcsold össze a Weblate fiókod a beállítások menüben! Ha több "
+"mint 100 szövegmodult fordítottál, itt meg fogsz jelenni."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -498,7 +494,7 @@ msgstr "Vissza"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "Vissza a borÍtókhoz"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
@@ -512,7 +508,7 @@ msgstr "Jelvények"
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr ""
+msgstr "Borítók"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
@@ -572,10 +568,8 @@ msgid "Category"
 msgstr "Kategória"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Változásnapló"
+msgstr "Váltás"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -610,6 +604,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Nézd meg a <0>Githubunk</0>, vagy csatlakozz a Discord szerevünköz, ahol a "
+"fejlesztésről beszélgetünk <1>itt</1>!"
 
 #: views/profiles.php:22
 msgid ""
@@ -693,7 +689,7 @@ msgstr "Folytatás"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "Borító link másolva!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
@@ -712,10 +708,8 @@ msgid "Core Contributors"
 msgstr "Fő Közreműködők"
 
 #: views/home_saros.php:125
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Csatlakozott az Osekaihoz"
+msgstr "Az Osekai Alapcsapata"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -731,11 +725,11 @@ msgstr "Országos Rang"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Borító létrehozása"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Borító Létrehozása"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -780,7 +774,7 @@ msgstr "Cél törlése"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Borító törlése?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
@@ -809,7 +803,7 @@ msgstr "Elveted a változtatásokat?"
 
 #: views/home_saros.php:118
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Nem értesz a fejlesztéshez?"
 
 #: views/404.php:28
 msgid ""
@@ -819,7 +813,7 @@ msgstr ""
 
 #: views/home_saros.php:201
 msgid "Donators"
-msgstr ""
+msgstr "Támogatók"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -848,7 +842,7 @@ msgstr "Húzd ide a képet"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Húzd ide a feltöltéshez"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -867,12 +861,11 @@ msgid "Every medal obtained!"
 msgstr "Minden medál megszerezve!"
 
 #: views/home_saros.php:101
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "Fedezd fel az osu!-verzió-archívumunk, 2007-től máig!"
+msgstr ""
+"Fedezz fel és tölts le egy dedikált osu!-verzió-archívumot, 2007-től máig!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -883,6 +876,8 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Fedezd fel az interaktív játékosrangsort – medálok, pályák, pp minden "
+"játékmódban, és egyebek"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
@@ -942,6 +937,9 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Végül 2024-ben megkezdődött a legújabb verzió, az \"Inex\", fejlesztése, "
+"Tanza fejlesztési- és dizájnvezetésével. A projekt nemrég, 2026 végén jutott "
+"el odáig, hogy az összes alkalmazás átkerüljön az új verzióra!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -965,11 +963,11 @@ msgstr "Először Elérte:"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "először elérve {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Először elérve {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -998,6 +996,8 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Találj részletes információkat az osu! profilodról, térképezd fel a "
+"pályafutásod az idővonalon, és hozz létre célokat a jövőre!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
@@ -1026,6 +1026,11 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"A célok segítségével nyomon követheted, mi felé haladsz az osu!-ban – legyen "
+"szó akár a medálvadászatról, a pp-ről, a jelvényekről vagy a rangodról. "
+"Válassz egy céltípust, határozz meg egy konkrét célt, majd kattints a "
+"hozzáadás gombra; mi folyamatosan frissítjük az előrehaladásodat, és amint "
+"eléred a kitűzött célt, megjelöljük teljesítettként!"
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
@@ -1069,7 +1074,7 @@ msgstr "Csoport"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "megszerezte"
 
 #: views/archive.php:116
 msgid ""
@@ -1125,6 +1130,10 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Ha szeretnéd anyagilag támogatni az Osekai-t, tudsz engem (Tanza) "
+"személyesen támogatni <0>itt</0>! Többnyire egymagam fejlesztettem az oldalt "
+"az elmúlt 2 évben, valamint saját zsebből fizettem az infrastruktúra nagy "
+"részét, így bárminek nagyon örülök!"
 
 #: views/home.php:193
 msgid ""
@@ -1150,6 +1159,9 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Ha különösen jártas vagy az Medálok, a régebbi osu!-verziók vagy hasonló "
+"témák terén, keress minket bátran a Discordon. Mindig szívesen fogadunk "
+"segítséget az oldal működtetéséhez és fenntartásához!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1210,7 +1222,7 @@ msgstr "Válasz"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Korábbi támogatók"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
@@ -1235,6 +1247,7 @@ msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Ne add még fel a reményt! Vess egy pillantást az alábbi ajánlott oldalainkra."
 
 #: views/404.php:29
 msgid ""
