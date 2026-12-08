@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-03 13:36+0000\n"
+"PO-Revision-Date: 2026-12-08 08:27+0000\n"
 "Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
@@ -689,10 +689,8 @@ msgid "Core Contributors"
 msgstr "核心贡献者"
 
 #: views/home_saros.php:153
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "加入 Osekai 于"
+msgstr "Osekai 核心团队"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -795,10 +793,8 @@ msgid ""
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
 #: views/home_saros.php:229
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Legacy 捐赠者"
+msgstr "捐赠者"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -2524,10 +2520,8 @@ msgid "Welcome to Goals"
 msgstr "欢迎使用“目标”"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "欢迎来到新版 Osekai！"
+msgstr "欢迎来到 Osekai！"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
