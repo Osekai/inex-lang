@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 06:36+0000\n"
-"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 14:05+0000\n"
+"Last-Translator: Nguyên Khôi <tungtungmango4@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
 "Language: vi\n"
@@ -343,36 +343,36 @@ msgstr "Thêm nữa"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "Thêm beatmap"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "Thêm beatmap"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Được thêm vào {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
-msgstr ""
+msgstr "Thêm ai đó vào Osekai - họ sẽ mất 1-5 ngày để hiện trên bảng xếp hạng!"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Thêm điểm mốc thời gian"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Đã thêm beatmap!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Đã thêm người dùng vào bảng xếp hạng"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Khuyên bảo"
 
 #: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
@@ -385,35 +385,40 @@ msgstr ""
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Cựu thành viên"
 
 #: views/profiles_home.php:21
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Một tầm nhìn sâu vào hồ sơ osu! của bạn, với huy chương, điểm thời gian, và "
+"thêm nữa - giờ ở trên INEX!"
 
 #: views/home_saros.php:140
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Và mang chúng tôi đến hiện nay, với bạn nhìn vào trang chủ! Chúng tôi mong "
+"bạn tận hưởng đung trang của chúng tôi, và đây là nhiều điều tuyệt vời để "
+"đến!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Còn cái gì chúng tôi nên biết? (không bắt buộc)"
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "lưu trữ"
 
 #: views/archive.php:60
 msgid "Archive Home"
-msgstr ""
+msgstr "Nhà lưu trữ"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "lưu trữ bởi {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:57
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
