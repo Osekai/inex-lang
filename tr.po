@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 19:01+0000\n"
+"PO-Revision-Date: 2026-12-08 20:36+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -852,7 +852,7 @@ msgid ""
 "more"
 msgstr ""
 "Madalyalar, haritalandırma, all-mode pp ve daha fazlası genelinde interaktif "
-"oyuncu sıralamalarını keşfedin"
+"oyuncu sıralamalarını keşfedin!"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
