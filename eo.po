@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:52+0000\n"
+"PO-Revision-Date: 2026-12-08 01:54+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -618,7 +618,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Ni kontrolas viajn plej bonajn poentarojn..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
