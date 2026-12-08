@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:51+0000\n"
-"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-08 01:47+0000\n"
+"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -420,6 +420,9 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Dengan begitulah, kini kamu sedang melihat halaman utama kami! Kami harap "
+"kamu menikmati pengalaman menjelajahi situs kami, dan semoga banyak hal "
+"keren lainnya yang akan datang!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -459,6 +462,8 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings in the top "
 "right to get listed here!"
 msgstr ""
+"Apakah kamu seorang penerjemah? Tautkan akun Weblate-mu di dalam pengaturan "
+"di bagian kanan atas agar namamu tercantum disini!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -600,6 +605,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Periksa <0>Github</0> kami atau bergabung dengan server Discord kami dimana "
+"kami membahas pengembangan <1>disini</1>!"
 
 #: views/profiles.php:22
 msgid ""
@@ -702,10 +709,8 @@ msgid "Core Contributors"
 msgstr "Kontributor Inti"
 
 #: views/home_saros.php:153
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Telah bergabung Osekai"
+msgstr "Tim Inti Osekai"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
