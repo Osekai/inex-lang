@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
+"PO-Revision-Date: 2026-12-08 21:00+0000\n"
 "Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -367,7 +367,7 @@ msgstr "Lägg till Beatmap"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Lägg till på {tipDate}"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -378,7 +378,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Lägg till tidslinje punkt"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
