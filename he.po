@@ -404,7 +404,7 @@ msgstr ""
 "מבט מעמיק על פרופיל ה-אוסו! שלך/ה, עם מדליות, ציר זמן, מטרות ויותר - אחשיו "
 "ב-INEX!"
 
-#: views/home_saros.php:140
+#: views/home_saros.php:112
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
@@ -443,7 +443,7 @@ msgstr "ארכיונאים"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "ארבוב אוסו! גריסה מ-2007 אד אחשיו"
 
-#: views/home_saros.php:221
+#: views/home_saros.php:193
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
@@ -568,7 +568,7 @@ msgstr "לשנות נושה"
 msgid "Changelog"
 msgstr "כל השינוים"
 
-#: views/home_saros.php:109 views/home.php:52
+#: views/home_saros.php:81 views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
@@ -584,7 +584,7 @@ msgstr ""
 "תבדוק/י את Osekai Profiles! כולל נתונים, מדליות, מטרות, ציריי זמן ויותר אל "
 "כל משתמש אוסו!"
 
-#: views/home_saros.php:145
+#: views/home_saros.php:117
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
@@ -685,11 +685,11 @@ msgstr "להעתיק"
 msgid "Copy Link"
 msgstr "להעתיק את הקישור"
 
-#: views/home_saros.php:155 views/home.php:142
+#: views/home_saros.php:127 views/home.php:142
 msgid "Core Contributors"
 msgstr "תורמים מרכזיים"
 
-#: views/home_saros.php:153
+#: views/home_saros.php:125
 #, fuzzy
 #| msgid "Joined Osekai"
 msgid "Core Osekai Team"
@@ -785,7 +785,7 @@ msgstr "להשליך"
 msgid "Discard your changes?"
 msgstr "להשליך כל השינויים?"
 
-#: views/home_saros.php:146
+#: views/home_saros.php:118
 msgid "Don't know how to develop?"
 msgstr ""
 
@@ -797,7 +797,7 @@ msgstr ""
 "אל דאגה, אנחנו כאן בשבילך. גלו כמה מהמדורים הפופולריים שלנו בהמשך, ומצאו את "
 "הדרך לחזור למסלול."
 
-#: views/home_saros.php:229
+#: views/home_saros.php:201
 #, fuzzy
 #| msgid "Legacy Donators"
 msgid "Donators"
@@ -848,7 +848,7 @@ msgstr "שגיאה בשליחת דוח באגים"
 msgid "Every medal obtained!"
 msgstr "כל מדליה הושגה!"
 
-#: views/home_saros.php:129
+#: views/home_saros.php:101
 #, fuzzy
 #| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
@@ -860,7 +860,7 @@ msgstr "לבדוק את אוסו! ארכיב של גירסאות מ-שנת 2007 
 msgid "Explore INEX"
 msgstr "לבדוק INEX"
 
-#: views/home_saros.php:99 views/home.php:44
+#: views/home_saros.php:71 views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -878,7 +878,7 @@ msgstr "לבדוק את אוסו! ארכיב של גירסאות מ-שנת 2007 
 msgid "Explore Snapshots"
 msgstr "לבדוק תמונות מצב"
 
-#: views/home_saros.php:89 views/home.php:36
+#: views/home_saros.php:61 views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -918,7 +918,7 @@ msgstr "קודם השחקנים המעטים ביותר"
 msgid "Filter"
 msgstr "פילטר"
 
-#: views/home_saros.php:139
+#: views/home_saros.php:111
 msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
@@ -957,7 +957,7 @@ msgstr "הוענק לראשונה {date}"
 msgid "Follow us!"
 msgstr "עקבו אחרינו!"
 
-#: views/home_saros.php:138
+#: views/home_saros.php:110
 msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
@@ -975,7 +975,7 @@ msgstr "מצב משחק"
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "השיגו קודם 60 מדליות, ואז יהיו לנו מהשהוא להראות לכם!"
 
-#: views/home_saros.php:119 views/home.php:61
+#: views/home_saros.php:91 views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -1104,7 +1104,7 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "אני מנסה כמיטב יכולתי להבין איפה אתה נמצא, אבל פשוט אין לי מושג..."
 
-#: views/home_saros.php:244
+#: views/home_saros.php:225
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1129,7 +1129,7 @@ msgstr ""
 "אם אתם מעוניינים לתרום, אנא בקרו במאגר github בכתובת <0>https://github.com/"
 "osekai/inex</0> או הצטרפו לדיסקורד הפיתוח שלנו ב-<1>discord.gg/zJY3W5smpU</1>"
 
-#: views/home_saros.php:148
+#: views/home_saros.php:120
 msgid ""
 "If you're particularly knowledgeable about Medals, old osu! versions, or "
 "anything like that, feel free to get in touch on our Discord, we're always "
@@ -1326,7 +1326,7 @@ msgstr ""
 msgid "Low"
 msgstr ""
 
-#: views/home_saros.php:257
+#: views/home_saros.php:238
 msgid "Made with ❤️ by the Osekai team."
 msgstr ""
 
@@ -1417,7 +1417,7 @@ msgstr ""
 msgid "Medium"
 msgstr ""
 
-#: views/home_saros.php:245
+#: views/home_saros.php:226
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -1430,7 +1430,7 @@ msgstr ""
 msgid "Mirrors"
 msgstr ""
 
-#: views/home_saros.php:167 views/home.php:162
+#: views/home_saros.php:139 views/home.php:162
 msgid "Moderators"
 msgstr ""
 
@@ -1454,7 +1454,7 @@ msgstr ""
 msgid "Most Viewed"
 msgstr ""
 
-#: views/home_saros.php:137
+#: views/home_saros.php:109
 msgid ""
 "Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
 "for medals and all-mode. In 2021, with more team members on board, we "
@@ -1637,7 +1637,7 @@ msgstr ""
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
 msgstr ""
 
-#: views/home_saros.php:75
+#: views/home_saros.php:47
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
@@ -1649,7 +1649,7 @@ msgid ""
 "everyone who works on these!"
 msgstr ""
 
-#: views/home_saros.php:144
+#: views/home_saros.php:116
 msgid ""
 "Osekai is entirely open-source, which means if you're any good at PHP, "
 "Javascript, or anything like that, you can hop in and help us make Osekai "
@@ -1674,17 +1674,17 @@ msgstr ""
 msgid "osu! medal solutions"
 msgstr ""
 
-#: views/home_saros.php:80
+#: views/home_saros.php:52
 msgid "Our Apps!"
 msgstr ""
 
-#: views/home_saros.php:143
+#: views/home_saros.php:115
 #, fuzzy
 #| msgid "How to help"
 msgid "Our Future & How to help!"
 msgstr "איך לאזור"
 
-#: views/home_saros.php:136
+#: views/home_saros.php:108
 msgid "Our Past"
 msgstr ""
 
@@ -1971,7 +1971,7 @@ msgstr ""
 msgid "Screenshot {screenshotNumber}"
 msgstr ""
 
-#: views/home_saros.php:65
+#: views/home_saros.php:37
 msgid "scroll!"
 msgstr ""
 
@@ -2071,7 +2071,7 @@ msgstr ""
 msgid "Stable Differences"
 msgstr ""
 
-#: views/home_saros.php:161 views/home.php:152
+#: views/home_saros.php:133 views/home.php:152
 msgid "Staff"
 msgstr ""
 
@@ -2159,7 +2159,7 @@ msgstr ""
 msgid "Thanks! We'll take a look soon."
 msgstr ""
 
-#: views/home_saros.php:147
+#: views/home_saros.php:119
 msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
@@ -2266,7 +2266,7 @@ msgstr ""
 msgid "total pp"
 msgstr ""
 
-#: views/home_saros.php:176
+#: views/home_saros.php:148
 msgid "Translators"
 msgstr ""
 
@@ -2402,11 +2402,11 @@ msgstr ""
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 
-#: views/archive.php:203 views/home_saros.php:210 views/profiles.php:91
+#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr ""
 
-#: views/home_saros.php:211
+#: views/home_saros.php:183
 msgid "View on Weblate"
 msgstr ""
 
@@ -2479,7 +2479,7 @@ msgid ""
 "check back in a few minutes!"
 msgstr ""
 
-#: views/home_saros.php:76
+#: views/home_saros.php:48
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
@@ -2516,7 +2516,7 @@ msgstr ""
 msgid "Welcome to Goals"
 msgstr ""
 
-#: views/home_saros.php:74
+#: views/home_saros.php:46
 msgid "Welcome to Osekai!"
 msgstr ""
 

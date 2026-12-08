@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
-"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
-"\n"
+"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/"
+">\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -417,7 +417,7 @@ msgstr ""
 "Ein detaillierter Blick auf dein osu!-Profil, mit Medaillen, Zeitleiste, "
 "Zielen und mehr - jetzt auf INEX!"
 
-#: views/home_saros.php:140
+#: views/home_saros.php:112
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
@@ -460,7 +460,7 @@ msgstr "Archivierer"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "osu!-Versionen von 2007 bis heute archivieren"
 
-#: views/home_saros.php:221
+#: views/home_saros.php:193
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
@@ -586,7 +586,7 @@ msgstr "Thema ändern"
 msgid "Changelog"
 msgstr "Änderungsprotokoll"
 
-#: views/home_saros.php:109 views/home.php:52
+#: views/home_saros.php:81 views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
@@ -602,7 +602,7 @@ msgstr ""
 "Sieh dir Osekai Profiles an! Mit Statistiken, Medaillen, Zielen, Zeitleiste "
 "und mehr, für jeden einzelnen osu!-Spieler!"
 
-#: views/home_saros.php:145
+#: views/home_saros.php:117
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
@@ -706,11 +706,11 @@ msgstr "Kopieren"
 msgid "Copy Link"
 msgstr "Link kopieren"
 
-#: views/home_saros.php:155 views/home.php:142
+#: views/home_saros.php:127 views/home.php:142
 msgid "Core Contributors"
 msgstr "Kernmitwirkende"
 
-#: views/home_saros.php:153
+#: views/home_saros.php:125
 msgid "Core Osekai Team"
 msgstr "Osekai Kernteam"
 
@@ -804,7 +804,7 @@ msgstr "Verwerfen"
 msgid "Discard your changes?"
 msgstr "Änderungen verwerfen?"
 
-#: views/home_saros.php:146
+#: views/home_saros.php:118
 msgid "Don't know how to develop?"
 msgstr "Du hast keine Ahnung von Entwicklung?"
 
@@ -816,7 +816,7 @@ msgstr ""
 "Keine Sorge, wir sind für dich da. Entdecke untenstehend einige unserer "
 "beliebtesten Bereiche und finde zurück auf den richtigen Weg."
 
-#: views/home_saros.php:229
+#: views/home_saros.php:201
 msgid "Donators"
 msgstr "Spender"
 
@@ -865,7 +865,7 @@ msgstr "Fehler beim Senden des Fehlerberichts"
 msgid "Every medal obtained!"
 msgstr "Alle Medaillen freigeschaltet!"
 
-#: views/home_saros.php:129
+#: views/home_saros.php:101
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
@@ -876,7 +876,7 @@ msgstr ""
 msgid "Explore INEX"
 msgstr "Erkunde INEX"
 
-#: views/home_saros.php:99 views/home.php:44
+#: views/home_saros.php:71 views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -896,7 +896,7 @@ msgstr "Erkunde unser Archiv an osu!-Versionen, von 2007 bis heute!"
 msgid "Explore Snapshots"
 msgstr "Erkunde Snapshots"
 
-#: views/home_saros.php:89 views/home.php:36
+#: views/home_saros.php:61 views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -936,15 +936,15 @@ msgstr "Wenigste Spieler zuerst"
 msgid "Filter"
 msgstr "Filter"
 
-#: views/home_saros.php:139
+#: views/home_saros.php:111
 msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
-"In 2024 begann schließlich die Entwicklung der neuesten Version namens „Inex“"
-", bei der Tanza den Großteil der Entwicklung und des Designs übernahm. Erst "
-"kürzlich, Ende 2026, wurden nun auch alle Apps in die neue Version "
+"In 2024 begann schließlich die Entwicklung der neuesten Version namens "
+"„Inex“, bei der Tanza den Großteil der Entwicklung und des Designs übernahm. "
+"Erst kürzlich, Ende 2026, wurden nun auch alle Apps in die neue Version "
 "übernommen!"
 
 #: views/profiles_home.php:49
@@ -979,7 +979,7 @@ msgstr "Erstmals verliehen am {date}"
 msgid "Follow us!"
 msgstr "Folge uns!"
 
-#: views/home_saros.php:138
+#: views/home_saros.php:110
 msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
@@ -999,7 +999,7 @@ msgstr "Spielmodus"
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "Sammle zuerst 60 Medaillen, dann können wir dir einige zeigen!"
 
-#: views/home_saros.php:119 views/home.php:61
+#: views/home_saros.php:91 views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -1134,7 +1134,7 @@ msgstr ""
 "Ich gebe mein Bestes, um herauszufinden, wo du bist, aber ich habe einfach "
 "keine Ahnung..."
 
-#: views/home_saros.php:244
+#: views/home_saros.php:225
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1165,7 +1165,7 @@ msgstr ""
 "<0>https://github.com/osekai/inex</0> an oder tritt unserem Entwicklungs-"
 "Discord unter <1>discord.gg/zJY3W5smpU</1> bei"
 
-#: views/home_saros.php:148
+#: views/home_saros.php:120
 msgid ""
 "If you're particularly knowledgeable about Medals, old osu! versions, or "
 "anything like that, feel free to get in touch on our Discord, we're always "
@@ -1376,7 +1376,7 @@ msgstr "Loved Beatmaps"
 msgid "Low"
 msgstr "Niedrig"
 
-#: views/home_saros.php:257
+#: views/home_saros.php:238
 msgid "Made with ❤️ by the Osekai team."
 msgstr "Mit ❤️ gemacht vom Osekai team."
 
@@ -1468,7 +1468,7 @@ msgstr "Zu erreichende Medaillen"
 msgid "Medium"
 msgstr "Medium"
 
-#: views/home_saros.php:245
+#: views/home_saros.php:226
 msgid ""
 "Mention your osu! username in the message (and make it private if you want), "
 "and I'll give you a little heart on your profile and add you to the donators "
@@ -1488,7 +1488,7 @@ msgstr ""
 msgid "Mirrors"
 msgstr "Mirrors"
 
-#: views/home_saros.php:167 views/home.php:162
+#: views/home_saros.php:139 views/home.php:162
 msgid "Moderators"
 msgstr "Moderatoren"
 
@@ -1512,7 +1512,7 @@ msgstr "Meiste Spieler zuerst"
 msgid "Most Viewed"
 msgstr "Meistgesehen"
 
-#: views/home_saros.php:137
+#: views/home_saros.php:109
 msgid ""
 "Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
 "for medals and all-mode. In 2021, with more team members on board, we "
@@ -1707,7 +1707,7 @@ msgstr ""
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
 msgstr "Osekai INEX ist die nächste Generation von Osekai. Mehr erfahren"
 
-#: views/home_saros.php:75
+#: views/home_saros.php:47
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
@@ -1723,7 +1723,7 @@ msgstr ""
 "Osekai basiert auf zahlreicher Open-Source-Software. Danke an alle, die "
 "daran mitarbeiten!"
 
-#: views/home_saros.php:144
+#: views/home_saros.php:116
 msgid ""
 "Osekai is entirely open-source, which means if you're any good at PHP, "
 "Javascript, or anything like that, you can hop in and help us make Osekai "
@@ -1753,15 +1753,15 @@ msgstr "osu! {version}, veröffentlicht {date}"
 msgid "osu! medal solutions"
 msgstr "Lösungen für osu!-Medaillen"
 
-#: views/home_saros.php:80
+#: views/home_saros.php:52
 msgid "Our Apps!"
 msgstr "Unsere Apps!"
 
-#: views/home_saros.php:143
+#: views/home_saros.php:115
 msgid "Our Future & How to help!"
 msgstr "Unsere Zukunft & wie du helfen kannst!"
 
-#: views/home_saros.php:136
+#: views/home_saros.php:108
 msgid "Our Past"
 msgstr "Unsere Vergangenheit"
 
@@ -2059,7 +2059,7 @@ msgstr "Änderungen werden gespeichert!"
 msgid "Screenshot {screenshotNumber}"
 msgstr "Screenshot {screenshotNumber}"
 
-#: views/home_saros.php:65
+#: views/home_saros.php:37
 msgid "scroll!"
 msgstr "Scrollen!"
 
@@ -2159,7 +2159,7 @@ msgstr "Quellcode"
 msgid "Stable Differences"
 msgstr "Abweichung in osu! stable"
 
-#: views/home_saros.php:161 views/home.php:152
+#: views/home_saros.php:133 views/home.php:152
 msgid "Staff"
 msgstr "Team"
 
@@ -2247,7 +2247,7 @@ msgstr "Danke für den Hinweis! Wir prüfen ihn schnellstmöglich!"
 msgid "Thanks! We'll take a look soon."
 msgstr "Danke! Wir schauen uns das in Kürze an."
 
-#: views/home_saros.php:147
+#: views/home_saros.php:119
 msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
@@ -2371,7 +2371,7 @@ msgstr "Gesamtlevel"
 msgid "total pp"
 msgstr "Gesamt pp"
 
-#: views/home_saros.php:176
+#: views/home_saros.php:148
 msgid "Translators"
 msgstr "Übersetzer"
 
@@ -2508,11 +2508,11 @@ msgstr "Video"
 msgid "view (almost) all of osu!'s badges"
 msgstr "schau dir (fast) alle osu!-Abzeichen an"
 
-#: views/archive.php:203 views/home_saros.php:210 views/profiles.php:91
+#: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Ansehen auf osu!"
 
-#: views/home_saros.php:211
+#: views/home_saros.php:183
 msgid "View on Weblate"
 msgstr "Auf Weblate ansehen"
 
@@ -2607,7 +2607,7 @@ msgstr ""
 "Wir bereiten dein Profil gerade noch vor. Daher sind einige Funktionen "
 "möglicherweise noch nicht verfügbar. Schau in ein paar Minuten wieder vorbei!"
 
-#: views/home_saros.php:76
+#: views/home_saros.php:48
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
@@ -2648,7 +2648,7 @@ msgstr "Willkommen bei <0/>"
 msgid "Welcome to Goals"
 msgstr "Willkommen bei Ziele"
 
-#: views/home_saros.php:74
+#: views/home_saros.php:46
 msgid "Welcome to Osekai!"
 msgstr "Willkommen bei Osekai!"
 
