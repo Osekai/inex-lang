@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:59+0000\n"
+"PO-Revision-Date: 2026-12-08 02:01+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -567,10 +567,8 @@ msgid "Category"
 msgstr "Kategori"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Riwayat perubahan"
+msgstr "Perubahan"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -804,7 +802,7 @@ msgstr "Hapus perubahanmu?"
 
 #: views/home_saros.php:146
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Tidak tahu cara mengembangkan?"
 
 #: views/404.php:28
 msgid ""
@@ -2370,7 +2368,7 @@ msgstr "pp total"
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr "Para penerjemah"
+msgstr "Penerjemah"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2511,10 +2509,8 @@ msgid "View on osu!"
 msgstr "Lihat di osu!"
 
 #: views/home_saros.php:211
-#, fuzzy
-#| msgid "Link Weblate"
 msgid "View on Weblate"
-msgstr "Hubungkan Weblate"
+msgstr "Lihat di Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2615,6 +2611,8 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Kami telah mengembangkan Osekai sejak tahun 2020, dan terus menambahkan "
+"fitur-fitur baru serta bekerja sama erat dengan komunitas setiap tahunnya!"
 
 #: views/home.php:24
 msgid ""
@@ -2650,10 +2648,8 @@ msgid "Welcome to Goals"
 msgstr "Selamat datang di Goals"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Selamat datang di Osekai yang baru!"
+msgstr "Selamat datang di Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
