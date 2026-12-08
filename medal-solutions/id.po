@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-05 13:36+0000\n"
-"Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 02:04+0000\n"
+"Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
 "Language: id\n"
@@ -477,6 +477,7 @@ msgstr ""
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
+"Raih setidaknya peringkat 50.000 pada pemeringkatan pp untuk mode apapun."
 
 #. The Gradual Rise
 msgctxt "medal 51"
