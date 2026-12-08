@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 01:36+0000\n"
-"Last-Translator: buzz <sgabuzzino104@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"Last-Translator: buzz <buzz_o9@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/it/>\n"
 "Language: it\n"
@@ -371,7 +371,7 @@ msgid ""
 "identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other difficulty "
 "reduction mods are allowed."
 msgstr ""
-"Completa una mappa con uno score di oltre 100,000 dove ogni numero del "
+"Completa una mappa con un punteggio di oltre 100,000 dove ogni numero del "
 "punteggio è identico (ex. 222,222 / 7,777,777 / 99,999,999). NF e altre "
 "modalità di riduzione di difficoltà sono permesse."
 
@@ -1392,6 +1392,10 @@ msgid ""
 "<solution-note advice>Using other mods (e.g. HDHR) is allowed.</solution-"
 "note>"
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa con CS7.8+ (mod incluse), usando le mod "
+"elencate.\n"
+"<solution-note advice>Usare altre mod (ex. HDHR) è consentito.</solution-"
+"note>"
 
 #. Equilibrium
 msgctxt "medal 159"
@@ -1399,6 +1403,8 @@ msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
 msgstr ""
+"Fai una partita su qualsiasi mappa ottenendo un numero uguale di 300, 100 e "
+"50, con un minimo di 15 per ognuno."
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1407,8 +1413,13 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Passa una mappa qualsiasi <star-rating>4+</star-rating> (mod incluse), "
+"usando le mod elencate.\n"
+"<solution-note advice>DT e NC possono essere usate in modo intercambiabile"
+".</solution-note>"
 
 #. Elite
+#, fuzzy
 msgctxt "medal 161"
 msgid ""
 "Get 1337 combo on any map that is at least 3.5*, AR8, and OD8 <b>BEFORE</b> "
@@ -1417,12 +1428,12 @@ msgid ""
 "<solution-note>If you are playing taiko or mania, the map's AR is still a "
 "requirement; check Bathbot / osu!api or the map's .osu file to find the "
 "\"AR\" of the map you are trying to play.</solution-note>"
-msgstr ""
+msgstr "Ottieni una combo di 1337 su una qualsiasi mappa"
 
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Ottieni 50 note da 50 su una mappa qualsiasi."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1432,21 +1443,29 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"Ottieni PFC su una difficoltà qualsiasi di <i>cYsmix - Classic Pursuit</i> "
+"che sia almeno<star-rating>2.5+</star-rating> (mod incluse), usando entrambe "
+"le mod elencate.\n"
+"<solution-note>DT e NC sono intercambiabili, usare mod oltre a DT/NC (ex "
+"HDSDDT, SDNCHR) è permesso.</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
 msgstr ""
+"Ottieni combo massima di 151 e 95%+ di precisione su <i>S3RL - Pika Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa <star-rating>4+</star-rating>, usando le "
+"mod elencate."
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
-msgstr ""
+msgstr "Passa <i>Helblinde - The Solace of Oblivion</i> con 70%+ di precisione."
 
 #. The Firmament Moves
 msgctxt "medal 174"
@@ -1457,6 +1476,13 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
+"Passa una difficoltà qualsiasi di <i>cYsmix - Moonlight Sonata</i> che sia "
+"<star-rating>3+</star-rating> (mod incluse). usando tutte le 4 mod elencate."
+"\n"
+"<solution-note>Puoi farlo su qualsiasi delle mappe elencate.</solution-note>"
+"\n"
+"<stable-difference>su osu! stable, hai solo bisogno di 3 delle 4 mod"
+".</stable-difference>"
 
 #. Too Fast, Too Furious
 msgctxt "medal 175"
@@ -1464,6 +1490,8 @@ msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
 "below. HD can be used."
 msgstr ""
+"Passa una difficoltà qualsiasi di <i>cYsmix - Fright March</i>, con una "
+"qualsiasi delle mod elencate. HD può essere usata."
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -1476,6 +1504,14 @@ msgid ""
 "beatmapset BPM and the beatmap BPM are different, the medal may seem to not "
 "work.</solution-note>"
 msgstr ""
+"Ottieni un punteggio dove la tua combo massima è un divisore dei BPM della "
+"mappa.\n"
+"<solution-note>Per esempio, la tua combo può essere la stessa dei BPM, o la "
+"metà, 1/4, etc.</solution-note>\n"
+"<solution-note extra>Questa medaglia usa i BPM del <b>beatmapset</b> invece "
+"dei BPM della mappa stessa. Ciò significa che, nelle poche mappe in cui i "
+"BPM del beatmap set non corrispondono a quelli della mappa, la medaglia "
+"potrebbe non funzionare.</solution-note>"
 
 #. Overconfident
 msgctxt "medal 177"
@@ -1483,11 +1519,15 @@ msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
 msgstr ""
+"Passa una qualsiasi mappa con meno di 65% di precisione, usando una "
+"qualsiasi mod di aumento di difficoltà (HD, HR, DT, NC, e/o FL)."
 
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
 msgstr ""
+"Passa una qualsiasi mappa con meno di 65% di precisione, usando le mod "
+"elencate."
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1495,6 +1535,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"MOtOLOiD\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
@@ -1502,6 +1544,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack I\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mappers Guild Pack I\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Cranky
 msgctxt "medal 189"
@@ -1509,6 +1553,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Cranky\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
@@ -1516,6 +1562,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack II\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack II\". Puoi usare qualsiasi mod inclusa NF."
 
 #. High Tea Music
 msgctxt "medal 191"
@@ -1523,11 +1571,13 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"High Tea "
 "Music\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"High Tea Music\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "Ottieni un' SS su <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
 msgctxt "medal 193"
@@ -1536,6 +1586,10 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Passa <i>Cranky - T&J</i> con 80%+ di precisione.\n"
+"<stable-difference>Su osu! stable, puoi usare le mod di mania per cambiare "
+"il numero di tasti nella mappa convertita, a differenza di osu! lazer"
+".</stable-difference>"
 
 #. Any%
 msgctxt "medal 194"
@@ -1543,6 +1597,8 @@ msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
 msgstr ""
+"Passa una qualsiasi difficoltà <i>LukHash - GLITCH</i>, usando una qualsiasi "
+"delle mod elencate."
 
 #. Mirage
 msgctxt "medal 195"
@@ -1551,6 +1607,10 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Ottieni PFC su <i>Culprate - Relucent feat. ZES</i>.\n"
+"<stable-difference>Su osu! stable, puoi usare le mod di mania per cambiare "
+"il numero di tasti nella mappa convertita, a differenza di osu! lazer"
+".</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
@@ -1558,6 +1618,8 @@ msgid ""
 "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</"
 "i>, using the mods below."
 msgstr ""
+"Passa una qualsiasi difficoltà <star-rating>4+</star-rating> su <i>Phonetic -"
+" Journey</i>, usando le mod elencate."
 
 #. Senseless
 msgctxt "medal 197"
@@ -1565,6 +1627,8 @@ msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i> that is <star-"
 "rating>4+</star-rating> (after mods), using the mod below."
 msgstr ""
+"Passa una difficoltà qualsiasi di <i>Gourski x Himmes - Silence</i> che sia "
+"<star-rating>4+</star-rating> (mod incluse), usando le mod elencate."
 
 #. Aeon
 msgctxt "medal 199"
