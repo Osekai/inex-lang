@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 14:56+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1641,7 +1641,7 @@ msgstr "en el perfil de {title}"
 
 #: views/archive.php:136
 msgid "On This Day"
-msgstr "En Este Día"
+msgstr "En este día"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
