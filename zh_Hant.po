@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 14:05+0000\n"
+"PO-Revision-Date: 2026-12-08 14:56+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -1554,7 +1554,7 @@ msgstr ""
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "或點擊此處上傳"
 
 #: views/medals.php:248
 msgid ""
@@ -1565,7 +1565,7 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Osekai 貢獻"
 
 #: views/home.php:139
 msgid ""
@@ -1644,11 +1644,11 @@ msgstr ""
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "表現"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "選擇一個最喜歡的成就"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -1656,11 +1656,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "選擇你最喜歡的成就"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "置頂留言"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
