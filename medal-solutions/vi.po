@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-08 14:05+0000\n"
-"Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
+"Last-Translator: Nguyên Khôi <tungtungmango4@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
 "Language: vi\n"
@@ -1478,6 +1478,12 @@ msgid ""
 "beatmapset BPM and the beatmap BPM are different, the medal may seem to not "
 "work.</solution-note>"
 msgstr ""
+"Đạt một điểm mà combo tối đa của bạn là bội BPM của map.\n"
+"<solution-note>Ví dụ, combo của bàn có thể giống BPM, hoặc nửa của nó, hoặc "
+"1/4, vân vân.</solution-note>\n"
+"<solution-note extra>Huy chương dùng BPM của <b>beatmapset</b> phản đối với "
+"BPM của map. Nghĩa là, ở trên các map rất hiếm khi BPM của beatmapset và BPM "
+"của map khác nhau, huy chương này có vẻ như không hoạt động.</solution-note>"
 
 #. Overconfident
 msgctxt "medal 177"
@@ -1485,11 +1491,14 @@ msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
 msgstr ""
+"Vượt qua một map với độ chính xác dưới 65%, dùng bất kỳ tùy chỉnh tăng độ "
+"khó (HD, HR, DT, NC, và/hoặc FL)."
 
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
 msgstr ""
+"Vượt qua một map với độ chính xác dưới 65%, đung các tùy chỉnh dưới đây."
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1497,6 +1506,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
 msgstr ""
+"Đạt một điểm ở trên bất kỳ độ khó của mỗi map trong gói beatmap \"MOtOLOiD\""
+". Bạn có thể dùng bất kỳ tùy chỉnh gồm NF."
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
