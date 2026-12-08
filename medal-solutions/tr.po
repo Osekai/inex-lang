@@ -1,29 +1,39 @@
 msgid ""
 msgstr ""
+"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
+"Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
 msgstr ""
+"Herhangi bir beatmap'te, dilediğin modları kullanarak en az 500 kombo yap."
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
 msgstr ""
+"Herhangi bir beatmap'te, dilediğin modları kullanarak en az 750 kombo yap."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
 msgstr ""
+"Herhangi bir beatmap'te, dilediğin modları kullanarak en az 1000 kombo yap."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
 msgstr ""
+"Herhangi bir beatmap'te, dilediğin modları kullanarak en az 2000 kombo yap."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
@@ -34,11 +44,15 @@ msgstr ""
 msgctxt "medal 7"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"\"Video Game Pack vol. 1\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"\"Rhythm Game Pack vol. 1\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -47,21 +61,32 @@ msgid ""
 "\n"
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-luv-my-computer-friends.gif\">"
 msgstr ""
+"\"Internet! Pack vol. 1\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin.\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
+"\"Anime Pack vol. 1\" adlı beatmap paketindeki her haritada, herhangi bir "
+"zorluk seviyesinde bir skor elde et uwu. NF dahil her modu kullanabilirsin."
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"\"Video Game Pack vol. 2\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
+"\"Anime Pack vol. 2\" adlı beatmap paketindeki her haritada, herhangi bir "
+"zorluk seviyesinde bir skor elde et <...<. NF dahil her modu kullanabilirsin."
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
@@ -75,6 +100,11 @@ msgid ""
 "<br><br>\n"
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" width=\"250\">"
 msgstr ""
+"\"Video Game Pack vol. 3\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin.\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -82,6 +112,9 @@ msgid ""
 "Get five S (or SS) ranks on different maps within 24 hours.\n"
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"24 saat içerisinde farklı haritalarda 5 adet S (ya da SS) derecesi elde et.\n"
+"<solution-note advice>HD veya FL modları ile elde edilen Gümüş S (S+) ve "
+"Gümüş SS (SS+) dereceleride dahildir.</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -89,6 +122,11 @@ msgid ""
 "Get a D rank with a score of over 100,000, then achieve an A rank or better on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"24 saat içerisinde aynı haritada ilk önce 100,000 skorun üzerinde bir D "
+"derecesi elde et, sonra aynı haritada A veya daha yüksek bir derece elde et."
+"\n"
+"<solution-note advice>Zorluk düşürücü modlar kullanmak serbesttir.</solution-"
+"note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -102,26 +140,37 @@ msgstr ""
 msgctxt "medal 18"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Internet! Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgstr ""
+"\"Internet! Pack vol. 2\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et roflcopter. NF dahil her modu "
+"kullanabilirsin."
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"\"Rhythm Game Pack vol. 2\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
 
 #. 5,000 Plays
 msgctxt "medal 20"
 msgid "Reach 5,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
 msgstr ""
+"5,000 kere oyna. Osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek."
 
 #. 15,000 Plays
 msgctxt "medal 21"
 msgid "Reach 15,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
 msgstr ""
+"15,000 kere oyna. Osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek."
 
 #. 25,000 Plays
 msgctxt "medal 22"
 msgid "Reach 25,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
 msgstr ""
+"25,000 kere oyna. Osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -1564,6 +1613,35 @@ msgid ""
 "you are a thoughtless consumer<br>\n"
 "I LIKE NICE THINGS"
 msgstr ""
+"PICCOLO BANA HEMEN 500 DOLAR VERMEN GEREKİYOR<br>\n"
+"asla olmaz<br>\n"
+"KENDİ DOĞUM GÜNÜMDE MUTLULUĞUMU BENDEN ESİRGEYECEK MİSİN? <br>\n"
+"bugün senin doğum günün değil<br>\n"
+"FARKETMEZ, YİNE DE BU SKİNİ HAK EDİYORUM<br>\n"
+"vegeta, hadi beraber zihinsel bir yürüyüşe çıkalım<br>\n"
+"TAMAM ÇIKALIM<br>\n"
+"halo 3'e doğru bir zaman yolculuğu yapıyoruz. o zamanlar kozmetikleri nasıl "
+"elde ettin?<br>\n"
+"OYUNU OYNAYARAK ÇEŞİTLİ ŞEYLERİ BAŞARARAK<br>\n"
+"ve hiç birine para harcamadın değil mi?<br>\n"
+"EVET<br>\n"
+"peki vegeta; eğer hayabusa zırhı 500 dolardan fazla bir fiyata mal olsaydı, "
+"onu satın alır mıydın? <br>\n"
+"TABİKİDE ALIRDIM<br>\n"
+"benle taşşak mı geçiyon amk?<br>\n"
+"SEN NEYDEN BAHSEDİYORSUN PICCOLO? O OYUNDAKİ EN HAVALI KASK<br>\n"
+"beş yüz dolardan bahsediyoruz vegeta<br>\n"
+"EVET, HARCAYACAĞIM BİR 500 DOLAR<br>\n"
+"bu, orjinal oyunun neredeyse on katı bir fiyat<br>\n"
+"EVET<br>\n"
+"sana yardım edemeyeceğim<br>\n"
+"PICCOLO; OYUN OYNAMAK, KAZANMAK VEYA KAYBETMEKTEN İBARET DEĞİLDİR. OYUN "
+"OYNAMAK DEMEK, TOXİC OLMAK VE BAŞKALARININ GÜNLERİNİ MAHVETMEK DEMEKTİR. VE "
+"BUNU YAPMAK, 500 DOLARLIK BİR SKİN İLE ÇOK DAHA KOLAY<br>\n"
+"ya sus aminakoyim<br>\n"
+"500 DOLAR SANA BENİM SESSİZLİĞİMİ SATIN ALDIRIR<br>\n"
+"düşüncesiz bir tüketicisin<br>\n"
+"GÜZEL ŞEYLERİ SEVİYORUM!"
 
 #. Project Loved: Autumn 2022
 msgctxt "medal 314"
