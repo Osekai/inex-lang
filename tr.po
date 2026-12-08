@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 13:40+0000\n"
+"PO-Revision-Date: 2026-12-08 16:36+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -929,11 +929,11 @@ msgstr "İlk elde eden kişi"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "ilk kez {awardedDate} tarihinde verildi"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "İlk kez {date} tarihinde verildi"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -944,6 +944,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Ondan sonra \"Eclipse\" adı verdiğimiz büyük bir yeni yazımla beraber; "
+"Osekai Profiles, ardından Snapshots ve Badges geldi!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -951,7 +953,7 @@ msgstr "Eğlence bekliyor!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Oyun Modu"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -962,6 +964,8 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Osu! profilin ile ilgili ayrıntılı bilgi edin, geçmişinizi bir zaman "
+"çizelgesi üzerinde haritalandırın ve geleceğe yönelik hedefler oluşturun!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
