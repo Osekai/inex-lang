@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 08:27+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -1629,8 +1629,9 @@ msgstr "en{title} en Archive"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
+#, fuzzy
 msgid "on {titlePossessive} profile"
-msgstr "en la profilo de {title}"
+msgstr "on {titlePossessive} profile"
 
 #: views/archive.php:136
 msgid "On This Day"
@@ -1686,19 +1687,23 @@ msgstr ""
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX estas la sekva generacio de Osekai. Lernu Pli"
 
 #: views/home_saros.php:75
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai estas kolekto de aplikaĵoj por osu!, ĉefe orientita al medalĉasistoj "
+"kaj ĉiureĝimaj ludantoj!"
 
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai estas konstruita sur multo da malfermkoda programaro. Dankon al ĉiuj, "
+"kiuj laboras pri ĉi tiuj!"
 
 #: views/home_saros.php:144
 msgid ""
