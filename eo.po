@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 04:36+0000\n"
+"PO-Revision-Date: 2026-12-08 06:36+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -1486,15 +1486,15 @@ msgstr "Plejofte unue"
 
 #: views/archive.php:124
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Plej elŝutitaj"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Plej multaj ludantoj unue"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Plej rigarditaj"
 
 #: views/home_saros.php:137
 msgid ""
@@ -1503,98 +1503,101 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf kreis Osekai jam en 2020 kiel nur ranglistan retejon por medaloj kaj "
+"all-mode. En 2021, kun pli da teamanoj en la teamo, ni publikigis la unuan "
+"novan aplikaĵon: Osekai Medals, hejmon por ĉiuj soloj al medaloj."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Nomo"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "Nenio gravas"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "Novaj medaloj estas ĉi tie!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Plej novaj unue"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Sekva paĝo"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Neniuj medaloj kongruas kun tiu serĉo"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Neniuj medaloj akiritaj"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Neniuj medaloj ankoraŭ!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Neniuj rekomendoj ankoraŭ"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Neniuj rezultoj trovitaj"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Neniuj uzantoj trovitaj"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
 msgid "No versions here yet!"
-msgstr ""
+msgstr "Neniuj versioj ĉi tie ankoraŭ!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Neniu ĉe Osekai ankoraĉ havas tiun medalon, rekontrolu poste!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Neniu"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normala"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Ne membro de Osekai"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Ne sufiĉe da medaloj por montri rekomendojn"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Ne ensalutinta"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Noto (nevdeviga)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Nenio ĉi tie ankoraŭ"
 
 #: templates/page.php:114
 msgid "notifications"
-msgstr ""
+msgstr "sciigoj"
 
 #: templates/page.php:132
 msgid "Notifications"
-msgstr ""
+msgstr "Sciigoj"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
