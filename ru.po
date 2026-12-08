@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
+"PO-Revision-Date: 2026-12-08 22:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -34,7 +34,9 @@ msgstr ""
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
-msgstr "{bannerName} будет удалён, и все ссылки на него перестанут работать."
+msgstr ""
+"Баннер {bannerName} исчезнет навсегда, и все ссылки на него перестанут "
+"работать."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -53,16 +55,16 @@ msgstr ""
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
-"{count, plural, one {Получить <0>#</0> SS ранг} few {Получить <0>#</0> SS "
-"ранга} many {Получить <0>#</0> SS рангов} other {Получить <0>#</0> SS "
-"рангов}}"
+"{count, plural, one {Получить <0>#</0> ранг SS} few {Получить <0>#</0> ранга "
+"SS} many {Получить <0>#</0> рангов SS} other {Получить <0>#</0> рангов SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
-"{days, plural, one {(# день после выхода)} few {(# дня после выхода)} many "
-"{(# дней после выхода)} other {(# дней после выхода)}}"
+"{days, plural, one {(спустя # день после выхода)} few {(спустя # дня после "
+"выхода)} many {(спустя # дней после выхода)} other {(спустя # дней после "
+"выхода)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
@@ -287,9 +289,10 @@ msgid ""
 "{oldestYear} to now}}"
 msgstr ""
 "{versionCount, plural, one {архивирована <0>#</0> версия osu! с {oldestYear} "
-"по наши дни} few {архивированы <0>#</0> версии osu! с {oldestYear} по наши "
-"дни} many {архивированы <0>#</0> версий osu! с {oldestYear} по наши дни} "
-"other {архивированы <0>#</0> версий osu! с {oldestYear} по наши дни}}"
+"года до настоящего времени} few {архивированы <0>#</0> версии osu! с "
+"{oldestYear} года до настоящего времени} many {архивировано <0>#</0> версий "
+"osu! с {oldestYear} года до настоящего времени} other {архивировано <0>#</0> "
+"версий osu! с {oldestYear} года до настоящего времени}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -2081,7 +2084,7 @@ msgstr "прокрутите вниз!"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
-msgstr "поиск"
+msgstr "найти"
 
 #: views/rankings.php:77
 msgid "Search"
@@ -2760,8 +2763,8 @@ msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
-"У вас есть несохранённые изменения в {bannerName}, при открытии другого "
-"баннера они будут потеряны."
+"У вас есть несохранённые изменения баннера {bannerName}, которые будут "
+"потеряны при открытии другого баннера."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
