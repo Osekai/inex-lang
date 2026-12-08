@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-08 14:05+0000\n"
-"Last-Translator: Nguyên Khôi <tungtungmango4@gmail.com>\n"
+"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
 "Language: vi\n"
@@ -1515,6 +1515,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack I\". You can use any mods including NF."
 msgstr ""
+"Ghi điểm ở bất kỳ độ khó nào trên toàn bộ các map thuộc beatmap pack "
+"\"Mappers Guild Pack I\". Có thể dùng mọi mod, bao gồm cả NF."
 
 #. Cranky
 msgctxt "medal 189"
@@ -1522,6 +1524,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\". "
 "You can use any mods including NF."
 msgstr ""
+"Ghi điểm ở bất kỳ độ khó nào trên toàn bộ các map thuộc beatmap pack "
+"\"Cranky\". Có thể dùng mọi mod, bao gồm cả NF."
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
@@ -1529,6 +1533,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack II\". You can use any mods including NF."
 msgstr ""
+"Ghi điểm ở bất kỳ độ khó nào trên toàn bộ các map thuộc beatmap pack "
+"\"Mappers Guild Pack II\". Có thể dùng mọi mod, bao gồm cả NF."
 
 #. High Tea Music
 msgctxt "medal 191"
@@ -1536,6 +1542,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"High Tea "
 "Music\". You can use any mods including NF."
 msgstr ""
+"Ghi điểm ở bất kỳ độ khó nào trên toàn bộ các map thuộc beatmap pack "
+"\"High Tea Music\". Có thể dùng mọi mod, bao gồm cả NF."
 
 #. Skylord
 msgctxt "medal 192"
@@ -1543,17 +1551,16 @@ msgid "SS <i>James Portland - Sky [Master]</i>."
 msgstr "SS <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
-#, fuzzy
 msgctxt "medal 193"
 msgid ""
 "Pass <i>Cranky - T&J</i> with 80%+ accuracy.\n"
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
-"Pass <i>Cranky - T&J</i> với độ chính xác 80%+ .\n"
-"<stable-difference>Trong osu! stable, bạn có thể sử dụng các mod đổi phím ("
-"key mods) được xếp hạng trong mania convert, không giống như osu! lazer"
-".</stable-difference>"
+"Pass map <i>Cranky - T&J</i> với accuracy đạt từ 80% trở lên.\n"
+"<stable-difference>Trên osu! stable, bạn có thể dùng các key mod (mod chỉnh "
+"số phím) có tính rank khi chơi bản convert sang mania, còn osu! lazer thì "
+"không.</stable-difference>"
 
 #. Any%
 msgctxt "medal 194"
@@ -1571,6 +1578,10 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"PFC <i>Culprate - Relucent feat. ZES</i>.\n"
+"<stable-difference>Trên osu! stable, bạn có thể dùng các key mod (mod chỉnh "
+"số phím) có tính rank khi chơi bản convert sang mania, còn osu! lazer thì "
+"không.</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
