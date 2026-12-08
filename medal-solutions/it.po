@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: buzz <buzz_o9@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/it/>\n"
@@ -1637,6 +1637,9 @@ msgid ""
 "map must be <star-rating>4+</star-rating> and at least 3 minutes long (after "
 "mods)."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa Classificata<b>prima o durante</b> il "
+"2011, usando le mod elencate. La mappa deve essere <star-rating>4+</star-"
+"rating> e lunga almenoi 3 minuti (mod incluse)."
 
 #. Upon The Wind
 msgctxt "medal 200"
@@ -1644,11 +1647,13 @@ msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
 "star-rating> (after mods), using the mod below."
 msgstr ""
+"Passa una difficoltà qualsiasi di <i>Cranky - Hanaarashi</i> che sia <star-"
+"rating>4+</star-rating> (mod incluse), usando le mod elencate."
 
 #. Vantage
 msgctxt "medal 201"
 msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
-msgstr ""
+msgstr "Passa <i>Culprate & Au5 - Impulse</i> con 70%+ di precisione."
 
 #. Quick Maths
 msgctxt "medal 202"
@@ -1656,12 +1661,15 @@ msgid ""
 "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable</"
 "i>."
 msgstr ""
+"Fai esattamente 34 miss su una difficoltà di <i>Function Phantom - "
+"Variable</i>."
 
 #. Efflorescence
 msgctxt "medal 204"
 msgid ""
 "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 msgstr ""
+"Passa <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 
 #. Summer 2018 Beatmap Spotlights
 msgctxt "medal 205"
@@ -1669,6 +1677,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Gioca tutte le mappe nel beatmap pack. Qualsiasi mod e combinazione di mod "
+"funziona."
 
 #. Culprate
 msgctxt "medal 206"
@@ -1676,6 +1686,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Culprate\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Culprate\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Fall 2018 Beatmap Spotlights
 msgctxt "medal 207"
@@ -1683,6 +1695,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Gioca tutte le mappe nel beatmap pack. Qualsiasi mod e combinazione di mod "
+"funziona."
 
 #. HyuN
 msgctxt "medal 208"
@@ -1690,6 +1704,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"HyuN\". You "
 "can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"HyuN\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Winter 2019 Beatmap Spotlights
 msgctxt "medal 209"
@@ -1697,6 +1713,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Gioca tutte le mappe nel beatmap pack. Qualsiasi mod e combinazione di mod "
+"funziona."
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
@@ -1704,6 +1722,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Gioca tutte le mappe nel beatmap pack. Qualsiasi mod e combinazione di mod "
+"funziona."
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
@@ -1711,6 +1731,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Imperial "
 "Circus Dead Decadence\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Imperial Circus Dead Decadence\". Puoi usare qualsiasi mod inclusa NF."
 
 #. tieff
 msgctxt "medal 214"
@@ -1718,6 +1740,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"tieff\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"tieff\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Summer 2019 Beatmap Spotlights
 msgctxt "medal 215"
@@ -1725,16 +1749,22 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Gioca tutte le mappe nel beatmap pack. Qualsiasi mod e combinazione di mod "
+"funziona."
 
 #. Inundate
 msgctxt "medal 216"
 msgid "Pass <i>tieff - Waterflow</i> with 85%+ accuracy, using the mod below."
 msgstr ""
+"Passa <i>tieff - Waterflow</i> con 85%+ di precisione, usando le mod "
+"elencate."
 
 #. Not Bluffing
 msgctxt "medal 217"
 msgid "PFC <i>onumi - ARROGANCE [Hard]</i> or higher with the mods below."
 msgstr ""
+"Ottieni PFC su <i>onumi - ARRROGANCE [Hard]</i> o difficoltà superiori "
+"usando le mod elencate."
 
 #. Eureka!
 msgctxt "medal 218"
@@ -1742,6 +1772,8 @@ msgid ""
 "PFC any map with song artist <i>The Flashbulb</i> that is <star-rating>4+</"
 "star-rating> (after mods)."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa con una canzone dell'artista <i>The "
+"Flashbulb</i> che sia <star-rating>4+</star-rating> (mod incluse)."
 
 #. Regicide
 msgctxt "medal 219"
@@ -1749,6 +1781,8 @@ msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> (after mods)."
 msgstr ""
+"Ottieni PFC su una difficoltà qualsiasi di <i>Cranky - Chandelier - King</i> "
+"che sia <star-rating>4+</star-rating> (mod incluse)."
 
 #. Permadeath
 msgctxt "medal 220"
@@ -1756,6 +1790,9 @@ msgid ""
 "Pass any difficulty of <i>antiPLUR - One Life Left to Live</i> that is <star-"
 "rating>4+</star-rating> (after mods), using either of the mods below."
 msgstr ""
+"Passa una difficoltà qualsiasi di <i>antiPLUR - One Life Left to Live</i> "
+"che sia <star-rating>4+</star-rating> (mod incluse), usando una qualsiasi "
+"delle mod elencate)."
 
 #. The Future Is Now
 msgctxt "medal 221"
@@ -1763,6 +1800,8 @@ msgid ""
 "Pass <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
 "200STEP'' Remix)</i> with 70%+ accuracy."
 msgstr ""
+"Passa <i>Camellia - Exit This Earth's Atomosphere (Camellia's ''PLANETARY//"
+"200STEP'' Remix)</i> con 70%+ di precisione."
 
 #. Natural 20
 msgctxt "medal 222"
@@ -1770,6 +1809,9 @@ msgid ""
 "PFC any map that is <star-rating>5+</star-rating> (after mods) with a play "
 "in which your 300 count is a multiple of 20."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa che sia <star-rating>5+</star-rating> ("
+"mod incluse) in una partita dove il numero di colpi da 300 sia multiplo di "
+"20."
 
 #. Kaleidoscope
 msgctxt "medal 223"
@@ -1777,6 +1819,8 @@ msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80%+ accuracy, using the "
 "mods below."
 msgstr ""
+"Passa <i>The Flashbulb - DIDJ PVC [EX III]</i> con 80%+ di precisione, "
+"usando le mod elencate."
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -1786,6 +1830,10 @@ msgid ""
 "<solution-note important>This medal can only be achieved in Standard.</"
 "solution-note>"
 msgstr ""
+"Passa una difficoltà per ogni beatmap elencata.\n"
+"\n"
+"<solution-note important>Questa medaglia può solo essere ottenuta su Standard"
+".</solution-note>"
 
 #. Valediction
 msgctxt "medal 225"
@@ -1793,6 +1841,9 @@ msgid ""
 "Complete <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
 "i> with 90%+ accuracy. NF and other difficulty reduction mods are allowed."
 msgstr ""
+"Completa <i>a_hisa - Alexithymia | Lupinus | Tokei no Heya to Seishin Sekai</"
+"i> con 90%+ di precisione. NF e altre mod di riduzione di difficoltà sono "
+"permesse."
 
 #. Mappers' Guild Pack III
 msgctxt "medal 226"
@@ -1800,6 +1851,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack III\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack III\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Mappers' Guild Pack IV
 msgctxt "medal 227"
@@ -1807,6 +1860,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack IV\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack IV\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Autumn 2019 Beatmap Spotlights
 msgctxt "medal 228"
@@ -1814,6 +1869,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Gioca tutte le mappe nel beatmap pack. Qualsiasi mod e combinazione di mod "
+"funziona."
 
 #. Afterparty
 msgctxt "medal 229"
@@ -1821,6 +1878,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Afterparty\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Afterparty\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Ben Briggs
 msgctxt "medal 230"
@@ -1828,6 +1887,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ben "
 "Briggs\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Ben Briggs\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Carpool Tunnel
 msgctxt "medal 231"
@@ -1835,6 +1896,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Carpool "
 "Tunnel\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Carpool Tunnel\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Creo
 msgctxt "medal 232"
@@ -1842,6 +1905,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Creo\". You "
 "can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Creo\". Puoi usare qualsiasi mod inclusa NF."
 
 #. cYsmix
 msgctxt "medal 233"
@@ -1849,6 +1914,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"cYsmix\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"cYsmix\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Fractal Dreamers
 msgctxt "medal 234"
@@ -1856,6 +1923,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Fractal "
 "Dreamers\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Fractal Dreamers\". Puoi usare qualsiasi mod inclusa NF."
 
 #. LukHash
 msgctxt "medal 235"
@@ -1863,6 +1932,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LukHash\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"LukHash\". Puoi usare qualsiasi mod inclusa NF."
 
 #. *namirin
 msgctxt "medal 236"
@@ -1870,6 +1941,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"*namirin\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"*namirin\". Puoi usare qualsiasi mod inclusa NF."
 
 #. onumi
 msgctxt "medal 237"
@@ -1877,6 +1950,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"onumi\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"onumi\". Puoi usare qualsiasi mod inclusa NF."
 
 #. The Flashbulb
 msgctxt "medal 238"
@@ -1884,6 +1959,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"The "
 "Flashbulb\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"The Flashbulb\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Undead Corporation
 msgctxt "medal 239"
@@ -1891,6 +1968,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Undead "
 "Corporation\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Undead Corporation\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Wisp X
 msgctxt "medal 240"
@@ -1898,6 +1977,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Wisp X\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Wisp X\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Winter 2020 Beatmap Spotlights
 msgctxt "medal 241"
@@ -1905,6 +1986,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Gioca tutte le mappe nel beatmap pack. Qualsiasi mod e combinazione di mod "
+"funziona."
 
 #. Event Horizon
 msgctxt "medal 242"
@@ -1912,6 +1995,8 @@ msgid ""
 "Pass any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>9</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Chosen
 msgctxt "medal 243"
@@ -1919,6 +2004,8 @@ msgid ""
 "PFC any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa <star-rating>9</star-rating> Classificata "
+"(mod incluse) senza usare le mod EZ/NF/HT."
 
 #. Phantasm
 msgctxt "medal 244"
@@ -1926,6 +2013,8 @@ msgid ""
 "Pass any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Passa una qualsiasi mappa <star-rating>10</star-rating> Classificata (mod "
+"incluse) senza usare le mod EZ/NF/HT."
 
 #. Unfathomable
 msgctxt "medal 245"
@@ -1933,6 +2022,8 @@ msgid ""
 "PFC any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa <star-rating>10</star-rating> "
+"Classificata (mod incluse) senza usare le mod EZ/NF/HT."
 
 #. Camellia I
 msgctxt "medal 246"
@@ -1940,6 +2031,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Sets Pack\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Camellia Sets Pack\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Camellia II
 msgctxt "medal 247"
@@ -1947,6 +2040,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Camellia "
 "Challenges Pack\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Camellia Challenges Pack\". Mod di riduzione di difficoltà non sono "
+"permesse per questo pack!"
 
 #. Celldweller
 msgctxt "medal 248"
@@ -1954,6 +2050,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"Celldweller\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Celldweller\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Cranky II
 msgctxt "medal 249"
@@ -1961,6 +2059,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky "
 "II\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Cranky II\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Cute Anime Girls
 msgctxt "medal 250"
@@ -1968,6 +2068,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cute Anime "
 "Girls\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Cute Anime Girls\". Puoi usare qualsiasi mod inclusa NF."
 
 #. ELFENSJoN
 msgctxt "medal 251"
@@ -1975,6 +2077,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack "
 "\"ELFENSJoN\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"ELFENSJoN\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Hyper Potions
 msgctxt "medal 252"
@@ -1982,6 +2086,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Hyper "
 "Potions\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Hyper Potions\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Kola Kid
 msgctxt "medal 253"
@@ -1989,6 +2095,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Kola Kid\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Kola Kid\". Puoi usare qualsiasi mod inclusa NF."
 
 #. LeaF
 msgctxt "medal 254"
@@ -1996,6 +2104,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LeaF\". You "
 "can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"LeaF\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Panda Eyes
 msgctxt "medal 255"
@@ -2003,6 +2113,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Panda "
 "Eyes\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Panda Eyes\". Puoi usare qualsiasi mod inclusa NF."
 
 #. PUP
 msgctxt "medal 256"
@@ -2010,6 +2122,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"PUP\". You "
 "can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"PUP\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Ricky Montgomery
 msgctxt "medal 257"
@@ -2017,6 +2131,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Ricky "
 "Montgomery\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Ricky Montgomery\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Rin
 msgctxt "medal 258"
@@ -2024,6 +2140,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rin\". You "
 "can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Rin\". Puoi usare qualsiasi mod inclusa NF."
 
 #. S3RL
 msgctxt "medal 259"
@@ -2031,6 +2149,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"S3RL\". You "
 "can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"S3RL\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Sound Souler
 msgctxt "medal 260"
@@ -2038,6 +2158,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Sound "
 "Souler\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Sound Souler\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Teminite
 msgctxt "medal 261"
@@ -2045,6 +2167,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Teminite\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Teminite\". Puoi usare qualsiasi mod inclusa NF."
 
 #. VINXIS
 msgctxt "medal 262"
@@ -2052,6 +2176,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"VINXIS\". "
 "You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"VINXIS\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Mappers' Guild Pack V
 msgctxt "medal 263"
@@ -2059,6 +2185,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack V\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack V\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Mappers' Guild Pack VI
 msgctxt "medal 264"
@@ -2066,6 +2194,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers "
 "Guild Pack VI\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack VI\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Mappers' Guild Pack VII
 msgctxt "medal 265"
@@ -2073,6 +2203,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack VII\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack VII\". Mod di riduzione di difficoltà non sono "
+"permesse per questo pack!"
 
 #. Mappers' Guild Pack VIII
 msgctxt "medal 266"
@@ -2081,6 +2214,9 @@ msgid ""
 "Guild Pack VIII\". Difficulty reducing mods are not allowed for this pack! "
 "uwu"
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack VIII\". Mod di riduzione di difficoltà non sono "
+"permesse per questo pack! uwu"
 
 #. Mappers' Guild Pack IX
 msgctxt "medal 267"
@@ -2088,6 +2224,9 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
 "Guild Pack IX\". Difficulty reducing mods are not allowed for this pack!"
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Mapper Guild Pack IX\". Mod di riduzione di difficoltà non sono "
+"permesse per questo pack!"
 
 #. Ten To One
 msgctxt "medal 268"
@@ -2100,6 +2239,13 @@ msgid ""
 "runtime! You can view the drain time by hovering over the runtime on the "
 "beatmap page.</solution-note>"
 msgstr ""
+"Passa una mappa che duri più di 10 minuti, poi passa una mappa che dura meno "
+"di 1 minuto.\n"
+"<br><solution-note advice>DT e NC sono permesse, assicurati solo che la "
+"mappa duri più di 10 minuti prima di applicare mod.</solution-note>\n"
+"<solution-note>Fai attenzione a controllare il tempo di gioco, non la durata "
+"totale! Puoi vedere il tempo di gioco soffermandoti sulla durata totale "
+"nella pagina della beatmap.</solution-note>"
 
 #. Exquisite
 msgctxt "medal 269"
@@ -2107,6 +2253,8 @@ msgid ""
 "PFC two different <star-rating>3+</star-rating> maps back to back, using "
 "either of the mods below."
 msgstr ""
+"Ottieni PFC su 2 mappe diverse che siano <star-rating>3+</star-rating> una "
+"dopo l'altra, usando una qualsiasi delle mod elencate."
 
 #. Persistence Is Key
 msgctxt "medal 270"
@@ -2118,6 +2266,12 @@ msgid ""
 "<solution-note advice>Each failed play must have at least 10,000 score for "
 "it to count as a play.</solution-note>"
 msgstr ""
+"Fallisci su qualsiasi difficoltà di <i>Thaehan - Never Give Up</i> <b>cinque "
+"volte</b>, e poi passala.\n"
+"<br><solution-note advice> mod di riduzione di difficoltà sono permesse, "
+"compresa NF.</solution-note>\n"
+"<solution-note advice>Ogni tentativo fallito deve avere un punteggio di "
+"almeno 10,000 per essere contato come tentativo.</solution-note>"
 
 #. Mad Scientist
 msgctxt "medal 271"
@@ -2127,6 +2281,10 @@ msgid ""
 "<solution-note advice>Difficulty reduction mods, including No Fail (NF), are "
 "not allowed.</solution-note>"
 msgstr ""
+"Passa ogni difficoltà di <i>Thank You Scientist - Mr. Invisible</i>, usando "
+"HD.\n"
+"<solution-note advice>Mod di riduzione di difficoltà, inclusa No Fail (NF), "
+"non sono permesse.</solution-note>"
 
 #. Tribulation
 msgctxt "medal 272"
@@ -2136,6 +2294,10 @@ msgid ""
 "over 100 playcount on, and play that difficulty in a converted gamemode "
 "(e.g. a standard map on taiko), it will count.</solution-note>"
 msgstr ""
+"Passa una mappa su cui hai 100+ tentativi che non hai ancora passato.\n"
+"<solution-note>Per colpa di un bug, se giochi una mappa dove hai 100 o più "
+"tentativi in una modalità convertita (ex. mappa di Standard su Taiko), "
+"riceverai la medaglia ugualmente.</solution-note>"
 
 #. Right On Time
 msgctxt "medal 273"
@@ -2146,6 +2308,11 @@ msgid ""
 "XX:59, and the play must be submitted within the first minute of the hour "
 "(XX:00).</solution-note>"
 msgstr ""
+"Invia una partita su <i>Kola Kid - timer</i> nel primo minuto di ogni ora ("
+"ex. 5:00pm, 6:00pm).\n"
+"<solution-note advice>Una partita con DT deve essere iniziata nella prima "
+"metà del minuto XX:59, e la partita deve essere inviata nel primo minuto "
+"dell'ora (XX:00).</solution-note>"
 
 #. Replica
 msgctxt "medal 274"
@@ -2155,6 +2322,11 @@ msgid ""
 "<solution-note>Plays must be on the same mapset and in the same gamemode, "
 "and this can only be done on the beatmaps specified.</solution-note>"
 msgstr ""
+"Ottieni due punteggi con la stessa precisione su due difficoltà diverse di "
+"<i>Zekk - Duplication</i>.\n"
+"<solution-note>I punteggi devono essere sullo stesso mapset e nella stessa "
+"modalità di gioco, e puoi solo farlo usando la beatmap in elenco.</solution-"
+"note>"
 
 #. All Good
 msgctxt "medal 275"
@@ -2165,6 +2337,11 @@ msgid ""
 "to use mods, you <b>must</b> use the same mods on both scores.</solution-"
 "note>"
 msgstr ""
+"Fai due partite su una difficoltà di <i>Carpool Tunnel - Better Now</i> dove "
+"il secondo score ha precisione più alta del primo o è un'SS.\n"
+"<solution-note advice>Mod di riduzione di difficoltà sono permesse. Se "
+"decidi di usare mod, <b>devi</b> usare le stesse mod in entrambe le partite"
+".</solution-note>"
 
 #. Dead Center
 msgctxt "medal 276"
@@ -2172,6 +2349,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
 "equal amount of circles and sliders."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa che sia <star-rating>3+</star-rating> ("
+"mod incluse) e abbia lo stesso numero di cerchi e di slider."
 
 #. In Memoriam
 msgctxt "medal 277"
@@ -2179,6 +2358,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa che sia <star-rating>4+</star-rating> ("
+"mod incluse), usando le mod elencate."
 
 #. Sanguine
 msgctxt "medal 278"
@@ -2186,26 +2367,29 @@ msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod below."
 msgstr ""
+"Passa il mapset di val0108 <i>Lily - Scarlet Rose</i> con 92%+ di "
+"precisione, usando le mod elencate."
 
 #. Not Again
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i> with exactly 1 miss and 99%+ accuracy."
 msgstr ""
+"Passa <i>ARForest - Regret.</i> con esattamente 1 miss e 99%+ di precisione."
 
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
-msgstr ""
+msgstr "Passa <i>Yooh - RPG [Divinity]</i> con 92%+ di precisione."
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr ""
+msgstr "Passa <i>meganeko - Feral [Veracious]</i> con 98%+ di precisione."
 
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
-msgstr ""
+msgstr "indovina"
 
 #. Deliberation
 msgctxt "medal 285"
@@ -2215,6 +2399,10 @@ msgid ""
 "<solution-note advice>Using additional mods (e.g. HTHR) is allowed.</"
 "solution-note>"
 msgstr ""
+"Ottieni PFC su una qualsiasi mappa Classificata o Amata, usando HT, che sia "
+"<star-rating>6+</star-rating> (mod incluse).\n"
+"<solution-note advice>Usare ulteriori mod (ex. HTHR) è permesso.</solution-"
+"note>"
 
 #. Lightless
 msgctxt "medal 286"
@@ -2222,6 +2410,8 @@ msgid ""
 "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the mod below.\n"
 "<solution-note>You can do this in any mode.</solution-note>"
 msgstr ""
+"Passa <i>LeaF - MEPHISTO [Extra]</i>, usando le mod elencate.\n"
+"<solution-note>Puoi farlo in qualsiasi modalità.</solution-note>"
 
 #. When You See It
 msgctxt "medal 287"
@@ -2232,6 +2422,11 @@ msgid ""
 "capital X -- that is a different person and their maps do not count for this "
 "medal.</solution-note>"
 msgstr ""
+"Passa una qualsiasi mappa con una canzone dell'artista <i>xi</i> con X7,27% "
+"di precisione (ex. 97.27%, 87.27%).\n"
+"<solution-note important>C'è anche un'artista che si chiama \"Xi\" con la X "
+"maiuscola -- è una persona diversa e le mappe con le sue canzoni non contano "
+"per questa medaglia.</solution-note>"
 
 #. Vocaloid Pack
 msgctxt "medal 288"
@@ -2239,6 +2434,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Vocaloid "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Vocaloid Pack\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Maduk Pack
 msgctxt "medal 289"
@@ -2246,6 +2443,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Maduk "
 "Pack\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Maduk Pack\". Puoi usare qualsiasi mod inclusa NF."
 
 #. Aitsuki Nakuru Pack
 msgctxt "medal 290"
@@ -2253,6 +2452,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Aitsuki "
 "Nakuru Pack\". You can use any mods including NF."
 msgstr ""
+"Ottieni un punteggio su una qualsiasi difficoltà di ogni mappa nel beatmap "
+"pack \"Aitsuki Nakuru Pack\". Puoi usare qualsiasi mod inclusa NF."
 
 #. 30,000,000 Drum Hits
 msgctxt "medal 291"
@@ -2263,6 +2464,11 @@ msgid ""
 "<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-"
 "bad.gif\">"
 msgstr ""
+"Raggiungi 30,000,000 colpi di tamburo. Il tuo profilo sul sito di osu! ti "
+"mostrerà quanti colpi di tamburo hai fatto finora.\n"
+"\n"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\""
+">"
 
 #. Catch 20,000,000 fruits
 msgctxt "medal 292"
@@ -2270,6 +2476,8 @@ msgid ""
 "Catch 20,000,000 fruits. Your profile on the osu! website will show you how "
 "many fruits you have caught so far."
 msgstr ""
+"Raccogli 20,000,000 frutti. Il tuo profilo sul sito di osu! ti mostrerà "
+"quanti frutti hai raccolto finora."
 
 #. 40,000,000 Keys
 msgctxt "medal 293"
@@ -2277,11 +2485,13 @@ msgid ""
 "Reach 40,000,000 key hits. Your profile on the osu! website will show you "
 "how many keys you have hit so far."
 msgstr ""
+"raggiungi 40,000,000 note colpite. Il tuo profilo sul sito di osu! ti "
+"mostrerà quante note hai colpito finora."
 
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
 msgid "Don't guess"
-msgstr ""
+msgstr "Non indovinare"
 
 #. Omoi Pack
 msgctxt "medal 295"
