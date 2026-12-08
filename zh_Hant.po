@@ -2085,7 +2085,7 @@ msgid "Target"
 msgstr ""
 
 #: views/home_saros.php:247
-msgid "test"
+msgid "tes2t"
 msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
