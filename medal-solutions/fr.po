@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
-"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-09 00:36+0000\n"
+"Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
 "Language: fr\n"
@@ -450,6 +450,8 @@ msgid ""
 "Reach 40,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Atteignez 40 000 Key hits. Votre profil sur le site Web de osu! vous montre "
+"votre nombre de clics jusqu'à présent."
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -457,6 +459,8 @@ msgid ""
 "Reach 400,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Atteignez 400 000 Key hits. Votre profil sur le site Web de osu! vous montre "
+"votre nombre de clics jusqu'à présent."
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -464,33 +468,35 @@ msgid ""
 "Reach 4,000,000 key hits. Your profile on the osu! website will show you how "
 "many keys you have hit so far."
 msgstr ""
+"Atteignez 4 000 000 Key hits. Votre profil sur le site Web de osu! vous "
+"montre votre nombre de clics jusqu'à présent."
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
-"Atteignez au moins le rang 50000 dans les classements pp pour n'importe quel "
-"mode de jeu."
+"Atteignez au moins le rang 50 000 dans les classements pp pour n'importe "
+"quel mode de jeu."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
 msgstr ""
-"Atteignez au moins le rang 10000 dans les classements pp pour n'importe quel "
-"mode de jeu."
+"Atteignez au moins le rang 10 000 dans les classements pp pour n'importe "
+"quel mode de jeu."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
 msgstr ""
-"Atteignez au moins le rang 5000 dans les classements pp pour n'importe quel "
+"Atteignez au moins le rang 5 000 dans les classements pp pour n'importe quel "
 "mode de jeu."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
 msgstr ""
-"Atteignez au moins le rang 1000 dans les classements pp pour n'importe quel "
+"Atteignez au moins le rang 1 000 dans les classements pp pour n'importe quel "
 "mode de jeu."
 
 #. Twin Perspectives
@@ -1255,6 +1261,14 @@ msgid ""
 "spinners must be at least 400. Only god knows why this is a requirement.</"
 "solution-note>"
 msgstr ""
+"Réalizez un pass sur n'importe quelle map classée, loved ou approuvée en "
+"utilisant FL, sans obtenir un combo de 200 ou plus.\n"
+"<solution-note advice>Les mods de difficulté réduite sont permis.</solution-"
+"note>\n"
+"<solution-note>Dans la map que vous choisissez pour ce défi, la somme du "
+"nombre de cercles, du double du nombre de sliders et du triple du nombre de "
+"spinners doit être au minimum 400. Seul Dieu sait pourquoi cette condition "
+"éxiste.</solution-note>"
 
 #. Behold No Deception
 msgctxt "medal 142"
@@ -1262,6 +1276,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Réalisez un PFC sur n'importe quelle map <star-rating>4+</star-rating> ("
+"après mods), en utilisant les mods ci-dessous."
 
 #. Up For The Challenge
 msgctxt "medal 143"
