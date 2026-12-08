@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 21:22+0000\n"
-"Last-Translator: Csaba Hegedűs <xaba.violinos@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 01:36+0000\n"
+"Last-Translator: Argyi <xaver.futo@gmail.com>\n"
 "Language-Team: Hungarian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "hu/>\n"
 "Language: hu\n"
@@ -18,7 +18,7 @@ msgstr ", +{count} egyéb"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr "(Licencszöveg nem található)"
+msgstr "(licencszöveg nem található)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
@@ -117,7 +117,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 #, fuzzy
 msgid "{medalName} · {percentage}% of users have this"
-msgstr "{medalName} · a felhasználók {percentage}%-ának van meg"
+msgstr "{medalName} · a felhasználók {percentage}%-a szerezte meg"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -423,10 +423,13 @@ msgstr ""
 "egyebekkel - most már az INEX-en!"
 
 #: views/home_saros.php:140
+#, fuzzy
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"És ezzel el is érkeztünk a jelenhez: épp a honlapunkat böngészed! Reméljük, "
+"élvezed az oldalunk – és ígérjük, még rengeteg szuper újdonság vár rád!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -483,7 +486,7 @@ msgstr "alkotó: {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "A csúcson."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:138
 msgid "Automatically Updated"
