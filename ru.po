@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 00:17+0000\n"
+"PO-Revision-Date: 2026-12-08 19:01+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -502,6 +502,8 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Вы переводчик? Привяжите свой аккаунт Weblate в настройках (см. панель "
+"навигации)! Если у вас переведено более 100 строк - вы отобразитесь здесь."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -2621,6 +2623,8 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Мы занимаемся разработкой Osekai с 2020, и каждый год мы продолжаем "
+"добавлять новые функции и тесно сотрудничать с сообществом!"
 
 #: views/home.php:24
 msgid ""
