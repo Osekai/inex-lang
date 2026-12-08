@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:36+0000\n"
+"PO-Revision-Date: 2026-12-08 01:47+0000\n"
 "Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -458,10 +458,6 @@ msgid "archiving osu! versions from 2007 to now"
 msgstr "archivage des versions osu! de 2007 à maintenant"
 
 #: views/home_saros.php:221
-#, fuzzy
-#| msgid ""
-#| "Are you a trnaslator? Link your Weblate account in the settings in the "
-#| "top right to get listed here!"
 msgid ""
 "Are you a translator? Link your Weblate account in the settings in the top "
 "right to get listed here!"
@@ -964,7 +960,7 @@ msgstr "En train de chercher vos médailles les moins préférées..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "Première obtention <0>il y a 2 ans</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
@@ -1080,7 +1076,7 @@ msgstr "J'ai eu mon premier 727pp play !"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Graphique"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
@@ -1180,7 +1176,6 @@ msgstr ""
 "site et le faire vivre !"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
-#, fuzzy
 msgid "Important"
 msgstr "Important"
 
@@ -2072,7 +2067,7 @@ msgstr "Rechercher"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr ""
+msgstr "Rechercher des badges"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
@@ -2776,7 +2771,7 @@ msgstr "Votre bio peut contenir {maxLength} caractères au plus"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Votre rendez-vous avec une médaille vous attend..."
 
 #: templates/page.php:184
 msgid "Your profile"
