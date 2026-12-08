@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 06:36+0000\n"
-"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
+"Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
 "Language: vi\n"
@@ -1452,6 +1452,11 @@ msgid ""
 "<stable-difference>In osu! stable, you only need any 3 of the 4 mods.</"
 "stable-difference>"
 msgstr ""
+"Qua bất kỳ đọ khó nào của <i>cYsmix - Moonlight Sonata</i> với độ khó <star-"
+"rating>3+</star-rating> (sau khi áp dụng mods), sử dụng 4 mods sau\n"
+"<solution-note>Có thể chơi bất kỳ mapset nào</solution-note>\n"
+"<stable-difference>Nếu chơi trên osu!stable, bạn chỉ cần dùng bất kỳ 3 trong "
+"4 mods</stable-difference>"
 
 #. Too Fast, Too Furious
 msgctxt "medal 175"
@@ -1459,6 +1464,8 @@ msgid ""
 "Pass any difficulty of <i>cYsmix - Fright March</i>, with either of the mods "
 "below. HD can be used."
 msgstr ""
+"Qua bất kỳ độ khó nào của <i>cYsmix - Fright March</i>, với 1 trong những "
+"mods sau. Được phép sử dụng HD."
 
 #. Feelin' It
 msgctxt "medal 176"
@@ -2143,7 +2150,7 @@ msgstr ""
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
-msgstr ""
+msgstr "đoán đi bro"
 
 #. Deliberation
 msgctxt "medal 285"
@@ -2219,7 +2226,7 @@ msgstr ""
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
 msgid "Don't guess"
-msgstr ""
+msgstr "khỏi đoán"
 
 #. Omoi Pack
 msgctxt "medal 295"
@@ -2340,13 +2347,19 @@ msgid ""
 "so much hotter going to locals in secret with the boys than literally "
 "cheating on her which I also did (sorry patricia)"
 msgstr ""
+"hồi đó t có hẹn hò 1 bé khoảng 2 năm nma t ko nói với ẻm là t chơi yugioh. "
+"Lén đi đấu local với bầy ae còn hứng hơn hồi t ngoại tình với nhỏ (sry "
+"patricia)"
 
 #. Drum & Bass Pack
+#, fuzzy
 msgctxt "medal 310"
 msgid ""
 "<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
 "'Comic Sans', cursive;\">:3</b>"
 msgstr ""
+"<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
+"'Comic Sans', cursive;\">:3</b>"
 
 #. Project Loved: Winter 2021
 msgctxt "medal 311"
