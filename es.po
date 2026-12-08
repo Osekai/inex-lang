@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 13:40+0000\n"
-"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 14:56+0000\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -784,7 +784,7 @@ msgstr "¿Eliminar este objetivo?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr "¿Eliminar este evento de la línea temporal?"
+msgstr "¿Eliminar este evento de la cronología?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
@@ -973,7 +973,7 @@ msgstr "concedido por primera vez {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr "Concedida por primera vez {date}"
+msgstr "Otorgada por primera vez {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -1220,7 +1220,7 @@ msgstr "Última vez procesado <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr "Clasificaciones"
+msgstr "Tabla de clasificación"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
