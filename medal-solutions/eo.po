@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 04:36+0000\n"
+"PO-Revision-Date: 2026-12-08 06:36+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/eo/>\n"
@@ -32,21 +32,28 @@ msgstr ""
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
 msgstr ""
+"Akiru almenaŭ 2,000-oblan kombinaĵon en iu ajn beatmap kun iuj ajn modiloj."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
+"Faru plenan kombinaĵon <i>en iu ajn malfacileco de Chatmonarchy - Make up! "
+"Make up!.</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Akriu poentaron en iu ajn malfacileco de ĉiu mapo en la beatmap-pakaĵo\"Video"
+" Game Pack vol. 1\". Vi povas uzi iujn ajn modilojn, inkluzive de NF."
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 1\". You can use any mods including NF."
 msgstr ""
+"Akiru poentaron en iu ajn malfacileco de ĉiu mapo en la beatmap-pakaĵo "
+"\"Video Game Pack vol. 1\". Vi povas uzi iujn ajn modilojn, inkluzive de NF."
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -55,26 +62,40 @@ msgid ""
 "\n"
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-luv-my-computer-friends.gif\">"
 msgstr ""
+"Akiru poentaron en iu ajn malfacileco de ĉiu mapo en la beatmap-pakaĵo "
+"\"Internet! Pack vol. 1\" haha. Vi povas uzi iujn ajn modilojn, inkluzive de "
+"NF.\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 1\" uwu. You can use any mods including NF."
 msgstr ""
+"Akiru poentaron en iu ajn malfacileco de ĉiu mapo en la beatmap-pakaĵo "
+"\"Anime Pack vol. 1\" uwu. Vi povas uzi iujn ajn modilojn, inkluzive de NF."
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 2\". You can use any mods including NF."
 msgstr ""
+"Akiru poentaron en iu ajn malfacileco de ĉiu mapo en la beatmap-pakaĵo "
+"\"Video Game Pack vol. 2\". Vi povas uzi iujn ajn modilojn, inkluzive de NF."
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 2\" <...<. You can use any mods including NF."
 msgstr ""
+"Akiru poentaron en iu ajn malfacileco de ĉiu mapo en la beatmap-pakaĵo "
+"\"Anime Pack vol. 2\" <...<. Vi povas uzi iujn ajn modilojn, inkluzive de NF."
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
 msgid "Catch 20,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
 msgstr ""
+"Kaptu 20,000 fruktojn. Via profilo en la retejo de osu! montros al vi, kiom "
+"da fruktoj vi kaptis ĝis nun."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -83,6 +104,11 @@ msgid ""
 "<br><br>\n"
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" width=\"250\">"
 msgstr ""
+"Akiru poentaron je iu ajn malfacileco de ĉiu mapo en la mapopakaĵo "
+"\"Video Game Pack vol. 3\". Vi povas uzi ajnajn modifilojn inkluzive de NF.\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -90,6 +116,9 @@ msgid ""
 "Get five S (or SS) ranks on different maps within 24 hours.\n"
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"Akiru kvin S (aŭ SS) rangojn en malsamaj mapoj ene de 24 horoj.\n"
+"<solution-note advice>Arĝentaj S (S+) kaj arĝentaj SS (SS+) rangoj, kiujn "
+"oni atingas uzante HD aŭ FL, ankaŭ validas.</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
@@ -97,6 +126,10 @@ msgid ""
 "Get a D rank with a score of over 100,000, then achieve an A rank or better on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Akiru D-rangon kun poentaro de pli ol 100,000, poste atingi A-rangon aŭ pli "
+"bonan sur la sama mapo ene de 24 horoj post tiu ludo.\n"
+"<solution-note advice>Malfacileco-malpliigaj modifloj estas permesitaj"
+".</solution-note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
