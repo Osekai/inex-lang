@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 13:40+0000\n"
+"PO-Revision-Date: 2026-12-08 14:05+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -440,7 +440,7 @@ msgstr "Ewentualnie, możesz mi też wysłać e-mail na archie@untone.uk"
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
 msgid "Alumni"
-msgstr "Alumni"
+msgstr "Były członek"
 
 #: views/profiles_home.php:21
 msgid ""
@@ -1640,7 +1640,7 @@ msgstr "ups, ta strona nie istnieje!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "ups, złe miejsce!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
@@ -2023,7 +2023,7 @@ msgstr "Zrzut ekranu {screenshotNumber}"
 
 #: views/home_saros.php:65
 msgid "scroll!"
-msgstr ""
+msgstr "przewiń!"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
@@ -2323,7 +2323,7 @@ msgstr "łączne pp"
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr ""
+msgstr "Tłumacze"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
