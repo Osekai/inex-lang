@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
-"Last-Translator: Tenexxt <tenexxt2009@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 21:00+0000\n"
+"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -1529,6 +1529,9 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf stworzył Osekai już w 2020 jako stornę z tabelami wyników dla medali "
+"i wszystkich trybów gry(all-mode). W 2021, z większym zespołem, wypóściliśmy "
+"pierwszą nową aplikacjęL Osekai Medals, dom wszystkich rozwiązań medali."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1716,6 +1719,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai to kolekcja aplikacji dla osu!, głównie przeznaczone dla łowców "
+"medali i graczy wszystkich trybów gry!"
 
 #: views/licences.php:80
 msgid ""
@@ -1729,6 +1734,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekaj ma całkowicie otwarty kod źródłowy, co znaczy, żę jeśli umiesz PHP, "
+"Javascript, lub podopne rzeczy, możesz wskoczyć i pomóc nam stworzyć Osekai "
+"jeszcze lepszym!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1752,7 +1760,7 @@ msgstr ""
 
 #: views/home_saros.php:52
 msgid "Our Apps!"
-msgstr ""
+msgstr "Nasze aplikacje!"
 
 #: views/home_saros.php:115
 msgid "Our Future & How to help!"
@@ -2241,6 +2249,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Nic nie szkodzi! Jeśli napotkasz jakieś błędy, możesz użyć zgłaszasz błędów "
+"w sekcji nawigacji, by nas poinformować, lub możesz zgłosić je na naszego "
+"Github'a <0>tu</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2580,6 +2591,8 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Tworzyliśmy Osekai od 2020, i dodajemy nową funkcjonalność i ściśle "
+"współpracujemy z społecznością każdego roku!"
 
 #: views/home.php:24
 msgid ""
