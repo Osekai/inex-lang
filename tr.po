@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 17:38+0000\n"
+"PO-Revision-Date: 2026-12-08 19:01+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -26,7 +26,7 @@ msgstr "(yayınlandığı günde!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# rozet} other {# rozet}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -35,7 +35,7 @@ msgstr ""
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# oyuncu} other {# oyuncu}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -58,7 +58,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# indirme} other {# indirme}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
@@ -80,7 +80,7 @@ msgstr "{hours, plural, one {# saat} other {# saat}}"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# loved map} other {# loved map}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
@@ -136,12 +136,12 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:237
 msgid "{playerCount, plural, one {# player} other {# players}}"
-msgstr ""
+msgstr "{playerCount, plural, one {# oyuncu} other {# oyuncu}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# ranked maap} other {# ranked map}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:176
 msgid ""
@@ -225,6 +225,9 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {{oldestYear} yılından beri arşivlenmiş <0>#</0> "
+"osu! sürümü} other {{oldestYear} yılından beri arşivlenmiş <0>#</0> osu! "
+"sürümü}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -244,7 +247,7 @@ msgstr "<0/> bir madalyaya yorum bıraktı"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr "<0/> Arşiv'de bir versiyona yorum bıraktı"
+msgstr "<0/> Arşiv'de bir sürüme yorum bıraktı"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
@@ -289,12 +292,11 @@ msgid "<0>#{totalGlobal}</0> Global"
 msgstr "<0>#{totalGlobal}</0> Küresel"
 
 #: views/retro_achiever.php:6
-#, fuzzy
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
-"Osu! Medal Hunters Discord sunucusunda \"Retro Achiever\" madalyası için "
+"osu! Medal Hunters Discord sunucusunda \"Retro Achiever\" madalyası için "
 "gereken her madalyanın listesi!"
 
 #: frontend/src/js/views/badges.js:101
@@ -431,7 +433,7 @@ msgstr "arşivci"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr "2007'den bugüne osu! versiyonlarının arşivi"
+msgstr "2007'den bugüne kadar olan osu! sürümlerinin arşivi"
 
 #: views/home_saros.php:193
 msgid ""
@@ -517,7 +519,7 @@ msgstr "Madalyayı bulamadık!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
 msgid "Can't find that version!"
-msgstr "Versiyonu bulamadık!"
+msgstr "Sürümü bulamadık!"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
@@ -561,7 +563,7 @@ msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
-"Osu! üzerindeki bütün rozetlerin, hangi oyuncular tarafından ne zaman elde "
+"osu! üzerindeki bütün rozetlerin, hangi oyuncular tarafından ne zaman elde "
 "edildiğine göz at!"
 
 #: views/profiles_home.php:11
@@ -577,6 +579,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Geliştirme süreçlerini konuştuğumuz <0>GitHub</0> sayfamıza göz atın ya da "
+"Discord sunucumuza <1>katılın</1>!"
 
 #: views/profiles.php:22
 msgid ""
@@ -636,7 +640,7 @@ msgstr "Topluluk Kuralları"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr "Sıkı"
+msgstr "Kompakt"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
@@ -774,7 +778,7 @@ msgstr "Değişiklikleri iptal edelim mi?"
 
 #: views/home_saros.php:118
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Uygulama geliştirmeyi bilmiyor musun?"
 
 #: views/404.php:28
 msgid ""
@@ -847,16 +851,16 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
-"Madalyalar, haritalandırma, her-mod pp ve daha fazlası genelinde interaktif "
+"Madalyalar, haritalandırma, all-mode pp ve daha fazlası genelinde interaktif "
 "oyuncu sıralamalarını keşfedin"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr "Osu! sıralamalarını keşfet"
+msgstr "osu! sıralamalarını keşfet"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr "2007'den bugüne kadar osu! versiyonlarını içeren arşivimize göz at!"
+msgstr "2007'den bugüne kadar osu! sürümlerini içeren arşivimize göz at!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -867,10 +871,12 @@ msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"osu!'daki tüm madalyalar için çözüm yollarını keşfedin, yorum bırakın ve "
+"beatmap önerilerinde bulunun; hepsi tek bir yerde!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr "Osu!'nun rozetlerine göz at"
+msgstr "osu!'nun rozetlerine göz at"
 
 #: views/home.php:37
 msgid "Explore the Medals"
@@ -894,7 +900,7 @@ msgstr "Geri bildirim iletildi!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Önce en az sayıda oyuncu"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -906,6 +912,9 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Son olarak 2024 yılında, geliştirme ve tasarım sürecinin büyük kısmını "
+"Tanza'nın üstlendiği en yeni sürüm \"Inex\"in geliştirilmesine başlandı; "
+"2026'nın sonlarına doğru ise tüm uygulamalar bu sürüme taşınmış oldu!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -964,7 +973,7 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
-"Osu! profilin ile ilgili ayrıntılı bilgi edin, geçmişinizi bir zaman "
+"osu! profilin ile ilgili ayrıntılı bilgi edin, geçmişinizi bir zaman "
 "çizelgesi üzerinde haritalandırın ve geleceğe yönelik hedefler oluşturun!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
@@ -997,18 +1006,18 @@ msgstr ""
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
-msgstr "Bizde olmayan bir versiyona mı sahipsin? Ozaman bize yolla!"
+msgstr "Bizde olmayan bir sürüme mi sahipsin? Ozaman bize yolla!"
 
 #: views/archive.php:115
 msgid "Got an old osu! version?"
-msgstr "Eski bir osu! versiyonuna mı sahipsin?"
+msgstr "Eski bir osu! sürümüne mi sahipsin?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
-"Bizde olmayan bir osu! versiyonuna mı sahipsin? Bize bir link at da bakalım. "
+"Bizde olmayan bir osu! sürümüne mi sahipsin? Bize bir link at da bakalım. "
 "Lütfen nerden olduğu hakkında olabildiği kadar bilgi dahil et!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
@@ -1035,7 +1044,7 @@ msgstr "Grup"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "sahip olan"
 
 #: views/archive.php:116
 msgid ""
@@ -1043,7 +1052,7 @@ msgid ""
 "yet, send it our way!"
 msgstr ""
 "Lütfen osu!'nun tarihini canlı tutmamıza yardım et. Eğer elinde bizde "
-"olmayan bir versiyon varsa onu bize ulaştır!"
+"olmayan bir sürüm varsa onu bize ulaştır!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
@@ -1122,6 +1131,10 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Eğer madalyalar, eski osu! sürümleri veya benzeri konularda bilgiliyseniz, "
+"Discord sunucumuz üzerinden bizimle iletişime geçmekten çekinmeyin; sitenin "
+"yürütülmesine ve varlığını sürdürmesine katkıda bulunacak her türlü yardıma "
+"her zaman kapımız açık!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1150,7 +1163,7 @@ msgstr "Osekai'ye Katıldı"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr "Osu!'ya Katıldı"
+msgstr "osu!'ya Katıldı"
 
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
@@ -1276,36 +1289,36 @@ msgstr "Bu madalyaya sahip olup olmadığını öğrenmek için oturum aç!"
 
 #: views/archive.php:120
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Bir sürüm göndermek için oturum açın"
 
 #: views/archive.php:64
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "Sürüm göndermek için oturum açın"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Filtre kullanmak için oturum açın"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Bu özelliği kullanmak için oturum açın"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Profilini görüntülemek ve düzenlemek için oturum aç"
 
 #: templates/page.php:190
 msgid "Log in with osu!"
-msgstr ""
+msgstr "osu! ile oturum aç"
 
 #: templates/page.php:187
 msgid "Log Out"
-msgstr ""
+msgstr "Oturumu Kapat"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "loved mapler"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
@@ -1323,12 +1336,11 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mapperlar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
-#, fuzzy
 msgid "Mapsets"
-msgstr "Harita Setleri"
+msgstr "Map Setleri"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
@@ -1352,7 +1364,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Madalya"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1364,7 +1376,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Madalya Adı"
 
 #: views/medals.php:237
 msgid "Medal Owners"
@@ -1380,7 +1392,7 @@ msgstr "madalyalar"
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Madalyalar"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
@@ -1412,6 +1424,11 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"Mesajında osu! kullanıcı adını belirt (istersen gizli tutabilirsin); "
+"profiline küçük bir kalp bırakacak ve seni bağış yapanlar listesine "
+"ekleyeceğim! (Fark etmem birkaç gün sürebilir, lütfen sabırlı ol ya da bana "
+"hatırlat.) - Bağış yapmanın herhangi bir ekstra özellik veya avantaj "
+"sağlamadığını, bunun sadece bir destek amacı taşıdığını lütfen unutma!"
 
 #: views/archive.php:210
 msgid "Mirrors"
@@ -1419,7 +1436,7 @@ msgstr ""
 
 #: views/home_saros.php:139 views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderatörler"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
@@ -1435,11 +1452,11 @@ msgstr "En Çok İndirilenler"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Önce en çok sayıda oyuncu"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "En Çok Görüntülenenler"
 
 #: views/home_saros.php:109
 msgid ""
@@ -1448,7 +1465,7 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
-"Mulraf, Osekai'yi 2020 yılında, madalyalar ve her-mod için bir liderlik "
+"Mulraf, Osekai'yi 2020 yılında, madalyalar ve all-mode için bir liderlik "
 "tablosu sitesi olarak oluşturdu. Ekibimize daha fazla kişinin katılması ile "
 "2021'de ilk yeni uygulamayı çıkardık: Osekai Medals, tüm madalya çözümleri "
 "için bir yuva."
@@ -1456,7 +1473,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Ad"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
@@ -1469,7 +1486,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Önce en yenileri"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
@@ -1528,7 +1545,7 @@ msgstr "Önerileri göstermeye yetecek kadar madalyan yok"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Oturum açılmadı"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
@@ -1561,11 +1578,11 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Önce en eskileri"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr "en eski versiyon"
+msgstr "en eski sürüm"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1582,7 +1599,7 @@ msgstr ""
 
 #: views/archive.php:136
 msgid "On This Day"
-msgstr ""
+msgstr "Tam Bu Günde"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
@@ -1638,7 +1655,7 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
-"Osekai; öncelikli olarak madalya avcıları ve her-mod oyuncularına yönelik, "
+"Osekai; öncelikli olarak madalya avcıları ve all-mode oyuncularına yönelik, "
 "osu! için bir uygulama koleksiyonudur!"
 
 #: views/licences.php:80
@@ -1661,7 +1678,7 @@ msgstr ""
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr "Osekai Rankings • Osu! sıralamaları için in iyi alternatif!"
+msgstr "Osekai Rankings • osu! sıralamaları için in iyi alternatif!"
 
 #: views/rankings_home.php:14
 msgid ""
@@ -1677,7 +1694,7 @@ msgstr ""
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "osu! madalya çözümleri"
 
 #: views/home_saros.php:52
 msgid "Our Apps!"
@@ -1712,7 +1729,7 @@ msgstr ""
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Performans"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
@@ -1755,6 +1772,8 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Lütfen aşırı sayıda kullanıcı spamlamayın! Eğer eklemek istediğiniz çok "
+"fazla kullanıcı varsa bize ulaşın!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
@@ -1802,7 +1821,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
-msgstr ""
+msgstr "Profil bağlantıları"
 
 #: views/404.php:48
 msgid "profiles"
@@ -1814,12 +1833,12 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "Derece"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr ""
+msgstr "ranked mapler"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
@@ -1840,11 +1859,11 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "En Nadir Madalya"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "En Nadir Madalyalar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
@@ -1906,7 +1925,7 @@ msgstr "Kaldır"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr ""
+msgstr "{time} sürede oluşturuldu / Uygulama Sürümü {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -1981,15 +2000,15 @@ msgstr ""
 
 #: views/home_saros.php:37
 msgid "scroll!"
-msgstr ""
+msgstr "kaydır!"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "ara"
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Ara"
 
 #: views/badges.php:37
 msgid "Search Badges"
@@ -1997,7 +2016,7 @@ msgstr "Rozet Ara"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "Bir kullanıcıyı ara..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
@@ -2023,23 +2042,23 @@ msgstr ""
 
 #: templates/page.php:98
 msgid "settings"
-msgstr ""
+msgstr "ayarlar"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
-msgstr ""
+msgstr "Ayarlar"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Hepsini Göster"
 
 #: frontend/src/js/layout/navbar.js:338
 msgid "Show experimental"
-msgstr ""
+msgstr "Deneysel olanları göster"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "En gurur duyduğunu sergile"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
@@ -2067,7 +2086,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "<0>{sortName}</0> üzerinden sırala"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
@@ -2079,26 +2098,26 @@ msgstr ""
 
 #: views/home_saros.php:133 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Kadro"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "standart sapmalı isabet"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "standart sapmalı seviye"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "standart sapmalı pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Standart Sapma"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2109,19 +2128,19 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
 #: views/archive.php:64
 msgid "Submit"
-msgstr ""
+msgstr "Gönder"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
-msgstr ""
+msgstr "Bir sürüm gönder"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Gönderen kişi <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "Gönderiliyor"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
@@ -2170,6 +2189,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Hiç sorun değil! Eğer herhangi bir hata ile karşılaşırsanız navigasyon "
+"çubuğundaki hata bildirme aracını kullanarak bizi bilgilendirebilir veya "
+"<0>buradan</0> Github sayfamıza rapor edebilirsiniz!"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2246,7 +2268,7 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Zaman Çizelgesi"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2255,7 +2277,7 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Toplam"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
@@ -2270,7 +2292,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "toplam pp"
 
 #: views/home_saros.php:148
 msgid "Translators"
@@ -2317,11 +2339,11 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Beğeniler"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Kullanıcı"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
@@ -2333,7 +2355,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "Kullanıcı ID'si"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
@@ -2341,11 +2363,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Kullanıcı Adı"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Kullanıcı adı veya ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2396,11 +2418,11 @@ msgstr "kullanılan tema \" {themeName} \""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr "Versiyon (ör. b20140127)"
+msgstr "Sürüm (ör. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr "arşivlenmiş versiyon"
+msgstr "arşivlenmiş sürüm"
 
 #: views/archive.php:219 views/medals.php:184
 msgid "Video"
@@ -2408,11 +2430,11 @@ msgstr "Video"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr "Osu!'daki (neredeyse) bütün rozetlere göz at"
+msgstr "osu!'daki (neredeyse) bütün rozetlere göz at"
 
 #: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
-msgstr "Osu!'da göster!"
+msgstr "osu!'da göster!"
 
 #: views/home_saros.php:183
 msgid "View on Weblate"
@@ -2420,7 +2442,7 @@ msgstr "Weblate üzerinde görüntüle"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr "Bu versiyona göz at!"
+msgstr "Bu sürüme göz at!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
@@ -2462,6 +2484,10 @@ msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Herkesin osu! verilerini, en üst sıradaki oyunculardan başlayarak yavaş bir "
+"şekilde güncelliyoruz. Buradan, sizin verilerinizin ne zaman "
+"güncelleneceğini görebilirsiniz. Yapılan değişikliklerin yansıması birkaç "
+"saat sürebilir."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
@@ -2528,16 +2554,16 @@ msgstr "Osekai Medals'a hoş geldin {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr "Osekai Madals'a hoş geldiniz!"
+msgstr "Osekai Medals'e hoş geldiniz!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Burası"
 
 #: views/archive.php:105
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Burası <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
@@ -2581,7 +2607,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Bir oyuncunun linki seni nereye götürmeli"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2637,7 +2663,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr "Henüz bir biyografi yazmadınız, eklemek için \"düzenle\"ye tıklayınız!"
+msgstr "Henüz bir biyografi yazmadınız, eklemek için \"Düzenle\"ye tıklayınız!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
@@ -2683,11 +2709,11 @@ msgstr "Profilin"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr "Osu! profiliniz"
+msgstr "osu! profilin"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr "Profil Fotoğrafınız"
+msgstr "Profil Fotoğrafın"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
