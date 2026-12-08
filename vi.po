@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-08 06:36+0000\n"
-"Last-Translator: Dương Phúc Thiện Nhân <duongphucthiennhan.8@gmail.com>\n"
+"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
 "Language: vi\n"
@@ -2283,7 +2283,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "Quốc gia không xác định"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
@@ -2327,16 +2327,16 @@ msgstr ""
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Tên người dùng hoặc ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "người dùng"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Người dùng"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
@@ -2376,15 +2376,15 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Phiên bản(ví dụ: b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "Các phiên bản được lưu trữ"
 
 #: views/archive.php:220 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
@@ -2425,11 +2425,15 @@ msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"Chúng tôi có thể sẽ liên lạc qua Discord, email hoặc cách khác nếu cần thêm "
+"thông tin hoặc có cập nhật về vấn đề này!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Chúng tôi chỉ theo dõi khoảng 80.000 người chơi, vì vậy thứ hạng ngoài "
+"#{rankCutoff} sẽ không chính xác"
 
 #: frontend/src/js/layout/navbar.js:229
 msgid ""
@@ -2487,34 +2491,32 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
-msgstr ""
+msgstr "Tài khoản Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Chào mừng bạn đã quay trở lại với Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Chào mừng bạn đã quay trở lại với Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Chào mừng đến với"
 
 #: views/archive.php:105
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Chào mừng đến với <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Chào mừng đến với Goals"
 
 #: views/home_saros.php:74
-#, fuzzy
-#| msgid "Welcome to the new Osekai!"
 msgid "Welcome to Osekai!"
-msgstr "Chào mừng bạn đến với một Osekai mới!"
+msgstr "Chào mừng bạn đến với Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2522,7 +2524,7 @@ msgstr "Chào mừng bạn đến với một Osekai mới!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Mục tiêu của bạn là gì?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2530,23 +2532,23 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Chuyện gì đã xẩy ra?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Bạn có thể thực hiện những bước nào để tái hiện lỗi? (Tùy chọn)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Vấn đề của bạn là gì?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Bạn có ý tưởng gì?"
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "Mở trang nào khi nhấn vào hồ sơ?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
@@ -2594,7 +2596,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Bạn đã có huy chương này!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
