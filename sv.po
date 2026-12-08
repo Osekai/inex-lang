@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 14:56+0000\n"
-"Last-Translator: pontus normark <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -513,7 +513,7 @@ msgstr "Beatmaps"
 
 #: frontend/src/js/layout/navbar.js:254
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "I bästa fall blir du bearbetad <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -619,11 +619,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:264
 #: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Klubb"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
@@ -935,7 +935,7 @@ msgstr ""
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Först Uppnådd Av"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
@@ -1034,15 +1034,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Graf"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Grupp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "uppnådd av"
 
 #: views/archive.php:116
 msgid ""
@@ -1159,7 +1159,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Senast beararbetad <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
@@ -1362,11 +1362,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Medalj Namn"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Medalj Ägare"
 
 #: views/404.php:45
 msgid "medals"
@@ -1417,7 +1417,7 @@ msgstr ""
 
 #: views/home_saros.php:139 views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderatorer"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
@@ -2253,7 +2253,7 @@ msgstr "total pp"
 
 #: views/home_saros.php:148
 msgid "Translators"
-msgstr ""
+msgstr "Översättare"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2300,7 +2300,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Användare"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
@@ -2320,20 +2320,20 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Användarnamn"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Användarnamn eller ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "användare"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Användare"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
@@ -2389,11 +2389,11 @@ msgstr ""
 
 #: views/archive.php:203 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Se osu! profil!"
 
 #: views/home_saros.php:183
 msgid "View on Weblate"
-msgstr ""
+msgstr "Se Weblate profil"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
