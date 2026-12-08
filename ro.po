@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-04 19:36+0000\n"
+"PO-Revision-Date: 2026-12-08 19:01+0000\n"
 "Last-Translator: Gabriel C <gabydev14@gmail.com>\n"
 "Language-Team: Romanian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ro/>\n"
@@ -242,6 +242,8 @@ msgstr ""
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
+"{userCount, plural, one {<0>#</0> utilizator} few {<0>#</0> utilizatori} "
+"other {<0>#</0> de utilizatori}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
@@ -249,6 +251,11 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Această listă conține <0>{maxAdoption}</0> din "
+"<1>#</1> utilizatori care are această medalie.} few {Această listă conține "
+"<0>{maxAdoption}</0> din <1>#</1> utilizatori care au această medalie.} "
+"other {Această listă conține <0>{maxAdoption}</0> din <1>#</1> de "
+"utilizatori care au această medalie.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
