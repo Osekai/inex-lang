@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 16:36+0000\n"
-"Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 04:36+0000\n"
+"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
 "Language: vi\n"
@@ -209,12 +209,12 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
-"{userCount, plural, other {Danh sách này chứa <0>{maxAdoption}</0> out of "
-"<1>#</1> người dùng có medal này.}}"
+"{userCount, plural, other {Danh sách này chứa <0>{maxAdoption}</0> trên tổng "
+"số <1>#</1> người dùng sở hữu huy chương này.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, other {# giờ}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
@@ -230,6 +230,8 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, other {lưu trữ <0>#</0> phiên bản osu! từ {oldestYear}"
+" đến nay}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -323,21 +325,21 @@ msgstr "Đạt được vào {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "Đạt được vào {achievedAt}"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "Thêm"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "Thêm người dùng"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "Thêm nữa"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
@@ -374,7 +376,7 @@ msgstr ""
 
 #: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
-msgstr ""
+msgstr "còn gọi là {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
@@ -435,11 +437,13 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Bạn là phiên dịch viên? Liên kết tài khoản Weblate trong phần cài đặt (trên "
+"thanh điều hướng)! Nếu bạn dịch hơn 100 chuỗi, bạn sẽ hiển thị tại đây."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Bạn có chắc muốn xóa bài viết này?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
