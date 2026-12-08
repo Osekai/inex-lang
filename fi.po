@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1327,11 +1327,11 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mappaajat"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Rytmikarttasetit"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
@@ -1351,11 +1351,11 @@ msgstr ""
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "mitali"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Mitali"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1367,7 +1367,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Mitalin nimi"
 
 #: views/medals.php:237
 msgid "Medal Owners"
@@ -1426,7 +1426,7 @@ msgstr "Moderaattorit"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Lisää tietoa"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
@@ -1434,7 +1434,7 @@ msgstr ""
 
 #: views/archive.php:124
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Ladatuimmat"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1455,7 +1455,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Nimi"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
