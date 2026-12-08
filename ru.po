@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 19:01+0000\n"
+"PO-Revision-Date: 2026-12-08 20:36+0000\n"
 "Last-Translator: Denis Titovets <den232titovets@yandex.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -2540,6 +2540,8 @@ msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Хотите помочь с переводом Osekai? Присоединитесь к нашему "
+"<0>Discord-серверу</0> и заявите о себе в канале #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
