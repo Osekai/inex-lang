@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 01:52+0000\n"
+"PO-Revision-Date: 2026-12-08 01:54+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -1138,6 +1138,11 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Jika kamu ingin memberikan dukungan finansial kepada Osekai, kamu bisa "
+"mendukung saya (Tanza) secara pribadi <0>di sini</0>! Selama 2 tahun "
+"terakhir, saya hampir sepenuhnya mengembangkan situs ini sendirian, "
+"sekaligus membiayai sebagian besar infrastrukturnya dari kantong pribadi, "
+"jadi setiap bentuk dukungan akan sangat saya hargai!"
 
 #: views/home.php:193
 msgid ""
@@ -1163,6 +1168,10 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Jika kamu sangat paham tentang Medali, versi lama osu!, atau hal-hal "
+"sejenisnya, jangan ragu untuk menghubungi kami di Discord; kami selalu "
+"mencari bantuan tambahan untuk mengelola situs ini dan menjaganya tetap "
+"berjalan!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1362,7 +1371,7 @@ msgstr "Rendah"
 
 #: views/home_saros.php:257
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Dibuat dengan ❤️ oleh tim Osekai."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
