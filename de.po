@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 12:36+0000\n"
+"PO-Revision-Date: 2026-12-08 13:40+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -1476,6 +1476,13 @@ msgid ""
 "keep in mind that donating does not come with any extra features or "
 "benefits, it's just for support!"
 msgstr ""
+"Gib in deiner Nachricht deinen osu!-Benutzernamen an (wenn du möchtest, "
+"kannst du sie auch privat senden) und ich hinterlasse dir ein kleines Herz "
+"auf deinem Profil und nehme dich in die Spenderliste auf! (Es kann ein paar "
+"Tage dauern, bis ich deine Nachricht bemerke. Hab also etwas Geduld oder "
+"erinnere mich gegebenenfalls daran) - Bitte beachte: Eine Spende bingt keine "
+"zusätzlichen Funktionen oder sonstigen Vorteile mit sich bringt. Sie dient "
+"ausschließlich der Unterstützung!"
 
 #: views/archive.php:211
 msgid "Mirrors"
@@ -1512,6 +1519,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf gründete Osekai bereits 2020 als einfache Ranglisten-Website für "
+"Medaillen und alle Spielmodi. 2021 kamen weitere Teammitglieder hinzu und "
+"wir veröffentlichten unsere erste neue App: Osekai Medals, eine zentrale "
+"Anlaufstelle für alle Medaillenlösungen."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1701,6 +1712,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai ist eine Sammlung von Apps rund um osu!, die ich hauptsächlich an "
+"Medaillenjäger und All-Mode-Spieler richtet!"
 
 #: views/licences.php:80
 msgid ""
@@ -1716,6 +1729,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai ist vollständig quelloffen (Open Source). Wenn du dich mit PHP, "
+"JavaScript oder Ähnlichem auskennst, kannst du jederzeit mithelfen, Osekai "
+"noch besser zu machen!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1739,7 +1755,7 @@ msgstr "Lösungen für osu!-Medaillen"
 
 #: views/home_saros.php:80
 msgid "Our Apps!"
-msgstr ""
+msgstr "Unsere Apps!"
 
 #: views/home_saros.php:143
 msgid "Our Future & How to help!"
@@ -2045,7 +2061,7 @@ msgstr "Screenshot {screenshotNumber}"
 
 #: views/home_saros.php:65
 msgid "scroll!"
-msgstr ""
+msgstr "Scrollen!"
 
 #: views/archive.php:57 views/medals.php:32
 msgid "search"
@@ -2236,6 +2252,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Das ist völlig in Ordnung! Solltest du auf Fehler stoßen, kannst du den "
+"Vorschläge /Fehler-Button in der Navigationsleiste nutzen oder sie direkt "
+"auf unserem GitHub <0>hier</0> melden!"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2354,7 +2373,7 @@ msgstr "Gesamt pp"
 
 #: views/home_saros.php:176
 msgid "Translators"
-msgstr ""
+msgstr "Übersetzer"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2593,6 +2612,8 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Wir entwickeln Osekai seit 2020 und arbeiten jedes Jahr daran, neue "
+"Funktionen hinzuzufügen und eng mit der Community zusammenzuarbeiten!"
 
 #: views/home.php:24
 msgid ""
