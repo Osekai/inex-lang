@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"PO-Revision-Date: 2026-12-08 17:38+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -509,7 +509,7 @@ msgstr "Hata raporu gönderildi!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr "Hatalar?"
+msgstr "Bir hata mı fark ettiniz?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
@@ -860,7 +860,7 @@ msgstr "2007'den bugüne kadar osu! versiyonlarını içeren arşivimize göz at
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Snapshots'ı keşfet"
 
 #: views/home_saros.php:61 views/home.php:36
 msgid ""
@@ -1348,7 +1348,7 @@ msgstr ""
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "belki de bulunmak istediğin yer alttakilerden biridir?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1376,7 +1376,7 @@ msgstr ""
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "madalyalar"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1557,7 +1557,7 @@ msgstr ""
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Olamaz! Aradığın şeyi galiba bulamadık!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
@@ -1590,23 +1590,23 @@ msgstr ""
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Hoppa, görünüşe göre yanlış bir kavşaktan döndük!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "hoppa, öyle bir sayfa yok!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "hoppa, yanlış yerdeyiz!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "hoppa! var olmayan bir yere geldik!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "ayy, bu sayfa mevcut değil >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
@@ -1685,7 +1685,7 @@ msgstr ""
 
 #: views/home_saros.php:52
 msgid "Our Apps!"
-msgstr ""
+msgstr "Uygulamalarımız!"
 
 #: views/home_saros.php:115
 msgid "Our Future & How to help!"
@@ -1693,7 +1693,7 @@ msgstr "Geleceğimiz ve nasıl yardım edebileceğiniz!"
 
 #: views/home_saros.php:108
 msgid "Our Past"
-msgstr ""
+msgstr "Geçmişimiz"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1810,7 +1810,7 @@ msgstr ""
 
 #: views/404.php:48
 msgid "profiles"
-msgstr ""
+msgstr "profiller"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
@@ -1831,7 +1831,7 @@ msgstr ""
 
 #: views/404.php:47
 msgid "rankings"
-msgstr ""
+msgstr "sıralamalar"
 
 #: views/rankings.php:60
 msgid "Rankings"
@@ -1997,7 +1997,7 @@ msgstr ""
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr ""
+msgstr "Rozet Ara"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
@@ -2290,7 +2290,7 @@ msgstr ""
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "eyvah, görünüşe göre kayboldun!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
@@ -2365,8 +2365,9 @@ msgid "users ranked by accuracy - total and standard deviated!"
 msgstr "isabet üzerinden sıralanmış oyuncular - toplam ve standart sapmalı!"
 
 #: views/rankings.php:49
+#, fuzzy
 msgid "users ranked by badges"
-msgstr ""
+msgstr "rozetler üzerinden sıralanan oyuncular"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
@@ -2479,6 +2480,8 @@ msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Sitemize katkıda bulunacak yeni kişiler ve hayata geçirebileceğimiz yeni "
+"fikirler arayışımız her zaman devam ediyor!"
 
 #: views/home.php:26
 msgid ""
@@ -2586,7 +2589,7 @@ msgstr ""
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "eyvah! nereye geldik?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
@@ -2609,6 +2612,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Bunu, Badges kısmında eksik olaan rozetleri eklemek veya veri doğruluğumuzu "
+"geliştirmek için kullanabilirsiniz!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
