@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 06:36+0000\n"
+"PO-Revision-Date: 2026-12-08 08:27+0000\n"
 "Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
@@ -438,6 +438,10 @@ msgid ""
 "<br><solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
+"Jouez plus de 5 000 parties dans chacun des quatres modes de jeu (Standard / "
+"Taiko / Mania / Catch the Beat).\n"
+"<br><solution-note>Votre profil sur le site Web de osu! vous montre votre "
+"nombre de parties jusqu'à présent.</solution-note>"
 
 #. 40,000 Keys
 msgctxt "medal 46"
