@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 02:14+0000\n"
+"PO-Revision-Date: 2026-12-08 02:55+0000\n"
 "Last-Translator: Rafi Kurnia Widjaya <rafikurniaw@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/id/>\n"
@@ -509,7 +509,7 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Selesaikan map ranked <star-rating>1</star-rating> apa pun (setelah "
+"Selesaikan Ranked map apa pun dengan <star-rating>1</star-rating> (setelah "
 "modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Constellation Prize
@@ -527,6 +527,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan Ranked map apa pun dengan <star-rating>3</star-rating> (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -534,6 +536,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan Ranked map apa pun dengan <star-rating>4</star-rating> (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -541,6 +545,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan Ranked map apa pun dengan <star-rating>5</star-rating> (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -548,6 +554,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan Ranked map apa pun dengan <star-rating>6</star-rating> (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -555,6 +563,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan Ranked map apa pun dengan <star-rating>7</star-rating> (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Absolution
 msgctxt "medal 62"
@@ -562,6 +572,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan Ranked map apa pun dengan <star-rating>8</star-rating> (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Totality
 msgctxt "medal 63"
@@ -569,6 +581,9 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>1</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -576,6 +591,9 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>2</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -583,6 +601,9 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>3</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -590,6 +611,9 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>4</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -597,6 +621,9 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>5</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -604,6 +631,9 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>6</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -611,6 +641,9 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>7</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. Aberration
 msgctxt "medal 70"
@@ -618,6 +651,9 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Mainkan Ranked map apa pun dengan <star-rating>8</star-rating> (setelah "
+"modifikasi) hingga mencapai combo penuh sempurna (PFC) tanpa menggunakan mod "
+"EZ/NF/HT."
 
 #. My First Don
 msgctxt "medal 71"
@@ -625,6 +661,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>1</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -632,6 +670,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>2</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -639,6 +679,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>3</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -646,6 +688,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>4</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -653,6 +697,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>5</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -660,6 +706,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>6</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -667,6 +715,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>7</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -674,6 +724,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Selesaikan map Ranked <star-rating>8</star-rating> apa pun (setelah "
+"modifikasi) tanpa menggunakan mod EZ/NF/HT."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -682,6 +734,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Selesaikan peta Ranked apa pun dengan peringkat <star-rating>1</star-rating> "
+"(setelah mod) tanpa menggunakan mod EZ/NF/HT.\n"
+"<solution-note advice>jangan sampai gagal</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
