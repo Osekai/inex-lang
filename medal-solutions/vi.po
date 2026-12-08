@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-07 16:36+0000\n"
-"Last-Translator: Nguyen Phan Bao Thach <SixthThe6Sense@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 04:36+0000\n"
+"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
 "Language: vi\n"
@@ -1338,16 +1338,20 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"PFC bất kỳ độ khó nào của <i>cYsmix - House With Legs</i>, xài những mod "
+"dưới đây.\n"
+"<solution-note advice>DT và NC có thể sử dụng thay thế cho nhau.</solution-"
+"note>"
 
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "Pass <i>LeaF - Evanescent</i> với độ chính xác 90%+."
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
-msgstr ""
+msgstr "Pass <i>Traktion - The Near Distant Future</i> với độ chính xác 85%+."
 
 #. Meticulous
 msgctxt "medal 157"
@@ -1355,6 +1359,8 @@ msgid ""
 "Pass any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Pass bất kì map nào có độ khó <star-rating>3+</star-rating> (sau khi sử dụng "
+"mod), sử dụng những mod dưới đây."
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1363,6 +1369,9 @@ msgid ""
 "<solution-note advice>Using other mods (e.g. HDHR) is allowed.</solution-"
 "note>"
 msgstr ""
+"PFC map bất kì có CS7.8+ (sau khi sử dụng mod), sử dụng những mod dưới đây.\n"
+"<solution-note advice>Sử dụng những mod khác (ví dụ: HDHR) đều được phép"
+".</solution-note>"
 
 #. Equilibrium
 msgctxt "medal 159"
@@ -1370,6 +1379,8 @@ msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
 msgstr ""
+"Đạt một lượt chơi trên bất kỳ map nào có số lượng điểm 300, 100 và 50 bằng "
+"nhau, với tối thiểu 15 điểm mỗi loại."
 
 #. Impeccable
 msgctxt "medal 160"
@@ -1378,6 +1389,9 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Pass bất kỳ map có độ khó <star-rating>4+</star-rating> (sau khi sử dụng mod)"
+", sử dụng những mod dưới đây.\n"
+"<solution-note advice>DT và NC có thể sử dụng thay cho nhau.</solution-note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1389,11 +1403,17 @@ msgid ""
 "requirement; check Bathbot / osu!api or the map's .osu file to find the "
 "\"AR\" of the map you are trying to play.</solution-note>"
 msgstr ""
+"Đạt 1337 combo trên bất kỳ map nào có độ khó ít nhất 3.5*, AR8, và OD8 "
+"<b>TRƯỚC</b> khi sử dụng mod, và có ít nhất 1500 combo tối đa.\n"
+"\n"
+"<solution-note>Nếu bạn chơi taiko hoặc mania, AR của map vẫn là yêu cầu bắt "
+"buộc; kiểm tra Bathbot / osu!api hoặc tệp .osu của map để tìm \"AR\" của map "
+"bạn đang chơi.</solution-note>"
 
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Đạt 50 lần 50 điểm trên bất kỳ map nào."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1403,21 +1423,25 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"PFC bất kỳ độ khó nào của <i>cYsmix - Classic Pursuit</i> có độ khó <star-"
+"rating>2.5+</star-rating> (sau khi sử dụng mod), sử dụng cả 2 mod dưới đây.\n"
+"<solution-note>DT và NC đều có thể thay thế cho nhau, và sử dụng những mod "
+"khác cùng với DT/NC (ví dụ: HDSDDT, SDNCHR) đều được phép.</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
-msgstr ""
+msgstr "Đạt 151 combo tối đa và độ chính xác 95%+ trên <i>S3RL - Pika Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
-msgstr ""
+msgstr "PFC map <star-rating>4+</star-rating> bất kỳ, sử dụng các mod dưới đây."
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
-msgstr ""
+msgstr "Pass <i>Helblinde - The Solace of Oblivion</i> với độ chính xác 70%+."
 
 #. The Firmament Moves
 msgctxt "medal 174"
