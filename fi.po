@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:07+0000\n"
+"PO-Revision-Date: 2026-12-09 21:24+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -827,10 +827,8 @@ msgstr ""
 "ja palaa takaisin oikealle polulle."
 
 #: views/home_saros.php:206
-#, fuzzy
-#| msgid "Moderators"
 msgid "Donators"
-msgstr "Moderaattorit"
+msgstr "Lahjoittajat"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -1103,7 +1101,7 @@ msgstr "Korkea"
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "kotisivu"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
