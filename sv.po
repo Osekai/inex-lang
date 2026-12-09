@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:58+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-09 21:07+0000\n"
+"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -729,7 +729,7 @@ msgstr "Kärnlagget i Osekai"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Kunde inte ladda den här versionen, försök igen om en stund!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
