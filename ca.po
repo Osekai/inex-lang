@@ -441,7 +441,7 @@ msgstr "Hi ha res més que hàgim de saber? (opcional)"
 msgid "archive"
 msgstr "arxiu"
 
-#: views/archive.php:68
+#: views/archive.php:73
 msgid "Archive Home"
 msgstr "Inici de l'arxiu"
 
@@ -462,7 +462,7 @@ msgstr "arxivador desconegut"
 msgid "archivers"
 msgstr "arxivadors"
 
-#: views/archive.php:15
+#: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
 msgstr "arxivant versions d'osu! des del 2007 fins ara"
 
@@ -497,7 +497,7 @@ msgstr "En la part superior."
 msgid "Automatically Updated"
 msgstr "Actualitzat automàticament"
 
-#: views/archive.php:155 views/medals.php:124
+#: views/archive.php:153 views/medals.php:124
 msgid "Back"
 msgstr "Enrere"
 
@@ -535,11 +535,11 @@ msgstr "URL del mapa"
 msgid "Beatmaps"
 msgstr "Mapes"
 
-#: frontend/src/js/layout/navbar.js:254
+#: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
 msgstr "En el millor dels casos, les teves dades es processaran <0/>"
 
-#: views/archive.php:59 views/archive.php:118
+#: views/archive.php:64 views/archive.php:116
 #, fuzzy
 #| msgid "oldest version"
 msgid "Browse versions"
@@ -582,7 +582,7 @@ msgstr "Cancel·lar"
 msgid "Category"
 msgstr "Categoria"
 
-#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
 msgid "Change"
 msgstr "Canviar"
 
@@ -594,7 +594,7 @@ msgstr "Canviar la medalla preferida"
 msgid "Change theme"
 msgstr "Canviar tema"
 
-#: views/archive.php:213
+#: views/archive.php:211
 msgid "Changelog"
 msgstr "Registre de canvis"
 
@@ -653,7 +653,7 @@ msgstr "tancar"
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
+#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
 msgstr "Tancar"
 
@@ -669,7 +669,7 @@ msgstr "Columna"
 msgid "Coming Soon!"
 msgstr "Aviat!"
 
-#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Comentaris"
@@ -808,7 +808,7 @@ msgstr "Voleu esborrar aquest punt de la línia temporal?"
 msgid "Deleting"
 msgstr "Esborrant"
 
-#: views/archive.php:206
+#: views/archive.php:204
 msgid "Description"
 msgstr "Descripció"
 
@@ -1061,11 +1061,11 @@ msgstr ""
 "i farem un seguiment del teu progrés actualitzat i el marcarem com a "
 "completat un cop l'assoleixis!"
 
-#: views/archive.php:70
+#: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Tens una versió que no tenim? Envia-nos-la!"
 
-#: views/archive.php:125
+#: views/archive.php:123
 msgid "Got an old osu! version?"
 msgstr "Tens alguna versió antiga d'osu!?"
 
@@ -1107,7 +1107,7 @@ msgstr "Grup"
 msgid "held by"
 msgstr "en mans de"
 
-#: views/archive.php:126
+#: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1224,15 +1224,15 @@ msgstr "Es va unir a Osekai"
 msgid "Joined osu!"
 msgstr "Es va unir a osu!"
 
-#: frontend/src/js/layout/navbar.js:294
+#: frontend/src/js/layout/navbar.js:292
 msgid "Language"
 msgstr "Llengua"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
 msgstr "Processat per última vegada"
 
-#: frontend/src/js/layout/navbar.js:261
+#: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
 msgstr "Processat per última vegada <0/>"
 
@@ -1297,15 +1297,15 @@ msgstr "Nivell"
 msgid "Licences"
 msgstr "Llicències"
 
-#: frontend/src/js/layout/navbar.js:141
+#: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
 msgstr "Enllaça-ho per rebre crèdit per les teves traduccions"
 
-#: frontend/src/js/layout/navbar.js:142
+#: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
 msgstr "Enllaçar Weblate"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
 msgstr "Enllaçat a {username}"
 
@@ -1317,7 +1317,7 @@ msgstr "Carregar-ne més"
 msgid "load more?"
 msgstr "carregar-ne més?"
 
-#: views/archive.php:196 views/medals.php:263
+#: views/archive.php:194 views/medals.php:263
 msgid "loading"
 msgstr "carregant"
 
@@ -1349,13 +1349,13 @@ msgstr "Inicia sessió per obtenir recomanacions de medalles!"
 msgid "Log in to see if you have this medal!"
 msgstr "Inicia sessió per veure si tens aquesta medalla!"
 
-#: views/archive.php:72
+#: views/archive.php:77
 #, fuzzy
 #| msgid "Log in to submit versions"
 msgid "Log in to submit"
 msgstr "Inicia sessió per enviar versions"
 
-#: views/archive.php:130
+#: views/archive.php:128
 msgid "Log in to submit a version"
 msgstr "Inicia sessió per enviar una versió"
 
@@ -1494,7 +1494,7 @@ msgstr ""
 "compte que fer una donació no comporta cap funció ni avantatge addicional, "
 "és només una manera de donar suport!"
 
-#: views/archive.php:222
+#: views/archive.php:220
 msgid "Mirrors"
 msgstr "Miralls"
 
@@ -1510,7 +1510,7 @@ msgstr "Més informació"
 msgid "Most common first"
 msgstr "Més comú primer"
 
-#: views/archive.php:134
+#: views/archive.php:132
 msgid "Most Downloaded"
 msgstr "Més descarregat"
 
@@ -1659,7 +1659,7 @@ msgstr "en {title} en Archive"
 msgid "on {titlePossessive} profile"
 msgstr "al perfil de {title}"
 
-#: views/archive.php:146
+#: views/archive.php:144
 msgid "On This Day"
 msgstr "En aquest dia"
 
@@ -1753,7 +1753,7 @@ msgstr ""
 "Osekai Rankings és un lloc on trobar classificacions alternatives per a "
 "medalles d'osu!, mapes classificats i molt més!"
 
-#: views/archive.php:18
+#: views/archive.php:31
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}, llançada el {date}"
 
@@ -1963,7 +1963,7 @@ msgstr "Aconseguir la posició <0>#{value}</0> en la clasificació global"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Aconseguir el nivell <0>{value}</0>"
 
-#: views/archive.php:141
+#: views/archive.php:139
 msgid "Recently Added"
 msgstr "Afegit recentment"
 
@@ -2071,7 +2071,7 @@ msgstr "Captura de pantalla {screenshotNumber}"
 msgid "scroll!"
 msgstr "desplaça't!"
 
-#: views/archive.php:65 views/medals.php:32
+#: views/archive.php:70 views/medals.php:32
 msgid "search"
 msgstr "cerca"
 
@@ -2123,7 +2123,7 @@ msgstr "Configuració"
 msgid "Show All"
 msgstr "Mostrar totes"
 
-#: frontend/src/js/layout/navbar.js:342
+#: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
 msgstr "Mostrar experimental"
 
@@ -2196,11 +2196,11 @@ msgstr "Iniciada <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
 msgstr "Enviar"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
 msgstr "Enviar una versió"
 
@@ -2410,7 +2410,7 @@ msgstr "País desconegut"
 msgid "Unknown User"
 msgstr "Usuari desconegut"
 
-#: frontend/src/js/layout/navbar.js:150
+#: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
 msgstr "Desvincular"
 
@@ -2503,7 +2503,7 @@ msgstr "Versió (p. ex. b20140127)"
 msgid "versions archived"
 msgstr "versios arxivades"
 
-#: views/archive.php:231 views/medals.php:184
+#: views/archive.php:229 views/medals.php:184
 msgid "Video"
 msgstr "Vídeo"
 
@@ -2511,7 +2511,7 @@ msgstr "Vídeo"
 msgid "view (almost) all of osu!'s badges"
 msgstr "veure (gairebé) totes les insígnies d'osu!"
 
-#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Veure en osu!"
 
@@ -2569,7 +2569,7 @@ msgstr ""
 "Només fem un seguiment d'uns 80 000 jugadors, així que les posicions "
 "superiors a #{rankCutoff} no són precises"
 
-#: frontend/src/js/layout/navbar.js:229
+#: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2634,7 +2634,7 @@ msgstr ""
 "Hem estat treballant en la reescriptura de tot el lloc web des de zero, i "
 "aquesta nova versió inclou Medals, Rankings i Badges!"
 
-#: frontend/src/js/layout/navbar.js:118
+#: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
 msgstr "Compte de Weblate"
 
@@ -2651,7 +2651,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Et donem la benvinguda a"
 
-#: views/archive.php:114
+#: views/archive.php:112
 msgid "Welcome to <0/>"
 msgstr "Et donem la benvinguda a <0/>"
 
@@ -2711,7 +2711,7 @@ msgstr "on has acabat?"
 msgid "where've you gotten yourself to?"
 msgstr "on t'has ficat?"
 
-#: frontend/src/js/layout/navbar.js:257
+#: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
 msgstr "En el pitjor dels casos, se't processarà <0/>"
 
@@ -2767,11 +2767,11 @@ msgstr "Has d'iniciar sessió per veure aquesta classificació!"
 msgid "you seem to be lost!"
 msgstr "sembla que t'has perdut!"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
 msgstr "Estàs en la posició #{position} a la cua."
 
-#: frontend/src/js/layout/navbar.js:222
+#: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
 msgstr "No ets a la cua."
 

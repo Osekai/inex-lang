@@ -428,7 +428,7 @@ msgstr "その他の情報（任意）"
 msgid "archive"
 msgstr "アーカイブ"
 
-#: views/archive.php:68
+#: views/archive.php:73
 msgid "Archive Home"
 msgstr "Archiveのホーム"
 
@@ -449,7 +449,7 @@ msgstr "不明なアーカイブ者"
 msgid "archivers"
 msgstr "アーカイブ者"
 
-#: views/archive.php:15
+#: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
 msgstr "2007年から現在までのosu!のバージョンをアーカイブしています"
 
@@ -483,7 +483,7 @@ msgstr "最高ランク"
 msgid "Automatically Updated"
 msgstr "自動更新対応"
 
-#: views/archive.php:155 views/medals.php:124
+#: views/archive.php:153 views/medals.php:124
 msgid "Back"
 msgstr "戻る"
 
@@ -521,11 +521,11 @@ msgstr "ビートマップのURL"
 msgid "Beatmaps"
 msgstr "ビートマップ"
 
-#: frontend/src/js/layout/navbar.js:254
+#: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
 msgstr "問題がなければ<0/>に更新されます"
 
-#: views/archive.php:59 views/archive.php:118
+#: views/archive.php:64 views/archive.php:116
 #, fuzzy
 #| msgid "oldest version"
 msgid "Browse versions"
@@ -568,7 +568,7 @@ msgstr "キャンセル"
 msgid "Category"
 msgstr "カテゴリー順"
 
-#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
 msgid "Change"
 msgstr "変更"
 
@@ -580,7 +580,7 @@ msgstr "お気に入りのメダルを変更する"
 msgid "Change theme"
 msgstr "テーマを変更する"
 
-#: views/archive.php:213
+#: views/archive.php:211
 msgid "Changelog"
 msgstr "変更履歴"
 
@@ -637,7 +637,7 @@ msgstr "閉じる"
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
+#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
 msgstr "閉じる"
 
@@ -653,7 +653,7 @@ msgstr "項目"
 msgid "Coming Soon!"
 msgstr "近日公開！"
 
-#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "コメント"
@@ -792,7 +792,7 @@ msgstr "このタイムラインポイントを削除しますか？"
 msgid "Deleting"
 msgstr "削除中"
 
-#: views/archive.php:206
+#: views/archive.php:204
 msgid "Description"
 msgstr "概要"
 
@@ -1036,11 +1036,11 @@ msgstr ""
 "ジ、ランキング順位などから目標の種類を選び、目標値を設定してください。進捗は"
 "自動的に更新され、目標に到達すると達成済みになります！"
 
-#: views/archive.php:70
+#: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
 msgstr "未収録のバージョンをお持ちですか？ぜひご提供ください！"
 
-#: views/archive.php:125
+#: views/archive.php:123
 msgid "Got an old osu! version?"
 msgstr "古いバージョンのosu!をお持ちですか？"
 
@@ -1080,7 +1080,7 @@ msgstr "グループ"
 msgid "held by"
 msgstr "獲得率"
 
-#: views/archive.php:126
+#: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1194,15 +1194,15 @@ msgstr "Osekai登録日"
 msgid "Joined osu!"
 msgstr "osu!登録日"
 
-#: frontend/src/js/layout/navbar.js:294
+#: frontend/src/js/layout/navbar.js:292
 msgid "Language"
 msgstr "言語"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
 msgstr "最終更新"
 
-#: frontend/src/js/layout/navbar.js:261
+#: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
 msgstr "最終更新：<0/>"
 
@@ -1263,15 +1263,15 @@ msgstr "レベル"
 msgid "Licences"
 msgstr "ライセンス"
 
-#: frontend/src/js/layout/navbar.js:141
+#: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
 msgstr "翻訳者としてクレジットされるためには、アカウントを連携してください"
 
-#: frontend/src/js/layout/navbar.js:142
+#: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
 msgstr "Weblateアカウントと連携する"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
 msgstr "{username}と連携済み"
 
@@ -1283,7 +1283,7 @@ msgstr "さらに表示"
 msgid "load more?"
 msgstr "さらに表示しますか？"
 
-#: views/archive.php:196 views/medals.php:263
+#: views/archive.php:194 views/medals.php:263
 msgid "loading"
 msgstr "読み込み中"
 
@@ -1315,13 +1315,13 @@ msgstr "ログインしてあなたにおすすめのメダルを見つけまし
 msgid "Log in to see if you have this medal!"
 msgstr "ログインして、このメダルを持っているか確認しましょう！"
 
-#: views/archive.php:72
+#: views/archive.php:77
 #, fuzzy
 #| msgid "Log in to submit versions"
 msgid "Log in to submit"
 msgstr "ログインするとバージョンを送信できます"
 
-#: views/archive.php:130
+#: views/archive.php:128
 msgid "Log in to submit a version"
 msgstr "ログインするとバージョンを提供できます"
 
@@ -1460,7 +1460,7 @@ msgstr ""
 "に直接ご連絡ください。）なお、支援によって追加機能や特典が得られるわけではあ"
 "りません。あくまでOsekaiを応援するためのものです！"
 
-#: views/archive.php:222
+#: views/archive.php:220
 msgid "Mirrors"
 msgstr "ミラー"
 
@@ -1476,7 +1476,7 @@ msgstr "詳細情報"
 msgid "Most common first"
 msgstr "レア度の低い順"
 
-#: views/archive.php:134
+#: views/archive.php:132
 msgid "Most Downloaded"
 msgstr "ダウンロード数上位"
 
@@ -1626,7 +1626,7 @@ msgstr "アーカイブの{title}にて"
 msgid "on {titlePossessive} profile"
 msgstr "{title}のプロフィールにて"
 
-#: views/archive.php:146
+#: views/archive.php:144
 msgid "On This Day"
 msgstr "今日は何の日？"
 
@@ -1716,7 +1716,7 @@ msgid ""
 msgstr ""
 "Osekaiランキングではメダル数やrankedマップ数などのランキングが確認できます！"
 
-#: views/archive.php:18
+#: views/archive.php:31
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}、{date}リリース"
 
@@ -1923,7 +1923,7 @@ msgstr "世界ランキング<0>#{value}</0>に到達"
 msgid "Reach Level <0>{value}</0>"
 msgstr "レベル<0>{value}</0>に到達"
 
-#: views/archive.php:141
+#: views/archive.php:139
 msgid "Recently Added"
 msgstr "最近追加されたバージョン"
 
@@ -2031,7 +2031,7 @@ msgstr "スクリーンショット{screenshotNumber}"
 msgid "scroll!"
 msgstr "スクロールしてください！"
 
-#: views/archive.php:65 views/medals.php:32
+#: views/archive.php:70 views/medals.php:32
 msgid "search"
 msgstr "検索"
 
@@ -2083,7 +2083,7 @@ msgstr "設定"
 msgid "Show All"
 msgstr "すべて表示"
 
-#: frontend/src/js/layout/navbar.js:342
+#: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
 msgstr "翻訳中の言語を表示"
 
@@ -2156,11 +2156,11 @@ msgstr "設定日：<0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
 msgstr "送信"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
 msgstr "バージョンを提供"
 
@@ -2368,7 +2368,7 @@ msgstr "不明な国"
 msgid "Unknown User"
 msgstr "不明なユーザー"
 
-#: frontend/src/js/layout/navbar.js:150
+#: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
 msgstr "リンク解除"
 
@@ -2461,7 +2461,7 @@ msgstr "バージョン（例：b20140127）"
 msgid "versions archived"
 msgstr "アーカイブ済みバージョン数"
 
-#: views/archive.php:231 views/medals.php:184
+#: views/archive.php:229 views/medals.php:184
 msgid "Video"
 msgstr "ビデオ"
 
@@ -2469,7 +2469,7 @@ msgstr "ビデオ"
 msgid "view (almost) all of osu!'s badges"
 msgstr "osu!の（ほぼ）すべてのバッジを見る"
 
-#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "osu!上で見る"
 
@@ -2524,7 +2524,7 @@ msgstr ""
 "追跡対象のプレイヤー数は約8万人に限られるため、{rankCutoff}位より下の順位は正"
 "確ではありません"
 
-#: frontend/src/js/layout/navbar.js:229
+#: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2586,7 +2586,7 @@ msgstr ""
 "サイト全体をリニューアルし、現バージョンでは現在メダル、ランキング、バッジに"
 "対応しています！"
 
-#: frontend/src/js/layout/navbar.js:118
+#: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
 msgstr "Weblateアカウント"
 
@@ -2603,7 +2603,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "ようこそ"
 
-#: views/archive.php:114
+#: views/archive.php:112
 msgid "Welcome to <0/>"
 msgstr "<0/>へようこそ"
 
@@ -2663,7 +2663,7 @@ msgstr "おや、ここはどこでしょう？"
 msgid "where've you gotten yourself to?"
 msgstr "おっと、どこに迷い込んだのでしょう？"
 
-#: frontend/src/js/layout/navbar.js:257
+#: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
 msgstr "最も遅い場合<0/>に更新されます"
 
@@ -2718,11 +2718,11 @@ msgstr "このランキングを見るには、ログインが必要です！"
 msgid "you seem to be lost!"
 msgstr "どうやら道に迷ってしまったようです！"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
 msgstr "あなたはキューの#{position}番目です。"
 
-#: frontend/src/js/layout/navbar.js:222
+#: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
 msgstr "キューに登録されていません。"
 

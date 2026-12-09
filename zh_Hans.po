@@ -427,7 +427,7 @@ msgstr "我们还应该知道什么？（可选）"
 msgid "archive"
 msgstr "存档"
 
-#: views/archive.php:68
+#: views/archive.php:73
 msgid "Archive Home"
 msgstr "存档首页"
 
@@ -448,7 +448,7 @@ msgstr "未知存档者"
 msgid "archivers"
 msgstr "存档者"
 
-#: views/archive.php:15
+#: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
 msgstr "保存从 2007 年至今的 osu! 版本"
 
@@ -482,7 +482,7 @@ msgstr "你已登上巅峰。"
 msgid "Automatically Updated"
 msgstr "自动更新"
 
-#: views/archive.php:155 views/medals.php:124
+#: views/archive.php:153 views/medals.php:124
 msgid "Back"
 msgstr "返回"
 
@@ -520,11 +520,11 @@ msgstr "谱面 URL"
 msgid "Beatmaps"
 msgstr "谱面"
 
-#: frontend/src/js/layout/navbar.js:254
+#: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
 msgstr "最好的情况下，处理将在<0/>"
 
-#: views/archive.php:59 views/archive.php:118
+#: views/archive.php:64 views/archive.php:116
 #, fuzzy
 #| msgid "oldest version"
 msgid "Browse versions"
@@ -567,7 +567,7 @@ msgstr "取消"
 msgid "Category"
 msgstr "分类"
 
-#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
 msgid "Change"
 msgstr "更改"
 
@@ -579,7 +579,7 @@ msgstr "更改最喜欢的成就"
 msgid "Change theme"
 msgstr "更改主题"
 
-#: views/archive.php:213
+#: views/archive.php:211
 msgid "Changelog"
 msgstr "更新日志"
 
@@ -636,7 +636,7 @@ msgstr "关闭"
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
+#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
 msgstr "关闭"
 
@@ -652,7 +652,7 @@ msgstr "列"
 msgid "Coming Soon!"
 msgstr "即将推出！"
 
-#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "评论"
@@ -791,7 +791,7 @@ msgstr "删除该时间线节点？"
 msgid "Deleting"
 msgstr "正在删除"
 
-#: views/archive.php:206
+#: views/archive.php:204
 msgid "Description"
 msgstr "描述"
 
@@ -1026,11 +1026,11 @@ msgstr ""
 "个目标类型、设定目标、点击“添加”，我们就会持续更新你的进度，直到你达成目标、"
 "将其标为完成！"
 
-#: views/archive.php:70
+#: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
 msgstr "发现没存档的版本？发给我们吧！"
 
-#: views/archive.php:125
+#: views/archive.php:123
 msgid "Got an old osu! version?"
 msgstr "有 osu! 旧版本？"
 
@@ -1067,7 +1067,7 @@ msgstr "分组"
 msgid "held by"
 msgstr "持有"
 
-#: views/archive.php:126
+#: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1177,15 +1177,15 @@ msgstr "加入 Osekai 于"
 msgid "Joined osu!"
 msgstr "加入 osu! 于"
 
-#: frontend/src/js/layout/navbar.js:294
+#: frontend/src/js/layout/navbar.js:292
 msgid "Language"
 msgstr "语言"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
 msgstr "上次处理于"
 
-#: frontend/src/js/layout/navbar.js:261
+#: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
 msgstr "上次处理于 <0/>"
 
@@ -1244,15 +1244,15 @@ msgstr "等级"
 msgid "Licences"
 msgstr "许可协议"
 
-#: frontend/src/js/layout/navbar.js:141
+#: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
 msgstr "关联账户来表彰你的翻译贡献"
 
-#: frontend/src/js/layout/navbar.js:142
+#: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
 msgstr "关联 Weblate"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
 msgstr "已关联 {username}"
 
@@ -1264,7 +1264,7 @@ msgstr "加载更多"
 msgid "load more?"
 msgstr "加载更多？"
 
-#: views/archive.php:196 views/medals.php:263
+#: views/archive.php:194 views/medals.php:263
 msgid "loading"
 msgstr "加载中"
 
@@ -1296,13 +1296,13 @@ msgstr "登录以获得成就推荐！"
 msgid "Log in to see if you have this medal!"
 msgstr "登录以查看你有没有该成就！"
 
-#: views/archive.php:72
+#: views/archive.php:77
 #, fuzzy
 #| msgid "Log in to submit versions"
 msgid "Log in to submit"
 msgstr "登录以提交版本"
 
-#: views/archive.php:130
+#: views/archive.php:128
 msgid "Log in to submit a version"
 msgstr "登录以提交版本"
 
@@ -1439,7 +1439,7 @@ msgstr ""
 "点亮小红心，并将你加入捐赠者名单！（可能要几天我才会注意到，耐心一点，或者戳"
 "戳我）——但请记住，捐赠不会奖励任何附加功能或福利，只是用于支持而已！"
 
-#: views/archive.php:222
+#: views/archive.php:220
 msgid "Mirrors"
 msgstr "镜像站"
 
@@ -1455,7 +1455,7 @@ msgstr "更多信息"
 msgid "Most common first"
 msgstr "最常见的在前"
 
-#: views/archive.php:134
+#: views/archive.php:132
 msgid "Most Downloaded"
 msgstr "最多下载"
 
@@ -1603,7 +1603,7 @@ msgstr "在 {title} 存档"
 msgid "on {titlePossessive} profile"
 msgstr "在 {titlePossessive} 的个人资料中"
 
-#: views/archive.php:146
+#: views/archive.php:144
 msgid "On This Day"
 msgstr "今日存档"
 
@@ -1688,7 +1688,7 @@ msgid ""
 "ranked maps, and more!"
 msgstr "Osekai Rankings 是查找 osu! 成就、上架谱面等替代排名的最佳去处！"
 
-#: views/archive.php:18
+#: views/archive.php:31
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}，发布于 {date}"
 
@@ -1890,7 +1890,7 @@ msgstr "达到全球排名 <0>#{value}</0>"
 msgid "Reach Level <0>{value}</0>"
 msgstr "达到 <0>{value}</0> 级"
 
-#: views/archive.php:141
+#: views/archive.php:139
 msgid "Recently Added"
 msgstr "最近添加"
 
@@ -1998,7 +1998,7 @@ msgstr "截图 {screenshotNumber}"
 msgid "scroll!"
 msgstr "滚动！"
 
-#: views/archive.php:65 views/medals.php:32
+#: views/archive.php:70 views/medals.php:32
 msgid "search"
 msgstr "搜索"
 
@@ -2048,7 +2048,7 @@ msgstr "设置"
 msgid "Show All"
 msgstr "显示所有"
 
-#: frontend/src/js/layout/navbar.js:342
+#: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
 msgstr "显示实验性功能"
 
@@ -2121,11 +2121,11 @@ msgstr "开始于 <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
 msgstr "提交"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
 msgstr "提交版本"
 
@@ -2325,7 +2325,7 @@ msgstr "未知地区"
 msgid "Unknown User"
 msgstr "未知用户"
 
-#: frontend/src/js/layout/navbar.js:150
+#: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
 msgstr "取消关联"
 
@@ -2418,7 +2418,7 @@ msgstr "版本（例如：b20140127）"
 msgid "versions archived"
 msgstr "个归档版本"
 
-#: views/archive.php:231 views/medals.php:184
+#: views/archive.php:229 views/medals.php:184
 msgid "Video"
 msgstr "视频"
 
@@ -2426,7 +2426,7 @@ msgstr "视频"
 msgid "view (almost) all of osu!'s badges"
 msgstr "查看 osu! 的（几乎）所有主页徽章"
 
-#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "在 osu! 查看"
 
@@ -2477,7 +2477,7 @@ msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr "我们仅追踪约8万名玩家，因此 #{rankCutoff} 后的数据并不准确"
 
-#: frontend/src/js/layout/navbar.js:229
+#: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2531,7 +2531,7 @@ msgid ""
 msgstr ""
 "我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部分！"
 
-#: frontend/src/js/layout/navbar.js:118
+#: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
 msgstr "Weblate 账户"
 
@@ -2548,7 +2548,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "欢迎来到"
 
-#: views/archive.php:114
+#: views/archive.php:112
 msgid "Welcome to <0/>"
 msgstr "欢迎来到 <0/>"
 
@@ -2608,7 +2608,7 @@ msgstr "你到哪去了？"
 msgid "where've you gotten yourself to?"
 msgstr "前面的区域，以后再来探索吧！"
 
-#: frontend/src/js/layout/navbar.js:257
+#: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
 msgstr "最坏的情况下，处理将在<0/>"
 
@@ -2658,11 +2658,11 @@ msgstr "需要登录才能查看排行榜！"
 msgid "you seem to be lost!"
 msgstr "迷途知返！"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
 msgstr "你目前排第 {position} 位。"
 
-#: frontend/src/js/layout/navbar.js:222
+#: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
 msgstr "你不在队列里。"
 

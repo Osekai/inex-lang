@@ -439,7 +439,7 @@ msgstr "Apakah ada hal lainnya yang perlu kami ketahui? (opsional)"
 msgid "archive"
 msgstr "arsip"
 
-#: views/archive.php:68
+#: views/archive.php:73
 msgid "Archive Home"
 msgstr "Beranda Arsip"
 
@@ -460,7 +460,7 @@ msgstr "pengarsip tidak dikenal"
 msgid "archivers"
 msgstr "pengarsip"
 
-#: views/archive.php:15
+#: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
 msgstr "mengarsipkan versi-versi osu! dari 2007 hingga saat ini"
 
@@ -494,7 +494,7 @@ msgstr "Sudah di atas."
 msgid "Automatically Updated"
 msgstr "Diperbarui secara otomatis"
 
-#: views/archive.php:155 views/medals.php:124
+#: views/archive.php:153 views/medals.php:124
 msgid "Back"
 msgstr "Kembali"
 
@@ -532,11 +532,11 @@ msgstr "URL Beatmap"
 msgid "Beatmaps"
 msgstr "Beatmap"
 
-#: frontend/src/js/layout/navbar.js:254
+#: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
 msgstr "Secepat-cepatnya, data kamu akan diproses <0/>"
 
-#: views/archive.php:59 views/archive.php:118
+#: views/archive.php:64 views/archive.php:116
 #, fuzzy
 #| msgid "oldest version"
 msgid "Browse versions"
@@ -579,7 +579,7 @@ msgstr "Batal"
 msgid "Category"
 msgstr "Kategori"
 
-#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
 msgid "Change"
 msgstr "Ubah"
 
@@ -591,7 +591,7 @@ msgstr "Ubah medali favorit"
 msgid "Change theme"
 msgstr "Ubah tema"
 
-#: views/archive.php:213
+#: views/archive.php:211
 msgid "Changelog"
 msgstr "Riwayat perubahan"
 
@@ -650,7 +650,7 @@ msgstr "tutup"
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
+#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
 msgstr "Tutup"
 
@@ -666,7 +666,7 @@ msgstr "Kolom"
 msgid "Coming Soon!"
 msgstr "Segera hadir!"
 
-#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Komentar"
@@ -805,7 +805,7 @@ msgstr "Hapus titik linimasa ini?"
 msgid "Deleting"
 msgstr "Sedang menghapus"
 
-#: views/archive.php:206
+#: views/archive.php:204
 msgid "Description"
 msgstr "Deskripsi"
 
@@ -1054,11 +1054,11 @@ msgstr ""
 "jenis tujuan, tetapkan target, lalu tekan tombol tambah; kami akan terus "
 "memperbarui progresmu dan menandainya sebagai selesai saat kamu mencapainya!"
 
-#: views/archive.php:70
+#: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Punya versi yang tidak kami miliki? Kirimkan versi ini kepada kami!"
 
-#: views/archive.php:125
+#: views/archive.php:123
 msgid "Got an old osu! version?"
 msgstr "Punya osu! versi lama?"
 
@@ -1099,7 +1099,7 @@ msgstr "Grup"
 msgid "held by"
 msgstr "dipegang oleh"
 
-#: views/archive.php:126
+#: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1217,15 +1217,15 @@ msgstr "Telah bergabung Osekai"
 msgid "Joined osu!"
 msgstr "Telah bergabung osu!"
 
-#: frontend/src/js/layout/navbar.js:294
+#: frontend/src/js/layout/navbar.js:292
 msgid "Language"
 msgstr "Bahasa"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
 msgstr "Terakhir diproses"
 
-#: frontend/src/js/layout/navbar.js:261
+#: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
 msgstr "Terakhir diproses <0/>"
 
@@ -1290,15 +1290,15 @@ msgstr "Level"
 msgid "Licences"
 msgstr "Lisensi"
 
-#: frontend/src/js/layout/navbar.js:141
+#: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
 msgstr "Hubungkan untuk mendapatkan kredit atas terjemahanmu"
 
-#: frontend/src/js/layout/navbar.js:142
+#: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
 msgstr "Hubungkan Weblate"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
 msgstr "Terhubung dengan {username}"
 
@@ -1310,7 +1310,7 @@ msgstr "Muat lebih banyak"
 msgid "load more?"
 msgstr "muat lebih banyak?"
 
-#: views/archive.php:196 views/medals.php:263
+#: views/archive.php:194 views/medals.php:263
 msgid "loading"
 msgstr "memuat"
 
@@ -1342,13 +1342,13 @@ msgstr "Silakan masuk untuk mendapatkan rekomendasi medali!"
 msgid "Log in to see if you have this medal!"
 msgstr "Login untuk melihat apakah kamu memiliki medali ini!"
 
-#: views/archive.php:72
+#: views/archive.php:77
 #, fuzzy
 #| msgid "Log in to submit versions"
 msgid "Log in to submit"
 msgstr "Login untuk mengirimkan versi-versi"
 
-#: views/archive.php:130
+#: views/archive.php:128
 msgid "Log in to submit a version"
 msgstr "Login untuk mengirimkan versi"
 
@@ -1488,7 +1488,7 @@ msgstr ""
 "berdonasi tidak memberikan fitur atau keuntungan tambahan apa pun, ini "
 "semata-mata sebagai bentuk dukungan!"
 
-#: views/archive.php:222
+#: views/archive.php:220
 msgid "Mirrors"
 msgstr "Mirror"
 
@@ -1504,7 +1504,7 @@ msgstr "Info Lain"
 msgid "Most common first"
 msgstr "Paling umum terlebih dahulu"
 
-#: views/archive.php:134
+#: views/archive.php:132
 msgid "Most Downloaded"
 msgstr "Paling banyak diunduh"
 
@@ -1653,7 +1653,7 @@ msgstr "pada {title} di Arsip"
 msgid "on {titlePossessive} profile"
 msgstr "di profil {titlePossessive}"
 
-#: views/archive.php:146
+#: views/archive.php:144
 msgid "On This Day"
 msgstr "Pada hari ini"
 
@@ -1749,7 +1749,7 @@ msgstr ""
 "Osekai Rankings adalah tempat untuk menemukan berbagai papan peringkat "
 "alternatif untuk medali osu!, map ranked, dan masih banyak lagi!"
 
-#: views/archive.php:18
+#: views/archive.php:31
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}, dirilis {date}"
 
@@ -1959,7 +1959,7 @@ msgstr "Raih Peringkat <0>#{value}</0> Global"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Raih Level <0>{value}</0>"
 
-#: views/archive.php:141
+#: views/archive.php:139
 msgid "Recently Added"
 msgstr "Baru saja ditambahkan"
 
@@ -2067,7 +2067,7 @@ msgstr "Tangkapan layar {screenshotNumber}"
 msgid "scroll!"
 msgstr "gulir!"
 
-#: views/archive.php:65 views/medals.php:32
+#: views/archive.php:70 views/medals.php:32
 msgid "search"
 msgstr "cari"
 
@@ -2119,7 +2119,7 @@ msgstr "Pengaturan"
 msgid "Show All"
 msgstr "Tampilkan semua"
 
-#: frontend/src/js/layout/navbar.js:342
+#: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
 msgstr "Perlihatkan eksperimental"
 
@@ -2192,11 +2192,11 @@ msgstr "Dimulai <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
 msgstr "Kirim"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
 msgstr "Kirimkan versi"
 
@@ -2409,7 +2409,7 @@ msgstr "Negara tidak diketahui"
 msgid "Unknown User"
 msgstr "Pengguna tidak diketahui"
 
-#: frontend/src/js/layout/navbar.js:150
+#: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
 msgstr "Lepas Tautan"
 
@@ -2503,7 +2503,7 @@ msgstr "Versi (misalnya b20140127)"
 msgid "versions archived"
 msgstr "versi yang diarsip"
 
-#: views/archive.php:231 views/medals.php:184
+#: views/archive.php:229 views/medals.php:184
 msgid "Video"
 msgstr "Video"
 
@@ -2511,7 +2511,7 @@ msgstr "Video"
 msgid "view (almost) all of osu!'s badges"
 msgstr "lihat (hampir) semua lencana osu!"
 
-#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Lihat di osu!"
 
@@ -2570,7 +2570,7 @@ msgstr ""
 "Kami hanya melacak sekitar 80 ribu pemain, sehingga data untuk pemain dengan "
 "peringkat di atas {rankCutoff} akan tidak akurat"
 
-#: frontend/src/js/layout/navbar.js:229
+#: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2637,7 +2637,7 @@ msgstr ""
 "Kami sedang membangun ulang seluruh situs dari nol! Versi terbaru saat ini "
 "sudah menghadirkan fitur Medali, Peringkat, dan Lencana!"
 
-#: frontend/src/js/layout/navbar.js:118
+#: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
 msgstr "Akun Weblate"
 
@@ -2654,7 +2654,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Selamat datang di"
 
-#: views/archive.php:114
+#: views/archive.php:112
 msgid "Welcome to <0/>"
 msgstr "Selamat datang di <0/>"
 
@@ -2716,7 +2716,7 @@ msgstr "kamu nyasar kemana?"
 msgid "where've you gotten yourself to?"
 msgstr "Kamu abis dari mana aja, sih?"
 
-#: frontend/src/js/layout/navbar.js:257
+#: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
 msgstr "Selambat-lambatnya, data kamu akan diproses <0/>"
 
@@ -2772,11 +2772,11 @@ msgstr "Kamu harus login untuk melihat peringkat ini!"
 msgid "you seem to be lost!"
 msgstr "kayaknya kamu nyasar!"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
 msgstr "Kamu berada pada posisi ke-{position} di dalam antrean."
 
-#: frontend/src/js/layout/navbar.js:222
+#: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
 msgstr "Kamu tidak berada di dalam antrean."
 

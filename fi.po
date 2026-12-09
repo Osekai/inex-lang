@@ -434,7 +434,7 @@ msgstr "Muuta lisättävää? (valinnainen)"
 msgid "archive"
 msgstr "arkisto"
 
-#: views/archive.php:68
+#: views/archive.php:73
 msgid "Archive Home"
 msgstr "Archive Etusivu"
 
@@ -455,7 +455,7 @@ msgstr "tuntematon arkistoija"
 msgid "archivers"
 msgstr "arkistoijat"
 
-#: views/archive.php:15
+#: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
 msgstr "arkistoimme osu!n versioita vuodesta 2007 nykyhetkeen"
 
@@ -489,7 +489,7 @@ msgstr "Huipulla."
 msgid "Automatically Updated"
 msgstr "Automaattisesti päivitetty"
 
-#: views/archive.php:155 views/medals.php:124
+#: views/archive.php:153 views/medals.php:124
 msgid "Back"
 msgstr "Takaisin"
 
@@ -527,11 +527,11 @@ msgstr "Rytmikartan linkki"
 msgid "Beatmaps"
 msgstr "Rytmikartat"
 
-#: frontend/src/js/layout/navbar.js:254
+#: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
 msgstr "Parhaimmillaan tilisi prosessoidaan <0/>"
 
-#: views/archive.php:59 views/archive.php:118
+#: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
 msgstr ""
 
@@ -572,7 +572,7 @@ msgstr "Peruuta"
 msgid "Category"
 msgstr "Kategoria"
 
-#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
 #, fuzzy
 #| msgid "Changelog"
 msgid "Change"
@@ -586,7 +586,7 @@ msgstr "Vaihda suosikki mitalia"
 msgid "Change theme"
 msgstr "Vaihda teemaa"
 
-#: views/archive.php:213
+#: views/archive.php:211
 msgid "Changelog"
 msgstr "Muutosloki"
 
@@ -645,7 +645,7 @@ msgstr "sulje"
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
+#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
 msgstr "Sulje"
 
@@ -661,7 +661,7 @@ msgstr "Kolumni"
 msgid "Coming Soon!"
 msgstr "Tulossa pian!"
 
-#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Kommentit"
@@ -802,7 +802,7 @@ msgstr "Poistetaanko tämä aikajanapiste?"
 msgid "Deleting"
 msgstr "Poistetaan"
 
-#: views/archive.php:206
+#: views/archive.php:204
 msgid "Description"
 msgstr "Kuvaus"
 
@@ -1036,11 +1036,11 @@ msgid ""
 "get there!"
 msgstr ""
 
-#: views/archive.php:70
+#: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Onko sinulla versio, jota meillä ei ole? Lähetä se meille!"
 
-#: views/archive.php:125
+#: views/archive.php:123
 msgid "Got an old osu! version?"
 msgstr "Onko sinulla vanha osu!-versio?"
 
@@ -1076,7 +1076,7 @@ msgstr "Ryhmä"
 msgid "held by"
 msgstr ""
 
-#: views/archive.php:126
+#: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1180,15 +1180,15 @@ msgstr "Liittyi (Osekai)"
 msgid "Joined osu!"
 msgstr "Liittyi (osu!)"
 
-#: frontend/src/js/layout/navbar.js:294
+#: frontend/src/js/layout/navbar.js:292
 msgid "Language"
 msgstr "Kieli"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
 msgstr "Viimeksi prosessoitu"
 
-#: frontend/src/js/layout/navbar.js:261
+#: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
 msgstr "Viimeksi prosessoitu <0/>"
 
@@ -1247,15 +1247,15 @@ msgstr "Taso"
 msgid "Licences"
 msgstr "Lisenssit"
 
-#: frontend/src/js/layout/navbar.js:141
+#: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:142
+#: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
 msgstr "Linkitä Weblate"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
 msgstr "Linkitetty {username}:n"
 
@@ -1267,7 +1267,7 @@ msgstr ""
 msgid "load more?"
 msgstr ""
 
-#: views/archive.php:196 views/medals.php:263
+#: views/archive.php:194 views/medals.php:263
 msgid "loading"
 msgstr "ladataan"
 
@@ -1299,13 +1299,13 @@ msgstr "Kirjaudu sisään saadaksesi mitalisuosituksia!"
 msgid "Log in to see if you have this medal!"
 msgstr ""
 
-#: views/archive.php:72
+#: views/archive.php:77
 #, fuzzy
 #| msgid "Log in with osu!"
 msgid "Log in to submit"
 msgstr "Kirjaudu sisään osu!lla"
 
-#: views/archive.php:130
+#: views/archive.php:128
 msgid "Log in to submit a version"
 msgstr ""
 
@@ -1439,7 +1439,7 @@ msgid ""
 "benefits, it's just for support!"
 msgstr ""
 
-#: views/archive.php:222
+#: views/archive.php:220
 msgid "Mirrors"
 msgstr ""
 
@@ -1455,7 +1455,7 @@ msgstr "Lisää tietoa"
 msgid "Most common first"
 msgstr ""
 
-#: views/archive.php:134
+#: views/archive.php:132
 msgid "Most Downloaded"
 msgstr "Ladatuimmat"
 
@@ -1600,7 +1600,7 @@ msgstr ""
 msgid "on {titlePossessive} profile"
 msgstr "{title}:n profiilissa"
 
-#: views/archive.php:146
+#: views/archive.php:144
 msgid "On This Day"
 msgstr ""
 
@@ -1679,7 +1679,7 @@ msgid ""
 "ranked maps, and more!"
 msgstr ""
 
-#: views/archive.php:18
+#: views/archive.php:31
 msgid "osu! {version}, released {date}"
 msgstr ""
 
@@ -1885,7 +1885,7 @@ msgstr ""
 msgid "Reach Level <0>{value}</0>"
 msgstr ""
 
-#: views/archive.php:141
+#: views/archive.php:139
 msgid "Recently Added"
 msgstr ""
 
@@ -1993,7 +1993,7 @@ msgstr ""
 msgid "scroll!"
 msgstr ""
 
-#: views/archive.php:65 views/medals.php:32
+#: views/archive.php:70 views/medals.php:32
 msgid "search"
 msgstr ""
 
@@ -2043,7 +2043,7 @@ msgstr ""
 msgid "Show All"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:342
+#: frontend/src/js/layout/navbar.js:340
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2118,11 +2118,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
 msgstr ""
 
@@ -2318,7 +2318,7 @@ msgstr ""
 msgid "Unknown User"
 msgstr "Tuntematon Käyttäjä"
 
-#: frontend/src/js/layout/navbar.js:150
+#: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
 msgstr ""
 
@@ -2411,7 +2411,7 @@ msgstr ""
 msgid "versions archived"
 msgstr ""
 
-#: views/archive.php:231 views/medals.php:184
+#: views/archive.php:229 views/medals.php:184
 msgid "Video"
 msgstr ""
 
@@ -2419,7 +2419,7 @@ msgstr ""
 msgid "view (almost) all of osu!'s badges"
 msgstr "tarkastele (melkein) kaikkia osu!n merkkejä"
 
-#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr ""
 
@@ -2471,7 +2471,7 @@ msgstr ""
 "Seuraamme vain noin 80 tuhatta pelaajaa, joten sijoitukset #{rankCutoff} "
 "jälkeen eivät ole tarkkoja"
 
-#: frontend/src/js/layout/navbar.js:229
+#: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2519,7 +2519,7 @@ msgid ""
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:118
+#: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
 msgstr "Weblate-tili"
 
@@ -2536,7 +2536,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Tervetuloa:"
 
-#: views/archive.php:114
+#: views/archive.php:112
 msgid "Welcome to <0/>"
 msgstr "Tervetuloa <0/>"
 
@@ -2598,7 +2598,7 @@ msgstr "hups... tätä sivua ei ole olemassa QwQ"
 msgid "where've you gotten yourself to?"
 msgstr "miten tänne päädyit? o.o"
 
-#: frontend/src/js/layout/navbar.js:257
+#: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
 msgstr "Pahimmillaan profiilisi prosessoidaan <0/>"
 
@@ -2654,11 +2654,11 @@ msgstr "Sinun on kirjauduttava sisään nähdäksesi tämän sijoituksen!"
 msgid "you seem to be lost!"
 msgstr "o-ou... vaikutat olevan eksyksissä!"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
 msgstr "Olet #{position} jonossa."
 
-#: frontend/src/js/layout/navbar.js:222
+#: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
 msgstr "Et ole jonossa."
 

@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-09 20:00+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
-"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
-"\n"
+"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/"
+">\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -476,7 +476,7 @@ msgstr "Czy jest jeszcze coś, o czym powinniśmy wiedzieć? (opcjonalnie)"
 msgid "archive"
 msgstr "archiwum"
 
-#: views/archive.php:68
+#: views/archive.php:73
 msgid "Archive Home"
 msgstr "Strona główna archiwum"
 
@@ -497,7 +497,7 @@ msgstr "archiwizator nieznany"
 msgid "archivers"
 msgstr "archiwizatory"
 
-#: views/archive.php:15
+#: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
 msgstr "archiwizacja wersji osu! od 2007 roku do dziś"
 
@@ -532,7 +532,7 @@ msgstr "Na szczycie."
 msgid "Automatically Updated"
 msgstr "Zaktualizowane automatycznie"
 
-#: views/archive.php:155 views/medals.php:124
+#: views/archive.php:153 views/medals.php:124
 msgid "Back"
 msgstr "Powrót"
 
@@ -570,11 +570,11 @@ msgstr "URL beatmapy"
 msgid "Beatmaps"
 msgstr "Beatmapy"
 
-#: frontend/src/js/layout/navbar.js:254
+#: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
 msgstr "W najlepszym przypadku będziesz rozpatrzony <0/>"
 
-#: views/archive.php:59 views/archive.php:118
+#: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
 msgstr "Przeglądaj wersje"
 
@@ -615,7 +615,7 @@ msgstr "Anuluj"
 msgid "Category"
 msgstr "Kategoria"
 
-#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
 msgid "Change"
 msgstr "Zmiana"
 
@@ -627,7 +627,7 @@ msgstr "Zmień ulubiony medal"
 msgid "Change theme"
 msgstr "Zmień motyw"
 
-#: views/archive.php:213
+#: views/archive.php:211
 msgid "Changelog"
 msgstr "Dziennik zdarzeń"
 
@@ -686,7 +686,7 @@ msgstr "zamknij"
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
+#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
 msgstr "Zamknij"
 
@@ -702,7 +702,7 @@ msgstr "Kolumna"
 msgid "Coming Soon!"
 msgstr "Już wkrótce!"
 
-#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Komentarze"
@@ -841,7 +841,7 @@ msgstr "Czy chcesz usunąć ten punkt na osi czasu?"
 msgid "Deleting"
 msgstr "Usuwanie"
 
-#: views/archive.php:206
+#: views/archive.php:204
 msgid "Description"
 msgstr "Opis"
 
@@ -1087,11 +1087,11 @@ msgstr ""
 "bięrząco aktualizować twój postęp, a gdy osiągniesz wyznaczony cel, "
 "oznaczymy go jako zrealizowany!"
 
-#: views/archive.php:70
+#: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Masz wersję, której nie posiadamy? Prześlij nam ją!"
 
-#: views/archive.php:125
+#: views/archive.php:123
 msgid "Got an old osu! version?"
 msgstr "Posiadasz starszą wersję osu?"
 
@@ -1131,7 +1131,7 @@ msgstr "Grupa"
 msgid "held by"
 msgstr "posiadane przez"
 
-#: views/archive.php:126
+#: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1248,15 +1248,15 @@ msgstr "Dołączył/a do Osekai"
 msgid "Joined osu!"
 msgstr "Dołączył/a do osu!"
 
-#: frontend/src/js/layout/navbar.js:294
+#: frontend/src/js/layout/navbar.js:292
 msgid "Language"
 msgstr "Język"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
 msgstr "Ostatnio rozpatrzony"
 
-#: frontend/src/js/layout/navbar.js:261
+#: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
 msgstr "Ostatnio rozpatrzony <0/>"
 
@@ -1319,15 +1319,15 @@ msgstr "Poziom"
 msgid "Licences"
 msgstr "Licencje"
 
-#: frontend/src/js/layout/navbar.js:141
+#: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
 msgstr "Powiąż je, aby otrzymać przypisanie autorstwa za swoje tłumaczenia"
 
-#: frontend/src/js/layout/navbar.js:142
+#: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
 msgstr "Powiąż Weblate"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
 msgstr "Powiązano z {username}"
 
@@ -1339,7 +1339,7 @@ msgstr "Pokaż więcej"
 msgid "load more?"
 msgstr "pokaż więcej?"
 
-#: views/archive.php:196 views/medals.php:263
+#: views/archive.php:194 views/medals.php:263
 msgid "loading"
 msgstr "ładowanie"
 
@@ -1371,11 +1371,11 @@ msgstr "Zaloguj się aby otrzymać rekomendowane medale!"
 msgid "Log in to see if you have this medal!"
 msgstr "Zaloguj się, aby zobaczyć czy już masz ten medal!"
 
-#: views/archive.php:72
+#: views/archive.php:77
 msgid "Log in to submit"
 msgstr "Zaloguj się, żeby przesłać"
 
-#: views/archive.php:130
+#: views/archive.php:128
 msgid "Log in to submit a version"
 msgstr "Zaloguj się aby przesłać wersję"
 
@@ -1515,7 +1515,7 @@ msgstr ""
 "szturchnij) - Prosze weź pod uwagę, że donatowanie nie przychodzi z "
 "dodatkowymi funkcjami lub korzyśćmi, jest tylko dla wsparcia!"
 
-#: views/archive.php:222
+#: views/archive.php:220
 msgid "Mirrors"
 msgstr "Mirrory"
 
@@ -1531,7 +1531,7 @@ msgstr "Więcej informacji"
 msgid "Most common first"
 msgstr "Najpierw najczęstsze"
 
-#: views/archive.php:134
+#: views/archive.php:132
 msgid "Most Downloaded"
 msgstr "Najczęściej pobierane"
 
@@ -1679,7 +1679,7 @@ msgstr "na {title} w Archiwach"
 msgid "on {titlePossessive} profile"
 msgstr "na profilu {titlePossessive}"
 
-#: views/archive.php:146
+#: views/archive.php:144
 msgid "On This Day"
 msgstr "W tym dniu"
 
@@ -1773,7 +1773,7 @@ msgstr ""
 "Osekai Rankings to miejsce do znajdowania alternatywnych rankingów dla "
 "medali osu!, rankingowych map, i więcej!"
 
-#: views/archive.php:18
+#: views/archive.php:31
 msgid "osu! {version}, released {date}"
 msgstr "{version} osu!, wypuszczona {date}"
 
@@ -1981,7 +1981,7 @@ msgstr "Osiągnij <0>#{value}</0> rankingu globalnego"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Osiągnij poziom <0>{value}</0>"
 
-#: views/archive.php:141
+#: views/archive.php:139
 msgid "Recently Added"
 msgstr "Niedawno dodane"
 
@@ -2089,7 +2089,7 @@ msgstr "Zrzut ekranu {screenshotNumber}"
 msgid "scroll!"
 msgstr "przewiń!"
 
-#: views/archive.php:65 views/medals.php:32
+#: views/archive.php:70 views/medals.php:32
 msgid "search"
 msgstr "szukaj"
 
@@ -2141,7 +2141,7 @@ msgstr "Ustawienia"
 msgid "Show All"
 msgstr "Pokaż wszystko"
 
-#: frontend/src/js/layout/navbar.js:342
+#: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
 msgstr "Pokaż eksperymentalne"
 
@@ -2214,11 +2214,11 @@ msgstr "Zaczęto <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
 msgstr "Prześlij"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
 msgstr "Prześlij wersję"
 
@@ -2429,7 +2429,7 @@ msgstr "Nieznany kraj"
 msgid "Unknown User"
 msgstr "Nieznany gracz"
 
-#: frontend/src/js/layout/navbar.js:150
+#: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
 msgstr "Odłącz"
 
@@ -2524,7 +2524,7 @@ msgstr "Wersja (np. b20140127)"
 msgid "versions archived"
 msgstr "zachiwowanych wersji"
 
-#: views/archive.php:231 views/medals.php:184
+#: views/archive.php:229 views/medals.php:184
 msgid "Video"
 msgstr "Film"
 
@@ -2532,7 +2532,7 @@ msgstr "Film"
 msgid "view (almost) all of osu!'s badges"
 msgstr "pokarz (prawie) wszystkie odznaki w osu!"
 
-#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Wyświetl na osu!"
 
@@ -2589,7 +2589,7 @@ msgstr ""
 "Śledzimy jedynie około 80 tys. graczy, więc pozycje poniżej #{rankCutoff} "
 "nie są dokładne"
 
-#: frontend/src/js/layout/navbar.js:229
+#: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2653,7 +2653,7 @@ msgstr ""
 "Pracowaliśmy nad przepisaniem całej strony od zera. Na ten moment "
 "przepisaliśmy Medale, Rankingi i Odznaki!"
 
-#: frontend/src/js/layout/navbar.js:118
+#: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
 msgstr "Konto Weblate"
 
@@ -2670,7 +2670,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Witamy w"
 
-#: views/archive.php:114
+#: views/archive.php:112
 msgid "Welcome to <0/>"
 msgstr "Witamy w <0/>"
 
@@ -2730,7 +2730,7 @@ msgstr "Dokąd Cię poniosło?"
 msgid "where've you gotten yourself to?"
 msgstr "gdzieś ty się znalazł?"
 
-#: frontend/src/js/layout/navbar.js:257
+#: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
 msgstr "W najgorszym razie zostaniesz rozpatrony <0/>"
 
@@ -2786,11 +2786,11 @@ msgstr "Aby wyświetlić ten ranking, musisz się zalogować!"
 msgid "you seem to be lost!"
 msgstr "wydajesz się na zagubionego!"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
 msgstr "Jesteś {position} w kolejce."
 
-#: frontend/src/js/layout/navbar.js:222
+#: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
 msgstr "Nie jesteś w kolejce."
 

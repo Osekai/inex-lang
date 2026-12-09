@@ -433,7 +433,7 @@ msgstr "Andere dingen dat we zouden moeten weten? (optioneel)"
 msgid "archive"
 msgstr "archief"
 
-#: views/archive.php:68
+#: views/archive.php:73
 msgid "Archive Home"
 msgstr "Archiefmenu"
 
@@ -454,7 +454,7 @@ msgstr "archiveerder onbekend"
 msgid "archivers"
 msgstr "archiveerders"
 
-#: views/archive.php:15
+#: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
 msgstr "osu! versies van 2007 naar nu archiveren"
 
@@ -486,7 +486,7 @@ msgstr "Aan de top."
 msgid "Automatically Updated"
 msgstr "Automatisch geüpdatet"
 
-#: views/archive.php:155 views/medals.php:124
+#: views/archive.php:153 views/medals.php:124
 msgid "Back"
 msgstr "Terug"
 
@@ -524,11 +524,11 @@ msgstr "Beatmap URL"
 msgid "Beatmaps"
 msgstr "Beatmaps"
 
-#: frontend/src/js/layout/navbar.js:254
+#: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
 msgstr "In het beste geval word je geprocesseerd <0/>"
 
-#: views/archive.php:59 views/archive.php:118
+#: views/archive.php:64 views/archive.php:116
 #, fuzzy
 #| msgid "oldest version"
 msgid "Browse versions"
@@ -571,7 +571,7 @@ msgstr "Annuleer"
 msgid "Category"
 msgstr "Categorie"
 
-#: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
+#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
 #, fuzzy
 #| msgid "Changelog"
 msgid "Change"
@@ -585,7 +585,7 @@ msgstr "Verander favoriete medaille"
 msgid "Change theme"
 msgstr "Verander thema"
 
-#: views/archive.php:213
+#: views/archive.php:211
 msgid "Changelog"
 msgstr "Wijzigingslogboek"
 
@@ -642,7 +642,7 @@ msgstr "sluiten"
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:319 views/badges.php:55
+#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
 msgstr "Sluiten"
 
@@ -658,7 +658,7 @@ msgstr "Kolom"
 msgid "Coming Soon!"
 msgstr "Komt binnenkort!"
 
-#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Reacties"
@@ -799,7 +799,7 @@ msgstr "Verwijder dit tijdlijnpunt?"
 msgid "Deleting"
 msgstr "Aan het verwijderen"
 
-#: views/archive.php:206
+#: views/archive.php:204
 msgid "Description"
 msgstr "Beschrijving"
 
@@ -1043,11 +1043,11 @@ msgstr ""
 "zet een doel en klik toevoeg, en wij houden jouw voortgang geüpdatet en "
 "markeren het compleet wanneer je daar bent!"
 
-#: views/archive.php:70
+#: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Heb je een versie dat wij niet hebben? Stuur het naar ons!"
 
-#: views/archive.php:125
+#: views/archive.php:123
 msgid "Got an old osu! version?"
 msgstr "Heb je een oude osu! versie?"
 
@@ -1088,7 +1088,7 @@ msgstr "Groep"
 msgid "held by"
 msgstr "gehouden door"
 
-#: views/archive.php:126
+#: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1198,15 +1198,15 @@ msgstr "Osekai gejoint"
 msgid "Joined osu!"
 msgstr "osu! gejoint"
 
-#: frontend/src/js/layout/navbar.js:294
+#: frontend/src/js/layout/navbar.js:292
 msgid "Language"
 msgstr "Taal"
 
-#: frontend/src/js/layout/navbar.js:217
+#: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
 msgstr "Laatst geprocesseerd"
 
-#: frontend/src/js/layout/navbar.js:261
+#: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
 msgstr "Laatst geprocesseerd <0/>"
 
@@ -1271,15 +1271,15 @@ msgstr "Level"
 msgid "Licences"
 msgstr "Licenties"
 
-#: frontend/src/js/layout/navbar.js:141
+#: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:142
+#: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
 msgstr ""
 
@@ -1291,7 +1291,7 @@ msgstr "Meer Laden"
 msgid "load more?"
 msgstr "meer laden?"
 
-#: views/archive.php:196 views/medals.php:263
+#: views/archive.php:194 views/medals.php:263
 msgid "loading"
 msgstr "aan het laden"
 
@@ -1323,13 +1323,13 @@ msgstr "Log in om aanbevelingen te krijgen voor medailles!"
 msgid "Log in to see if you have this medal!"
 msgstr "Log in om te kijken of je deze medaille hebt!"
 
-#: views/archive.php:72
+#: views/archive.php:77
 #, fuzzy
 #| msgid "Log in to submit versions"
 msgid "Log in to submit"
 msgstr "Log in om versies in te sturen"
 
-#: views/archive.php:130
+#: views/archive.php:128
 msgid "Log in to submit a version"
 msgstr "Log in om een versie in te sturen"
 
@@ -1463,7 +1463,7 @@ msgid ""
 "benefits, it's just for support!"
 msgstr ""
 
-#: views/archive.php:222
+#: views/archive.php:220
 msgid "Mirrors"
 msgstr "Mirrors"
 
@@ -1479,7 +1479,7 @@ msgstr "Meer Info"
 msgid "Most common first"
 msgstr "Meest bekendste eerst"
 
-#: views/archive.php:134
+#: views/archive.php:132
 msgid "Most Downloaded"
 msgstr "Meest gedownload"
 
@@ -1624,7 +1624,7 @@ msgstr "op {title} op Archief"
 msgid "on {titlePossessive} profile"
 msgstr "op {title} profiel"
 
-#: views/archive.php:146
+#: views/archive.php:144
 msgid "On This Day"
 msgstr "Op Deze Dag"
 
@@ -1713,7 +1713,7 @@ msgstr ""
 "Osekai Rankings is een plek om alternatieve rankings voor osu! medailles, "
 "ranked maps, en meer te vinden!"
 
-#: views/archive.php:18
+#: views/archive.php:31
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}, uitgekomen {date}"
 
@@ -1919,7 +1919,7 @@ msgstr ""
 msgid "Reach Level <0>{value}</0>"
 msgstr ""
 
-#: views/archive.php:141
+#: views/archive.php:139
 msgid "Recently Added"
 msgstr ""
 
@@ -2027,7 +2027,7 @@ msgstr ""
 msgid "scroll!"
 msgstr ""
 
-#: views/archive.php:65 views/medals.php:32
+#: views/archive.php:70 views/medals.php:32
 msgid "search"
 msgstr ""
 
@@ -2077,7 +2077,7 @@ msgstr ""
 msgid "Show All"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:342
+#: frontend/src/js/layout/navbar.js:340
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"
@@ -2152,11 +2152,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
 msgstr ""
 
@@ -2352,7 +2352,7 @@ msgstr ""
 msgid "Unknown User"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:150
+#: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
 msgstr ""
 
@@ -2445,7 +2445,7 @@ msgstr ""
 msgid "versions archived"
 msgstr ""
 
-#: views/archive.php:231 views/medals.php:184
+#: views/archive.php:229 views/medals.php:184
 msgid "Video"
 msgstr ""
 
@@ -2453,7 +2453,7 @@ msgstr ""
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 
-#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr ""
 
@@ -2500,7 +2500,7 @@ msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:229
+#: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2548,7 +2548,7 @@ msgid ""
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:118
+#: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
 msgstr ""
 
@@ -2565,7 +2565,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Welkom bij"
 
-#: views/archive.php:114
+#: views/archive.php:112
 msgid "Welcome to <0/>"
 msgstr ""
 
@@ -2628,7 +2628,7 @@ msgstr ""
 msgid "where've you gotten yourself to?"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:257
+#: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
 msgstr ""
 
@@ -2678,11 +2678,11 @@ msgstr ""
 msgid "you seem to be lost!"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:222
+#: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
 msgstr ""
 
