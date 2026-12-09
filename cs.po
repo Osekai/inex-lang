@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:07+0000\n"
+"PO-Revision-Date: 2026-12-09 21:24+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -39,34 +39,43 @@ msgstr ""
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr ""
+"{count, plural, one {# hráč} few {# hráči} many {# hráče} other {# hráčů}}: "
+"{users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Získat <0>#</0> Badge} other {Získat <0>#</0> Badges}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Získej <0>#</0> SS} few {Získej <0>#</0> SS} many {"
+"Získej <0>#</0> SS} other {Získej <0>#</0> SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# den po vydání)} few {(# dny po vydání)} many {(# dne "
+"po vydání)} other {(# dnů po vydání)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# den} few {# dny} many {# dne} other {# dnů}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr ""
+"{downloads, plural, one {# stažení} few {# stažení} many {# stažení} other {#"
+" stažení}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr ""
+msgstr "{simple}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
