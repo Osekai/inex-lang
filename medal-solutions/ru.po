@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
-"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
-"Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/medal-"
-"solutions/ru/>\n"
+"PO-Revision-Date: 2026-12-09 21:24+0000\n"
+"Last-Translator: NikoN1nja <andreikorytcev683@gmail.com>\n"
+"Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -640,19 +640,14 @@ msgstr ""
 "сколько попаданий у вас на данный момент."
 
 #. 4,000,000 Keys
-#, fuzzy
-#| msgctxt "medal 48"
-#| msgid ""
-#| "Reach 4,000,000 key hits. Your profile on the osu! website will show you "
-#| "how many keys you have hit so far."
 msgctxt "medal 48"
 msgid ""
 "Reach 4,000,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Достигните 4,000,000 попаданий в osu!mania. Ваш профиль в osu! покажет, "
-"сколько попаданий у вас на данный момент."
+"Достигните 4,000,000 попаданий в osu!mania. <solution-note>Ваш профиль в "
+"osu! покажет, сколько попаданий у вас на данный момент.</solution-note>"
 
 #. I Can See The Top
 msgctxt "medal 50"
@@ -2663,12 +2658,6 @@ msgstr ""
 "карт!"
 
 #. Mappers' Guild Pack VIII
-#, fuzzy
-#| msgctxt "medal 266"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
-#| "Guild Pack VIII\". Difficulty reducing mods are not allowed for this "
-#| "pack! uwu"
 msgctxt "medal 266"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Mappers' "
@@ -2676,8 +2665,10 @@ msgid ""
 "<solution-note important>Difficulty reducing mods are not allowed for this "
 "pack! uwu</solution-note>"
 msgstr ""
-"Поставьте рекорд на любой сложности каждой карты в наборе карт \"Mappers' "
-"Guild Pack VIII\". Облегчающие моды для этого набора карт запрещены! uwu"
+"Поставьте рекорд на любой сложности каждой карты в наборе карт "
+"\"Mappers' Guild Pack VIII\".\n"
+"<solution-note important>Облегчающие моды для этого набора карт запрещены! "
+"uwu</solution-note>"
 
 #. Mappers' Guild Pack IX
 #, fuzzy
