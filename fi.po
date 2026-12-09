@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:28+0000\n"
+"PO-Revision-Date: 2026-12-09 21:07+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -2287,7 +2287,7 @@ msgstr ""
 
 #: views/home_saros.php:152
 msgid "Translators"
-msgstr ""
+msgstr "Kääntäjät"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2442,6 +2442,8 @@ msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Haluatko auttaa Osekai:n kääntämisessä? Liity <0>Discordiimme</0> ja kysy "
+"#translator-signup kanavassa!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
