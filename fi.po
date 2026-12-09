@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 19:31+0000\n"
+"PO-Revision-Date: 2026-12-09 20:28+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1081,6 +1081,8 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Auta meitä pitämään osu!n historia elossa. Jos sinulla on versio jota meillä "
+"ei vielä ole, lähetä se meille!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
