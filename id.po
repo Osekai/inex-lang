@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 06:36+0000\n"
+"PO-Revision-Date: 2026-12-09 08:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -568,7 +568,7 @@ msgstr "Kategori"
 
 #: frontend/src/js/layout/navbar.js:299 frontend/src/js/layout/navbar.js:315
 msgid "Change"
-msgstr "Perubahan"
+msgstr "Ubah"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -798,7 +798,7 @@ msgstr "Hilangkan"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr "Hapus perubahanmu?"
+msgstr "Batalkan perubahanmu?"
 
 #: views/home_saros.php:118
 msgid "Don't know how to develop?"
@@ -2393,7 +2393,7 @@ msgstr "Pengguna tidak diketahui"
 
 #: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
-msgstr "Lepaskan"
+msgstr "Lepas Tautan"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2739,8 +2739,8 @@ msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
-"Kamu memiliki perubahan yang belum tersimpan di {bannerName}, membuka banner "
-"lain akan menghilangkan perubahan tersebut."
+"Kamu memiliki perubahan yang belum disimpan di {bannerName}. Membuka banner "
+"lain akan membatalkan perubahan ini."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
