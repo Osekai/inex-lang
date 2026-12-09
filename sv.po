@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 22:01+0000\n"
+"PO-Revision-Date: 2026-12-09 23:36+0000\n"
 "Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -181,11 +181,10 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# svar} other {# svar}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# märke} other {# märken}}"
+msgstr ""
+"{restCount, plural, one {Visa # ändring till} other {Visa # ändringar till}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -1418,15 +1417,15 @@ msgstr ""
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "kanske hittar du det du söker här nedanför?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "medalj"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Medalj"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1434,15 +1433,15 @@ msgstr ""
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Medaljhistorik"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr "Medalj Namn"
+msgstr "Medaljnamn"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr "Medalj Ägare"
+msgstr "Medaljägare"
 
 #: views/404.php:45
 msgid "medals"
@@ -1463,20 +1462,20 @@ msgstr ""
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Medaljer som krävs för"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Medaljer som krävs för Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Medaljer att uppnå"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Medium"
 
 #: views/home_saros.php:231
 #, fuzzy
@@ -1521,7 +1520,7 @@ msgstr "Flest Nedladdningar"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Flest spelare först"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
@@ -1550,7 +1549,7 @@ msgstr "Äsch, glöm det"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "Nya medaljer är här!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
@@ -1563,15 +1562,15 @@ msgstr "Nästa sida"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Inga medaljer matchar din sökning"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Inga medaljer uppnådda"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Inga medaljer ännu!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
@@ -1583,32 +1582,32 @@ msgstr "Inga resultat hittades"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Inga användare hittades"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
-msgstr ""
+msgstr "Finns inga versioner här ännu!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Ingen på Osekai har fått denna medalj ännu, kolla igen senare!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Inte medlem i Osekai"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Inte tillräckligt många medaljer för att visa rekommendationer"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
@@ -1621,7 +1620,7 @@ msgstr "Notering (valfri)"
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Inget här ännu"
 
 #: templates/page.php:114
 msgid "notifications"
@@ -1633,7 +1632,7 @@ msgstr "Notifikationer"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "åh nej, den sidan finns inte!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
@@ -1641,28 +1640,28 @@ msgstr "Åh nej! Vi kunde inte hitta vad du letade efter!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Äldsta först"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "äldsta version"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "på {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "på {title} på Archive"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "på {title}s profil"
 
 #: views/archive.php:144
 msgid "On This Day"
