@@ -2088,7 +2088,7 @@ msgstr "Ayarlar"
 msgid "Show All"
 msgstr "Hepsini Göster"
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 msgid "Show experimental"
 msgstr "Deneysel olanları göster"
 

@@ -2119,7 +2119,7 @@ msgstr "Pengaturan"
 msgid "Show All"
 msgstr "Tampilkan semua"
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 msgid "Show experimental"
 msgstr "Perlihatkan eksperimental"
 

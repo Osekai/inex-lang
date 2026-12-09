@@ -2048,7 +2048,7 @@ msgstr "设置"
 msgid "Show All"
 msgstr "显示所有"
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 msgid "Show experimental"
 msgstr "显示实验性功能"
 

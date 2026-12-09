@@ -2120,7 +2120,7 @@ msgstr "Opciones"
 msgid "Show All"
 msgstr "Mostrar todo"
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 msgid "Show experimental"
 msgstr "Mostrar experimental"
 

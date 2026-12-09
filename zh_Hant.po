@@ -1977,7 +1977,7 @@ msgstr "設定"
 msgid "Show All"
 msgstr "顯示全部"
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 msgid "Show experimental"
 msgstr "顯示實驗性功能"
 

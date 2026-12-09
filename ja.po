@@ -2083,7 +2083,7 @@ msgstr "設定"
 msgid "Show All"
 msgstr "すべて表示"
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 msgid "Show experimental"
 msgstr "翻訳中の言語を表示"
 

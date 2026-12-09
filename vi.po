@@ -2033,7 +2033,7 @@ msgstr "Cài đặt"
 msgid "Show All"
 msgstr ""
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 #, fuzzy
 #| msgid "Experimental"
 msgid "Show experimental"

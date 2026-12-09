@@ -2109,7 +2109,7 @@ msgstr "Agordoj"
 msgid "Show All"
 msgstr "Montru Ĉion"
 
-#: frontend/src/js/layout/navbar.js:338
+#: frontend/src/js/layout/navbar.js:342
 msgid "Show experimental"
 msgstr "Montru eksperimentajn"
 
