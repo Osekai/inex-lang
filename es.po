@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-09 11:36+0000\n"
-"Last-Translator: Agatem <agaatem@gmail.com>\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -2653,7 +2653,7 @@ msgstr "¡Bienvenido al nuevo Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr "¿Qué son los objetivos?"
+msgstr "¿Qué son las metas?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
