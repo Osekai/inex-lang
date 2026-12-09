@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
+"PO-Revision-Date: 2026-12-09 20:28+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
-"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/"
-">\n"
+"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
+"\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -188,11 +188,11 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# Antwort} other {# Antworten}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# Abzeichen} other {# Abzeichen}}"
+msgstr ""
+"{restCount, plural, one {# weitere Änderung anzeigen} other {# weitere "
+"Änderungen anzeigen}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -541,10 +541,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "Bestenfalls werden deine Daten <0/> verarbeitet"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "älteste Version"
+msgstr "Versionen ansehen"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -729,7 +727,7 @@ msgstr "Osekai Kernteam"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Diese Version konnte nicht geladen werden. Versuche es später nochmal!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1352,10 +1350,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "Melde dich an, um zu sehen, ob du diese Medaille besitzt!"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Melde dich an, um Versionen einzureichen"
+msgstr "Melde dich an, um einzureichen"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
@@ -1484,13 +1480,6 @@ msgid "Medium"
 msgstr "Medium"
 
 #: views/home_saros.php:227
-#, fuzzy
-#| msgid ""
-#| "Mention your osu! username in the message (and make it private if you "
-#| "want), and I'll give you a little heart on your profile and add you to "
-#| "the donators list! (might take a few days until i notice, be patient or "
-#| "poke me) - Please keep in mind that donating does not come with any extra "
-#| "features or benefits, it's just for support!"
 msgid ""
 "Mention your osu! username in the message and any public note you want to "
 "add (if any), and I'll give you a little heart on your profile and add you "
@@ -1498,13 +1487,14 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
-"Gib in deiner Nachricht deinen osu!-Benutzernamen an (wenn du möchtest, "
-"kannst du sie auch privat senden) und ich hinterlasse dir ein kleines Herz "
-"auf deinem Profil und nehme dich in die Spenderliste auf! (Es kann ein paar "
-"Tage dauern, bis ich deine Nachricht bemerke. Hab also etwas Geduld oder "
-"erinnere mich gegebenenfalls daran) - Bitte beachte: Eine Spende bingt keine "
-"zusätzlichen Funktionen oder sonstigen Vorteile mit sich bringt. Sie dient "
-"ausschließlich der Unterstützung!"
+"Gib in deiner Nachricht deinen osu!-Benutzernamen sowie jede öffentliche "
+"Anmerkung die du hinzufügen möchtest (falls vorhanden) an. Ich hinterlasse "
+"dir dann ein kleines Herz auf deinem Profil und nehme dich in die "
+"Spenderliste auf! (Es kann ein paar Tage dauern, bis ich deine Nachricht "
+"bemerke. Hab also etwas Geduld oder erinnere mich gegebenenfalls daran) - "
+"Bitte beachte: Eine Spende bingt keine zusätzlichen Funktionen oder "
+"sonstigen Vorteile mit sich bringt. Sie dient ausschließlich der "
+"Unterstützung!"
 
 #: views/archive.php:220
 msgid "Mirrors"
