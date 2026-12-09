@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 13:36+0000\n"
+"PO-Revision-Date: 2026-12-09 20:00+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
-"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/"
-">\n"
+"Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
+"\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -210,13 +210,11 @@ msgstr ""
 "Odpowiedzi} other {# Odpowiedzi}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
 msgstr ""
-"{badgeCount, plural, one {# odznaka} few {# odznaki} many {# odznak} other "
-"{# odznaki}}"
+"{restCount, plural, one {Pokaż # więcej zmianę} few {Pokaż # więcej zmiany} "
+"many {Pokaż # więcej zmian} other {pokaż # więcej zmiany}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -577,10 +575,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "W najlepszym przypadku będziesz rozpatrzony <0/>"
 
 #: views/archive.php:59 views/archive.php:118
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "najstarsza wersja"
+msgstr "Przeglądaj wersje"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -765,7 +761,7 @@ msgstr "Główny zespół Osekai"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Nie mogliśmy załadować tej wersji, spróbuj ponownie później!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1376,10 +1372,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "Zaloguj się, aby zobaczyć czy już masz ten medal!"
 
 #: views/archive.php:72
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Zaloguj się aby przesłać wersję"
+msgstr "Zaloguj się, żeby przesłać"
 
 #: views/archive.php:130
 msgid "Log in to submit a version"
@@ -1923,7 +1917,7 @@ msgstr "profile"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr "Dom profili"
+msgstr "Strona główna profili"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
