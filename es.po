@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 10:09+0000\n"
-"Last-Translator: g <gaby.salvadorw@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 11:36+0000\n"
+"Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -598,8 +598,8 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
-"¡Echa un vistazo a Osekai Profiles! Incluye estadísticas, medallas, "
-"objetivos, cronologías y mucho más para todos los usuarios de osu!"
+"¡Echa un vistazo a Osekai Profiles! Incluye estadísticas, medallas, metas, "
+"cronologías y mucho más para todos los usuarios de osu!"
 
 #: views/home_saros.php:117
 msgid ""
@@ -615,7 +615,7 @@ msgid ""
 "goals, timeline, and more!"
 msgstr ""
 "¡Echa un vistazo al perfil de {username} en Osekai! ¡Incluye estadísticas, "
-"medallas, objetivos, cronología y mucho más!"
+"medallas, metas, cronologías y mucho más!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
@@ -772,7 +772,7 @@ msgstr "Eliminar"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr "Eliminar objetivo"
+msgstr "Eliminar meta"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -780,7 +780,7 @@ msgstr "¿Eliminar este banner?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr "¿Eliminar este objetivo?"
+msgstr "¿Eliminar esta meta?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -1027,7 +1027,7 @@ msgstr "Clasificación global"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr "Objetivos"
+msgstr "Metas"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -1393,7 +1393,7 @@ msgstr "Emparejando hexágonos..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr "Límite de tamaño: <0>{maxSize}MB</0> | Límite de archivos: {maxFiles}"
+msgstr "Límite de tamaño <0>{maxSize} MB</0> | Límite de archivos {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
@@ -1409,7 +1409,7 @@ msgstr "Medalla"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr "Adquisición de la medalla"
+msgstr "Obtención de la medalla"
 
 #: views/profiles.php:220
 msgid "Medal History"
@@ -1468,7 +1468,7 @@ msgstr ""
 "Menciona tu nombre de usuario de osu! en el mensaje (y ponlo en privado si "
 "quieres), ¡y te pondré un corazoncito en tu perfil y te añadiré a la lista "
 "de donantes! (puede que tarde unos días en darme cuenta, así que ten "
-"paciencia o envíame un mensaje) - Ten en cuenta que hacer una donación no te "
+"paciencia o envíame un mensaje). Ten en cuenta que hacer una donación no te "
 "dará ninguna función ni ventaja adicional, ¡es solo una forma de apoyo!"
 
 #: views/archive.php:210
@@ -1737,7 +1737,7 @@ msgstr "osu! {version}, lanzada el {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr "Soluciones de medallas de osu!"
+msgstr "soluciones de medallas de osu!"
 
 #: views/home_saros.php:52
 msgid "Our Apps!"
@@ -1816,8 +1816,8 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
-"¡Por favor no hagas spam a muchos usuarios! ¡Si tienes mucha gente que "
-"añadir, contáctanos!"
+"¡Por favor, no añadas a un gran número de usuarios! ¡Si tienes mucha gente "
+"que añadir, contáctanos!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
@@ -1829,7 +1829,7 @@ msgid ""
 "submit with 'None' and try explain!"
 msgstr ""
 "¡Por favor, selecciona una sección de la página para darnos sugerencias! Si "
-"no puedes, ¡solo envíalo con «Ninguno» e intenta explicarte!"
+"no puedes, ¡solo envíalo con «Ninguna» e intenta explicarte!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
@@ -1837,7 +1837,7 @@ msgid ""
 "submit with 'None' and try explain."
 msgstr ""
 "¡Por favor, selecciona una sección de la página para reportar un fallo! Si "
-"no puedes, solo envíalo con «Ninguno» e intenta describir el problema."
+"no puedes, solo envíalo con «Ninguna» e intenta describir el problema."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:191
 msgid "Previous archived version: {previousVersion}"
@@ -1923,7 +1923,7 @@ msgstr "Enlace sin formato"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr "Obtener el <0>{value}%</0> de todas las medallas"
+msgstr "Obtener el <0>{value} %</0> de todas las medallas"
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
@@ -1972,7 +1972,7 @@ msgstr "Quitar"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr "Tiempo de renderizado: {time} / Revisión de la aplicación {revision}"
+msgstr "Renderizado en {time} / Revisión de la aplicación {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
