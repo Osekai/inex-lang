@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 17:36+0000\n"
+"PO-Revision-Date: 2026-12-09 20:34+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
-"Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/"
-">\n"
+"Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
+"\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -184,11 +184,11 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# Reacties} other {# Reacties}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# medaille} other {# medailles}}"
+msgstr ""
+"{restCount, plural, one {Laat # verandering zien} other {Laat # meer "
+"veranderingen zien}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -424,6 +424,8 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"En dat brengt ons nu, met jou die naar onze thuispagina kijkt! We hopen dat "
+"je gaat genieten van het gebruiken van onze site, en onze geweldige functies!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
