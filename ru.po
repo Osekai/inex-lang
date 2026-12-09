@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:00+0000\n"
+"PO-Revision-Date: 2026-12-09 20:17+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1270,7 +1270,7 @@ msgstr "Обновлено <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr "Список лидеров"
+msgstr "Таблица лидеров"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
