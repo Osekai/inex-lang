@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 13:36+0000\n"
+"PO-Revision-Date: 2026-12-09 17:36+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -488,7 +488,7 @@ msgstr "Automatiskt Uppdaterade"
 
 #: views/archive.php:145 views/medals.php:124
 msgid "Back"
-msgstr "Backa"
+msgstr "Tillbaka"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
@@ -589,8 +589,8 @@ msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
-"Spana in varenda märke genom hela osu!, med vilka spelare som har dem, och "
-"när de fick dem!"
+"Spana in varenda märke genom hela osu!, vilka spelare som har dem och när de "
+"fick dem!"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -617,10 +617,12 @@ msgstr ""
 "mål, tidslinje och mer!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
+#, fuzzy
 msgid "Checking your best scores..."
 msgstr "Kollar dina bästa resultat..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
+#, fuzzy
 msgid "Checking your worst scores..."
 msgstr "Kollar dina värsta resultat..."
 
