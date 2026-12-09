@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
+"PO-Revision-Date: 2026-12-09 11:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1474,11 +1474,11 @@ msgstr ""
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Uusimmat ensin"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Seuraava sivu"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1486,15 +1486,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Ei ansaittuja mitaleja"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Ei mitaleja vielä!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Ei suosituksia vielä"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
