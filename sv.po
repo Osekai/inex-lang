@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 21:00+0000\n"
+"PO-Revision-Date: 2026-12-09 01:25+0000\n"
 "Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -382,7 +382,7 @@ msgstr "Lägg till tidslinje punkt"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Lade till beatmap!"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
@@ -390,7 +390,7 @@ msgstr "La till användare till rankning"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "Tips"
 
 #: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
@@ -411,16 +411,21 @@ msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"En djupgående insikt på din osu! profil, med medaljer, tidslinje, mål och "
+"mer - nu på INEX!"
 
 #: views/home_saros.php:112
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Och det tar oss till nu, med dig som kollar på våran hemsida! Vi hoppas att "
+"du njuter av att använda våran webbsida, och skål till alla nya saker som "
+"kommer!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Någonting annat vi borde veta? (frivillig)"
 
 #: views/404.php:49
 msgid "archive"
@@ -476,19 +481,19 @@ msgstr "ritad av {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "På toppen."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid "Automatically Updated"
-msgstr ""
+msgstr "Automatiskt Uppdaterade"
 
 #: views/archive.php:145 views/medals.php:124
 msgid "Back"
-msgstr ""
+msgstr "Backa"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "Backa till banderoller"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
@@ -506,7 +511,7 @@ msgstr "Banderoller"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "Röster på Beatmap Förslag"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
