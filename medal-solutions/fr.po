@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 00:36+0000\n"
+"PO-Revision-Date: 2026-12-09 01:25+0000\n"
 "Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
@@ -1282,12 +1282,13 @@ msgstr ""
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
-msgstr ""
+msgstr "Réalisez un PFC sur n'importe quelle map AR10, OD10 et HP10 (ou plus)."
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
 msgstr ""
+"Réalisez un pass sur n'importe quelle map, en utilisant les mods ci-dessous."
 
 #. Unstoppable
 msgctxt "medal 145"
