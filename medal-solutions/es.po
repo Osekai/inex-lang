@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 21:30+0000\n"
+"PO-Revision-Date: 2026-12-09 22:01+0000\n"
 "Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
@@ -1900,6 +1900,9 @@ msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i> that is <star-"
 "rating>4+</star-rating> (after mods), using the mod below."
 msgstr ""
+"Pasa cualquier dificultad de <i>Gourski x Himmes - Silence</i> que es <star-"
+"rating>4+</star-rating> (después de aplicar mods) usando el mod indicado "
+"abajo."
 
 #. Aeon
 msgctxt "medal 199"
@@ -1915,6 +1918,8 @@ msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
 "star-rating> (after mods), using the mod below."
 msgstr ""
+"Pasa cualquier dificultad de <i>Cranky - Hanaarashi</i> que es <star-rating>4"
+"+</star-rating> (después de aplicar mods) usando el mod indicado abajo."
 
 #. Vantage
 msgctxt "medal 201"
@@ -2784,6 +2789,10 @@ msgid ""
 "<solution-note important>Difficulty reduction mods, including No Fail (NF), "
 "are not allowed.</solution-note>"
 msgstr ""
+"Pasa todas las dificultades de <i>Thank You Scientist - Mr. Invisible</i> "
+"usando HD.\n"
+"<solution-note important>Los mods de reducción de dificultad, incluyendo No "
+"Fail (NF) no están permitidos.</solution-note>"
 
 #. Tribulation
 msgctxt "medal 272"
@@ -2829,6 +2838,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
 "equal amount of circles and sliders."
 msgstr ""
+"Haz PFC a cualquier mapa que es<star-rating>3+</star-rating> (después de "
+"aplicar mods) y que tiene el mismo número de círculos y sliders."
 
 #. In Memoriam
 msgctxt "medal 277"
@@ -2836,6 +2847,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Haz PFC a cualquier mapa que es <star-rating>4+</star-rating> (después de "
+"aplicar mods) usando los mods indicados abajo."
 
 #. Sanguine
 msgctxt "medal 278"
@@ -2843,21 +2856,25 @@ msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod below."
 msgstr ""
+"Pasa el mapset de <i>Lily - Scarlet Rose</i> de val0108 con más de 92% de "
+"precisión usando el mod indicado abajo."
 
 #. Not Again
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i> with exactly 1 miss and 99%+ accuracy."
 msgstr ""
+"Pasa <i>ARForest - Regret.</i> con exactamente 1 fallo y más de 99% de "
+"precisión."
 
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
-msgstr ""
+msgstr "Pasa <i>Yooh - RPG [Divinity]</i> con más de 92% de precisión."
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr ""
+msgstr "Pasa <i>meganeko - Feral [Veracious]</i> con más de 98% de precisión."
 
 #. MUZZ Pack
 msgctxt "medal 284"
@@ -2872,6 +2889,10 @@ msgid ""
 "<solution-note advice>Using additional mods (e.g. HTHR) is allowed.</"
 "solution-note>"
 msgstr ""
+"Haz PFC a cualquier mapa Clasificado o Amado con HT, que es <star-rating>6"
+"+</star-rating> (después de aplicar mods).\n"
+"<solution-note advice>Usar mods adicionales (como HTHR) está permitido"
+".</solution-note>"
 
 #. Lightless
 msgctxt "medal 286"
@@ -2879,6 +2900,8 @@ msgid ""
 "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the mod below.\n"
 "<solution-note>You can do this in any mode.</solution-note>"
 msgstr ""
+"Pasa <i>LeaF - MEPHISTO [Extra]</i> usando el mod indicado abajo.\n"
+"<solution-note>Puedes hacer esto en cualquier modo de juego.</solution-note>"
 
 #. When You See It
 msgctxt "medal 287"
@@ -2889,6 +2912,11 @@ msgid ""
 "capital X -- that is a different person and their maps do not count for this "
 "medal.</solution-note>"
 msgstr ""
+"Pasa cualquier mapa con canción del artista musical <i>xi</i> con X7.27% de "
+"precisión (como 97.27%, 87.27%).\n"
+"<solution-note important>También hay una artista llamado «Xi», con X "
+"mayúscula -- es una persona distinta y sus mapas no cuentan para esta medalla"
+".</solution-note>"
 
 #. Vocaloid Pack
 #, fuzzy
@@ -3033,6 +3061,8 @@ msgid ""
 "PFC <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]</i>, "
 "using the mods below."
 msgstr ""
+"Haz PFC a <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]"
+"</i> usando los mods indicados abajo."
 
 #. Creator's Gambit
 msgctxt "medal 299"
@@ -3062,6 +3092,10 @@ msgid ""
 "<solution-note advice>This medal is doable on converts, as long as the star "
 "rating of the convert is 100+.</solution-note>"
 msgstr ""
+"Pasa un mapa que es <star-rating>100+</star-rating> (después de aplicar "
+"mods).\n"
+"<solution-note advice>Esta medalla se puede conseguir usando converts, "
+"siempre que la dificultad del convert sea más de 100.</solution-note>"
 
 #. You're Here Forever
 msgctxt "medal 302"
@@ -3086,6 +3120,12 @@ msgid ""
 "host diff, but the first one must be specifically a guest difficulty.</"
 "solution-note>"
 msgstr ""
+"Juega una dificultad de invitado de cualquier mapper, luego pasa un mapa "
+"distinto por el mismo mapper.\n"
+"<solution-note important>No se permite usar NF.</solution-note>\n"
+"<solution-note advice>El segundo mapa que juegues puede ser cualquier mapa, "
+"con el mapper siendo un invitado o el anfitrión del mapset, pero el primero "
+"debe ser especificamente una dificultad de invitado.</solution-note>"
 
 #. True North
 msgctxt "medal 304"
@@ -3117,6 +3157,8 @@ msgid ""
 "Pass all of the osu! World Cup Grand Finals custom tiebreaker maps from 2020 "
 "to 2022."
 msgstr ""
+"Pasa todos los mapas tiebreaker de la osu! World Cup Grand Finals de 2020 a "
+"2022."
 
 #. USAO Pack
 msgctxt "medal 308"
@@ -3135,6 +3177,8 @@ msgid ""
 "<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
 "'Comic Sans', cursive;\">:3</b>"
 msgstr ""
+"<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
+"'Comic Sans', cursive;\">:3</b>"
 
 #. Project Loved: Winter 2021
 #, fuzzy
@@ -3285,6 +3329,11 @@ msgid ""
 "Yvette)</i>.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Juega cualquier mapa que contenga la palabra \"ashes\" en el título de la "
+"canción, luego pasa cualquier dificultad de <i>Panda Eyes & Teminite - "
+"Immortal Flame (feat. Anna Yvette)</i>.\n"
+"<solution-note advice>Los mods de reducción de dificultad están permitidos"
+".</solution-note>"
 
 #. Clarity
 msgctxt "medal 318"
@@ -3293,6 +3342,10 @@ msgid ""
 "i>.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Pasa el mapset de <i>Camellia vs Akira Complex - Reality Distortion</i> de "
+"rrtyui.\n"
+"<solution-note advice>Los mods de reducción de dificultad están permitidos"
+".</solution-note>"
 
 #. Autocreation
 msgctxt "medal 319"
@@ -3301,6 +3354,10 @@ msgid ""
 "person.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Pasa cualquier mapa en el que el artista y el creador del mapset son la "
+"misma persona\n"
+"<solution-note advice>Los mods de reducción de dificultad están permitidos"
+".</solution-note>"
 
 #. Star Power
 msgctxt "medal 320"
