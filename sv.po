@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 10:08+0000\n"
-"Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 13:36+0000\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -32,7 +32,7 @@ msgstr "{badgeCount, plural, one {# märke} other {# märken}}"
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
-"{bannerName}kommer att raderas och länkar till den kommer att sluta fungera."
+"{bannerName} kommer att raderas och länkar till den kommer att sluta fungera."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
@@ -87,9 +87,8 @@ msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 msgstr "{lovedCount, plural, one {# loved beatmap} other {# loved beatmaps}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
-#, fuzzy
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr "{mapsCount, plural, one {# map} other {# maps}}"
+msgstr "{mapsCount, plural, one {# beatmap} other {# beatmaps}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
@@ -162,15 +161,15 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
-"{releaseCount, plural, one {Inga medaljer införskaffade, medans # ny grupp "
-"kom ut} other {Inga medaljer införskaffade, medans # nya grupper kom ut}}"
+"{releaseCount, plural, one {Inga medaljer uppnådda, medans # ny grupp kom ut}"
+" other {Inga medaljer uppnådda, medans # nya grupper kom ut}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
-"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medaljer uppnådda} "
 "other {<0>{achieved}</0>/<1>#</1> medaljer uppnådda}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
@@ -710,10 +709,8 @@ msgid "Core Contributors"
 msgstr "Kärn Medverkare"
 
 #: views/home_saros.php:125
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Gick med i Osekai"
+msgstr "Kärnlagget i Osekai"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1503,8 +1500,9 @@ msgid ""
 "solutions."
 msgstr ""
 "Mulraf skapade Osekai hela vägen tillbaka i 2020 bara som en topplista för "
-"medaljer och all-mode. I 2021, med mer personer som hjälpte, släppte vi den "
-"första nya appen: Osekai Medals, ett hem för alla dina medaljer."
+"medaljer och all-mode. I 2021, med fler lagmedlemmar som hjälpte till, "
+"släppte vi den första nya appen: Osekai Medals, ett hem för alla lösningar "
+"till medaljerna."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
