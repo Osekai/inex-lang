@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 03:36+0000\n"
+"PO-Revision-Date: 2026-12-09 10:08+0000\n"
 "Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -848,7 +848,7 @@ msgstr "Dra bild hit"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Drag för att ladda upp?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -860,7 +860,7 @@ msgstr "Redigera tidslinje punkt"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Error skicka bug report"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
@@ -871,6 +871,8 @@ msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
 msgstr ""
+"Utforska och ladda ned ett dedikerat akriv av gamla osu! versioner, från "
+"2007 till nu!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -881,6 +883,8 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Utforska interaktiva spelar ranker genom medaljer, mapping, pp genom alla "
+"lägen, och mer"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
@@ -892,7 +896,7 @@ msgstr "Utforska vårat arkiv av osu! versioner, från 2007 fram till nu!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Utforska Snapshots"
 
 #: views/home_saros.php:61 views/home.php:36
 msgid ""
@@ -921,11 +925,11 @@ msgstr "Favorit Medalj"
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Efterfråga funktion / Annan feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Feedback skickad!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -941,22 +945,25 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Som sist, i 2024, den senaste versionen, \"Inex,\" startade sin utveckling "
+"med Tanza som ledde mestadels av utvecklingen och design, och senare i 2026 "
+"blev alla andra appar också portade!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Hitta en Profil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Hittar den bästa matchen för dig..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Hittar dina minst älskade medaljer..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "först uppnådd <0>2 år sedan</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
@@ -964,11 +971,11 @@ msgstr "Först Uppnådd Av"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "först vunnen {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Först vunnen {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -979,32 +986,37 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Därifrån, efter en stor omskrivning av sidan som hette \"Eclipse\", kom "
+"Osekai Profiles, och senare även Osekai Snapshots och Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Roligheter väntar!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Spelläge"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
+"Skaffa 60 medaljer först, och sedan kommer vi ha någonting att visa dig!"
 
 #: views/home_saros.php:91 views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Få djupgåenge information om din osu! profil, mappa ut dina gamla "
+"milstolpar, och skapa framtida mål!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Ge feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Ge feedback om {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
@@ -1025,6 +1037,10 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Mål är ett sätt att hålla koll på vad det är du jobbar mot i osu!, från "
+"mängd medaljer och pp till märken och rank. Välj en måltyp, sätt ditt mål "
+"och klicka på Lägg till, då håller vi koll på din uteckling och markerar den "
+"klar då du klara målet!"
 
 #: views/archive.php:62
 msgid "Got a version we don't have? Send it to us!"
@@ -1048,6 +1064,9 @@ msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"Har du några idea om vilka funktioner skulle vara här, ett sätt att "
+"förbättra användergränssnittet, eller bara vill säga hej? Vi skulle älska "
+"att höra från dig!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1055,7 +1074,7 @@ msgstr "Uppfattat"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Fick mitt första 727pp resultat!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1074,10 +1093,12 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Hjälp oss hålla osu!s historia levande. Om du har en version som vi inte "
+"redan har, skicka den till oss!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Hjälp oss göra Osekai bättre"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1085,12 +1106,12 @@ msgstr "Hej! Vill du komma i kontakt?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Göm Uppnådda"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Hög"
 
 #: views/404.php:44
 msgid "home"
@@ -1098,20 +1119,22 @@ msgstr "hem"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Hur viktigt är det här för dig?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Hur man hjälper"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Hur var din upplevelse då du använde {readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Jag försöker mitt bästa att lista ut vart du här, men jag har bara ingen "
+"aning..."
 
 #: views/home_saros.php:226
 msgid ""
@@ -1144,19 +1167,22 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Om du är extra kunnig om Medaljer, gammla osu! versioner, eller någonting "
+"liknande, ta gärna konktakt med våran Discord, vi letar alltid efter mer "
+"hjälp som håller sidan levande!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Viktig"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "om {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Information skickad med bug rapport"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
@@ -1164,7 +1190,7 @@ msgstr "Det verkar som att du har snubblat in på en sida som inte finns!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Den kommer vara borta för alltid."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
@@ -1176,11 +1202,11 @@ msgstr "Gick med i osu!"
 
 #: frontend/src/js/layout/navbar.js:294
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 #: frontend/src/js/layout/navbar.js:217
 msgid "Last processed"
-msgstr ""
+msgstr "Senast bearbetad"
 
 #: frontend/src/js/layout/navbar.js:261
 msgid "Last processed <0/>"
@@ -1200,7 +1226,7 @@ msgstr "Lämna ett svar"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Tidigare Donatorer"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
@@ -1251,75 +1277,75 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:142
 msgid "Link Weblate"
-msgstr ""
+msgstr "Länka Weblate"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Länkad till {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Ladda Mer"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "ladda mer?"
 
 #: views/archive.php:184 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "laddar"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Laddar redigeraren"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Laddar redigeraren..."
 
 #: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
-msgstr ""
+msgstr "Laddar..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Logga in"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Logga in"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Logga in för att få medalj rekommendationer!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Logga in för att se om du har den här medaljen!"
 
 #: views/archive.php:120
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Logga in för att skicka in en version"
 
 #: views/archive.php:64
 msgid "Log in to submit versions"
-msgstr ""
+msgstr "Logga in för att skicka in versioner"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Logga in för att använda Filter"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Logga in för att använda den här funktionen"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Logga in för att se & ändra din profil"
 
 #: templates/page.php:190
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Logga in med osu!"
 
 #: templates/page.php:187
 msgid "Log Out"
@@ -1334,11 +1360,11 @@ msgstr "loved maps"
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Låg"
 
 #: views/home_saros.php:239
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Gjord med ❤️ av Osekai laget."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1351,11 +1377,11 @@ msgstr "Mappare"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Mapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Markera Uppnådda"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
@@ -1470,13 +1496,15 @@ msgid "Most Viewed"
 msgstr "Mest Sedda"
 
 #: views/home_saros.php:109
-#, fuzzy
 msgid ""
 "Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
 "for medals and all-mode. In 2021, with more team members on board, we "
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
-msgstr "Mulraf skappade Osekai 2020 som en sida för medalj topplista"
+msgstr ""
+"Mulraf skapade Osekai hela vägen tillbaka i 2020 bara som en topplista för "
+"medaljer och all-mode. I 2021, med mer personer som hjälpte, släppte vi den "
+"första nya appen: Osekai Medals, ett hem för alla dina medaljer."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1673,6 +1701,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai har helt öppen källkod, vilket betyder att om du kan PHP, Javascript, "
+"eller någonting sådant, så kan du hoppa in och hjälpa oss göra Osekai ännu "
+"bättre!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1698,7 +1729,7 @@ msgstr ""
 
 #: views/home_saros.php:115
 msgid "Our Future & How to help!"
-msgstr ""
+msgstr "Våran Framtid & Hur Du Hjälper!"
 
 #: views/home_saros.php:108
 msgid "Our Past"
@@ -1832,7 +1863,7 @@ msgstr "ranked maps"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Rankade Resultat"
 
 #: views/404.php:47
 msgid "rankings"
@@ -2178,12 +2209,17 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Det är också okej! Om du råkar på några buggar, då kan du rapportera dem "
+"genom bug rapporteraren i navigationsbaren för att meddela oss, eller "
+"rapportera dem på våran Github <0>här</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"det bästa ställe att hitta alternativa osu! rankningar för medaljer, rankade "
+"mappar och mer!"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
@@ -2482,18 +2518,25 @@ msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Vi letar alltid efter nya medverkare att hjälpa oss med sidan, och vi letar "
+"alltid efter nya idéer att lägga till!"
 
 #: views/home.php:26
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Vi hoppas att få över Snapshots snart, men vi känner oss inte bra med att "
+"göra det om vi inte gör det ordentligt, så det kommer att vara ett lite "
+"längre tag för de!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
+"Vi håller fortfarande på att hämta den här spelarens data från osu!, kom "
+"tillbaka om några minuter"
 
 #: views/profiles.php:48
 msgid ""
