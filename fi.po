@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 11:36+0000\n"
-"Last-Translator: Alfie <cosmoere@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 19:31+0000\n"
+"Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
 "Language: fi\n"
@@ -438,7 +438,7 @@ msgstr "{archiverName}:n arkistoima"
 #: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
-msgstr ""
+msgstr "arkistoija <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
@@ -673,7 +673,7 @@ msgstr "Suoritettu <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Vahvista"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
