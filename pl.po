@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:34+0000\n"
-"Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 20:58+0000\n"
+"Last-Translator: mihu <michal.witek.op.pl@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
 "Language: pl\n"
@@ -1787,7 +1787,7 @@ msgstr "Nasze aplikacje!"
 
 #: views/home_saros.php:119
 msgid "Our Future & How to help!"
-msgstr "Nasza prżyszłość i jak pomóc!"
+msgstr "Nasza przyszłość i jak pomóc!"
 
 #: views/home_saros.php:112
 msgid "Our Past"
