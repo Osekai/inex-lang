@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 10:08+0000\n"
-"Last-Translator: Agatem <agaatem@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 10:09+0000\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1393,7 +1393,7 @@ msgstr "Emparejando hexágonos..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr "Tamaño máximo <0>{maxSize} MB</0> | Límite de archivos {maxFiles}"
+msgstr "Tamaño máximo <0>{maxSize}MB</0> | Archivos máximos {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
