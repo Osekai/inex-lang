@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 01:25+0000\n"
+"PO-Revision-Date: 2026-12-09 03:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -423,7 +423,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr "Добавить точку на временной шкале"
+msgstr "Добавить заметку на временную шкалу"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -603,7 +603,7 @@ msgstr "Версия не найдена!"
 #: frontend/src/js/views/profiles/Timeline.js:392
 #: frontend/src/js/views/profiles/Timeline.js:443
 msgid "Cancel"
-msgstr "Отменить"
+msgstr "Отмена"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:10
 msgid "Category"
@@ -715,7 +715,7 @@ msgstr "Выполнено"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr "Выполнено <0>{time}</0>"
+msgstr "Достигнута <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -824,7 +824,7 @@ msgstr "Удалить эту цель?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr "Удалить эту точку на временной шкале?"
+msgstr "Удалить эту заметку на временной шкале?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
@@ -1761,8 +1761,8 @@ msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
-"Osekai Rankings - это место, в котором вы можете найти альтернативные "
-"рейтинги для медалей в osu!, рейтинговых карт и многого другого!"
+"Osekai Rankings - это место, где вы можете открыть для себя альтернативные "
+"рейтинги osu! по медалям, рейтинговым картам и многому другому!"
 
 #: views/archive.php:18
 msgid "osu! {version}, released {date}"
@@ -2203,7 +2203,7 @@ msgstr "Нормировано"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr "Началась <0>{time}</0>"
+msgstr "Поставлена <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2735,16 +2735,16 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Вы можете сделать это для добавления недостающих наград в раздел «Награды» "
-"или для повышения точности наших данных!"
+"Также, этим можно добавить недостающие награды в раздел «Награды» или просто "
+"улучшить точность наших данных!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
-"На вашей временной шкале пока нет записей, нажмите в любом месте чтобы "
-"добавить!"
+"На вашей временной шкале пока нет заметок. Нажмите в любом месте, чтобы "
+"добавить первую!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
@@ -2768,7 +2768,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr "Здесь пока пусто - нажмите «Изменить», чтобы рассказать о себе!"
+msgstr "Здесь пока пусто. Нажмите «Изменить», чтобы рассказать о себе!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
