@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 00:36+0000\n"
+"PO-Revision-Date: 2026-12-09 01:25+0000\n"
 "Last-Translator: Gabriel C <gabydev14@gmail.com>\n"
 "Language-Team: Romanian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ro/>\n"
@@ -252,7 +252,7 @@ msgid ""
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
 "{userCount, plural, one {Această listă conține <0>{maxAdoption}</0> din "
-"<1>#</1> utilizatori care are această medalie.} few {Această listă conține "
+"<1>#</1> utilizatori care au această medalie.} few {Această listă conține "
 "<0>{maxAdoption}</0> din <1>#</1> utilizatori care au această medalie.} "
 "other {Această listă conține <0>{maxAdoption}</0> din <1>#</1> de "
 "utilizatori care au această medalie.}}"
@@ -450,59 +450,64 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Și iată-ne ajunși în prezent, cu tine chiar aici, pe pagina noastră "
+"principală! Sperăm să te bucuri de site-ul nostru și să urmeze multe lucruri "
+"noi și extraordinare!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Altceva ce ar trebui să știm? (opțional)"
 
 #: views/404.php:49
 msgid "archive"
-msgstr ""
+msgstr "arhivă"
 
 #: views/archive.php:60
 msgid "Archive Home"
-msgstr ""
+msgstr "Pagina principală a arhivei"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "arhivat de {archiverName}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:56
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
 msgid "archived by <0/>"
-msgstr ""
+msgstr "arhivat de <0/>"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:59
 msgid "archiver unknown"
-msgstr ""
+msgstr "arhivator necunoscut"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "arhivatori"
 
 #: views/archive.php:15
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "arhivăm versiunile de osu! din 2007 până în prezent"
 
 #: views/home_saros.php:194
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Ești traducător? Conectează-ți contul Weblate din fereastra de setări (vezi "
+"bara de navigare)! Dacă ai tradus peste 100 de texte, vei apărea aici."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Sigur vrei să ștergi această postare?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "aproximativ {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "artă de {artist}"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
