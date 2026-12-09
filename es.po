@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:58+0000\n"
-"Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 00:18+0000\n"
+"Last-Translator: Eto <mack.jpop@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -831,7 +831,7 @@ msgstr ""
 
 #: views/home_saros.php:206
 msgid "Donators"
-msgstr "Donante"
+msgstr "Donadores"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
