@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
+"PO-Revision-Date: 2026-12-09 00:36+0000\n"
 "Last-Translator: Gabriel C <gabydev14@gmail.com>\n"
 "Language-Team: Romanian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ro/>\n"
@@ -151,7 +151,7 @@ msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
-"{medalsToGo, plural, one {<0>#</0> medalie până la<1/> <2/>} few {<0>#</0> "
+"{medalsToGo, plural, one {<0>#</0> medalie până la <1/> <2/>} few {<0>#</0> "
 "medalii până la <1/> <2/>} other {<0>#</0> de medalii până la <1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
