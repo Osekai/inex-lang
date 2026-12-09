@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 22:01+0000\n"
+"PO-Revision-Date: 2026-12-09 22:08+0000\n"
 "Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
@@ -3381,11 +3381,14 @@ msgid ""
 "<solution-note advice>Remember to enable storyboard and enjoy the experience!"
 "</solution-note>"
 msgstr ""
+"Pasa <i>KNOWER - Time Traveler</i> con más del 75% de precisión.\n"
+"<solution-note advice>¡Recuerda activar el storyboard y disfrutar de la "
+"experiencia!</solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
 msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
-msgstr ""
+msgstr "Pasa <i>aran - Graces of Heaven</i> con más del 72% de precisión."
 
 #. Internment
 #, fuzzy
@@ -3485,7 +3488,7 @@ msgstr ""
 #. Anabasis
 msgctxt "medal 324"
 msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
-msgstr ""
+msgstr "Pasa <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 
 #. Project Loved: Summer 2023
 #, fuzzy
@@ -3584,6 +3587,10 @@ msgid ""
 "<solution-note>It is not recommended to attempt this in osu! mania due to "
 "how PFCs work in the gamemode.</solution-note>"
 msgstr ""
+"Haz «PFC» a cualquier dificultad <star-rating>5+</star-rating> de <i>Yooh - "
+"Ice Angel</i>, pero falla en el primer o último combo.\n"
+"<solution-note>No se recomienda intentar esto en osu! mania debido a como "
+"funcionan los PFCs en este modo de juego.</solution-note>"
 
 #. Unwilted
 msgctxt "medal 334"
@@ -3606,6 +3613,9 @@ msgid ""
 "<comments-section dropdown=\"comments_dropdown\" section=\"Custom\" "
 "ref=\"12424\" aria-hidden=\"true\"></comments-section>"
 msgstr ""
+"sección super secreta de amor a los fantasmas\n"
+"<comments-section dropdown=\"comments_dropdown\" section=\"Custom\" ref="
+"\"12424\" aria-hidden=\"true\"></comments-section>"
 
 #. Daily Sprout
 msgctxt "medal 336"
