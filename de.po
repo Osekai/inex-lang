@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:34+0000\n"
+"PO-Revision-Date: 2026-12-09 20:58+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
 "\n"
@@ -1389,7 +1389,7 @@ msgstr "Niedrig"
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
-msgstr "Mit ❤️ gemacht vom Osekai team."
+msgstr "Mit ❤️ gemacht vom Osekai Team."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
