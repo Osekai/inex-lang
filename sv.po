@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 01:39+0000\n"
+"PO-Revision-Date: 2026-12-09 03:36+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -864,7 +864,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Alla medaljer avklarade!"
 
 #: views/home_saros.php:101
 msgid ""
@@ -888,7 +888,7 @@ msgstr "Utforska osu! Rankings!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Utforska vårat arkiv av osu! versioner, från 2007 fram till nu!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -899,6 +899,8 @@ msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Utforska lösningar, lämna kommentarer och ge förslag på beatmaps på varje "
+"medalj i osu!, allt på samma ställe!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
@@ -927,11 +929,11 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Minst spelare först"
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filtrera"
 
 #: views/home_saros.php:111
 msgid ""
@@ -1468,12 +1470,13 @@ msgid "Most Viewed"
 msgstr "Mest Sedda"
 
 #: views/home_saros.php:109
+#, fuzzy
 msgid ""
 "Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
 "for medals and all-mode. In 2021, with more team members on board, we "
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
-msgstr ""
+msgstr "Mulraf skappade Osekai 2020 som en sida för medalj topplista"
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -2569,11 +2572,11 @@ msgstr ""
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "Vart du hamnar när du klickar på en profil?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Vilken sida som öppnas när du besöker en spelar länk"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2585,21 +2588,23 @@ msgstr "Vart har vi hamnat nu?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "hur har du burit dig åt för att hamna här?"
 
 #: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "I värsta fall blir du bearbetad <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "Skriv något först!"
 
 #: views/rankings_home.php:22
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Du kan använda det här för att lägga till märken som saknas till \"Badges\", "
+"eller förbättra noggranheten på våran data!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
@@ -2636,7 +2641,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Du måste logga in för att se denna ranking!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
