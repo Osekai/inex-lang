@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-09 01:39+0000\n"
-"Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -493,7 +493,7 @@ msgstr "Backa"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr "Backa till banderoller"
+msgstr "Tillbaka till banderoller"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
@@ -691,7 +691,7 @@ msgstr "Fortsätt"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "Kopierade banderoll länk!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
@@ -1974,7 +1974,7 @@ msgstr "Spara"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "Sparade din bandroll!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
@@ -2626,6 +2626,8 @@ msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"Du har osparade förändringar på {bannerName}, om du öppnar en annan "
+"banderoll kommer du tappa dem."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
@@ -2650,11 +2652,11 @@ msgstr "Du är inte i kön."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Din {goalValue} {typeName} mål kommer att försvinna."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Ditt konto är inte tillåten att göra handling just nu."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
