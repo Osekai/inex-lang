@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 11:36+0000\n"
-"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 13:36+0000\n"
+"Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -2139,11 +2139,11 @@ msgstr "ordenar por <0>{sortName}</0>"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr "Código Fuente"
+msgstr "Código fuente"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr "Diferencias con Stable"
+msgstr "Diferencias con stable"
 
 #: views/home_saros.php:133 views/home.php:152
 msgid "Staff"
@@ -2166,7 +2166,7 @@ msgstr "pp con desviación estándar"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr "Desviación Estándar"
+msgstr "Desviación estándar"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2181,7 +2181,7 @@ msgstr "Enviar"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
-msgstr "Envía una versión"
+msgstr "Enviar una versión"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
@@ -2435,7 +2435,7 @@ msgstr "Nombre de usuario o ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr "jugadores"
+msgstr "Usuarios"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
@@ -2624,32 +2624,32 @@ msgstr "Cuenta de Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr "¡Bienvenido(a) de vuelta a Osekai Medals, {name}!"
+msgstr "¡Te damos la bienvenida de nuevo a Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr "¡Bienvenido de nuevo a Osekai Medals!"
+msgstr "¡Te damos la bienvenida de nuevo a Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr "Bienvenido a"
+msgstr "Te damos la bienvenida a"
 
 #: views/archive.php:105
 msgid "Welcome to <0/>"
-msgstr "Bienvenido a <0/>"
+msgstr "Te damos la bienvenida a <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr "Bienvenido a Metas"
+msgstr "Te damos la bienvenida a Metas"
 
 #: views/home_saros.php:46
 msgid "Welcome to Osekai!"
-msgstr "¡Bienvenido a Osekai!"
+msgstr "¡Te damos la bienvenida a Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr "¡Bienvenido al nuevo Osekai!"
+msgstr "¡Te damos la bienvenida al nuevo Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
@@ -2708,8 +2708,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Puedes usar esto para añadir insignias faltantes a Insignias, ¡o para "
-"mejorar la veracidad de nuestros datos!"
+"Puedes usar esto para añadir insignias faltantes a Badges, ¡o para mejorar "
+"la veracidad de nuestros datos!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
@@ -2774,7 +2774,7 @@ msgstr "Tu biografía puede contener hasta {maxLength} caracteres"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr "La fecha de tu medalla te espera..."
+msgstr "La cita con la medalla te espera..."
 
 #: templates/page.php:184
 msgid "Your profile"
