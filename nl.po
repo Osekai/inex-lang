@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:58+0000\n"
+"PO-Revision-Date: 2026-12-09 21:07+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -1704,6 +1704,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai is een collectie van apps voor osu!, vooral gericht op "
+"medailleverzamelaars en alle-modus spelers!"
 
 #: views/licences.php:80
 msgid ""
@@ -1719,6 +1721,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai is helemaal open-source, wat betekent als je goed bent met PHP, "
+"Javascript, of iets in die richting, kan je meehelpen met Osekai nog "
+"geweldiger maken!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1742,19 +1747,15 @@ msgstr "osu! medailleoplossingen"
 
 #: views/home_saros.php:56
 msgid "Our Apps!"
-msgstr ""
+msgstr "Onze Apps!"
 
 #: views/home_saros.php:119
-#, fuzzy
-#| msgid "How to help"
 msgid "Our Future & How to help!"
-msgstr "Hoe je kan helpen"
+msgstr "Onze toekomst & Hoe je kan meehelpen!"
 
 #: views/home_saros.php:112
-#, fuzzy
-#| msgid "Our Team"
 msgid "Our Past"
-msgstr "Ons Team"
+msgstr "Ons Verleden"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1780,89 +1781,95 @@ msgstr "Prestatie"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Kies een favoriete medaille uit"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "kies een plek van onze mooie selectie beneden!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Kies je favoriete medaille"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Gepinde Comment"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
-msgstr ""
+msgstr "Plan jouw medaillejacht"
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Spelertelling"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "speeltijd"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Speeltijd"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Alsjeblieft omschrijf jouw bug met zoveel details mogelijk"
 
 #: views/rankings_home.php:30
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Alsjeblieft spam niet zoveel gebruikers! Als je veel mensen wilt toevoegen, "
+"neem contact met ons!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "Kijk alsjeblieft goed of de URL correct is"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr ""
+"Alsjeblieft kies een sectie van de pagina om feedback op te geven, Als je "
+"niet kan, kies gewoon 'Geen' en probeer uit te leggen!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"Alsjeblieft kies een sectie van de pagina om een bug te rapporteren, Als je "
+"niet kan, kies gewoon 'Geen' en probeer het uit te leggen."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "Vorige gearchiveerde versie: {previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Vorige pagina"
 
 #: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
-msgstr ""
+msgstr "Voorheen: {role}"
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "Prioriteit"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Privacybeleid"
 
 #: templates/page.php:90
 msgid "process state"
-msgstr ""
+msgstr "processeerstaat"
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Profiel"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
