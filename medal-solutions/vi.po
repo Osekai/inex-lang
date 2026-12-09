@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"PO-Revision-Date: 2026-12-09 15:36+0000\n"
 "Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
@@ -1492,14 +1492,13 @@ msgid ""
 "Pass any map with <65% accuracy, using any difficulty increasing mod (HD, "
 "HR, DT, NC, and/or FL)."
 msgstr ""
-"Vượt qua một map với độ chính xác dưới 65%, dùng bất kỳ tùy chỉnh tăng độ "
-"khó (HD, HR, DT, NC, và/hoặc FL)."
+"Pass map bất kỳ với độ chính xác dưới 65%, dùng bất kỳ mod tăng độ khó (HD, "
+"HR, DT, NC, và/hoặc FL)."
 
 #. Spooked
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
-msgstr ""
-"Vượt qua một map với độ chính xác dưới 65%, đung các tùy chỉnh dưới đây."
+msgstr "Pass map bất kỳ với độ chính xác dưới 65%, sử dụng các mod dưới đây."
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1507,8 +1506,8 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"MOtOLOiD\". "
 "You can use any mods including NF."
 msgstr ""
-"Đạt một điểm ở trên bất kỳ độ khó của mỗi map trong gói beatmap \"MOtOLOiD\""
-". Bạn có thể dùng bất kỳ tùy chỉnh gồm NF."
+"Ghi điểm ở bất kỳ độ khó nào trên toàn bộ các map thuộc beatmap pack "
+"\"MOtOLOiD\". Có thể dùng mọi mod, bao gồm cả NF."
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
@@ -1626,12 +1625,15 @@ msgid ""
 "Get exactly 34 misses on any difficulty of <i>Function Phantom - Variable</"
 "i>."
 msgstr ""
+"miss chính xác 34 lần trên bất kỳ độ khó nào của <i>Function Phantom - "
+"Variable</i>."
 
 #. Efflorescence
 msgctxt "medal 204"
 msgid ""
 "Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 msgstr ""
+"Pass <i>sakuraburst - cherry blossoms explode across the dying horizon</i>."
 
 #. Summer 2018 Beatmap Spotlights
 msgctxt "medal 205"
@@ -1639,6 +1641,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Chơi tất cả các beatmap trong beatmap pack. Chế độ chơi nào và kết hợp mod "
+"nào cũng đều được tính."
 
 #. Culprate
 msgctxt "medal 206"
@@ -1653,6 +1657,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Chơi tất cả các beatmap trong beatmap pack. Chế độ chơi nào và kết hợp mod "
+"nào cũng đều được tính."
 
 #. HyuN
 msgctxt "medal 208"
@@ -1667,6 +1673,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Chơi tất cả các beatmap trong beatmap pack. Chế độ chơi nào và kết hợp mod "
+"nào cũng đều được tính."
 
 #. Spring 2019 Beatmap Spotlights
 msgctxt "medal 210"
@@ -1674,6 +1682,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Chơi tất cả các beatmap trong beatmap pack. Chế độ chơi nào và kết hợp mod "
+"nào cũng đều được tính."
 
 #. Imperial Circus Dead Decadence
 msgctxt "medal 213"
@@ -1695,6 +1705,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Chơi tất cả các beatmap trong beatmap pack. Chế độ chơi nào và kết hợp mod "
+"nào cũng đều được tính."
 
 #. Inundate
 msgctxt "medal 216"
@@ -1790,6 +1802,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Chơi tất cả các beatmap trong beatmap pack. Chế độ chơi nào và kết hợp mod "
+"nào cũng đều được tính."
 
 #. Afterparty
 msgctxt "medal 229"
@@ -1881,6 +1895,8 @@ msgid ""
 "Play all the beatmaps in the beatmap pack. Any mode and mod-combination "
 "works."
 msgstr ""
+"Chơi tất cả các beatmap trong beatmap pack. Chế độ chơi nào và kết hợp mod "
+"nào cũng đều được tính."
 
 #. Event Horizon
 msgctxt "medal 242"
