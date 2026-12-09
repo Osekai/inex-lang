@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-09 03:36+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -695,7 +695,7 @@ msgstr "Kopierade banderoll länk!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "kopierad!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
@@ -707,7 +707,7 @@ msgstr "Kopiera Länk"
 
 #: views/home_saros.php:127 views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Kärn Medverkare"
 
 #: views/home_saros.php:125
 #, fuzzy
@@ -738,11 +738,11 @@ msgstr "Skapa Banderoll"
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Kritisk"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Vald just nu"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -750,15 +750,15 @@ msgstr "Datum"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Datum Uppnådd"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Datum Upplagd"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Standard"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -786,28 +786,28 @@ msgstr "Radera mål?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Ta bort denna tidslinje punkt?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Tar bort"
 
 #: views/archive.php:194
 msgid "Description"
-msgstr ""
+msgstr "Beskrivning"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Kasta bort"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Kasta bort dina ändringar?"
 
 #: views/home_saros.php:118
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Vet inte hur man utvecklar?"
 
 #: views/404.php:28
 msgid ""
