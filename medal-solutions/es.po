@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 21:24+0000\n"
+"PO-Revision-Date: 2026-12-09 21:25+0000\n"
 "Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
@@ -2033,8 +2033,8 @@ msgstr ""
 msgctxt "medal 216"
 msgid "Pass <i>tieff - Waterflow</i> with 85%+ accuracy, using the mod below."
 msgstr ""
-"Pasa <i>tieff - Waterflow</i> con más del 85% de precisión usando el mod de "
-"abajo."
+"Pasa <i>tieff - Waterflow</i> con más del 85% de precisión usando el mod "
+"indicado abajo."
 
 #. Not Bluffing
 msgctxt "medal 217"
@@ -2085,7 +2085,7 @@ msgid ""
 "mods below."
 msgstr ""
 "Pasa <i>The Flashbulb - DIDJ PVC [EX III]</i> con más del 80% de precisión "
-"usando los mods de abajo."
+"usando los mods indicados abajo."
 
 #. AHAHAHAHA
 msgctxt "medal 224"
