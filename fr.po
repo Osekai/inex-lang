@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
-"Last-Translator: qnn <srygloo@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/"
-">\n"
+"PO-Revision-Date: 2026-12-09 21:24+0000\n"
+"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -185,11 +185,11 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# Réponse} other {# Réponses}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# badge} other {# badges}}"
+msgstr ""
+"{restCount, plural, one {Afficher # changement de plus} other {Afficher # "
+"changements de plus}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
