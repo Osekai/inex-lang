@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:24+0000\n"
+"PO-Revision-Date: 2026-12-09 21:30+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -113,6 +113,8 @@ msgstr ""
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
+"{medalCount, plural, one {<0>#</0> nová medaile} few {<0>#</0> nové medaile} "
+"other {<0>#</0> nových medailí}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
