@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:58+0000\n"
+"PO-Revision-Date: 2026-12-09 21:07+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1714,7 +1714,7 @@ msgstr "ой, этой страницы не существует!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr "ой, не это не то место!"
+msgstr "ой, ошиблись местом!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
