@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 15:36+0000\n"
+"PO-Revision-Date: 2026-12-09 20:28+0000\n"
 "Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
@@ -1324,7 +1324,7 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
-"Atteignez un combo maximum complet (PFC) avec DTHR sur une map avec un AR, "
+"Atteignez un combo complet maximum (PFC) avec DTHR sur une map avec un AR, "
 "un OD et un HP de 10 lorsque seulement HR est appliqué et avec un BPM d'au "
 "minimum 240 lorsque DT est appliqué.\n"
 "<solution-note advice><b>La modification de la vitesse (avec DT) autre que "
@@ -1338,12 +1338,12 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "PFC une map en utilisant les mods ci-dessous."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
-msgstr ""
+msgstr "« PFC » une map, mais en manquant soit le premier ou le dernier combo."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1351,11 +1351,13 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC une map <star-rating>3+</star-rating> (après mods) en utlisant les mods "
+"ci-dessous."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "PFC une difficulté de <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1363,6 +1365,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC une map <star-rating>3+</star-rating> (après mods) en utilisant les mods "
+"ci-dessous."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1371,6 +1375,9 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Avec les mods ci-dessous, PFC une map avec une durée de 30 secondes ou moins "
+"(après mods)\n"
+"<solution-note advice>DT et NC sont interchangeable.</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
