@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-09 01:25+0000\n"
-"Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -518,8 +518,9 @@ msgid "Beatmap Suggestions"
 msgstr "Beatmap Förslag"
 
 #: frontend/src/js/views/medals.js:118
+#, fuzzy
 msgid "Beatmap URL"
-msgstr ""
+msgstr "Beatmap URL"
 
 #: views/medals.php:172
 msgid "Beatmaps"
@@ -875,7 +876,7 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Utforska osu! Rankings!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
@@ -893,11 +894,11 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Utforska osu! Badges!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr "Utforska medaljer"
+msgstr "Utforska Medals!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 #, fuzzy
@@ -1444,11 +1445,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Vanligast först"
 
 #: views/archive.php:124
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Flest Nedladdningar"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1469,11 +1470,11 @@ msgstr ""
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Namn"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "Äsch, glöm det"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
@@ -1482,11 +1483,11 @@ msgstr ""
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Nyast först"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Nästa sida"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1543,7 +1544,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Notering (valfri)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
@@ -2416,11 +2417,11 @@ msgstr "Se Weblate profil"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Se denna version!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Utforska Profiles!"
 
 #: views/home_saros.php:195
 msgid ""
@@ -2649,7 +2650,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Din biograf kan max vara {maxLength} tecken"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
