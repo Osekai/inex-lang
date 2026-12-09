@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:24+0000\n"
+"PO-Revision-Date: 2026-12-09 22:01+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1242,7 +1242,7 @@ msgstr "Информация, отправляемая вместе с отчё�
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr "Похоже что вы попали на страницу, которой не существует!"
+msgstr "Похоже, вы споткнулись о страницу, которой не существует!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
