@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:34+0000\n"
+"PO-Revision-Date: 2026-12-09 20:58+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -594,7 +594,7 @@ msgid ""
 "have them, and when they got them!"
 msgstr ""
 "osu! üzerindeki bütün rozetlerin, hangi oyuncular tarafından ne zaman elde "
-"edildiğine göz at!"
+"edildiğine göz atın!"
 
 #: views/profiles_home.php:11
 msgid ""
@@ -1007,7 +1007,7 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
-"osu! profilin ile ilgili ayrıntılı bilgi edin, geçmişinizi bir zaman "
+"osu! profiliniz ile ilgili ayrıntılı bilgi edin, geçmişinizi bir zaman "
 "çizelgesi üzerinde haritalandırın ve geleceğe yönelik hedefler oluşturun!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
@@ -1453,13 +1453,6 @@ msgid "Medium"
 msgstr ""
 
 #: views/home_saros.php:231
-#, fuzzy
-#| msgid ""
-#| "Mention your osu! username in the message (and make it private if you "
-#| "want), and I'll give you a little heart on your profile and add you to "
-#| "the donators list! (might take a few days until i notice, be patient or "
-#| "poke me) - Please keep in mind that donating does not come with any extra "
-#| "features or benefits, it's just for support!"
 msgid ""
 "Mention your osu! username in the message and any public note you want to "
 "add (if any), and I'll give you a little heart on your profile and add you "
@@ -1467,15 +1460,16 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
-"Mesajında osu! kullanıcı adını belirt (istersen gizli tutabilirsin); "
-"profiline küçük bir kalp bırakacak ve seni bağış yapanlar listesine "
-"ekleyeceğim! (Fark etmem birkaç gün sürebilir, lütfen sabırlı ol ya da bana "
-"hatırlat.) - Bağış yapmanın herhangi bir ekstra özellik veya avantaj "
-"sağlamadığını, bunun sadece bir destek amacı taşıdığını lütfen unutma!"
+"Mesajında osu! kullanıcı adını belirt ve herkese açık bir not bırak (tabi "
+"bırakmak istersen); profiline küçük bir kalp bırakacak ve seni bağış "
+"yapanlar listesine ekleyeceğim! (Fark etmem birkaç gün sürebilir, lütfen "
+"sabırlı ol ya da bana hatırlat.) - Bağış yapmanın herhangi bir ekstra "
+"özellik veya avantaj sağlamadığını, bunun sadece bir destek amacı taşıdığını "
+"lütfen unutma!"
 
 #: views/archive.php:220
 msgid "Mirrors"
-msgstr ""
+msgstr "Aynalar"
 
 #: views/home_saros.php:143 views/home.php:162
 msgid "Moderators"
@@ -1483,11 +1477,11 @@ msgstr "Moderatörler"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Daha Fazla Bilgi"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Önce en sıradanları"
 
 #: views/archive.php:132
 msgid "Most Downloaded"
@@ -1776,7 +1770,7 @@ msgstr "Performans"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Favori madalyanı seç"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -1897,7 +1891,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "Önce en nadirleri"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
@@ -2101,7 +2095,7 @@ msgstr "Deneysel olanları göster"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr "En gurur duyduğunu sergile"
+msgstr "En çok gurur duyduğun madalyayı sergile"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
