@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 13:36+0000\n"
+"PO-Revision-Date: 2026-12-09 15:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -15,7 +15,7 @@ msgstr ""
 
 #: views/badges.php:15
 msgid ", +{count} more"
-msgstr "и ещё {count}"
+msgstr "+ ещё {count}"
 
 #: views/licences.php:53
 msgid "(license text not found)"
@@ -55,8 +55,9 @@ msgstr ""
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
-"{count, plural, one {Получить <0>#</0> ранг SS} few {Получить <0>#</0> ранга "
-"SS} many {Получить <0>#</0> рангов SS} other {Получить <0>#</0> рангов SS}}"
+"{count, plural, one {Достигнуть <0>#</0> ранг SS} few {Достигнуть <0>#</0> "
+"ранга SS} many {Достигнуть <0>#</0> рангов SS} other {Достигнуть <0>#</0> "
+"рангов SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -230,9 +231,9 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# игрок (+{earnedCount})} few {# игрока (+"
-"{earnedCount})} many {# игроков (+{earnedCount})} other {# игроков (+"
-"{earnedCount})}}"
+"{userCount, plural, one {# игрок (+{earnedCount})} few {# игрока "
+"(+{earnedCount})} many {# игроков (+{earnedCount})} other {# игроков "
+"(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -562,7 +563,7 @@ msgstr "Предложено карт"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
-msgstr "URL-адрес карты"
+msgstr "Ссылка"
 
 #: views/medals.php:172
 msgid "Beatmaps"
@@ -1034,7 +1035,7 @@ msgstr "Режим игры"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr "Сначала получите 60 медалей, и затем нам будет что показать!"
+msgstr "Сначала получите 60 медалей - тогда нам будет что вам показать!"
 
 #: views/home_saros.php:91 views/home.php:61
 msgid ""
@@ -1117,7 +1118,6 @@ msgid "Group"
 msgstr "Группа"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
-#, fuzzy
 msgid "held by"
 msgstr "Владеют"
 
@@ -1139,7 +1139,7 @@ msgstr "Привет! Хотите связаться с нами?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr "Скрыть выполненные"
+msgstr "Скрыть полученные"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1417,7 +1417,7 @@ msgstr "Карты"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr "Отметить выполненные"
+msgstr "Затемнить полученные"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
@@ -1615,7 +1615,7 @@ msgstr "Не зарегистрирован на Osekai"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr "Недостаточно медалей для рекомендаций"
+msgstr "Недостаточно медалей для отображения рекомендаций"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
@@ -1623,7 +1623,7 @@ msgstr "Вход не выполнен"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr "Описание (необязательно)"
+msgstr "Заметка (необязательно)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
@@ -1957,7 +1957,7 @@ msgstr "Исходная ссылка"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr "Достигнуть <0>{value}%</0> всех медалей"
+msgstr "Получить <0>{value}%</0> всех медалей"
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
@@ -1965,15 +1965,15 @@ msgstr "Достигнуть <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr "Достигнуть <0>#{value}</0> места в стране"
+msgstr "Выйти на <0>#{value}</0> место в стране"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr "Достигнуть <0>#{value}</0> места в мире"
+msgstr "Выйти на <0>#{value}</0> место в мире"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
-msgstr "Достигнуть уровня <0>{value}</0>"
+msgstr "Достигнуть <0>{value}</0> уровня"
 
 #: views/archive.php:131
 msgid "Recently Added"
@@ -2199,7 +2199,6 @@ msgid "standard deviated pp"
 msgstr "нормированные pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
-#, fuzzy
 msgid "Standard Deviation"
 msgstr "Нормировано"
 
@@ -2790,7 +2789,7 @@ msgstr "Вы не находитесь в очереди."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr "Ваша цель {goalValue} {typeName} будет удалена."
+msgstr "Ваша цель {goalValue} {typeName} исчезнет навсегда."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
@@ -2818,7 +2817,7 @@ msgstr "Ваш профиль в osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr "Ваша фотография профиля"
+msgstr "Ваша изображение профиля"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
