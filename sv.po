@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 01:25+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-09 01:39+0000\n"
+"Last-Translator: Alex Waldemark <waldemarkalex8@gmail.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -532,11 +532,11 @@ msgstr "I bästa fall blir du bearbetad <0/>"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "Bug rapport skickad!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "Buggar?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
@@ -583,51 +583,59 @@ msgstr "Byt tema"
 
 #: views/archive.php:201
 msgid "Changelog"
-msgstr ""
+msgstr "Ändringslogg"
 
 #: views/home_saros.php:81 views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
+"Spana in varenda märke genom hela osu!, med vilka spelare som har dem, och "
+"när de fick dem!"
 
 #: views/profiles_home.php:11
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Kolla in Osekai Profiles! Som har statistik, medaljer, mål, tidslinje och "
+"mer, för varenda osu! användare!"
 
 #: views/home_saros.php:117
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Kolla in våran <0>Github</0> eller gå med i våran Discord server där vi "
+"diskuterar utvecklingen <1>här</1>!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Kolla in Osekai Profiles sidan för {username}! Som har statistik, medaljer, "
+"mål, tidslinje och mer!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Kollar dina bästa resultat..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Kollar dina värsta resultat..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Classic/Eclipse Appar"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Klicka här för att se vilken information som blev skickad."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "stäng"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
@@ -642,11 +650,11 @@ msgstr "Klubb"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Kolumn"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "Kommer Snart!"
 
 #: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
@@ -655,11 +663,11 @@ msgstr "Kommentarer"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "Riktlinjer för gemenskapen"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Kompakt"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
@@ -671,7 +679,7 @@ msgstr "Avklarad <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Godkänn"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
@@ -679,7 +687,7 @@ msgstr "Kontakta Oss"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Fortsätt"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
