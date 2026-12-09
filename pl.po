@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
+"PO-Revision-Date: 2026-12-09 13:36+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -2136,7 +2136,7 @@ msgstr "Pokaż ten, z którego jesteś najbardziej dumny"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "Pokaż ślad"
 
 #: templates/page.php:41
 msgid "Skip to content"
