@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 16:36+0000\n"
-"Last-Translator: jo shua <joshuastoopen@gmail.com>\n"
-"Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/"
-">\n"
+"PO-Revision-Date: 2026-12-09 17:36+0000\n"
+"Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
+"Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
+"\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -32,7 +32,7 @@ msgstr "{badgeCount, plural, one {# medaille} other {# medailles}}"
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
-"{bannerName} zal voorgoed weg zijn, en elke link ernaar zal stoppen met "
+"{bannerName} zal definitief weg zijn, en elke link ernaar zal stoppen met "
 "werken."
 
 #: views/badges.php:20
@@ -1603,7 +1603,7 @@ msgstr "op {title} op Archief"
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr "op {titlePossessive} profiel"
+msgstr "op {title} profiel"
 
 #: views/archive.php:136
 msgid "On This Day"
