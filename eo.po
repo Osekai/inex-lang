@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 00:36+0000\n"
+"PO-Revision-Date: 2026-12-09 22:01+0000\n"
 "Last-Translator: Jesse Gagne <JesseGagne9@gmail.com>\n"
 "Language-Team: Esperanto <http://weblate.untone.uk/projects/osekai-inex/web/"
 "eo/>\n"
@@ -185,11 +185,11 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# Respondo} other {# Respondoj}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# insigno} other {# insignoj}}"
+msgstr ""
+"{restCount, plural, one {Montri # plian ŝanĝon} other {Montri # pliajn "
+"ŝanĝojn}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -535,10 +535,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "En la plej bona kazo vi estos traktata <0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "plej malnova versio"
+msgstr "Foliumu versiojn"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -723,7 +721,7 @@ msgstr "Kernaj Teamanoj de Osekai"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Ne eblis ŝargi tiun version, provu denove post iom da tempo!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1337,10 +1335,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "Ensalutu por vidi, ĉu vi havas tiun medalon!"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Ensalutu por sendi versiojn"
+msgstr "Ensalutu por sendi"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
@@ -1470,13 +1466,6 @@ msgid "Medium"
 msgstr "Meza"
 
 #: views/home_saros.php:231
-#, fuzzy
-#| msgid ""
-#| "Mention your osu! username in the message (and make it private if you "
-#| "want), and I'll give you a little heart on your profile and add you to "
-#| "the donators list! (might take a few days until i notice, be patient or "
-#| "poke me) - Please keep in mind that donating does not come with any extra "
-#| "features or benefits, it's just for support!"
 msgid ""
 "Mention your osu! username in the message and any public note you want to "
 "add (if any), and I'll give you a little heart on your profile and add you "
@@ -1484,11 +1473,11 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
-"Menciu vian osu!-uzantonomon en la mesaĝo (kaj faru ĝin privata, se vi "
-"volas), kaj mi donos al vi koreton sur via profilo kaj aldonos vin al la "
-"liston de donacantoj! (povas daŭri kelkajn tagojn ĝis mi rimarkos, estu "
-"pacienca aŭ piku min) - Bonvolu memori, ke donaci ne alportas iujn ajn "
-"kromajn funkciojn aŭ avantaĝojn, ĝi estas nur por subteno!"
+"Menciigu vian uzantnomon ĉe osu! en la mesaĝo kaj ajnan publikan noton, kiun "
+"vi volas aldoni (se entute), kaj mi donos al vi koreton en via profilo kaj "
+"aldonos vin al la listo de donacantoj! (eble daŭros kelkajn tagojn ĝis mi "
+"rimarkos, estu pacienca aŭ memorigu min) - Bonvolu memori, ke donacado ne "
+"alportas iujn ajn kromajn funkciojn aŭ avantaĝojn, ĝi estas nur por subteno!"
 
 #: views/archive.php:220
 msgid "Mirrors"
