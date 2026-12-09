@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 00:36+0000\n"
+"PO-Revision-Date: 2026-12-09 15:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -2329,7 +2329,7 @@ msgstr ""
 
 #: views/archive.php:219 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "影片"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
@@ -2337,11 +2337,11 @@ msgstr ""
 
 #: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "在 osu! 查看"
 
 #: views/home_saros.php:183
 msgid "View on Weblate"
-msgstr ""
+msgstr "在 Weblate 查看"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
