@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"PO-Revision-Date: 2026-12-09 15:36+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/tr/>\n"
@@ -39,6 +39,8 @@ msgstr ""
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
+"<i>Chatmonchy - Make Up! Make Up!</i>'ta herhangi bir zorlukta PFC (Mükemmel "
+"Kombo) elde edin."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -92,6 +94,8 @@ msgstr ""
 msgctxt "medal 13"
 msgid "Catch 20,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
 msgstr ""
+"20,000 meyve yakala. osu! web sitesindeki profilin, şu ana kadar nekadar "
+"meyve topladığını gösterecek."
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -125,8 +129,7 @@ msgstr ""
 "24 saat içerisinde aynı haritada ilk önce 100,000 skorun üzerinde bir D "
 "derecesi elde et, sonra aynı haritada A veya daha yüksek bir derece elde et."
 "\n"
-"<solution-note advice>Zorluk düşürücü modlar kullanmak serbesttir.</solution-"
-"note>"
+"<solution-note advice>Zorluk düşürücü modlar serbesttir.</solution-note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -155,52 +158,65 @@ msgstr ""
 msgctxt "medal 20"
 msgid "Reach 5,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
 msgstr ""
-"5,000 kere oyna. Osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"5,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
 "oynadığını gösterecek."
 
 #. 15,000 Plays
 msgctxt "medal 21"
 msgid "Reach 15,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
 msgstr ""
-"15,000 kere oyna. Osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"15,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
 "oynadığını gösterecek."
 
 #. 25,000 Plays
 msgctxt "medal 22"
 msgid "Reach 25,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
 msgstr ""
-"25,000 kere oyna. Osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"25,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
 "oynadığını gösterecek."
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
 msgid "Catch 200,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
 msgstr ""
+"200,000 meyve yakala. osu! web sitesindeki profilin, şu ana kadar nekadar "
+"meyve topladığını gösterecek."
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
 msgid "Catch 2,000,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
 msgstr ""
+"2,000,000 meyve yakala. osu! web sitesindeki profilin, şu ana kadar nekadar "
+"meyve topladığını gösterecek."
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 3\" ^_^. You can use any mods including NF."
 msgstr ""
+"\"Anime Pack vol. 3\" adlı beatmap paketindeki her haritada, herhangi bir "
+"zorluk seviyesinde bir skor elde et ^_^. NF dahil her modu kullanabilirsin."
 
 #. Rhythm Game Pack vol.3
 msgctxt "medal 26"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 3\". You can use any mods including NF."
 msgstr ""
+"\"Rhythm Game Pack vol. 3\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
 
 #. Internet! Pack vol.3
 msgctxt "medal 27"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Internet! Pack vol. 3\" XD. You can use any mods including NF."
 msgstr ""
+"\"Internet! Pack vol. 3\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et XD. NF dahil her modu "
+"kullanabilirsin."
 
 #. 50,000 Plays
 msgctxt "medal 28"
 msgid "Reach 50,000 plays. Your profile on the osu! website will show you how much playcount you have so far."
 msgstr ""
+"50,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek."
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -221,21 +237,30 @@ msgstr ""
 msgctxt "medal 34"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack vol. 4\" OwO. You can use any mods including NF."
 msgstr ""
+"\"Anime Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi bir "
+"zorluk seviyesinde bir skor elde et OwO. NF dahil her modu kullanabilirsin."
 
 #. Rhythm Game Pack vol.4
 msgctxt "medal 35"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"\"Rhythm Game Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
 
 #. Internet! Pack vol.4
 msgctxt "medal 36"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Internet! Pack vol. 4\" Holy Guacamole. You can use any mods including NF."
 msgstr ""
+"\"Internet! Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et Holy Guacamole. NF dahil her modu "
+"kullanabilirsin."
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Video Game Pack vol. 4\". You can use any mods including NF."
 msgstr ""
+"\"Video Game Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi "
+"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -243,6 +268,11 @@ msgid ""
 "Get a D rank on any map with a play that is above 100,000 score. <br>You cannot use any mods.\n"
 "<stable-difference>In osu! stable, you need to do the <a href=\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> medal beforehand.</stable-difference>"
 msgstr ""
+"Herhangi bir haritada, 100,000 skorun üzerine çıkarak bir D derecesi elde "
+"et. <br>Herhangi bir mod kullanamazsınız.\n"
+"<stable-difference>osu! stable'da, ilk önce <a href="
+"\"https://osekai.net/medals/?medal=Most%20Improved\">Most Improved</a> "
+"madalyasını elde etmelisin.</stable-difference>"
 
 #. Challenge Accepted
 msgctxt "medal 39"
@@ -256,16 +286,21 @@ msgstr ""
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
 msgstr ""
+"Herhangi bir haritada, %85'ten az bir isabet ile PFC (Mükemmel Kombo) elde "
+"edin."
 
 #. Jackpot
 msgctxt "medal 41"
 msgid "Complete a map with a score above 100,000 where every digit of the score is identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other difficulty reduction mods are allowed."
 msgstr ""
+"Bir haritada, 100,000'in üzerinde ve her basamağın aynı olduğu (ör. 222,222 /"
+" 7,777,777 / 99,999,999) bir skor elde et. NF veya başka zorluk düşürücü "
+"modlar serbesttir."
 
 #. Quick Draw
 msgctxt "medal 42"
 msgid "Be the first to submit a score on any Ranked or Qualified map."
-msgstr ""
+msgstr "Dereceli veya nitelikli herhangi bir haritada, ilk skoru sen elde et."
 
 #. Obsessed
 msgctxt "medal 43"
@@ -273,6 +308,10 @@ msgid ""
 "Retry a map 100 or more times and then pass it, all within 24 hours.\n"
 "<br><solution-note>Each 'retry' must have at least 10,000 score for it to count as a play.</solution-note>"
 msgstr ""
+"24 saat içerisinde, bir haritayı 100 veya daha fazla kez tekrar dene ve "
+"tamamla.\n"
+"<br><solution-note>Bir denemenin oynama olarak sayılması için en az 10,000 "
+"skor elde edilmesi gerekir.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -937,6 +976,8 @@ msgstr ""
 msgctxt "medal 178"
 msgid "Pass any map with 65% accuracy or lower, using the mod below."
 msgstr ""
+"Alttaki modu kullanarak, %65 veya daha az bir isabet ile herhangi bir "
+"haritayı tamamla."
 
 #. MOtOLOiD
 msgctxt "medal 179"
@@ -1469,6 +1510,8 @@ msgstr ""
 msgctxt "medal 292"
 msgid "Catch 20,000,000 fruits. Your profile on the osu! website will show you how many fruits you have caught so far."
 msgstr ""
+"20,000,000 meyve yakala. osu! web sitesindeki profilin, şu ana kadar nekadar "
+"meyve topladığını gösterecek."
 
 #. 40,000,000 Keys
 msgctxt "medal 293"
@@ -1892,11 +1935,16 @@ msgstr ""
 msgctxt "medal 350"
 msgid "Get a score on any difficulty of every map in the beatmap pack \"Project Loved: Best of 2024\". You can use any mods including NF."
 msgstr ""
+"\"Project Loved: Best of 2024\" adlı beatmap paketindeki her haritada, "
+"herhangi bir zorluk seviyesinde bir skor elde et. NF dahil her modu "
+"kullanabilirsin."
 
 #. Weather Reverie
 msgctxt "medal 351"
 msgid "Pass any difficulty of <i>Xyris - Nefelibata</i> with the Floating Fruits mod."
 msgstr ""
+"Floating Fruits modunu kullanarak <i>Xyris - Nefelibata</i> 'nın herhangi "
+"bir zorluk seviyesini tamamla."
 
 #. Up To Eleven
 msgctxt "medal 352"
