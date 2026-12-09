@@ -411,7 +411,7 @@ msgid ""
 "more - now on INEX!"
 msgstr "深度分析你的 osu! 资料，成就、时间线、目标等等——都在 INEX！"
 
-#: views/home_saros.php:112
+#: views/home_saros.php:116
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
@@ -452,7 +452,7 @@ msgstr "存档者"
 msgid "archiving osu! versions from 2007 to now"
 msgstr "保存从 2007 年至今的 osu! 版本"
 
-#: views/home_saros.php:194
+#: views/home_saros.php:198
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
@@ -583,7 +583,7 @@ msgstr "更改主题"
 msgid "Changelog"
 msgstr "更新日志"
 
-#: views/home_saros.php:81 views/home.php:52
+#: views/home_saros.php:85 views/home.php:52
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
@@ -597,7 +597,7 @@ msgstr ""
 "试试 Osekai Profiles！有统计数据、成就、目标、时间线，还有更多，所有 osu! 用"
 "户都可以！"
 
-#: views/home_saros.php:117
+#: views/home_saros.php:121
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
@@ -701,11 +701,11 @@ msgstr "复制"
 msgid "Copy Link"
 msgstr "复制链接"
 
-#: views/home_saros.php:127 views/home.php:142
+#: views/home_saros.php:131 views/home.php:142
 msgid "Core Contributors"
 msgstr "核心贡献者"
 
-#: views/home_saros.php:125
+#: views/home_saros.php:129
 msgid "Core Osekai Team"
 msgstr "Osekai 核心团队"
 
@@ -803,7 +803,7 @@ msgstr "放弃"
 msgid "Discard your changes?"
 msgstr "放弃更改？"
 
-#: views/home_saros.php:118
+#: views/home_saros.php:122
 msgid "Don't know how to develop?"
 msgstr "不知道如何开发？"
 
@@ -813,7 +813,7 @@ msgid ""
 "and find your way back on track."
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
-#: views/home_saros.php:202
+#: views/home_saros.php:206
 msgid "Donators"
 msgstr "捐赠者"
 
@@ -862,7 +862,7 @@ msgstr "发送问题报告时出错"
 msgid "Every medal obtained!"
 msgstr "所有成就均已获得！"
 
-#: views/home_saros.php:101
+#: views/home_saros.php:105
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
@@ -872,7 +872,7 @@ msgstr "探索并下载我们的 osu! 旧版本存档，从 2007 年至今！"
 msgid "Explore INEX"
 msgstr "探索 INEX"
 
-#: views/home_saros.php:71 views/home.php:44
+#: views/home_saros.php:75 views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -890,7 +890,7 @@ msgstr "探索我们的 osu! 版本存档，从 2007 年至今！"
 msgid "Explore Snapshots"
 msgstr "探索快照"
 
-#: views/home_saros.php:61 views/home.php:36
+#: views/home_saros.php:65 views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -928,7 +928,7 @@ msgstr "最少玩家在前"
 msgid "Filter"
 msgstr "过滤"
 
-#: views/home_saros.php:111
+#: views/home_saros.php:115
 msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
@@ -969,7 +969,7 @@ msgstr "首次获得日期：{date}"
 msgid "Follow us!"
 msgstr "关注我们！"
 
-#: views/home_saros.php:110
+#: views/home_saros.php:114
 msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
@@ -989,7 +989,7 @@ msgstr "游戏模式"
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "拿到 60 个成就，我们会给你点惊喜！"
 
-#: views/home_saros.php:91 views/home.php:61
+#: views/home_saros.php:95 views/home.php:61
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -1111,7 +1111,7 @@ msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
-#: views/home_saros.php:226
+#: views/home_saros.php:230
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1139,7 +1139,7 @@ msgstr ""
 "如果你有兴趣参与贡献，请查看我们的 GitHub 仓库：<0>https://github.com/osekai/"
 "inex</0>，或者加入我们的 Discord 开发频道：<1>discord.gg/zJY3W5smpU</1>"
 
-#: views/home_saros.php:120
+#: views/home_saros.php:124
 msgid ""
 "If you're particularly knowledgeable about Medals, old osu! versions, or "
 "anything like that, feel free to get in touch on our Discord, we're always "
@@ -1336,7 +1336,7 @@ msgstr "社区喜爱谱面"
 msgid "Low"
 msgstr "低"
 
-#: views/home_saros.php:239
+#: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
 msgstr "由 Osekai 团队用 ❤️ 制作。"
 
@@ -1427,7 +1427,7 @@ msgstr "待达成成就"
 msgid "Medium"
 msgstr "中"
 
-#: views/home_saros.php:227
+#: views/home_saros.php:231
 #, fuzzy
 #| msgid ""
 #| "Mention your osu! username in the message (and make it private if you "
@@ -1450,7 +1450,7 @@ msgstr ""
 msgid "Mirrors"
 msgstr "镜像站"
 
-#: views/home_saros.php:139 views/home.php:162
+#: views/home_saros.php:143 views/home.php:162
 msgid "Moderators"
 msgstr "版主"
 
@@ -1474,7 +1474,7 @@ msgstr "最多玩家在前"
 msgid "Most Viewed"
 msgstr "最多查看"
 
-#: views/home_saros.php:109
+#: views/home_saros.php:113
 msgid ""
 "Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
 "for medals and all-mode. In 2021, with more team members on board, we "
@@ -1664,7 +1664,7 @@ msgstr ""
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
 msgstr "Osekai INEX 是 Osekai 的下一代版本。了解更多"
 
-#: views/home_saros.php:47
+#: views/home_saros.php:6 views/home_saros.php:51
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
@@ -1676,7 +1676,7 @@ msgid ""
 "everyone who works on these!"
 msgstr "Osekai 使用了很多开源软件。感谢这些软件的每位开发者！"
 
-#: views/home_saros.php:116
+#: views/home_saros.php:120
 msgid ""
 "Osekai is entirely open-source, which means if you're any good at PHP, "
 "Javascript, or anything like that, you can hop in and help us make Osekai "
@@ -1703,15 +1703,15 @@ msgstr "osu! {version}，发布于 {date}"
 msgid "osu! medal solutions"
 msgstr "osu! 成就解决方案"
 
-#: views/home_saros.php:52
+#: views/home_saros.php:56
 msgid "Our Apps!"
 msgstr "我们的应用！"
 
-#: views/home_saros.php:115
+#: views/home_saros.php:119
 msgid "Our Future & How to help!"
 msgstr "我们的未来 & 如何提供帮助！"
 
-#: views/home_saros.php:108
+#: views/home_saros.php:112
 msgid "Our Past"
 msgstr "我们的过去"
 
@@ -2001,7 +2001,7 @@ msgstr "正在保存更改！"
 msgid "Screenshot {screenshotNumber}"
 msgstr "截图 {screenshotNumber}"
 
-#: views/home_saros.php:37
+#: views/home_saros.php:41
 msgid "scroll!"
 msgstr "滚动！"
 
@@ -2099,7 +2099,7 @@ msgstr "源代码"
 msgid "Stable Differences"
 msgstr "stable 版本差异"
 
-#: views/home_saros.php:133 views/home.php:152
+#: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
 msgstr "工作人员"
 
@@ -2186,7 +2186,7 @@ msgstr "感谢举报！我们会很快调查！"
 msgid "Thanks! We'll take a look soon."
 msgstr "谢谢！我们很快会看看的。"
 
-#: views/home_saros.php:119
+#: views/home_saros.php:123
 msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
@@ -2297,7 +2297,7 @@ msgstr "总等级"
 msgid "total pp"
 msgstr "总 pp"
 
-#: views/home_saros.php:148
+#: views/home_saros.php:152
 msgid "Translators"
 msgstr "翻译者"
 
@@ -2433,11 +2433,11 @@ msgstr "视频"
 msgid "view (almost) all of osu!'s badges"
 msgstr "查看 osu! 的（几乎）所有主页徽章"
 
-#: views/archive.php:212 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
 msgstr "在 osu! 查看"
 
-#: views/home_saros.php:183
+#: views/home_saros.php:187
 msgid "View on Weblate"
 msgstr "在 Weblate 查看"
 
@@ -2449,7 +2449,7 @@ msgstr "查看该版本！"
 msgid "Visit Profiles!"
 msgstr "查看个人资料！"
 
-#: views/home_saros.php:195
+#: views/home_saros.php:199
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
@@ -2523,7 +2523,7 @@ msgid ""
 "check back in a few minutes!"
 msgstr "我们还在准备你的资料，若干功能可能还不可用，过几分钟再回来看看！"
 
-#: views/home_saros.php:48
+#: views/home_saros.php:52
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
@@ -2563,7 +2563,7 @@ msgstr "欢迎来到 <0/>"
 msgid "Welcome to Goals"
 msgstr "欢迎使用“目标”"
 
-#: views/home_saros.php:46
+#: views/home_saros.php:50
 msgid "Welcome to Osekai!"
 msgstr "欢迎来到 Osekai！"
 
