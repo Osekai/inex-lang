@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
+"PO-Revision-Date: 2026-12-09 11:36+0000\n"
 "Last-Translator: buzz <buzz_o9@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -611,147 +611,149 @@ msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Dai un occhiata alla pagina profili di Osekai per {username}! Include "
+"statistiche, medaglie, obiettivi, timeline e altro!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "controllando i tuoi punteggi migliori…"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "controllando i tuoi punteggi peggiori…"
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "app classica/Eclipse"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Clicca qui per vedere che informazioni sono mandate."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "chiudi"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
 #: frontend/src/js/layout/navbar.js:319 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "Chiudi"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Gruppo"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Colonna"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "In arrivo!"
 
 #: views/archive.php:183 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "Commenti"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "Regole della community"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Compatta"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Completato"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "completato <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Conferma"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "Contattaci"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Continua"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "Link del banner copiato!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "copiato!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Copia"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Copia link"
 
 #: views/home_saros.php:127 views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Contributori Principali"
 
 #: views/home_saros.php:125
 msgid "Core Osekai Team"
-msgstr ""
+msgstr "Team di Osekai"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "Paese"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "Paese <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Classifica Paese"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Crea un banner"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Crea un Banner"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Critico"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Attualmente Selezionato"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Data di ottenimento"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Data di pubblicazione"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Base"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -763,79 +765,81 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Elimina"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Elimina obiettivo"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Eliminare questo banner?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Eliminare questo obiettivo?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Eliminare questo punto nella timeline?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Eliminando"
 
 #: views/archive.php:194
 msgid "Description"
-msgstr ""
+msgstr "Descrizione"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Scarta"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Scarta le modifiche?"
 
 #: views/home_saros.php:118
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Non sai come sviluppare?"
 
 #: views/404.php:28
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Non preoccuparti, ti aiutiamo noi. Esplora le sezioni più popolari del "
+"nostro sito mentre cerchi quello che ti interessa."
 
 #: views/home_saros.php:202
 msgid "Donators"
-msgstr ""
+msgstr "Donatori"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Finito"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:80
 #: frontend/src/js/views/archive/ArchiveUI.js:96
 msgid "Download"
-msgstr ""
+msgstr "Download"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:75
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Scarica dai server di Osekai"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Scarica Link"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "downloads"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Trascina immagine qui"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
