@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 19:31+0000\n"
+"PO-Revision-Date: 2026-12-09 20:00+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -516,7 +516,7 @@ msgid ""
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
 "Вы переводчик? Привяжите свой аккаунт Weblate в настройках (см. панель "
-"навигации)! Если у вас переведено более 100 строк - вы отобразитесь здесь."
+"навигации)! Вы появитесь здесь, если у вас переведено более 100 строк."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
