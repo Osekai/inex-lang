@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 11:36+0000\n"
+"PO-Revision-Date: 2026-12-09 13:36+0000\n"
 "Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Catalan <http://weblate.untone.uk/projects/osekai-inex/web/ca/"
 ">\n"
@@ -325,7 +325,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr "A a la Z"
+msgstr "A fins la Z"
 
 #: views/profiles.php:142
 msgid "About"
@@ -1389,7 +1389,7 @@ msgstr "Mapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr "Marcar com aconseguida"
+msgstr "Marcar aconseguides"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
@@ -1510,6 +1510,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf va crear Osekai el 2020, inicialment com un lloc web de "
+"classificacions per a medalles i per a tots els modes de joc. El 2021, amb "
+"més membres a l'equip, vam llançar la primera aplicació nova: Osekai Medals, "
+"un espai que reuneix totes les solucions per a les medalles."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1697,12 +1701,16 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai és una col·lecció d'aplicacions per a osu!, orientada principalment "
+"als caçadors de medalles i als jugadors de tots els modes!"
 
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai es basa en una gran quantitat de programari de codi obert. Gràcies a "
+"tothom que hi treballa!"
 
 #: views/home_saros.php:116
 msgid ""
@@ -1710,6 +1718,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai és totalment de codi obert, això vol dir que, si tens coneixements de "
+"PHP, JavaScript o tecnologies similars, pots unir-te a nosaltres i ajudar-"
+"nos a fer que Osekai sigui encara més genial!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1757,6 +1768,9 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Amb el pas dels anys, l'anterior versió d'Osekai, coneguda com a «Eclipse», "
+"va créixer tant que es va tornar impossible de mantenir, en aquestes "
+"circumstàncies, vam considerar que valia la pena esforçar-se a reescriure-la!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
@@ -2116,65 +2130,65 @@ msgstr "Solució"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Nota sobre la solució"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "Ho sentim, cal JavaScript per veure aquesta pàgina!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "ordenar per <0>{sortName}</0>"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "Codi font"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Diferències amb stable"
 
 #: views/home_saros.php:133 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Personal"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "precisió amb desviació estàndard"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "nivell amb desviació estàndard"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "pp amb desviació estàndard"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Desviació estàndard"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Iniciada <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
 #: views/archive.php:64
 msgid "Submit"
-msgstr ""
+msgstr "Enviar"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
 msgid "Submit a version"
-msgstr ""
+msgstr "Enviar una versió"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Enviat per <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
@@ -2190,28 +2204,28 @@ msgstr "Subscriptors"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Suggeriments / Comentaris"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "suggeriments / errors"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Error del sistema"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Objectiu"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Gràcies pels teus comentaris!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
@@ -2220,7 +2234,7 @@ msgstr "Gràcies per l'avís! Ho mirarem aviat!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "Gràcies! Hi farem un cop d'ull aviat."
 
 #: views/home_saros.php:119
 msgid ""
@@ -2236,24 +2250,28 @@ msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"el millor lloc per trobar classificacions alternatives a osu! per a "
+"medalles, mapes classificats i molt més!"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "S'envia la informació següent:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "El programari de codi obert Osekai està construït amb"
 
 #: views/contact.php:5
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"La manera més ràpida és unir-se al <0>servidor de Discord d'Osekai</0> o "
+"contactar directament amb mi (Tanza) a Discord a través de @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
@@ -2263,40 +2281,44 @@ msgstr ""
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr ""
+msgstr "Aquest mapa es va enviar fa {submittedAgo}. Pot ser que ja no funcioni!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Això no es pot desfer!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "Aquest client no es pot obrir sense connectar-se a un servidor privat."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:137
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Aquest client originalment s'actualitzava automàticament. Hi hem aplicat un "
+"fitxer _staging per evitar-ho."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Aquesta informació s'envia per ajudar-nos a depurar i corregir errors. No "
+"inclou cap informació personal."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr ""
+msgstr "Això és difícil..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Aquest jugador no està classificat aquí"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Aquest usuari no existeix"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
@@ -2304,7 +2326,7 @@ msgstr "Aquest usuari no te cap objectiu encara."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Aquest usuari encara no ha afegit res a la seva cronologia."
 
 #: views/profiles.php:151
 msgid "Timeline"
@@ -2312,35 +2334,35 @@ msgstr "Línia de temps"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Avui"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "precisió total"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "nivell total"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "pp total"
 
 #: views/home_saros.php:148
 msgid "Translators"
-msgstr ""
+msgstr "Traductors"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Escriu aquí..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
@@ -2355,142 +2377,144 @@ msgstr "uau, sembla que t'has perdut!"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Desconegut"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
-msgstr ""
+msgstr "Error desconegut al backend, si us plau, contacteu amb suport"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "País desconegut"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Usuari desconegut"
 
 #: frontend/src/js/layout/navbar.js:150
 msgid "Unlink"
-msgstr ""
+msgstr "Desvincular"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Sense classificar"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Vots positius"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Usuari"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "Usuari {userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "L'usuari ja existeix"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "ID d'usuari"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Usuari no trobat"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Nom d'usuari"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Nom d'usuari o ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "usuaris"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Usuaris"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "usuaris classificats segons precisió - en total i desviació estàndard!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "usuaris classificats segons insígnies"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "usuaris classificats segons quantes medalles tenen!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "usuaris classificats segons nivell - en total i desviació estàndard!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "usuaris classificats per mapsets"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "usuaris classificats segons pp - en total i desviació estàndard!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "usuaris classificats segons les repeticions vistes"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "usuaris classificats segons suscriptors"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "utilitzant tema {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Versió (p. ex. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "versios arxivades"
 
 #: views/archive.php:219 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "veure (gairebé) totes les insígnies d'osu!"
 
 #: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Veure en osu!"
 
 #: views/home_saros.php:183
 msgid "View on Weblate"
-msgstr ""
+msgstr "Veure en Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Veure aquesta versió!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Visita els perfils!"
 
 #: views/home_saros.php:195
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Vols ajudar a traduir Osekai? Uneix-te al nostre <0>Discord</0> i pregunta "
+"al canal #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
@@ -2506,86 +2530,111 @@ msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"És possible que intentem posar-nos en contacte amb tu a través de Discord, "
+"correu electrònic o altres mitjans si necessitem més informació o tenim "
+"novetats sobre aquest problema!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"És possible que intentem posar-nos en contacte amb tu a través de Discord, "
+"correu electrònic o altres mitjans si necessitem més informació o tenim "
+"novetats sobre això!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Només fem un seguiment d'uns 80 000 jugadors, així que les posicions "
+"superiors a #{rankCutoff} no són precises"
 
 #: frontend/src/js/layout/navbar.js:229
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Actualitzem a poc a poc les dades d'osu! de tothom, prioritzant els millors "
+"jugadors. Aquí es mostra quan tocarà actualitzar les teves. Els canvis poden "
+"trigar unes quantes hores a aparèixer."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"Comprovarem quines medalles tens i determinarem a quines et convé anar a "
+"continuació"
 
 #: views/home.php:190
 msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Sempre busquem nous col·laboradors que ens ajudin amb el lloc web, i sempre "
+"estem a la recerca de noves idees per implementar!"
 
 #: views/home.php:26
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Esperem incorporar Snapshots aviat, però no ens sembla bé fer-ho sense fer-"
+"ho com cal, per tant, encara trigaran una mica a arribar!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
+"Encara estem obtenint les dades d'aquest jugador d'osu!, torna a mirar "
+"d'aquí a uns minuts"
 
 #: views/profiles.php:48
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Encara estem preparant el teu perfil, així que algunes funcionalitats "
+"podrien no estar disponibles, torna a comprovar-ho d'aquí a uns minuts!"
 
 #: views/home_saros.php:48
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Fa des del 2020 que desenvolupem Osekai, i cada any continuem afegint noves "
+"funcionalitats i treballant estretament amb la comunitat!"
 
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Hem estat treballant en la reescriptura de tot el lloc web des de zero, i "
+"aquesta nova versió inclou Medals, Rankings i Badges!"
 
 #: frontend/src/js/layout/navbar.js:118
 msgid "Weblate account"
-msgstr ""
+msgstr "Compte de Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Et donem la benvinguda de nou a Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Et donem la benvinguda de nou a Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Et donem la benvinguda a"
 
 #: views/archive.php:105
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Et donem la benvinguda a <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
@@ -2593,11 +2642,11 @@ msgstr "Benvingut a Objectius"
 
 #: views/home_saros.php:46
 msgid "Welcome to Osekai!"
-msgstr ""
+msgstr "Et donem la benvinguda a Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Et donem la benvinguda al nou Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
@@ -2605,31 +2654,31 @@ msgstr "Què són els objectius?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Què esperes que passi? (Opcional)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Què ha passat?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Quins passos es poden seguir per reproduir l'error? (Opcional)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Quin és el problema?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Quina és la teva idea?"
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "On anar en fer clic en un perfil?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "On anar en accedir a l'enllaç d'un jugador"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2645,49 +2694,55 @@ msgstr "on t'has ficat?"
 
 #: frontend/src/js/layout/navbar.js:257
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "En el pitjor dels casos, se't processarà <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "Escriu alguna cosa primer!"
 
 #: views/rankings_home.php:22
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Pots utilitzar-ho per afegir insígnies que falten a Badges, o per millorar "
+"la precisió de les nostres dades!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Encara no tens cap element a la teva línia de temps, fes clic a qualsevol "
+"punt d'aquesta per afegir-ne un!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Encara no tens aquesta medalla."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "No tens notificacions!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Tens aquesta medalla!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"Tens canvis sense desar a {bannerName}, si obres un altre bàner, els perdràs."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr ""
+"Encara no has escrit una biografia, fes clic a «Editar» per afegir-ne una!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Has d'iniciar sessió per veure aquesta classificació!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
@@ -2695,11 +2750,11 @@ msgstr "sembla que t'has perdut!"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Estàs en la posició #{position} a la cua."
 
 #: frontend/src/js/layout/navbar.js:222
 msgid "You're not in the queue."
-msgstr ""
+msgstr "No ets a la cua."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2708,34 +2763,35 @@ msgstr "El teu objectiu de {goalValue} {typeName} desapareixerà per sempre."
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
 msgstr ""
+"El teu compte no té permís per dur a terme aquesta acció en aquest moment."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "La teva biografia pot tenir com a màxim {maxLength} caràcters"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "La teva cita amb la medalla t'espera..."
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr ""
+msgstr "El teu perfil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "El teu perfil"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "El teu perfil en osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "La teva foto de perfil"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "Z fins la A"
 
 #~ msgid "archived by"
 #~ msgstr "arxivat per"
