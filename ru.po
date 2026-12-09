@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 22:01+0000\n"
+"PO-Revision-Date: 2026-12-09 23:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1184,7 +1184,9 @@ msgstr "Вам понравилось использовать {readableType}?"
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr "Я изо всех сил пытаюсь понять, где вы находитесь, но я без понятия..."
+msgstr ""
+"Я изо всех сил пытаюсь понять, где вы находитесь, но у меня совсем нет "
+"зацепок..."
 
 #: views/home_saros.php:230
 msgid ""
@@ -1291,8 +1293,7 @@ msgstr "давайте вернём вас на главную... или в др
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
-msgstr ""
-"Давайте наставим вас на правильный путь с помощью предложенных ниже страниц."
+msgstr "Направляем вас на верный путь с помощью предложенных ниже страниц."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
@@ -1300,23 +1301,23 @@ msgstr "давайте вернём вас в нужное русло!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr "давайте вернём вас назад."
+msgstr "давайте направим вас в нужное русло."
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
-"Давайте не будем терять надежду. Предлагаем перейти на одну из "
-"рекомендованных страниц ниже."
+"Не теряйте надежду. Предлагаем перейти на одну из рекомендованных страниц "
+"ниже."
 
 #: views/404.php:29
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
-"Не расстраивайтесь. Проверьте страницы ниже и посмотрите, есть ли у нас то, "
-"что вы ищете."
+"Не расстраивайтесь. Пройдитесь по страницам ниже и проверьте, есть ли у нас "
+"то, что вы ищете."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1453,7 +1454,7 @@ msgstr ""
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr "может, снизу есть то место, куда вы хотели попасть?"
+msgstr "может, ниже есть то место, куда вы хотели попасть?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
