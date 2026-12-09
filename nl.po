@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:07+0000\n"
+"PO-Revision-Date: 2026-12-09 21:24+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -1873,106 +1873,106 @@ msgstr "Profiel"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
-msgstr ""
+msgstr "Profiel links"
 
 #: views/404.php:48
 msgid "profiles"
-msgstr ""
+msgstr "profielen"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr ""
+msgstr "Profielen Menu"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "Rang"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr ""
+msgstr "ranked beatmaps"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Gerangschikte Score"
 
 #: views/404.php:47
 msgid "rankings"
-msgstr ""
+msgstr "rangen"
 
 #: views/rankings.php:60
 msgid "Rankings"
-msgstr ""
+msgstr "Rangen"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "Zeldzaamste eerst"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "Zeldzaamste Medaille"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "Zeldzaamste Medailles"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Zeldzaamheid"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
-msgstr ""
+msgstr "Ruwe Link"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr ""
+msgstr "Bereik <0>{value}%</0> van alle Medailles"
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "Bereik <0>{value}</0>{typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr ""
+msgstr "Bereik<0>#{value}</0> Landrang"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr ""
+msgstr "Bereik <0>#{value}</0> Globale Rang"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
-msgstr ""
+msgstr "Bereik Level <0>{value}</0>"
 
 #: views/archive.php:139
 msgid "Recently Added"
-msgstr ""
+msgstr "Onlangs Toegevoegd"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
-msgstr ""
+msgstr "Onlangs Bekeken"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
-msgstr ""
+msgstr "dag van uitgave"
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr ""
+msgstr "Dag van Uitgave"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
-msgstr ""
+msgstr "uitgegeven"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "uitgegeven {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "Verwijderen"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
