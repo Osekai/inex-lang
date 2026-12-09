@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 20:36+0000\n"
+"PO-Revision-Date: 2026-12-09 11:36+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -1409,7 +1409,7 @@ msgstr ""
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Elde Edilecek Madalyalar"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
@@ -2640,7 +2640,7 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Bunu, Badges kısmında eksik olaan rozetleri eklemek veya veri doğruluğumuzu "
+"Bunu, Badges kısmında eksik olan rozetleri eklemek veya veri doğruluğumuzu "
 "geliştirmek için kullanabilirsiniz!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
