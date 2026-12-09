@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:25+0000\n"
+"PO-Revision-Date: 2026-12-09 22:01+0000\n"
 "Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1349,10 +1349,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "Logga in för att se om du har den här medaljen!"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Logga in för att skicka in versioner"
+msgstr "Logga in för att skicka in"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
@@ -1577,11 +1575,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Inga rekommendationer ännu"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Inga resultat hittades"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
@@ -1614,7 +1612,7 @@ msgstr ""
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Inte inloggad"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
