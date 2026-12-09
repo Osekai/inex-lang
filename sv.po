@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 17:36+0000\n"
+"PO-Revision-Date: 2026-12-09 19:31+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -846,6 +846,7 @@ msgid "Drag image here"
 msgstr "Dra bild hit"
 
 #: frontend/src/js/elements/image-drag-area.js:171
+#, fuzzy
 msgid "Drop to upload?"
 msgstr "Drag för att ladda upp?"
 
@@ -858,6 +859,7 @@ msgid "Edit timeline point"
 msgstr "Redigera tidslinje punkt"
 
 #: frontend/src/js/layout/bug-reporter.js:146
+#, fuzzy
 msgid "Error sending bug report"
 msgstr "Error skicka bug report"
 
@@ -882,8 +884,8 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
-"Utforska interaktiva spelar ranker genom medaljer, mapping, pp genom alla "
-"lägen, och mer"
+"Utforska interaktiva spelar rankning genom medaljer, mapping, alla-spellägen "
+"pp, och mer"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
@@ -939,6 +941,7 @@ msgid "Filter"
 msgstr "Filtrera"
 
 #: views/home_saros.php:111
+#, fuzzy
 msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
@@ -958,7 +961,7 @@ msgstr "Hittar den bästa matchen för dig..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr "Hittar dina minst älskade medaljer..."
+msgstr "Hittar dina minst omtyckta medaljer..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
@@ -986,7 +989,7 @@ msgid ""
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
 "Därifrån, efter en stor omskrivning av sidan som hette \"Eclipse\", kom "
-"Osekai Profiles, och senare även Osekai Snapshots och Badges!"
+"Osekai Profiles och senare även Osekai Snapshots och Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -998,8 +1001,7 @@ msgstr "Spelläge"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
-"Skaffa 60 medaljer först, och sedan kommer vi ha någonting att visa dig!"
+msgstr "Skaffa 60 medaljer först, sedan kommer vi ha några att visa dig!"
 
 #: views/home_saros.php:91 views/home.php:61
 msgid ""
@@ -1502,9 +1504,9 @@ msgid ""
 "solutions."
 msgstr ""
 "Mulraf skapade Osekai hela vägen tillbaka i 2020 bara som en topplista för "
-"medaljer och all-mode. I 2021, med fler lagmedlemmar som hjälpte till, "
-"släppte vi den första nya appen: Osekai Medals, ett hem för alla lösningar "
-"till medaljerna."
+"medaljer och alla-spelläggen. I 2021, med fler lagmedlemmar som hjälpte "
+"till, släppte vi den första nya appen: Osekai Medals, ett hem för alla "
+"lösningar till medaljerna."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1687,7 +1689,7 @@ msgid ""
 "hunters and all-mode players!"
 msgstr ""
 "Osekai är en samling av appar för osu!, primärt riktat mot medalj jagande "
-"och alla-speläggen spelare!"
+"och alla-spelläggen spelare!"
 
 #: views/licences.php:80
 msgid ""
