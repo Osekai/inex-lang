@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 17:38+0000\n"
+"PO-Revision-Date: 2026-12-09 13:36+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/de/>\n"
@@ -420,7 +420,7 @@ msgid ""
 msgstr ""
 "Versuche eine Beatmap mindestens 100-mal erneut (Retry) und schaffe sie "
 "anschließend erfolgreich (Pass), alles innerhalb von 24 Stunden.\n"
-"<br><solution-note>Jeder „Retry“ muss mindestens 10.000 Punkte erzielen, um "
+"<br><solution-note>Jeder Retry muss mindestens 10.000 Punkte erzielen, um "
 "als gespielter Versuch zu zählen.</solution-note>"
 
 #. Nonstop
@@ -3640,7 +3640,7 @@ msgstr ""
 "<solution-note important>Wenn du die Waning Memory Medaille <strong>nicht "
 "hast</strong>, darfst du keine spiegelnden Mods (HR, MR) verwenden"
 ".</solution-note>\n"
-"<solution-note important>Wenn du die Waning Memory Medaille<strong>hast</"
+"<solution-note important>Wenn du die Waning Memory Medaille <strong>hast</"
 "strong>, musst du spiegelnde Mods (HR, MR) verwenden.</solution-note>"
 
 #. Project Loved: Best of 2025
