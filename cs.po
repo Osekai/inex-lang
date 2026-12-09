@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 22:08+0000\n"
+"PO-Revision-Date: 2026-12-09 23:36+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -209,28 +209,38 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr ""
+"{subscriberCount, plural, one {# odběratel} few {# odběratelé} other {# "
+"odběratelů}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# uživatel (+{earnedCount})} few {# uživatelé "
+"(+{earnedCount})} other {# uživatelů (+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
 msgid "{userCount, plural, one {# user} other {# users}}"
 msgstr ""
+"{userCount, plural, one {# uživatel} few {# uživatelé} other {# uživatelů}}"
 
 #: frontend/src/js/views/profiles.js:615
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage} % </0> uživatelů · # uživatel} few "
+"{<0>{percentage} % </0> uživatelů · # uživatelé} other {<0>{percentage} %</"
+"0> uživatelů · # uživatelů}}"
 
 #: frontend/src/js/views/badges.js:55
 #: frontend/src/js/views/medals/MedalsUI.js:334
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr ""
+"{userCount, plural, one {<0>#</0> uživatel} few {<0>#</0> uživatelé} other "
+"{<0>#</0> uživatelů}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:338
 msgid ""
@@ -238,6 +248,11 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Tento seznam obsahuje <0>{maxAdoption}</0> z <1>#</"
+"1> uživatele, který tuto medaili má.} few {Tento seznam obsahuje "
+"<0>{maxAdoption}</0> z <1>#</1> uživatelů, kteří tuto medaili mají.} other {"
+"Tento seznam obsahuje <0>{maxAdoption}</0> z <1>#</1> uživatelů, kteří tuto "
+"medaili mají.}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
