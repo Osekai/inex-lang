@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:28+0000\n"
+"PO-Revision-Date: 2026-12-09 20:58+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1180,6 +1180,9 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Om du är inteserad i att bidra, kolla in vårat GitHub-arkiv <0>https://"
+"github.com/osekai/inex</0> eller joina våran utvecklings discord <1>"
+"discord.gg/zJY3W5smpU</1>"
 
 #: views/home_saros.php:124
 msgid ""
@@ -1187,13 +1190,13 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
-"Om du är extra kunnig om Medaljer, gammla osu! versioner, eller någonting "
-"liknande, ta gärna konktakt med våran Discord, vi letar alltid efter mer "
-"hjälp som håller sidan levande!"
+"Om du är extra kunnig om Medaljer, gamla osu! versioner eller någonting "
+"liknande, ta gärna konktakt med oss på våran Discord, vi letar alltid efter "
+"mer hjälp som håller sidan levande!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr "Viktig"
+msgstr "Viktigt"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
@@ -1202,7 +1205,7 @@ msgstr "om {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr "Information skickad med bug rapport"
+msgstr "Information skickad med bug rapporter"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
@@ -1255,7 +1258,9 @@ msgstr "vi drar hem igen... eller till någon annan av våra sidor, ditt val:"
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
-msgstr "Med förslagen nedan kan du ta dig tillbaka."
+msgstr ""
+"Låt oss gå tillbaka in på rätt stig med förslagen nedan kan du ta dig "
+"tillbaka."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
@@ -1263,7 +1268,7 @@ msgstr "vi ska se om vi kan styra in dig på rätt bana igen!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "vi ska se om vi kan styra in dig på rätt bana igen."
 
 #: views/404.php:27
 msgid ""
