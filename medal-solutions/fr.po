@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-09 20:28+0000\n"
-"Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
+"Last-Translator: polemik victor <torvik200@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
 "Language: fr\n"
@@ -289,18 +289,24 @@ msgstr ""
 "votre nombre de clics jusqu'à présent."
 
 #. 300,000 Drum Hits
+#, fuzzy
 msgctxt "medal 32"
 msgid ""
 "Reach 300,000 Drum Hits. Your profile on the osu! website will show you how "
 "many drum hits you have so far."
 msgstr ""
+"Atteignez 300,000 coups de batterie. Votre profil sur le site osu! vous "
+"montrera combien de coups de batterie vous avez."
 
 #. 3,000,000 Drum Hits
+#, fuzzy
 msgctxt "medal 33"
 msgid ""
 "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
 "how many drum hits you have so far."
 msgstr ""
+"Atteignez 3,000,000 coups de batterie. Votre profil sur le site osu! vous "
+"montrera combien de coups de batterie vous avez."
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
