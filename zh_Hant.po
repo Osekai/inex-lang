@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 15:36+0000\n"
+"PO-Revision-Date: 2026-12-09 23:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -733,7 +733,7 @@ msgstr "刪除"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "刪除目標"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -741,7 +741,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "刪除此目標？"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -2361,11 +2361,11 @@ msgstr "在 Weblate 查看"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "查看此版本！"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "查看個人檔案！"
 
 #: views/home_saros.php:199
 msgid ""
@@ -2448,40 +2448,40 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
-msgstr ""
+msgstr "Weblate 帳號"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "歡迎回到 Osekai 成就， {name}！"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "歡迎回到 Osekai 成就！"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "歡迎來到"
 
 #: views/archive.php:112
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "歡迎來到 <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "歡迎來到「目標」"
 
 #: views/home_saros.php:50
 msgid "Welcome to Osekai!"
-msgstr ""
+msgstr "歡迎來到 Osekai！"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "歡迎來到全新的 Osekai！"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "什麼是「目標」？"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
@@ -2599,19 +2599,19 @@ msgstr ""
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr ""
+msgstr "你的個人檔案"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "你的個人檔案"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "你的 osu! 個人檔案"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "你的個人頭像"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
