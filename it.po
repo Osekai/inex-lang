@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 11:36+0000\n"
+"PO-Revision-Date: 2026-12-09 23:36+0000\n"
 "Last-Translator: buzz <buzz_o9@users.noreply.weblate.untone.uk>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -186,11 +186,11 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# Risposta} other {# Risposte}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# distintivo} other {# distintivi}}"
+msgstr ""
+"{restCount, plural, one {mostra # un cambiamento in più} other {Mostra # più "
+"cambiamenti}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -538,7 +538,7 @@ msgstr "Nel migliore dei casi verrai processato"
 
 #: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
-msgstr ""
+msgstr "Naviga versioni"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -723,7 +723,7 @@ msgstr "Team di Osekai"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Non è stato possibile caricare questa versione, riprova più tardi!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -858,89 +858,95 @@ msgstr "Trascina immagine qui"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Rilascia per caricare?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Modifica"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Modifica punto sulla timeline"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Errore durante l'invio della segnalazione del bug"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Tutte le medaglie ottenute!"
 
 #: views/home_saros.php:105
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
 msgstr ""
+"Esplora e scarica un archivio dedicato delle versioni passate di osu!, dal "
+"2007 a ora!"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Esplora INEX"
 
 #: views/home_saros.php:75 views/home.php:44
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Esplora classifiche interattive di giocatori tra medaglie, mapping, pp per "
+"tutte le modalità e altro"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Esplora le classifiche di osu!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Esplora il nostro archivio di versioni di osu!, dal 2007 ad ora!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Esplora Snapshot"
 
 #: views/home_saros.php:65 views/home.php:36
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Esplora soluzioni, lascia commenti, e suggerisci beatmap per tutte le "
+"medaglie in osu!, tutto in un unico posto!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Esplora i distintivi di osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Esplora le Medaglie"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "informazioni Aggiuntive"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Medaglia Preferita"
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Richiedi nuove funzioni / altri consigli"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Feedback inviato!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Meno giocatori"
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filtra"
 
 #: views/home_saros.php:115
 msgid ""
@@ -948,26 +954,29 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Infine, nel 2024, l'ultima versione, \"Inex\", iniziò lo sviluppo con Tanza "
+"a guidare la maggior parte del design e dello sviluppo, fino alla fine 2026 "
+"quando è stato finito il porting per tutte le app!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Trova un Profilo"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Trovando il miglior match per te..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Trovando le tue medaglie meno preferite..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "ottenuta la prima volta <0>2 anni fa</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "Ottenuta per prima da"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
