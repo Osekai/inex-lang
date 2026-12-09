@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 21:25+0000\n"
+"PO-Revision-Date: 2026-12-09 21:30+0000\n"
 "Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/es/>\n"
@@ -1891,6 +1891,8 @@ msgid ""
 "Pass any <star-rating>4+</star-rating> difficulty of <i>Phonetic - Journey</"
 "i>, using the mods below."
 msgstr ""
+"Pasa cualquier dificultad <star-rating>4+</star-rating> de <i>Phonetic - "
+"Journey</i> usando los mods indicados abajo."
 
 #. Senseless
 msgctxt "medal 197"
