@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:07+0000\n"
+"PO-Revision-Date: 2026-12-09 21:24+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1722,7 +1722,7 @@ msgstr "ой! этого не существует!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr "ой-ой, этой страницы не существует >w<"
+msgstr "упси, этой страницы не существует >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
@@ -2424,11 +2424,11 @@ msgstr "Начните печатать..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr "Ой-ой, похоже что мы зашли в тупик!"
+msgstr "Ой-ой, похоже, мы зашли в тупик!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr "ой-ой, кажется вы заблудились!"
+msgstr "ой-ой, кажется, вы заблудились!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
@@ -2742,15 +2742,15 @@ msgstr "Куда нужно перейти при посещении ссылк�
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr "куда мы забрели?"
+msgstr "и куда же мы забрели?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr "где вы оказались?"
+msgstr "и где же вы оказались?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr "куда вы забрели?"
+msgstr "и куда же вы забрели?"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
