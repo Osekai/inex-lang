@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 01:25+0000\n"
+"PO-Revision-Date: 2026-12-09 01:39+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -1594,6 +1594,8 @@ msgid ""
 "Pass any difficulty of <i>LukHash - GLITCH</i>, using EITHER of the mods "
 "below."
 msgstr ""
+"Passe qualquer dificuldade de <i>LukHask - GLITCH</i>, usando ALGUNS dos "
+"mods abaixo de sua escolha."
 
 #. Mirage
 msgctxt "medal 195"
@@ -1739,6 +1741,8 @@ msgid ""
 "PFC any map with song artist <i>The Flashbulb</i> that is <star-rating>4+</"
 "star-rating> (after mods)."
 msgstr ""
+"Faça PFC de qualquer mapa com o artista da música sendo <i>The Flashbulb</i> "
+"que é <star-rating>4+</star-rating> (com mods)."
 
 #. Regicide
 msgctxt "medal 219"
@@ -1746,6 +1750,8 @@ msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> (after mods)."
 msgstr ""
+"Faça PFC de qualquer dificuldade de <i>Cranky - Chandelier - King</i> que é "
+"<star-rating>4+</star-rating> (com mods)."
 
 #. Permadeath
 msgctxt "medal 220"
@@ -2940,6 +2946,10 @@ msgid ""
 "<solution-note important>Make sure that \"Rotate Cursor when dragging\" is "
 "enabled in settings.</solution-note>"
 msgstr ""
+"Gire seu cursor ao redor em qualquer menu quando segura o click esquerdo até "
+"seus braços caem.\n"
+"<solution-note important>Tenha certeza que \"girar cursor quando arrastar\" "
+"está ativado nas configurações em interface.</solution-note>"
 
 #. Courier Catapult
 msgctxt "medal 356"
