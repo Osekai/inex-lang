@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 22:01+0000\n"
+"PO-Revision-Date: 2026-12-09 23:36+0000\n"
 "Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/web/fr/>"
 "\n"
@@ -538,10 +538,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "Dans le meilleur cas vous serez traité <0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "version la plus ancienne"
+msgstr "Parcourir les versions"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
