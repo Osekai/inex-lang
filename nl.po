@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:34+0000\n"
+"PO-Revision-Date: 2026-12-09 20:58+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -465,6 +465,9 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Ben je een vertaler? Link jouw Weblate account in de Instellingen popup (zie "
+"navigatiebalk)! Als je boven de 100 tekstreeksen vertaald kom je hier te "
+"staan."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -531,10 +534,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "In het beste geval word je geprocesseerd <0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "oudste versie"
+msgstr "Versies doorbladeren"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -574,10 +575,8 @@ msgid "Category"
 msgstr "Categorie"
 
 #: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Wijzigingslogboek"
+msgstr "Wijzigingen"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -612,6 +611,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Check onze <0>Github</0> of join onze Discord server waar we discusseren "
+"over ontwikkeling <1>hier</1>!"
 
 #: views/profiles.php:22
 msgid ""
@@ -714,14 +715,12 @@ msgid "Core Contributors"
 msgstr "Kernbijdragers"
 
 #: views/home_saros.php:129
-#, fuzzy
-#| msgid "Joined Osekai"
 msgid "Core Osekai Team"
-msgstr "Osekai gejoint"
+msgstr "Kern van Osekai Team"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Kan deze versie nu niet laden, probeer later weer!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -815,7 +814,7 @@ msgstr "Wijzigingen negeren?"
 
 #: views/home_saros.php:122
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Weet je niet hoe ontwikkelen werkt?"
 
 #: views/404.php:28
 msgid ""
@@ -826,10 +825,8 @@ msgstr ""
 "beneden en vind je weg terug op het goede spoor."
 
 #: views/home_saros.php:206
-#, fuzzy
-#| msgid "Legacy Donators"
 msgid "Donators"
-msgstr "Eerste donateurs"
+msgstr "Donateurs"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -877,12 +874,12 @@ msgid "Every medal obtained!"
 msgstr "Elk medaille behaald!"
 
 #: views/home_saros.php:105
-#, fuzzy
-#| msgid "Explore our archive of osu! versions, dating from 2007 to now!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "Ontdek ons archief van osu! versies, daterend van 2007 naar nu!"
+msgstr ""
+"Ontdek en download een toegewijd archief van osu! versies, daterend van 2007 "
+"naar nu!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -954,6 +951,9 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Eindelijk, in 2024, de nieuwste versie, \"Inex\", begon in ontwikkeling met "
+"Tanza die de ontwikkeling en design leidde, met recentelijk in eind 2026 "
+"alle apps geporteerd!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -992,6 +992,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Vanaf daar, na een lange herschrijving van de site genaamd \"Eclipse\", kwam "
+"Osekai Profiles, en later zelfs Snapshots en Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1145,6 +1147,10 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Als je het gevoel hebt dat je Osekai financieel wilt steunen, kan je mij "
+"(Tanza) persoonlijk <0>hier</0> steunen! Ik heb voor het grootste deel in "
+"mijn eentje de site voor de laatste 2 jaar ontwikkeld, daarnaast het betalen "
+"voor het infrastructuur uit eigen zak, dus alles wordt zeer gewaardeerd!"
 
 #: views/home.php:193
 msgid ""
@@ -1170,6 +1176,9 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Als je veel weet over Medailles, oude osu! versies, of iets in die richting, "
+"voel vrij om in contact te komen via Discord, we zijn altijd bezig met het "
+"zoeken van hulp van de website te laten bestaan!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1275,15 +1284,15 @@ msgstr "Licenties"
 
 #: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Link het om gecrediteerd te worden voor jouw vertalingen"
 
 #: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
-msgstr ""
+msgstr "Link Weblate"
 
 #: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Gelinkt naar {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1326,10 +1335,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "Log in om te kijken of je deze medaille hebt!"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Log in om versies in te sturen"
+msgstr "Log in om in te sturen"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
@@ -1367,7 +1374,7 @@ msgstr "Laag"
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Gemaakt met ❤️ door het Osekai team."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1464,6 +1471,12 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
+"Noem jouw osu! gebruikersnaam in het bericht en elk openbaar bericht dat je "
+"wilt toevoegen (als je wilt), en ik geef je een klein hartje op jouw profiel "
+"en toevoeg je aan de donateurlijst! (duurt een paar dagen totdat ik heb "
+"doorheb, wees geduldig of prik me) - Alsjeblieft houd in gedachten dat "
+"doneren niet met extra functies of voordelen komt, het is gewoon voor "
+"bijdrage!"
 
 #: views/archive.php:220
 msgid "Mirrors"
@@ -1500,6 +1513,10 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf maakte Osekai helemaal terug in 2020 gewoon als een ranglijst website "
+"voor medailles en alle-modus. In 2021, met meer teamleden aan boord, hebben "
+"we de eerste nieuwe app uitgebracht: Osekai Medals, een plaats voor alle "
+"medailleoplossingen."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
