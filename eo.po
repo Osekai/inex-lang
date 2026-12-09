@@ -184,6 +184,13 @@ msgstr ""
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# Respondo} other {# Respondoj}}"
 
+#: frontend/src/js/views/archive/ArchiveUI.js:210
+#, fuzzy
+#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
+msgid ""
+"{restCount, plural, one {Show # more change} other {Show # more changes}}"
+msgstr "{badgeCount, plural, one {# insigno} other {# insignoj}}"
+
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
 msgstr "{stdevHours, plural, one {# horo} other {# horoj}}"
@@ -430,7 +437,7 @@ msgstr "Ĉu io alia, kion ni devus scii? (laŭvola)"
 msgid "archive"
 msgstr "archive"
 
-#: views/archive.php:60
+#: views/archive.php:68
 msgid "Archive Home"
 msgstr "Ĉefpaĝo de la arkivo"
 
@@ -438,12 +445,12 @@ msgstr "Ĉefpaĝo de la arkivo"
 msgid "archived by {archiverName}"
 msgstr "arkivita de {archiverName}"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:56
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
+#: frontend/src/js/views/archive/ArchiveUI.js:55
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:26
 msgid "archived by <0/>"
 msgstr "arkivita de <0/>"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:59
+#: frontend/src/js/views/archive/ArchiveUI.js:58
 msgid "archiver unknown"
 msgstr "nekonata arkivanto"
 
@@ -481,11 +488,11 @@ msgstr "arto de {artist}"
 msgid "At the top."
 msgstr "Ĉe la supro."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Automatically Updated"
 msgstr "Aŭtomate ĝisdatigite"
 
-#: views/archive.php:145 views/medals.php:124
+#: views/archive.php:155 views/medals.php:124
 msgid "Back"
 msgstr "Reen"
 
@@ -527,6 +534,12 @@ msgstr "Taktmapoj"
 msgid "Best case you'll be processed <0/>"
 msgstr "En la plej bona kazo vi estos traktata <0/>"
 
+#: views/archive.php:59 views/archive.php:118
+#, fuzzy
+#| msgid "oldest version"
+msgid "Browse versions"
+msgstr "plej malnova versio"
+
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
 msgstr "Cima raporto sendita!"
@@ -539,7 +552,7 @@ msgstr "Cimoj?"
 msgid "Can't find that medal!"
 msgstr "Ne eblas trovi tiun medalon!"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:168
 msgid "Can't find that version!"
 msgstr "Ne eblas trovi tiun version!"
 
@@ -576,7 +589,7 @@ msgstr "Ŝanĝi preferatan medalon"
 msgid "Change theme"
 msgstr "Ŝanĝi etoson"
 
-#: views/archive.php:201
+#: views/archive.php:213
 msgid "Changelog"
 msgstr "Ŝanĝoprotokolo"
 
@@ -651,7 +664,7 @@ msgstr "Kolumno"
 msgid "Coming Soon!"
 msgstr "Baldaŭ venos!"
 
-#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Komentoj"
@@ -707,6 +720,10 @@ msgstr "Ĉefaj Kontribuantoj"
 #: views/home_saros.php:125
 msgid "Core Osekai Team"
 msgstr "Kernaj Teamanoj de Osekai"
+
+#: frontend/src/js/views/archive/ArchiveUI.js:431
+msgid "Couldn't load this version, try again in a bit!"
+msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -786,7 +803,7 @@ msgstr "Ĉu forigi ĉi tiun templinian punkton?"
 msgid "Deleting"
 msgstr "Forigante"
 
-#: views/archive.php:194
+#: views/archive.php:206
 msgid "Description"
 msgstr "Priskribo"
 
@@ -818,12 +835,12 @@ msgstr "Donantoj"
 msgid "Done"
 msgstr "Farite"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:80
-#: frontend/src/js/views/archive/ArchiveUI.js:96
+#: frontend/src/js/views/archive/ArchiveUI.js:79
+#: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
 msgstr "Elŝuti"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:75
+#: frontend/src/js/views/archive/ArchiveUI.js:74
 msgid "Download from Osekai servers"
 msgstr "Elŝuti de Osekai serviloj"
 
@@ -1033,11 +1050,11 @@ msgstr ""
 "kaj ni tenos vian progresson ĝisdatigita kaj markos ĝin finita kiam vi "
 "atingos tien!"
 
-#: views/archive.php:62
+#: views/archive.php:70
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Ĉu vi havas version, kiun ni ne havas? Sendu ĝin al ni!"
 
-#: views/archive.php:115
+#: views/archive.php:125
 msgid "Got an old osu! version?"
 msgstr "Ĉu vi havas malnovan version de osu!"
 
@@ -1078,7 +1095,7 @@ msgstr "Grupo"
 msgid "held by"
 msgstr "posedita de"
 
-#: views/archive.php:116
+#: views/archive.php:126
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1287,7 +1304,7 @@ msgstr "Ŝargu pli"
 msgid "load more?"
 msgstr "Ŝargi pli?"
 
-#: views/archive.php:184 views/medals.php:263
+#: views/archive.php:196 views/medals.php:263
 msgid "loading"
 msgstr "Ŝarganta"
 
@@ -1319,13 +1336,15 @@ msgstr "Ensalutu por ricevi rekomendojn pri medaloj!"
 msgid "Log in to see if you have this medal!"
 msgstr "Ensalutu por vidi, ĉu vi havas tiun medalon!"
 
-#: views/archive.php:120
+#: views/archive.php:72
+#, fuzzy
+#| msgid "Log in to submit versions"
+msgid "Log in to submit"
+msgstr "Ensalutu por sendi versiojn"
+
+#: views/archive.php:130
 msgid "Log in to submit a version"
 msgstr "Ensalutu por sendi version"
-
-#: views/archive.php:64
-msgid "Log in to submit versions"
-msgstr "Ensalutu por sendi versiojn"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
@@ -1464,7 +1483,7 @@ msgstr ""
 "pacienca aŭ piku min) - Bonvolu memori, ke donaci ne alportas iujn ajn "
 "kromajn funkciojn aŭ avantaĝojn, ĝi estas nur por subteno!"
 
-#: views/archive.php:210
+#: views/archive.php:222
 msgid "Mirrors"
 msgstr "Speguloj"
 
@@ -1480,7 +1499,7 @@ msgstr "Pliaj informoj"
 msgid "Most common first"
 msgstr "Plejofte unue"
 
-#: views/archive.php:124
+#: views/archive.php:134
 msgid "Most Downloaded"
 msgstr "Plej elŝutitaj"
 
@@ -1549,7 +1568,7 @@ msgstr "Neniuj rezultoj trovitaj"
 msgid "No users found"
 msgstr "Neniuj uzantoj trovitaj"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
 msgstr "Neniuj versioj ĉi tie ankoraŭ!"
 
@@ -1628,7 +1647,7 @@ msgstr "en{title} en Archive"
 msgid "on {titlePossessive} profile"
 msgstr "sur la profilo de {title}"
 
-#: views/archive.php:136
+#: views/archive.php:146
 msgid "On This Day"
 msgstr "En ĉi tiu tago"
 
@@ -1828,7 +1847,7 @@ msgstr ""
 "Bonvolu elekti sekcion de la paĝo por raporti cimon! Se vi ne povas, simple "
 "sendu kun 'Neniu' kaj provu klarigi."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:191
+#: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
 msgstr "Antaŭa arkivita version: {previousVersion}"
 
@@ -1930,7 +1949,7 @@ msgstr "Atingu <0>#{value}</0> Tutmonda Rango"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Atingu nivelon <0>{value}</0>"
 
-#: views/archive.php:131
+#: views/archive.php:141
 msgid "Recently Added"
 msgstr "Rekte Aldonita"
 
@@ -1951,7 +1970,7 @@ msgid "released"
 msgstr "Eldonita"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:45
+#: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
 msgstr "eldonita {releaseDate}"
 
@@ -2008,7 +2027,7 @@ msgstr "Raportu cimon pri {readableType}"
 msgid "Report Bugs"
 msgstr "Raportu Cimojn"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
 msgstr "Postulas Servilon"
 
@@ -2030,7 +2049,7 @@ msgstr "Konservis vian standardon!"
 msgid "Saving changes!"
 msgstr "Konservante ŝanĝojn!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:224
+#: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
 msgstr "Ekrankopio {screenshotNumber}"
 
@@ -2038,7 +2057,7 @@ msgstr "Ekrankopio {screenshotNumber}"
 msgid "scroll!"
 msgstr "rulumu!"
 
-#: views/archive.php:57 views/medals.php:32
+#: views/archive.php:65 views/medals.php:32
 msgid "search"
 msgstr "serĉu"
 
@@ -2163,12 +2182,11 @@ msgstr "Komencita <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
-#: views/archive.php:64
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
 msgid "Submit"
 msgstr "Sendu"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
 msgid "Submit a version"
 msgstr "Sendu version"
 
@@ -2261,7 +2279,8 @@ msgstr "Temo"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
-msgstr "Okazis eraro dum sendado de via cimraporto. Bonvolu provi denove poste."
+msgstr ""
+"Okazis eraro dum sendado de via cimraporto. Bonvolu provi denove poste."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
@@ -2272,11 +2291,11 @@ msgstr "Ĉi tiu taktmapo estis sendita {submittedAgo}. Ĝi eble ne plu funkcias!
 msgid "This cannot be undone!"
 msgstr "Tion ne eblas malfari!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "Tiu kliento ne povas esti malfermita sen konektiĝi al privata servilo."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2468,7 +2487,7 @@ msgstr "Versio (ekz. b20140127)"
 msgid "versions archived"
 msgstr "versioj arĥivigitaj"
 
-#: views/archive.php:219 views/medals.php:184
+#: views/archive.php:231 views/medals.php:184
 msgid "Video"
 msgstr "Filmeto"
 
@@ -2476,7 +2495,7 @@ msgstr "Filmeto"
 msgid "view (almost) all of osu!'s badges"
 msgstr "vidi (preskaŭ) ĉiujn insignojn de osu!"
 
-#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Vidi en osu!"
 
@@ -2614,7 +2633,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Bonvenon al"
 
-#: views/archive.php:105
+#: views/archive.php:114
 msgid "Welcome to <0/>"
 msgstr "Bonvenon al <0/>"
 

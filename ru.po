@@ -28,8 +28,8 @@ msgstr "(в день выхода!)"
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgstr ""
-"{badgeCount, plural, one {# награда} few {# награды} many {# наград} other {#"
-" наград}}"
+"{badgeCount, plural, one {# награда} few {# награды} many {# наград} other "
+"{# наград}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -187,11 +187,11 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
-"{releaseCount, plural, one {Не получено ни одной медали; тем временем вышел #"
-" набор новых медалей} few {Не получено ни одной медали; тем временем вышло # "
-"набора новых медалей} many {Не получено ни одной медали; тем временем вышло #"
-" наборов новых медалей} other {Не получено ни одной медали; тем временем "
-"вышло # наборов новых медалей}}"
+"{releaseCount, plural, one {Не получено ни одной медали; тем временем вышел "
+"# набор новых медалей} few {Не получено ни одной медали; тем временем вышло "
+"# набора новых медалей} many {Не получено ни одной медали; тем временем "
+"вышло # наборов новых медалей} other {Не получено ни одной медали; тем "
+"временем вышло # наборов новых медалей}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -215,6 +215,15 @@ msgstr ""
 "{replyCount, plural, one {# ответ} few {# ответа} many {# ответов} other {# "
 "ответов}}"
 
+#: frontend/src/js/views/archive/ArchiveUI.js:210
+#, fuzzy
+#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
+msgid ""
+"{restCount, plural, one {Show # more change} other {Show # more changes}}"
+msgstr ""
+"{badgeCount, plural, one {# награда} few {# награды} many {# наград} other "
+"{# наград}}"
+
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
 msgstr ""
@@ -231,9 +240,9 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# игрок (+{earnedCount})} few {# игрока "
-"(+{earnedCount})} many {# игроков (+{earnedCount})} other {# игроков "
-"(+{earnedCount})}}"
+"{userCount, plural, one {# игрок (+{earnedCount})} few {# игрока (+"
+"{earnedCount})} many {# игроков (+{earnedCount})} other {# игроков (+"
+"{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -476,7 +485,7 @@ msgstr "Что ещё нам следует знать? (необязатель�
 msgid "archive"
 msgstr "архив"
 
-#: views/archive.php:60
+#: views/archive.php:68
 msgid "Archive Home"
 msgstr "На главную архива"
 
@@ -484,12 +493,12 @@ msgstr "На главную архива"
 msgid "archived by {archiverName}"
 msgstr "заархивировал {archiverName}"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:56
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
+#: frontend/src/js/views/archive/ArchiveUI.js:55
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:26
 msgid "archived by <0/>"
 msgstr "заархивировал <0/>"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:59
+#: frontend/src/js/views/archive/ArchiveUI.js:58
 msgid "archiver unknown"
 msgstr "архивист неизвестен"
 
@@ -527,11 +536,11 @@ msgstr "арт от {artist}"
 msgid "At the top."
 msgstr "Лучше всех."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Automatically Updated"
 msgstr "Автоматически обновляемый"
 
-#: views/archive.php:145 views/medals.php:124
+#: views/archive.php:155 views/medals.php:124
 msgid "Back"
 msgstr "Назад"
 
@@ -573,6 +582,12 @@ msgstr "Карты"
 msgid "Best case you'll be processed <0/>"
 msgstr "В лучшем случае ваши данные будут обновлены <0/>"
 
+#: views/archive.php:59 views/archive.php:118
+#, fuzzy
+#| msgid "oldest version"
+msgid "Browse versions"
+msgstr "старейшая версия"
+
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
 msgstr "Сообщение об ошибке отправлено!"
@@ -585,7 +600,7 @@ msgstr "Есть ошибки?"
 msgid "Can't find that medal!"
 msgstr "Медаль не найдена!"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:168
 msgid "Can't find that version!"
 msgstr "Версия не найдена!"
 
@@ -622,7 +637,7 @@ msgstr "Изменить любимую медаль"
 msgid "Change theme"
 msgstr "Изменить тему"
 
-#: views/archive.php:201
+#: views/archive.php:213
 msgid "Changelog"
 msgstr "Список изменений"
 
@@ -697,7 +712,7 @@ msgstr "Столбец"
 msgid "Coming Soon!"
 msgstr "Скоро!"
 
-#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "Комментарии"
@@ -753,6 +768,10 @@ msgstr "Основные участники"
 #: views/home_saros.php:125
 msgid "Core Osekai Team"
 msgstr "Основная команда Osekai"
+
+#: frontend/src/js/views/archive/ArchiveUI.js:431
+msgid "Couldn't load this version, try again in a bit!"
+msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -832,7 +851,7 @@ msgstr "Удалить эту заметку на временной шкале?
 msgid "Deleting"
 msgstr "Производится удаление"
 
-#: views/archive.php:194
+#: views/archive.php:206
 msgid "Description"
 msgstr "Описание"
 
@@ -864,12 +883,12 @@ msgstr "Донатеры"
 msgid "Done"
 msgstr "Готово"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:80
-#: frontend/src/js/views/archive/ArchiveUI.js:96
+#: frontend/src/js/views/archive/ArchiveUI.js:79
+#: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
 msgstr "Скачать"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:75
+#: frontend/src/js/views/archive/ArchiveUI.js:74
 msgid "Download from Osekai servers"
 msgstr "Скачать с серверов Osekai"
 
@@ -1076,11 +1095,11 @@ msgstr ""
 "pp до наград и места. Выберите тип цели, добавьте задачу, и мы будем "
 "обновлять ваш прогресс и отметим её завершённой, когда вы её достигнете!"
 
-#: views/archive.php:62
+#: views/archive.php:70
 msgid "Got a version we don't have? Send it to us!"
 msgstr "У вас есть версия, которой нет у нас? Отправьте её нам!"
 
-#: views/archive.php:115
+#: views/archive.php:125
 msgid "Got an old osu! version?"
 msgstr "У вас есть старая версия osu! ?"
 
@@ -1121,7 +1140,7 @@ msgstr "Группа"
 msgid "held by"
 msgstr "Владеют"
 
-#: views/archive.php:116
+#: views/archive.php:126
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1329,7 +1348,7 @@ msgstr "Загрузить ещё"
 msgid "load more?"
 msgstr "загрузить ещё?"
 
-#: views/archive.php:184 views/medals.php:263
+#: views/archive.php:196 views/medals.php:263
 msgid "loading"
 msgstr "загрузка"
 
@@ -1361,13 +1380,15 @@ msgstr "Войдите в аккаунт, чтобы посмотреть рек
 msgid "Log in to see if you have this medal!"
 msgstr "Войдите в аккаунт, чтобы проверить, есть ли у вас эта медаль!"
 
-#: views/archive.php:120
+#: views/archive.php:72
+#, fuzzy
+#| msgid "Log in to submit versions"
+msgid "Log in to submit"
+msgstr "Войдите в аккаунт, чтобы присылать версии"
+
+#: views/archive.php:130
 msgid "Log in to submit a version"
 msgstr "Войдите в аккаунт, чтобы прислать версию"
-
-#: views/archive.php:64
-msgid "Log in to submit versions"
-msgstr "Войдите в аккаунт, чтобы присылать версии"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
@@ -1507,7 +1528,7 @@ msgstr ""
 "донат не дает никаких дополнительных функций или преимуществ - это просто "
 "способ поддержать меня!"
 
-#: views/archive.php:210
+#: views/archive.php:222
 msgid "Mirrors"
 msgstr "Зеркала"
 
@@ -1523,7 +1544,7 @@ msgstr "Подробнее"
 msgid "Most common first"
 msgstr "Сначала распространённые"
 
-#: views/archive.php:124
+#: views/archive.php:134
 msgid "Most Downloaded"
 msgstr "Самые скачиваемые"
 
@@ -1593,7 +1614,7 @@ msgstr "Ничего не найдено"
 msgid "No users found"
 msgstr "Игроков не найдено"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
 msgstr "Пока что здесь нет никаких версий!"
 
@@ -1672,7 +1693,7 @@ msgstr "на {title} в архиве"
 msgid "on {titlePossessive} profile"
 msgstr "в профиле {titlePossessive}"
 
-#: views/archive.php:136
+#: views/archive.php:146
 msgid "On This Day"
 msgstr "В этот день"
 
@@ -1874,7 +1895,7 @@ msgstr ""
 "Если не можете, просто укажите «Ничего» и попытайтесь объяснить всё своими "
 "словами."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:191
+#: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
 msgstr "Предыдущая архивированная версия: {previousVersion}"
 
@@ -1976,7 +1997,7 @@ msgstr "Выйти на <0>#{value}</0> место в мире"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Достигнуть <0>{value}</0> уровня"
 
-#: views/archive.php:131
+#: views/archive.php:141
 msgid "Recently Added"
 msgstr "Недавно добавленные"
 
@@ -1997,7 +2018,7 @@ msgid "released"
 msgstr "вышла"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:45
+#: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
 msgstr "вышла {releaseDate}"
 
@@ -2054,7 +2075,7 @@ msgstr "Сообщить об ошибке с {readableType}"
 msgid "Report Bugs"
 msgstr "Сообщить об ошибке"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
 msgstr "Требуется сервер"
 
@@ -2076,7 +2097,7 @@ msgstr "Ваш баннер сохранён!"
 msgid "Saving changes!"
 msgstr "Производится сохранение изменений!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:224
+#: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
 msgstr "Скриншот {screenshotNumber}"
 
@@ -2084,7 +2105,7 @@ msgstr "Скриншот {screenshotNumber}"
 msgid "scroll!"
 msgstr "прокрутите вниз!"
 
-#: views/archive.php:57 views/medals.php:32
+#: views/archive.php:65 views/medals.php:32
 msgid "search"
 msgstr "поиск"
 
@@ -2209,12 +2230,11 @@ msgstr "Поставлена <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
-#: views/archive.php:64
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
 msgid "Submit"
 msgstr "Отправить"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
 msgid "Submit a version"
 msgstr "Отправить версию"
 
@@ -2319,11 +2339,11 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr "Это действие необратимо!"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "Этот клиент невозможно запустить без подключения к приватному серверу."
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2517,7 +2537,7 @@ msgstr "Версия (например: b20140127)"
 msgid "versions archived"
 msgstr "версий архивировано"
 
-#: views/archive.php:219 views/medals.php:184
+#: views/archive.php:231 views/medals.php:184
 msgid "Video"
 msgstr "Видео"
 
@@ -2525,7 +2545,7 @@ msgstr "Видео"
 msgid "view (almost) all of osu!'s badges"
 msgstr "посмотрите (почти) все награды в osu!"
 
-#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "Посмотреть в osu!"
 
@@ -2546,8 +2566,8 @@ msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
-"Хотите помочь с переводом Osekai? Присоединитесь к нашему "
-"<0>Discord-серверу</0> и заявите о себе в канале #translator-signup!"
+"Хотите помочь с переводом Osekai? Присоединитесь к нашему <0>Discord-"
+"серверу</0> и заявите о себе в канале #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
@@ -2665,7 +2685,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Добро пожаловать в"
 
-#: views/archive.php:105
+#: views/archive.php:114
 msgid "Welcome to <0/>"
 msgstr "Добро пожаловать в <0/>"
 

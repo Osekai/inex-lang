@@ -163,6 +163,11 @@ msgstr ""
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr ""
 
+#: frontend/src/js/views/archive/ArchiveUI.js:210
+msgid ""
+"{restCount, plural, one {Show # more change} other {Show # more changes}}"
+msgstr ""
+
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
 msgstr ""
@@ -391,7 +396,7 @@ msgstr ""
 msgid "archive"
 msgstr ""
 
-#: views/archive.php:60
+#: views/archive.php:68
 msgid "Archive Home"
 msgstr ""
 
@@ -399,12 +404,12 @@ msgstr ""
 msgid "archived by {archiverName}"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:56
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
+#: frontend/src/js/views/archive/ArchiveUI.js:55
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:26
 msgid "archived by <0/>"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:59
+#: frontend/src/js/views/archive/ArchiveUI.js:58
 msgid "archiver unknown"
 msgstr ""
 
@@ -440,11 +445,11 @@ msgstr ""
 msgid "At the top."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Automatically Updated"
 msgstr ""
 
-#: views/archive.php:145 views/medals.php:124
+#: views/archive.php:155 views/medals.php:124
 msgid "Back"
 msgstr ""
 
@@ -486,6 +491,10 @@ msgstr ""
 msgid "Best case you'll be processed <0/>"
 msgstr ""
 
+#: views/archive.php:59 views/archive.php:118
+msgid "Browse versions"
+msgstr ""
+
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
 msgstr ""
@@ -498,7 +507,7 @@ msgstr ""
 msgid "Can't find that medal!"
 msgstr ""
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:168
 msgid "Can't find that version!"
 msgstr ""
 
@@ -535,7 +544,7 @@ msgstr ""
 msgid "Change theme"
 msgstr ""
 
-#: views/archive.php:201
+#: views/archive.php:213
 msgid "Changelog"
 msgstr ""
 
@@ -602,7 +611,7 @@ msgstr ""
 msgid "Coming Soon!"
 msgstr ""
 
-#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr ""
@@ -657,6 +666,10 @@ msgstr ""
 
 #: views/home_saros.php:125
 msgid "Core Osekai Team"
+msgstr ""
+
+#: frontend/src/js/views/archive/ArchiveUI.js:431
+msgid "Couldn't load this version, try again in a bit!"
 msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
@@ -737,7 +750,7 @@ msgstr ""
 msgid "Deleting"
 msgstr ""
 
-#: views/archive.php:194
+#: views/archive.php:206
 msgid "Description"
 msgstr ""
 
@@ -767,12 +780,12 @@ msgstr ""
 msgid "Done"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:80
-#: frontend/src/js/views/archive/ArchiveUI.js:96
+#: frontend/src/js/views/archive/ArchiveUI.js:79
+#: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:75
+#: frontend/src/js/views/archive/ArchiveUI.js:74
 msgid "Download from Osekai servers"
 msgstr ""
 
@@ -965,11 +978,11 @@ msgid ""
 "get there!"
 msgstr ""
 
-#: views/archive.php:62
+#: views/archive.php:70
 msgid "Got a version we don't have? Send it to us!"
 msgstr ""
 
-#: views/archive.php:115
+#: views/archive.php:125
 msgid "Got an old osu! version?"
 msgstr ""
 
@@ -1005,7 +1018,7 @@ msgstr ""
 msgid "held by"
 msgstr ""
 
-#: views/archive.php:116
+#: views/archive.php:126
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1193,7 +1206,7 @@ msgstr ""
 msgid "load more?"
 msgstr ""
 
-#: views/archive.php:184 views/medals.php:263
+#: views/archive.php:196 views/medals.php:263
 msgid "loading"
 msgstr ""
 
@@ -1225,12 +1238,12 @@ msgstr ""
 msgid "Log in to see if you have this medal!"
 msgstr ""
 
-#: views/archive.php:120
-msgid "Log in to submit a version"
+#: views/archive.php:72
+msgid "Log in to submit"
 msgstr ""
 
-#: views/archive.php:64
-msgid "Log in to submit versions"
+#: views/archive.php:130
+msgid "Log in to submit a version"
 msgstr ""
 
 #: views/medals.php:43
@@ -1363,7 +1376,7 @@ msgid ""
 "benefits, it's just for support!"
 msgstr ""
 
-#: views/archive.php:210
+#: views/archive.php:222
 msgid "Mirrors"
 msgstr ""
 
@@ -1379,7 +1392,7 @@ msgstr ""
 msgid "Most common first"
 msgstr ""
 
-#: views/archive.php:124
+#: views/archive.php:134
 msgid "Most Downloaded"
 msgstr ""
 
@@ -1445,7 +1458,7 @@ msgstr ""
 msgid "No users found"
 msgstr ""
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
 msgstr ""
 
@@ -1524,7 +1537,7 @@ msgstr ""
 msgid "on {titlePossessive} profile"
 msgstr ""
 
-#: views/archive.php:136
+#: views/archive.php:146
 msgid "On This Day"
 msgstr ""
 
@@ -1700,7 +1713,7 @@ msgid ""
 "submit with 'None' and try explain."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:191
+#: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
 msgstr ""
 
@@ -1802,7 +1815,7 @@ msgstr ""
 msgid "Reach Level <0>{value}</0>"
 msgstr ""
 
-#: views/archive.php:131
+#: views/archive.php:141
 msgid "Recently Added"
 msgstr ""
 
@@ -1823,7 +1836,7 @@ msgid "released"
 msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:45
+#: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
 msgstr ""
 
@@ -1880,7 +1893,7 @@ msgstr ""
 msgid "Report Bugs"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
 msgstr ""
 
@@ -1902,7 +1915,7 @@ msgstr ""
 msgid "Saving changes!"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:224
+#: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
 msgstr ""
 
@@ -1910,7 +1923,7 @@ msgstr ""
 msgid "scroll!"
 msgstr ""
 
-#: views/archive.php:57 views/medals.php:32
+#: views/archive.php:65 views/medals.php:32
 msgid "search"
 msgstr ""
 
@@ -2033,12 +2046,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
-#: views/archive.php:64
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
 msgid "Submit"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
 msgid "Submit a version"
 msgstr ""
 
@@ -2135,11 +2147,11 @@ msgstr ""
 msgid "This cannot be undone!"
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
 msgstr ""
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2327,7 +2339,7 @@ msgstr ""
 msgid "versions archived"
 msgstr ""
 
-#: views/archive.php:219 views/medals.php:184
+#: views/archive.php:231 views/medals.php:184
 msgid "Video"
 msgstr ""
 
@@ -2335,7 +2347,7 @@ msgstr ""
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 
-#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr ""
 
@@ -2447,7 +2459,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr ""
 
-#: views/archive.php:105
+#: views/archive.php:114
 msgid "Welcome to <0/>"
 msgstr ""
 

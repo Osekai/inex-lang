@@ -180,6 +180,13 @@ msgstr "{replayCount, plural, one {被观看 # 次回放} other {被观看 # 次
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# 条回复} other {# 条回复}}"
 
+#: frontend/src/js/views/archive/ArchiveUI.js:210
+#, fuzzy
+#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
+msgid ""
+"{restCount, plural, one {Show # more change} other {Show # more changes}}"
+msgstr "{badgeCount, plural, other {# 个主页徽章}}"
+
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
 msgstr "{stdevHours, plural, other {# 小时}}"
@@ -420,7 +427,7 @@ msgstr "我们还应该知道什么？（可选）"
 msgid "archive"
 msgstr "存档"
 
-#: views/archive.php:60
+#: views/archive.php:68
 msgid "Archive Home"
 msgstr "存档首页"
 
@@ -428,12 +435,12 @@ msgstr "存档首页"
 msgid "archived by {archiverName}"
 msgstr "由 {archiverName} 存档"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:56
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:25
+#: frontend/src/js/views/archive/ArchiveUI.js:55
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:26
 msgid "archived by <0/>"
 msgstr "由 <0/> 存档"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:59
+#: frontend/src/js/views/archive/ArchiveUI.js:58
 msgid "archiver unknown"
 msgstr "未知存档者"
 
@@ -471,11 +478,11 @@ msgstr "由 {artist} 绘制"
 msgid "At the top."
 msgstr "你已登上巅峰。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Automatically Updated"
 msgstr "自动更新"
 
-#: views/archive.php:145 views/medals.php:124
+#: views/archive.php:155 views/medals.php:124
 msgid "Back"
 msgstr "返回"
 
@@ -517,6 +524,12 @@ msgstr "谱面"
 msgid "Best case you'll be processed <0/>"
 msgstr "最好的情况下，处理将在<0/>"
 
+#: views/archive.php:59 views/archive.php:118
+#, fuzzy
+#| msgid "oldest version"
+msgid "Browse versions"
+msgstr "最老版本"
+
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
 msgstr "问题报告已发送！"
@@ -529,7 +542,7 @@ msgstr "遇到问题？"
 msgid "Can't find that medal!"
 msgstr "找不到成就！"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:170
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:168
 msgid "Can't find that version!"
 msgstr "找不到版本！"
 
@@ -566,7 +579,7 @@ msgstr "更改最喜欢的成就"
 msgid "Change theme"
 msgstr "更改主题"
 
-#: views/archive.php:201
+#: views/archive.php:213
 msgid "Changelog"
 msgstr "更新日志"
 
@@ -639,7 +652,7 @@ msgstr "列"
 msgid "Coming Soon!"
 msgstr "即将推出！"
 
-#: views/archive.php:183 views/medals.php:262 views/profiles.php:113
+#: views/archive.php:195 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
 msgstr "评论"
@@ -695,6 +708,10 @@ msgstr "核心贡献者"
 #: views/home_saros.php:125
 msgid "Core Osekai Team"
 msgstr "Osekai 核心团队"
+
+#: frontend/src/js/views/archive/ArchiveUI.js:431
+msgid "Couldn't load this version, try again in a bit!"
+msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -774,7 +791,7 @@ msgstr "删除该时间线节点？"
 msgid "Deleting"
 msgstr "正在删除"
 
-#: views/archive.php:194
+#: views/archive.php:206
 msgid "Description"
 msgstr "描述"
 
@@ -804,12 +821,12 @@ msgstr "捐赠者"
 msgid "Done"
 msgstr "完成"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:80
-#: frontend/src/js/views/archive/ArchiveUI.js:96
+#: frontend/src/js/views/archive/ArchiveUI.js:79
+#: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
 msgstr "下载"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:75
+#: frontend/src/js/views/archive/ArchiveUI.js:74
 msgid "Download from Osekai servers"
 msgstr "从 Osekai 服务器下载"
 
@@ -1009,11 +1026,11 @@ msgstr ""
 "个目标类型、设定目标、点击“添加”，我们就会持续更新你的进度，直到你达成目标、"
 "将其标为完成！"
 
-#: views/archive.php:62
+#: views/archive.php:70
 msgid "Got a version we don't have? Send it to us!"
 msgstr "发现没存档的版本？发给我们吧！"
 
-#: views/archive.php:115
+#: views/archive.php:125
 msgid "Got an old osu! version?"
 msgstr "有 osu! 旧版本？"
 
@@ -1050,7 +1067,7 @@ msgstr "分组"
 msgid "held by"
 msgstr "持有"
 
-#: views/archive.php:116
+#: views/archive.php:126
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1247,7 +1264,7 @@ msgstr "加载更多"
 msgid "load more?"
 msgstr "加载更多？"
 
-#: views/archive.php:184 views/medals.php:263
+#: views/archive.php:196 views/medals.php:263
 msgid "loading"
 msgstr "加载中"
 
@@ -1279,12 +1296,14 @@ msgstr "登录以获得成就推荐！"
 msgid "Log in to see if you have this medal!"
 msgstr "登录以查看你有没有该成就！"
 
-#: views/archive.php:120
-msgid "Log in to submit a version"
+#: views/archive.php:72
+#, fuzzy
+#| msgid "Log in to submit versions"
+msgid "Log in to submit"
 msgstr "登录以提交版本"
 
-#: views/archive.php:64
-msgid "Log in to submit versions"
+#: views/archive.php:130
+msgid "Log in to submit a version"
 msgstr "登录以提交版本"
 
 #: views/medals.php:43
@@ -1420,7 +1439,7 @@ msgstr ""
 "点亮小红心，并将你加入捐赠者名单！（可能要几天我才会注意到，耐心一点，或者戳"
 "戳我）——但请记住，捐赠不会奖励任何附加功能或福利，只是用于支持而已！"
 
-#: views/archive.php:210
+#: views/archive.php:222
 msgid "Mirrors"
 msgstr "镜像站"
 
@@ -1436,7 +1455,7 @@ msgstr "更多信息"
 msgid "Most common first"
 msgstr "最常见的在前"
 
-#: views/archive.php:124
+#: views/archive.php:134
 msgid "Most Downloaded"
 msgstr "最多下载"
 
@@ -1505,7 +1524,7 @@ msgstr "未找到结果"
 msgid "No users found"
 msgstr "未找到用户"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:59
+#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
 msgstr "还没有版本！"
 
@@ -1584,7 +1603,7 @@ msgstr "在 {title} 存档"
 msgid "on {titlePossessive} profile"
 msgstr "在 {titlePossessive} 的个人资料中"
 
-#: views/archive.php:136
+#: views/archive.php:146
 msgid "On This Day"
 msgstr "今日存档"
 
@@ -1769,7 +1788,7 @@ msgid ""
 msgstr ""
 "请在页面内选择你要报告 Bug 的区域！如果无法选择，请以“无”提交并试着说明。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:191
+#: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
 msgstr "上一个存档版本：{previousVersion}"
 
@@ -1871,7 +1890,7 @@ msgstr "达到全球排名 <0>#{value}</0>"
 msgid "Reach Level <0>{value}</0>"
 msgstr "达到 <0>{value}</0> 级"
 
-#: views/archive.php:131
+#: views/archive.php:141
 msgid "Recently Added"
 msgstr "最近添加"
 
@@ -1892,7 +1911,7 @@ msgid "released"
 msgstr "发布"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:45
+#: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
 msgstr "发布于 {releaseDate}"
 
@@ -1949,7 +1968,7 @@ msgstr "报告 {readableType} 的问题"
 msgid "Report Bugs"
 msgstr "报告异常"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
 msgstr "需要服务器"
 
@@ -1971,7 +1990,7 @@ msgstr "已保存你的横幅！"
 msgid "Saving changes!"
 msgstr "正在保存更改！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:224
+#: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
 msgstr "截图 {screenshotNumber}"
 
@@ -1979,7 +1998,7 @@ msgstr "截图 {screenshotNumber}"
 msgid "scroll!"
 msgstr "滚动！"
 
-#: views/archive.php:57 views/medals.php:32
+#: views/archive.php:65 views/medals.php:32
 msgid "search"
 msgstr "搜索"
 
@@ -2102,12 +2121,11 @@ msgstr "开始于 <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:62
-#: views/archive.php:64
+#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:70
 msgid "Submit"
 msgstr "提交"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:118
+#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:128
 msgid "Submit a version"
 msgstr "提交版本"
 
@@ -2208,11 +2226,11 @@ msgstr "这张谱面提交于{submittedAgo}。它可能已经失效了！"
 msgid "This cannot be undone!"
 msgstr "该操作不可撤销！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "必须连接到私人服务器才能使用此客户端。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:137
+#: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
@@ -2400,7 +2418,7 @@ msgstr "版本（例如：b20140127）"
 msgid "versions archived"
 msgstr "个归档版本"
 
-#: views/archive.php:219 views/medals.php:184
+#: views/archive.php:231 views/medals.php:184
 msgid "Video"
 msgstr "视频"
 
@@ -2408,7 +2426,7 @@ msgstr "视频"
 msgid "view (almost) all of osu!'s badges"
 msgstr "查看 osu! 的（几乎）所有主页徽章"
 
-#: views/archive.php:202 views/home_saros.php:182 views/profiles.php:91
+#: views/archive.php:214 views/home_saros.php:182 views/profiles.php:91
 msgid "View on osu!"
 msgstr "在 osu! 查看"
 
@@ -2530,7 +2548,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "欢迎来到"
 
-#: views/archive.php:105
+#: views/archive.php:114
 msgid "Welcome to <0/>"
 msgstr "欢迎来到 <0/>"
 
