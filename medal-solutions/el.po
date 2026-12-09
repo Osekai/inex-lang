@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 13:36+0000\n"
+"PO-Revision-Date: 2026-12-09 19:40+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -477,14 +477,14 @@ msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
 msgstr ""
 "Κατάφερε να φτάσεις τουλάχιστον στους 50.000 κορυφαίους παίκτες στην "
-"κατάταξη των pp, σε οποιοδήποτε gamemode."
+"κατάταξη των pp σε οποιοδήποτε gamemode."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
 msgstr ""
 "Κατάφερε να φτάσεις τουλάχιστον στους 10.000 κορυφαίους παίκτες στην "
-"κατάταξη των pp σε οποιοδήποτε gamemode."
+"κατάταξη των pp, σε οποιοδήποτε gamemode."
 
 #. Scaling Up
 msgctxt "medal 52"
