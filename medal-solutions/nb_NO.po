@@ -1,34 +1,41 @@
 msgid ""
 msgstr ""
+"PO-Revision-Date: 2026-12-09 21:24+0000\n"
+"Last-Translator: Ole Martin Iversen <fotballoli@hotmail.com>\n"
+"Language-Team: Norwegian Bokmål <http://weblate.untone.uk/projects/"
+"osekai-inex/medal-solutions/nb_NO/>\n"
 "Language: nb_NO\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. 500 Combo
 msgctxt "medal 1"
 msgid "Get at least 500 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Få minst 500 Combo på vilkårlig Beatmap med vilkårlige Mods."
 
 #. 750 Combo
 msgctxt "medal 3"
 msgid "Get at least 750 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Få minst 750 Combo på vilkårlig Beatmap med vilkårlige Mods."
 
 #. 1,000 Combo
 msgctxt "medal 4"
 msgid "Get at least 1,000 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Få minst 1000 Combo på vilkårlig Beatmap med vilkårlige Mods."
 
 #. 2,000 Combo
 msgctxt "medal 5"
 msgid "Get at least 2,000 Combo on any beatmap with any mods."
-msgstr ""
+msgstr "Få minst 2000 Combo på vilkårlig Beatmap med vilkårlige Mods."
 
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
+"PFC vilkårlig vanskligehetsgrad av <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
