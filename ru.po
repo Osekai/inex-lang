@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 17:36+0000\n"
+"PO-Revision-Date: 2026-12-09 18:17+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -579,7 +579,7 @@ msgstr "Сообщение об ошибке отправлено!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr "Ошибки?"
+msgstr "Есть ошибки?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
@@ -2678,7 +2678,7 @@ msgstr "Добро пожаловать в Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr "Добро пожаловать в новый Osekai!"
+msgstr "Добро пожаловать на новый Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
