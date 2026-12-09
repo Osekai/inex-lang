@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
-"Last-Translator: Eto <mack.jpop@gmail.com>\n"
+"PO-Revision-Date: 2026-12-09 10:08+0000\n"
+"Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -813,7 +813,7 @@ msgid ""
 "and find your way back on track."
 msgstr ""
 "No te preocupes, te respaldamos. Explora algunas de nuestras secciones "
-"populares abajo y retoma tu camino."
+"populares abajo y encuentra lo que buscas."
 
 #: views/home_saros.php:202
 msgid "Donators"
@@ -943,9 +943,10 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
-"Finalmente, en 2024, se inició el desarrollo de la versión actual, \"Inex\", "
-"en la que Tanza se encargó de gran parte del desarrollo y del diseño. ¡No "
-"fue hasta finales de 2026 cuando se terminó de portear todas las apps!"
+"Para terminar, en 2024, se inició el desarrollo de la versión actual, «Inex»"
+", en la que Tanza se encargó de gran parte del desarrollo y del diseño. ¡No "
+"fue hasta finales de 2026 cuando se terminó de portear todas las "
+"aplicaciones!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -969,7 +970,7 @@ msgstr "Primera persona en obtenerla"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr "concedido por primera vez {awardedDate}"
+msgstr "otorgada por primera vez {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
@@ -984,7 +985,7 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
-"A partir de ahí, tras una gran reescritura de la página llamada \"Eclipse\", "
+"A partir de ahí, tras una gran reescritura de la página llamada «Eclipse», "
 "se creó Osekai Profiles, ¡y después incluso Snapshots y Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
@@ -1139,8 +1140,8 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
-"Si te apetece apoyar económicamente a Osekai, ¡puedes hacerme una donación a "
-"mí (Tanza) <0>aquí</0>! Llevo dos años desarrollando la página prácticamente "
+"Si quieres apoyar económicamente a Osekai, ¡puedes hacerme una donación (a "
+"mí, Tanza) <0>aquí</0>! Llevo dos años desarrollando la página prácticamente "
 "yo solo, además de pagar la mayor parte de la infraestructura de mi propio "
 "bolsillo, ¡así que cualquier aportación será muy bienvenida!"
 
@@ -1232,22 +1233,22 @@ msgstr "Donadores Históricos"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr "¿Qué tal si volvemos al inicio...? O a otra aplicación. Tú decides:"
+msgstr "volvamos al inicio... o a otra aplicación, tú eliges:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
-"Volvamos al camino correcto. A continuación, te recomendamos algunas de "
-"nuestras páginas."
+"Te ayudamos a encontrar el camino de vuelta con algunas de nuestras páginas "
+"recomendadas a continuación."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr "¡Retomemos el rumbo!"
+msgstr "¡retomemos el rumbo!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr "Retomemos el rumbo."
+msgstr "vamos a encarrilarte de nuevo."
 
 #: views/404.php:27
 msgid ""
@@ -1388,11 +1389,11 @@ msgstr "Marcar obtenidas"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr "Emparejando Hexágonos..."
+msgstr "Emparejando hexágonos..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr "Tamaño máximo <0>{maxSize}MB</0> | Límite de archivos {maxFiles}"
+msgstr "Tamaño máximo <0>{maxSize} MB</0> | Límite de archivos {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
@@ -1472,7 +1473,7 @@ msgstr ""
 
 #: views/archive.php:210
 msgid "Mirrors"
-msgstr "Mirrors"
+msgstr "Espejos"
 
 #: views/home_saros.php:139 views/home.php:162
 msgid "Moderators"
@@ -1604,7 +1605,7 @@ msgstr "Notificaciones"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr "¡Vaya! Esa página no existe."
+msgstr "¡vaya, esa página no existe!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
@@ -1641,7 +1642,7 @@ msgstr "En este día"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr "¡Parece que nos hemos perdido!"
+msgstr "Uups, ¡parece que nos hemos perdido!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
@@ -1653,7 +1654,7 @@ msgstr "uups, ¡lugar equivocado!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr "¡Uy! Eso no existe."
+msgstr "¡uups! ¡eso no existe!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
@@ -1744,7 +1745,7 @@ msgstr "¡Nuestras Apps!"
 
 #: views/home_saros.php:115
 msgid "Our Future & How to help!"
-msgstr "Nuestro Futuro y Cómo ayudar"
+msgstr "¡Nuestro futuro y cómo ayudar!"
 
 #: views/home_saros.php:108
 msgid "Our Past"
