@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:37+0000\n"
+"PO-Revision-Date: 2026-12-10 00:44+0000\n"
 "Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1744,15 +1744,15 @@ msgstr ""
 
 #: views/archive.php:31
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, släppt {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "lösningar för osu!-medaljer"
 
 #: views/home_saros.php:56
 msgid "Our Apps!"
-msgstr ""
+msgstr "Våra Appar!"
 
 #: views/home_saros.php:119
 msgid "Our Future & How to help!"
@@ -1764,7 +1764,7 @@ msgstr ""
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Rekommenderat för dig"
 
 #: views/home.php:138
 msgid "Our Team"
@@ -1779,7 +1779,7 @@ msgstr ""
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Prestanda"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
@@ -1795,7 +1795,7 @@ msgstr "Välj din favorit medalj"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Fäst Kommentar"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
@@ -1803,7 +1803,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Antal Spelare"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
@@ -1849,19 +1849,19 @@ msgstr "Förra sidan"
 
 #: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
-msgstr ""
+msgstr "Tidigare: {role}"
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "Prioritet"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Integritetspolicy"
 
 #: templates/page.php:90
 msgid "process state"
-msgstr ""
+msgstr "processstatus"
 
 #: views/profiles.php:80
 msgid "Profile"
@@ -1894,11 +1894,11 @@ msgstr "Rankade Resultat"
 
 #: views/404.php:47
 msgid "rankings"
-msgstr ""
+msgstr "rankningar"
 
 #: views/rankings.php:60
 msgid "Rankings"
-msgstr ""
+msgstr "Rankningar"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
@@ -1943,7 +1943,7 @@ msgstr "Uppnå Nivå <0>{value}</0>"
 
 #: views/archive.php:139
 msgid "Recently Added"
-msgstr ""
+msgstr "Nyligen Tillagda"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
