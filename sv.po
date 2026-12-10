@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-10 00:18+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -118,9 +118,8 @@ msgid "{medalName} · achieved {obtainedDate}"
 msgstr "{medalName} · uppnådd {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
-#, fuzzy
 msgid "{medalName} video"
-msgstr "{medalName} video"
+msgstr "Video för {medalName}"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
@@ -254,7 +253,6 @@ msgstr ""
 "{oldestYear} till nu}}"
 
 #: views/profiles.php:57
-#, fuzzy
 msgid "#<0/> Global"
 msgstr "#<0/> Global"
 
@@ -927,7 +925,7 @@ msgstr "Utforska osu! Badges!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr "Utforska Medals!"
+msgstr "Utforska medaljerna"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 #, fuzzy
