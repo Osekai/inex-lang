@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 12:40+0000\n"
+"PO-Revision-Date: 2026-12-10 13:25+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -42,6 +42,8 @@ msgstr "{count, plural, one {# oyuncu} other {# oyuncu}}: {users}"
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {<0>#</0> Tane rozet elde et} other {<0>#</0> Tane rozet "
+"elde et}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -162,6 +164,9 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Hiç madalya elde edilemedi, o sırada # yeni grup "
+"yayınlandı} other {Hiç madalya elde edilemedi, o sırada # yeni grup "
+"yayınlandı}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -408,7 +413,7 @@ msgstr ""
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: views/profiles_home.php:21
 msgid ""
@@ -1927,15 +1932,15 @@ msgstr "Ham Bağlantı"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr ""
+msgstr "Bütün madalyaların <0>%{value}</0> kadarını elde et"
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "<0>{value}</0> {typeName} elde et"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr ""
+msgstr "Ülkesel sıralamalarda <0>{value}</0>. sıraya ulaş"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
@@ -2770,7 +2775,7 @@ msgstr "Biyografiniz en fazla {maxLength} karakter içerebilir"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Madalyan seni bekliyor..."
 
 #: templates/page.php:184
 msgid "Your profile"
