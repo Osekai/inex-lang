@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 20:28+0000\n"
-"Last-Translator: polemik victor <torvik200@gmail.com>\n"
-"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/medal-"
-"solutions/fr/>\n"
+"PO-Revision-Date: 2026-12-10 03:36+0000\n"
+"Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
+"Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1542,12 +1542,14 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr "PFC une map en utilisant les mods ci-dessous."
+msgstr "Réalisez un PFC sur une map en utilisant les mods ci-dessous."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
-msgstr "« PFC » une map, mais en manquant soit le premier ou le dernier combo."
+msgstr ""
+"Réalisez un « PFC » sur une map, mais en manquant soit le premier ou le "
+"dernier combo."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1555,13 +1557,13 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
-"PFC une map <star-rating>3+</star-rating> (après mods) en utlisant les mods "
-"ci-dessous."
+"Réalisez un PFC sur une map <star-rating>3+</star-rating> (après mods) en "
+"utlisant les mods ci-dessous."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr "PFC une difficulté de <i>ginkiha - EOS</i>."
+msgstr "Réalisez un PFC sur une difficulté de <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1569,8 +1571,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
-"PFC une map <star-rating>3+</star-rating> (après mods) en utilisant les mods "
-"ci-dessous."
+"Réalisez un PFC sur une map <star-rating>3+</star-rating> (après mods) en "
+"utilisant les mods ci-dessous."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1579,27 +1581,20 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
-"Avec les mods ci-dessous, PFC une map avec une durée de 30 secondes ou moins "
-"(après mods)\n"
+"Avec les mods ci-dessous, réalisez un PFC sur une map avec une durée de 30 "
+"secondes ou moins (après mods)\n"
 "<solution-note advice>DT et NC sont interchangeable.</solution-note>"
 
 #. Sognare
-#, fuzzy
-#| msgctxt "medal 152"
-#| msgid ""
-#| "PFC any map that is 30 seconds or shorter (after mods), using the mods "
-#| "below.\n"
-#| "<solution-note advice>DT and NC can be used interchangeably.</solution-"
-#| "note>"
 msgctxt "medal 153"
 msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below.\n"
 "<solution-note advice>NF and other difficulty reduction mods are allowed.</"
 "solution-note>"
 msgstr ""
-"Avec les mods ci-dessous, PFC une map avec une durée de 30 secondes ou moins "
-"(après mods)\n"
-"<solution-note advice>DT et NC sont interchangeable.</solution-note>"
+"Complétez <i>LeaF - Evanescent</i> en utilisant les mods ci-dessous.\n"
+"<solution-note advice>NF et les autres mods de réduction de difficulté sont "
+"permis.</solution-note>"
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -1608,16 +1603,21 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Réalisez un PFC sur une difficulté de <i>cYsmix - House With Legs</i> en "
+"utilisant les mods ci-dessous.\n"
+"<solution-note advice>DT et NC sont interchangeable.</solution-note>"
 
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "Passez <i>LeaF - Evanescent</i> avec une précision de 90% ou plus."
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
 msgstr ""
+"Passez <i>Traktion - The Near Distant Future</i> avec une précision de 85% "
+"ou plus."
 
 #. Meticulous
 msgctxt "medal 157"
