@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 13:57+0000\n"
+"PO-Revision-Date: 2026-12-10 16:36+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -429,7 +429,7 @@ msgstr "také znám jako {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr "Nebo mi napište e-mail (v angličtině) na archie@untone.uk"
+msgstr "Popřípadě mi napište e-mail (v angličtině) na archie@untone.uk"
 
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
@@ -449,6 +449,9 @@ msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"To nás přivádí do současnosti, kdy se díváš na naši domovskou stránku! "
+"Doufáme, že se ti u nás bude líbit, a ať nás čeká ještě spousta skvělých "
+"novinek!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:31
 msgid "Anything else we should know? (optional)"
@@ -710,7 +713,7 @@ msgstr "Potvrdit"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr "Kontaktujte nás"
+msgstr "Kontaktuj nás"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
@@ -771,7 +774,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Momentálně vybráno"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -836,7 +839,7 @@ msgstr ""
 
 #: views/home_saros.php:122
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Neumíš programovat?"
 
 #: views/404.php:28
 msgid ""
@@ -846,7 +849,7 @@ msgstr ""
 
 #: views/home_saros.php:206
 msgid "Donators"
-msgstr ""
+msgstr "Dárci"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -898,6 +901,8 @@ msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
 msgstr ""
+"Prozkoumej a stáhni si speciální archiv starších osu! verzí, od roku 2007 do "
+"současnosti!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -908,6 +913,8 @@ msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Prozkoumej interaktivní žebříčky hráčů – medaile, mapování, pp ze všech módů "
+"a mnohem více!"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
@@ -926,6 +933,8 @@ msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Prozkoumej řešení, komentuj a navrhuj beatmapy ke všem medailím v osu! – vše "
+"na jednom místě!"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
@@ -945,7 +954,7 @@ msgstr ""
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Návrh funkce / Jiná zpětná vazba"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
@@ -965,6 +974,9 @@ msgid ""
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Nakonec se v roce 2024 začalo pracovat na nejnovější verzi „Inex“, jejíž "
+"vývoj a design z velké části vede Tanza. Teprve nedávno, na konci roku 2026, "
+"se do ní podařilo převést všechny aplikace!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -996,13 +1008,15 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Sleduj nás!"
 
 #: views/home_saros.php:114
 msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Následovalo velké přepsání webu s názvem „Eclipse“ a s ním přišly Osekai "
+"Profiles, později dokonce i Snapshots a Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1021,10 +1035,12 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Získej podrobné informace o svém osu! profilu, zmapuj si svou minulost na "
+"časové ose a vytvoř si osobní cíle do budoucna!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Dát zpětnou vazbu"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
@@ -1098,11 +1114,11 @@ msgstr ""
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
-msgstr "Pomozte nám udělat Osekai lepším"
+msgstr "Pomoz nám udělat Osekai lepším"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Ahoj! Chceš nás kontaktovat?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1141,6 +1157,9 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Chceš-li Osekai finančně podpořit, můžeš mě (Tanzu) podpořit osobně <0>zde</"
+"0>! Poslední 2 roky stránku vyvíjím téměř sám a většinu infrastruktury "
+"platím z vlastní kapsy, takže si vážím jakékoli podpory!"
 
 #: views/home.php:193
 msgid ""
@@ -1161,6 +1180,9 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Pokud se dobře vyznáš ohledně medailí, starších osu! verzí a podobně, můžeš "
+"se nám ozvat na náš Discord! Neustále hledáme pomocné ruce, které nám "
+"pomůžou s chodem Osekai!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1193,7 +1215,7 @@ msgstr "Přidal se na osu!"
 
 #: frontend/src/js/layout/navbar.js:292
 msgid "Language"
-msgstr ""
+msgstr "Jazyk"
 
 #: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
@@ -1209,7 +1231,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Napište komentář"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
@@ -1256,15 +1278,15 @@ msgstr ""
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Licence"
 
 #: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Propoj si ho a tvé překlady se ti započítají"
 
 #: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
-msgstr ""
+msgstr "Propojit s Weblate"
 
 #: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
@@ -1336,7 +1358,7 @@ msgstr ""
 
 #: templates/page.php:187
 msgid "Log Out"
-msgstr ""
+msgstr "Odhlásit se"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -1350,7 +1372,7 @@ msgstr ""
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Vytvořeno s ❤️ týmem Osekai."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1447,6 +1469,11 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
+"Do zprávy napiš své jméno v osu! a případně i veřejnou poznámku, kterou "
+"chceš přidat. Já ti pak dám na profil malé srdíčko a přidám tě na seznam "
+"dárců! (může mi pár dní trvat, než si toho všimnu – vydrž, nebo se mi "
+"připomeň.) – Měj prosím na paměti, že za dar nedostaneš žádné funkce ani "
+"výhody navíc, jde jen o podporu!"
 
 #: views/archive.php:220
 msgid "Mirrors"
@@ -1454,7 +1481,7 @@ msgstr ""
 
 #: views/home_saros.php:143 views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderátoři"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
@@ -1483,6 +1510,9 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf vytvořil Osekai už v roce 2020 pouze jako web se žebříčky medailí a "
+"hráče všech čtyř módů. V roce 2021 s vícečlenným týmem jsme spustili první "
+"novou aplikaci: Osekai Medals, domov všech medailí a jejich řešení."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
@@ -1541,7 +1571,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Žádný"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
@@ -1664,6 +1694,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai je kolekce aplikací pro osu!, zaměřená především na lovce medailí a "
+"hráče všech čtyř módů!"
 
 #: views/licences.php:80
 msgid ""
@@ -1677,6 +1709,8 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Celý Osekai je open-source, což znamená, že jestli umíš PHP, Javascript nebo "
+"něco takového, můžeš se k nám přidat a udělat Osekai ještě úžasnějším!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1698,15 +1732,15 @@ msgstr ""
 
 #: views/home_saros.php:56
 msgid "Our Apps!"
-msgstr ""
+msgstr "Naše aplikace!"
 
 #: views/home_saros.php:119
 msgid "Our Future & How to help!"
-msgstr ""
+msgstr "Naše budoucnost a Jak nám pomoci!"
 
 #: views/home_saros.php:112
 msgid "Our Past"
-msgstr ""
+msgstr "Náš příběh"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -1778,12 +1812,16 @@ msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr ""
+"Prosím vyber sekci stránky, ke které chceš dát zpětnou vazbu! Pokud to "
+"nejde, vyber „Žádný“ a podrobněji vysvětli."
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"Prosím vyber sekci stránky, kde chceš nahlásit bug nebo chybu! Pokud to "
+"nejde, vyber „Žádný“ a podrobněji vysvětli."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
@@ -1803,7 +1841,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Ochrana soukromí"
 
 #: templates/page.php:90
 msgid "process state"
@@ -1815,7 +1853,7 @@ msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
-msgstr ""
+msgstr "Odkaz na profil"
 
 #: views/404.php:48
 msgid "profiles"
@@ -1918,7 +1956,7 @@ msgstr ""
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr ""
+msgstr "Vykresleno za {time} / Revize aplikace {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -1963,7 +2001,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Nahlásit chyby"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
@@ -1993,11 +2031,11 @@ msgstr ""
 
 #: views/home_saros.php:41
 msgid "scroll!"
-msgstr ""
+msgstr "sjeď dolů!"
 
 #: views/archive.php:70 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "vyhledat"
 
 #: views/rankings.php:77
 msgid "Search"
@@ -2039,7 +2077,7 @@ msgstr "nastavení"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
-msgstr ""
+msgstr "Nastavení"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
@@ -2083,7 +2121,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "Zdrojový kód"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
@@ -2091,7 +2129,7 @@ msgstr ""
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Správci"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
@@ -2181,6 +2219,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"To je v pořádku! Pokud si všimneš nějakých bugů nebo nedostatků, dej nám "
+"vědět přes tlačítko pro nahlášení chyb v navigační liště. Popřípadě můžeš "
+"využít i náš <0>Github</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2201,6 +2242,8 @@ msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Nejrychleji nás zastihneš na <0>Discord serveru Osekai</0>, nebo mě (Tanzu) "
+"kontaktuj přímo na Discordu - @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2285,7 +2328,7 @@ msgstr ""
 
 #: views/home_saros.php:152
 msgid "Translators"
-msgstr ""
+msgstr "Překladatelé"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
@@ -2440,6 +2483,8 @@ msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Chceš pomoci překládat Osekai? Připoj se na náš <0>Discord</0> a poptej se v "
+"kanále #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
@@ -2507,6 +2552,8 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Pracujeme na Osekai od roku 2020. Každoročně přidáváme mnoho nových funkcí a "
+"udržujeme si blízký kontakt s komunitou!"
 
 #: views/home.php:24
 msgid ""
@@ -2516,7 +2563,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
-msgstr ""
+msgstr "Weblate účet"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
@@ -2541,7 +2588,7 @@ msgstr ""
 
 #: views/home_saros.php:50
 msgid "Welcome to Osekai!"
-msgstr ""
+msgstr "Vítej na Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
@@ -2577,7 +2624,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Kam tě přesměrujeme po kliknutí na profil hráče"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
@@ -2667,7 +2714,7 @@ msgstr ""
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr ""
+msgstr "Tvůj profil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
@@ -2675,7 +2722,7 @@ msgstr ""
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Tvůj profil na osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
