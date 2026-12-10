@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 23:36+0000\n"
+"PO-Revision-Date: 2026-12-10 01:31+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -256,15 +256,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:72
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# hodina} few {# hodiny} other {# hodin}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr ""
+msgstr "{value} přesnost"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
-msgstr ""
+msgstr "level {value}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid ""
@@ -272,14 +272,18 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {archivována <0>#</0> osu! verze z roku "
+"{oldestYear} do současnosti} few {archivovány <0>#</0> osu! verze z roku "
+"{oldestYear} do současnosti} other {archivovány <0>#</0> osu! verzí z roku "
+"{oldestYear} do současnosti}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "#<0/> globálně"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% medailí"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
