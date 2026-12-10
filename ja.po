@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 01:31+0000\n"
-"Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 13:25+0000\n"
+"Last-Translator: RAiMEi_BOTTliUM <pettobotoruleiming@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
 "Language: ja\n"
@@ -710,7 +710,7 @@ msgstr "Osekaiチーム"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "このバージョンを読み込めませんでした。少ししてからもう一度お試しください！"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1314,10 +1314,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "ログインして、このメダルを持っているか確認しましょう！"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "ログインするとバージョンを送信できます"
+msgstr "ログインすると送信できます"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
