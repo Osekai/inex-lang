@@ -2135,7 +2135,7 @@ msgstr ""
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "Sorry, je hebt Javascript nodig om deze pagina te kunnen zien!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
