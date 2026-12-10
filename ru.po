@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:37+0000\n"
+"PO-Revision-Date: 2026-12-10 00:44+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1612,7 +1612,7 @@ msgstr "Пока медалей нет!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr "Пока что никаких рекомендаций"
+msgstr "Пока нет никаких рекомендаций"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
@@ -1658,7 +1658,7 @@ msgstr "Заметка (необязательно)"
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr "Пока ничего нет"
+msgstr "Тут пока что ничего нет"
 
 #: templates/page.php:114
 msgid "notifications"
@@ -2385,7 +2385,7 @@ msgstr "У этого игрока пока нет целей."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr "Этот игрок пока ничего не добавил на свою временную шкалу."
+msgstr "Этот игрок пока что ничего не добавил на свою временную шкалу."
 
 #: views/profiles.php:151
 msgid "Timeline"
