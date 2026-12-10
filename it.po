@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 04:43+0000\n"
+"PO-Revision-Date: 2026-12-10 06:36+0000\n"
 "Last-Translator: Gaia Tripodo <tevodwastaken@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -995,6 +995,8 @@ msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
 msgstr ""
+"Da lì, dopo una grande riscrittura del sito chiamato \"Eclipse\", arrivò "
+"Osekai Profiles, e dopo arrivarono anche Spanshots e Badges!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
@@ -1018,11 +1020,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
-msgstr ""
+msgstr "Manda feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Manda feedback su {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
@@ -1092,13 +1094,15 @@ msgstr "Gruppo"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "tenuta da"
 
 #: views/archive.php:124
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Aiutaci a tenere la storia di osu! viva. Se hai una versione che non abbiamo "
+"di già, mandacela!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
@@ -1106,7 +1110,7 @@ msgstr "Aiutaci a rendere Osekai migliore"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "Ciao! Vuoi contattarci?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
@@ -1115,11 +1119,11 @@ msgstr "Nascondi Ottenute"
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Alta"
 
 #: views/404.php:44
 msgid "home"
-msgstr "pagina principale"
+msgstr "principale"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
@@ -1127,7 +1131,7 @@ msgstr "Quanto è importante questo per te?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Come aiutare"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1147,12 +1151,18 @@ msgid ""
 "site for the past 2 years, along with paying for most the infrastructure out "
 "of pocket, so anything is greatly appreciated!"
 msgstr ""
+"Se vuoi supportare Osekai dal punto di vista finanziario, puoi supportarmi "
+"(Tanza) personalmente <0>here</0>! Negli ultimi due anni ho praticamente "
+"sviluppato il sito da solo, insieme al pagare la maggior parte "
+"dell'infrastruttura di mio, quindi tutto è molto apprezzato!"
 
 #: views/home.php:193
 msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Se trovi qualsiasi bug, per favore segnalali sul nostro archivio GitHub a "
+"<0>https://github.com/osekai/inex/issues</0>!"
 
 #: views/home.php:191
 msgid ""
@@ -1160,6 +1170,9 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Se sei interessato/a a contribuire, per favore dai un'occhiata al nostro "
+"archivio GitHub a <0>https://github.com/osekai/inex</0> oppure entra nel "
+"nostro server Discord di sviluppo a <1>discord.gg/zJY3W5smpU</1>"
 
 #: views/home_saros.php:124
 msgid ""
@@ -1167,6 +1180,9 @@ msgid ""
 "anything like that, feel free to get in touch on our Discord, we're always "
 "looking for more help running the site and keeping it going!"
 msgstr ""
+"Se sai abbastanza sulle Medals, vecchie versioni di osu!, o qualsiasi cosa "
+"del genere, sentiti libero/a di contattarci sul nostro Discord, siamo sempre "
+"in ricerca di aiuto per gestire il sito e a mantenerlo attivo!"
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
@@ -1175,15 +1191,15 @@ msgstr "Importante"
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "tra {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr ""
+msgstr "Informazioni mandate con segnalazioni di bug"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Sembra che tu abbia trovato una pagina che non esiste!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1191,43 +1207,43 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Registrato su Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Registrato su osu!"
 
 #: frontend/src/js/layout/navbar.js:292
 msgid "Language"
-msgstr ""
+msgstr "Lingua"
 
 #: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
-msgstr ""
+msgstr "Processato ultima volta"
 
 #: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Processato ultima volta <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Classifica"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Lascia un commento"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Lascia una risposta"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Donatori Storici"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "riportiamoti alla pagina principale... oppure un'altra app, scelta tua:"
 
 #: views/404.php:30
 msgid ""
