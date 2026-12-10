@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:09+0000\n"
+"PO-Revision-Date: 2026-12-10 02:23+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -521,7 +521,7 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr "Вы уверены, что хотите удалить этот пост?"
+msgstr "Вы уверены, что хотите удалить этот комментарий?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
@@ -564,7 +564,7 @@ msgstr "Баннеры"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr "Одобрено предложений карт"
+msgstr "Реакций на предложения карт"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
@@ -728,7 +728,7 @@ msgstr "Компактный"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr "Выполнено"
+msgstr "Достигнута"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
