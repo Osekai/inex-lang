@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 13:32+0000\n"
+"PO-Revision-Date: 2026-12-10 13:57+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -110,6 +110,8 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medaile</0> ({percentage} %)} few {<0># "
+"medaile</0> ({percentage} %)} other {<0># medailí|</0> ({percentage} %)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -947,7 +949,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Odesláno!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
@@ -1096,7 +1098,7 @@ msgstr ""
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Pomozte nám udělat Osekai lepším"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1568,11 +1570,11 @@ msgstr ""
 
 #: templates/page.php:114
 msgid "notifications"
-msgstr ""
+msgstr "oznámení"
 
 #: templates/page.php:132
 msgid "Notifications"
-msgstr ""
+msgstr "Oznámení"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
@@ -1805,7 +1807,7 @@ msgstr ""
 
 #: templates/page.php:90
 msgid "process state"
-msgstr ""
+msgstr "stav procesu"
 
 #: views/profiles.php:80
 msgid "Profile"
@@ -1953,7 +1955,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
-msgstr ""
+msgstr "Nahlásit bug / chybu"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
@@ -2033,7 +2035,7 @@ msgstr ""
 
 #: templates/page.php:98
 msgid "settings"
-msgstr ""
+msgstr "nastavení"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
@@ -2146,7 +2148,7 @@ msgstr ""
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "návrhy / bugy"
 
 #: views/system_error.php:3
 msgid "System Error"
@@ -2163,7 +2165,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Děkujeme za tvoji zpětnou vazbu!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
@@ -2615,7 +2617,7 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Nemáš žádné notifikace!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
