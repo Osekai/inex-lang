@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 23:02+0000\n"
+"PO-Revision-Date: 2026-12-10 23:15+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -582,10 +582,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "В лучшем случае ваши данные будут обновлены <0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "старейшая версия"
+msgstr "Найти версию"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -1382,14 +1380,12 @@ msgid "Log in to see if you have this medal!"
 msgstr "Войдите в аккаунт, чтобы проверить, есть ли у вас эта медаль!"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Войдите в аккаунт, чтобы присылать версии"
+msgstr "Войдите, чтобы отправить версию"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
-msgstr "Войдите в аккаунт, чтобы прислать версию"
+msgstr "Войдите, чтобы отправить версию"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
@@ -2641,7 +2637,7 @@ msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
-"Мы надеемся в ближайшее время запустить архив, но не хотим делать это на "
+"Мы надеемся запустить архив в ближайшее время, но не хотим делать это на "
 "скорую руку, поэтому придётся еще немного подождать!"
 
 #: frontend/src/js/views/profiles.js:66
@@ -2649,8 +2645,8 @@ msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
-"Мы всё ещё получаем данные этого игрока из osu!, загляните сюда через пару "
-"минут"
+"Мы всё ещё получаем данные этого игрока из osu!, загляните сюда через "
+"несколько минут"
 
 #: views/profiles.php:48
 msgid ""
