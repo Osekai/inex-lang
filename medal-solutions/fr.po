@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-10 03:56+0000\n"
+"PO-Revision-Date: 2026-12-10 04:43+0000\n"
 "Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
@@ -1634,6 +1634,8 @@ msgid ""
 "Set a play on any map that achieves an equal number of 300's, 100's, and "
 "50's, with a minimum of 15 of each."
 msgstr ""
+"Sur n'importe quelle map, complétez une partie avec un nombre identique de "
+"300, de 100 et de 50, avec un minimum de 15 chacun."
 
 #. Impeccable
 msgctxt "medal 160"
