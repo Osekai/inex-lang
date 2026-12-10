@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:58+0000\n"
-"Last-Translator: kaupec1 <kaupec1@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-10 04:43+0000\n"
+"Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
 "Language: id\n"
@@ -115,7 +115,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr "{medalName} · {percentage}% pengguna memiliki ini"
+msgstr "{medalName} · {percentage}% pengguna memiliki medali ini"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -252,9 +252,9 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
-"{versionCount, plural, one {mengarsip <0>#</0> versi osu! dari {oldestYear} "
-"hingga sekarang} other {mengarsip <0>#</0> versi osu! dari {oldestYear} "
-"hingga sekarang}}"
+"{versionCount, plural, one {mengarsipkan <0>#</0> versi osu! dari "
+"{oldestYear} hingga sekarang} other {mengarsip <0>#</0> versi osu! dari "
+"{oldestYear} hingga sekarang}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -1102,8 +1102,8 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
-"Bantu kami menjaga sejarah osu!. Jika kamu memiliki versi yang belum kami "
-"miliki, kirimkan pada kami!"
+"Bantu kami menjaga sejarah osu!. Apabila kamu memiliki versi yang belum kami "
+"miliki, kirimkanlah versi ini kepada kami!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
@@ -1209,11 +1209,11 @@ msgstr "Akan hilang selamanya."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr "Telah bergabung Osekai"
+msgstr "Bergabung ke Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr "Telah bergabung osu!"
+msgstr "Bergabung ke osu!"
 
 #: frontend/src/js/layout/navbar.js:292
 msgid "Language"
@@ -1338,7 +1338,7 @@ msgstr "Silakan masuk untuk mendapatkan rekomendasi medali!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr "Login untuk melihat apakah kamu memiliki medali ini!"
+msgstr "Silakan masuk untuk melihat apakah kamu sudah memiliki medali ini!"
 
 #: views/archive.php:77
 msgid "Log in to submit"
@@ -1502,7 +1502,7 @@ msgstr "Paling umum terlebih dahulu"
 
 #: views/archive.php:132
 msgid "Most Downloaded"
-msgstr "Paling banyak diunduh"
+msgstr "Paling Banyak Diunduh"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1576,7 +1576,9 @@ msgstr "Belum ada versi apa pun di sini!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr "Belum ada yang memiliki medali ini di Osekai, periksa kembali nanti!"
+msgstr ""
+"Belum ada siapa pun di Osekai yang memiliki medali ini. Periksalah kembali "
+"nanti!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1683,9 +1685,9 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
-"Osekai hanya dapat melacak data sejumlah pengguna tanpa membuat waktu "
-"pemrosesan melonjak tajam. Karena itu, kami tidak selalu dapat menampilkan "
-"semua pengguna yang memiliki medali."
+"Osekai hanya bisa melacak sekian banyak data pengguna tanpa membuat waktu "
+"pemrosesan melonjak tajam. Oleh karenanya, kami tidak selalu bisa "
+"menampilkan semua pengguna yang memiliki medali."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
@@ -1957,11 +1959,11 @@ msgstr "Raih Level <0>{value}</0>"
 
 #: views/archive.php:139
 msgid "Recently Added"
-msgstr "Baru saja ditambahkan"
+msgstr "Baru Ditambahkan"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
-msgstr "Baru saja dilihat"
+msgstr "Baru Dilihat"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
@@ -2061,7 +2063,7 @@ msgstr "Tangkapan layar {screenshotNumber}"
 
 #: views/home_saros.php:41
 msgid "scroll!"
-msgstr "gulir!"
+msgstr "gulirkan ke bawah!"
 
 #: views/archive.php:70 views/medals.php:32
 msgid "search"
@@ -2309,8 +2311,8 @@ msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
-"Klien ini awalnya melakukan pembaruan otomatis. Untuk mencegahnya, kami "
-"telah menambahkan file _staging."
+"Klien ini diatur untuk memperbarui diri secara otomatis. Untuk mencegah hal "
+"ini, kami sudah menambahkan berkas _staging."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
@@ -2326,7 +2328,7 @@ msgstr "Susah sekali yah..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr "Pemain ini tidak memiliki peringkat di sini"
+msgstr "Pemain ini tidak terperingkatkan di sini"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
@@ -2546,25 +2548,25 @@ msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
-"Kami mungkin akan mencoba menghubungi melalui Discord, E-Mail, atau metode "
-"lain apabila kami membutuhkan lebih banyak informasi atau memiliki pembaruan "
-"seputar permasalahan ini!"
+"Kami mungkin akan mencoba menghubungi kamu melalui Discord, e-mail, atau "
+"cara lain apabila kami membutuhkan lebih banyak informasi atau punya "
+"pembaruan seputar masalah ini!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
-"Kami mungkin akan mencoba menghubungi melalui Discord, E-Mail, atau metode "
-"lain apabila kami membutuhkan lebih banyak informasi atau memiliki pembaruan "
-"seputar hal ini!"
+"Kami mungkin akan mencoba menghubungi kamu melalui Discord, e-mail, atau "
+"cara lain apabila kami membutuhkan lebih banyak informasi atau punya "
+"pembaruan seputar hal ini!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
 "Kami hanya melacak sekitar 80 ribu pemain, sehingga data untuk pemain dengan "
-"peringkat di atas {rankCutoff} akan tidak akurat"
+"peringkat di atas {rankCutoff} tidak akurat"
 
 #: frontend/src/js/layout/navbar.js:227
 msgid ""
@@ -2656,7 +2658,7 @@ msgstr "Selamat datang di <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr "Selamat datang di Goals"
+msgstr "Selamat datang di Tujuan"
 
 #: views/home_saros.php:50
 msgid "Welcome to Osekai!"
@@ -2733,8 +2735,8 @@ msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
-"Kamu belum memiliki item apa pun di linimasamu, klik di mana saja di "
-"sepanjang linimasa tersebut untuk menambahkan satu item!"
+"Kamu belum memiliki item apa pun di linimasamu. Klik di mana saja di "
+"sepanjang linimasa ini untuk menambahkan item!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
