@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 20:58+0000\n"
+"PO-Revision-Date: 2026-12-10 11:12+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -168,6 +168,8 @@ msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> madalya elde edildi} "
+"other {<0>{achieved}</0>/<1>#</1> madalya elde edildi}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:366
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
@@ -178,11 +180,11 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# Yanıt} other {# Yanıtlar}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# rozet} other {# rozet}}"
+msgstr ""
+"{restCount, plural, one {# tane daha değişiklik göster} other {# tane daha "
+"değişiklik göster}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -197,6 +199,8 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {#kullanıcı (+{earnedCount})} other {# kullanıcı "
+"(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -256,7 +260,7 @@ msgstr "#<0/> Küresel"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% Madalya"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
@@ -342,7 +346,7 @@ msgstr "{obtainedDate} tarihinde elde edildi"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "{achievedAt} tarihinde elde edildi"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
@@ -530,10 +534,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "En iyi ihtimal <0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "en eski sürüm"
+msgstr "Sürümlere göz at"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -653,7 +655,7 @@ msgstr "Kulüp"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Sütun"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
@@ -718,7 +720,7 @@ msgstr "Temel Osekai Ekibi"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Bu sürümü yükleyemedik, daha sonra tekrar dene!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -791,7 +793,7 @@ msgstr "Hedefi silelim mi?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Zaman çizelgesinde ki bu noktayı silmek istediğine emin misin?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
@@ -819,6 +821,8 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Endişelenme, arkan bizde. Aşağıda listelediğimiz sayfalara göz at ve doğru "
+"yola geri dön."
 
 #: views/home_saros.php:206
 msgid "Donators"
@@ -851,7 +855,7 @@ msgstr "Görseli buraya sürükle"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Sürükleyerek yükle?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -859,7 +863,7 @@ msgstr "Düzenle"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Zaman çizelgesi noktasını düzenle"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -964,7 +968,7 @@ msgstr "En sevmediğin madalyaları arıyoruz..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "ilk defa <0>2 yıl önce</0> elde edildi"
 
 #: views/medals.php:212
 msgid "First Achieved By"
@@ -1037,6 +1041,10 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Hedefler; madalya sayısı ve pp'den, rozetler ve derecelere kadar osu!'da "
+"elde etmeye çalıştığın her şeyi takip etmene yarar. Bir hedef türü seç, "
+"hedefi belirle ve ekle'ye tıkla; senin ilerlemeni güncel tutacağız ve "
+"hedefine ulaştığın zaman tamamlandı olarak işaretleyeceğiz!"
 
 #: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
@@ -1059,6 +1067,8 @@ msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"Ekleyebileceğimiz özellikler yada arayüzü geliştirmemiz için bir fikrin mi "
+"var? Veya sadece bir selam mı vermek istiyorsun? Seni duymayı çok isteriz!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1098,7 +1108,7 @@ msgstr "Selam! İrtibata geçmek mi istiyorsun?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Elde Edilenleri Gizle"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1177,7 +1187,7 @@ msgstr "Önemli"
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "{duration} içinde"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
@@ -1287,7 +1297,7 @@ msgstr "Daha fazla"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "daha fazla gösterelim mi?"
 
 #: views/archive.php:194 views/medals.php:263
 msgid "loading"
@@ -1322,10 +1332,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "Bu madalyaya sahip olup olmadığını öğrenmek için oturum aç!"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Sürüm göndermek için oturum açın"
+msgstr "Göndermek için oturum açın"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
@@ -1359,7 +1367,7 @@ msgstr "loved mapler"
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Düşük"
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
@@ -1367,7 +1375,7 @@ msgstr "Osekai ekibi tarafından ❤️ ile yapıldı."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "{mapperName} tarafından yapıldı"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
@@ -1380,15 +1388,15 @@ msgstr "Map Setleri"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Elde Edildi Olarak İşaretle"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "Altıgenleri Eşleştiriyoruz..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "Maksimum boyut <0>{maxSize}MB</0> | Maksimum Dosya {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
@@ -1396,7 +1404,7 @@ msgstr "belki de bulunmak istediğin yer alttakilerden biridir?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "madalya"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
@@ -1404,11 +1412,11 @@ msgstr "Madalya"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Madalya Sahipliği"
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Madalya Geçmişi"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
@@ -1416,7 +1424,7 @@ msgstr "Madalya Adı"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Madalya Sahipleri"
 
 #: views/404.php:45
 msgid "medals"
