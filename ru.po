@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 18:36+0000\n"
+"PO-Revision-Date: 2026-12-10 19:54+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -453,7 +453,7 @@ msgstr "также известный как {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr "Или же вы можете написать мне письмо по адресу archie@untone.uk"
+msgstr "Также, вы можете написать мне письмо по адресу archie@untone.uk"
 
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
@@ -903,7 +903,7 @@ msgstr "загрузки"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr "Перетащите сюда изображение"
+msgstr "Перетащите изображение сюда"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
@@ -2328,7 +2328,7 @@ msgid ""
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
 "Самый простой способ - присоединиться к <0>Discord-серверу Osekai</0> или "
-"написать мне (Tanza) прямо в Discord на @tanza3d!"
+"написать мне (Tanza) прямо в Discord по никнейму @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
