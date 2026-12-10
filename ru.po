@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 19:54+0000\n"
+"PO-Revision-Date: 2026-12-10 21:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -371,8 +371,8 @@ msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
-"Список всех медалей, необходимых для получения медали \"Retro Achiever\" на "
-"Discord-сервере osu! Medal Hunters!"
+"Список всех медалей, необходимых для получения медали \"Retro Achiever\", "
+"находится на Discord-сервере «osu! Medal Hunters»!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
@@ -662,8 +662,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
-"Загляните на наш <0>Github</0> или присоединитесь к нашему Discord-серверу "
-"по обсуждению разработки <1>здесь</1>!"
+"Загляните на наш <0>Github</0> или присоединитесь к <1>Discord-серверу</1>, "
+"на котором мы обсуждаем процесс разработки нашего проекта!"
 
 #: views/profiles.php:22
 msgid ""
@@ -764,7 +764,7 @@ msgstr "Скопировать ссылку"
 
 #: views/home_saros.php:131 views/home.php:142
 msgid "Core Contributors"
-msgstr "Основные участники"
+msgstr "Разработчики"
 
 #: views/home_saros.php:129
 msgid "Core Osekai Team"
@@ -1011,11 +1011,11 @@ msgstr "Найти профиль"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr "Ищем оптимальный вариант для вас..."
+msgstr "Подбираем для вас подходящие медали..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr "Ищем ваши самые нелюбимые медали..."
+msgstr "Вычисляем ваши самые ненавистные медали..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
@@ -1109,9 +1109,8 @@ msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
-"У вас есть версия osu!, которой нет у нас? Отправьте нам ссылку и мы "
-"ознакомимся с ней. Пожалуйста, укажите как можно больше информации о том, "
-"откуда она!"
+"У вас есть версия osu!, которой пока нет у нас? Отправьте нам ссылку, и мы "
+"её проверим. И, пожалуйста, расскажите как можно подробнее о том, откуда она!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
@@ -1332,7 +1331,7 @@ msgstr "Лицензии"
 
 #: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
-msgstr "Привяжите его, для указания вас как переводчика"
+msgstr "Привяжите, чтобы попасть в список переводчиков"
 
 #: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
@@ -1500,11 +1499,11 @@ msgstr "медали по редкости"
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr "Медали, необходимые для"
+msgstr "Список медалей для"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr "Медали для Retro Achiever"
+msgstr "Список медалей для Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
@@ -1642,7 +1641,7 @@ msgstr "Обычный"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr "Не зарегистрирован на Osekai"
+msgstr "Не присоединился к Osekai"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
@@ -1650,7 +1649,7 @@ msgstr "Недостаточно медалей для отображения р
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr "Вход не выполнен"
+msgstr "Вы не авторизованы"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
@@ -2370,7 +2369,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr "Это трудно..."
+msgstr "Задача не из лёгких..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
@@ -2575,8 +2574,8 @@ msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
-"Хотите помочь с переводом Osekai? Присоединитесь к нашему <0>Discord-"
-"серверу</0> и заявите о себе в канале #translator-signup!"
+"Хотите помочь с переводом Osekai? Присоединитесь к нашему "
+"<0>Discord-серверу</0> и заявите о себе в канале #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
@@ -2832,7 +2831,7 @@ msgstr "Раздел «О себе» должен содержать не бол
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr "Вас ждёт дата получения медали..."
+msgstr "Медаль уже заждалась вас..."
 
 #: templates/page.php:184
 msgid "Your profile"
