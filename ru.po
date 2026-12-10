@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:24+0000\n"
+"PO-Revision-Date: 2026-12-10 00:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1596,7 +1596,7 @@ msgstr "Сначала новые"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr "Перейти на следующую страницу"
+msgstr "Следующая страница"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1608,7 +1608,7 @@ msgstr "Нет новых медалей"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr "Медалей ещё нет!"
+msgstr "Пока медалей нет!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
@@ -1909,7 +1909,7 @@ msgstr "Предыдущая архивированная версия: {previou
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr "Перейти на предыдущую страницу"
+msgstr "Предыдущая страница"
 
 #: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
