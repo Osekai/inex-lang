@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:23+0000\n"
+"PO-Revision-Date: 2026-12-10 03:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -299,10 +299,10 @@ msgid ""
 "{oldestYear} to now}}"
 msgstr ""
 "{versionCount, plural, one {архивирована <0>#</0> версия osu! с {oldestYear} "
-"года до настоящего времени} few {архивированы <0>#</0> версии osu! с "
-"{oldestYear} года до настоящего времени} many {архивировано <0>#</0> версий "
-"osu! с {oldestYear} года до настоящего времени} other {архивировано <0>#</0> "
-"версий osu! с {oldestYear} года до настоящего времени}}"
+"года до наших дней} few {архивированы <0>#</0> версии osu! с {oldestYear} "
+"года до наших дней} many {архивировано <0>#</0> версий osu! с {oldestYear} "
+"года до наших дней} other {архивировано <0>#</0> версий osu! с {oldestYear} "
+"года до наших дней}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -508,7 +508,7 @@ msgstr "архивисты"
 
 #: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
-msgstr "архивирование версий osu! с 2007 по настоящее время"
+msgstr "архивирование версий osu! с 2007 года до наших дней"
 
 #: views/home_saros.php:198
 msgid ""
@@ -675,11 +675,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr "Смотрим ваши лучшие рекорды..."
+msgstr "Анализируем ваши лучшие рекорды..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr "Смотрим ваши худшие рекорды..."
+msgstr "Анализируем ваши худшие рекорды..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -850,7 +850,7 @@ msgstr "Удалить эту заметку на временной шкале?
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr "Производится удаление"
+msgstr "Удаляем"
 
 #: views/archive.php:204
 msgid "Description"
@@ -858,7 +858,7 @@ msgstr "Описание"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr "Отменить изменения"
+msgstr "Продолжить"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
@@ -915,11 +915,11 @@ msgstr "Изменить"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr "Изменить точку на временной шкале"
+msgstr "Изменить заметку на временной шкале"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr "Не удалось отправить отчёт об ошибке"
+msgstr "Не удалось отправить сообщение об ошибке"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
@@ -929,7 +929,7 @@ msgstr "Все медали получены!"
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "Изучите и скачайте архивные версии osu! с 2007 по настоящее время!"
+msgstr "Изучайте и скачивайте архивные версии osu! с 2007 года до наших дней!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -949,7 +949,7 @@ msgstr "Изучить рейтинги osu!"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr "Изучите наш архив версий osu! с 2007 по настоящее время!"
+msgstr "Изучите наш архив версий osu! с 2007 года до наших дней!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -2104,7 +2104,7 @@ msgstr "Ваш баннер сохранён!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr "Производится сохранение изменений!"
+msgstr "Сохраняем изменения!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
@@ -2144,7 +2144,7 @@ msgstr "Производится отправка отчёта об ошибке
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr "Производится отправка отзыва"
+msgstr "Отправляем отзыв"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
