@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 19:54+0000\n"
+"PO-Revision-Date: 2026-12-10 21:36+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -264,7 +264,7 @@ msgstr "{value, plural, one {# hodina} few {# hodiny} other {# hodin}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:69
 msgid "{value} accuracy"
-msgstr "{value} přesnost"
+msgstr "přesnost {value}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
@@ -556,7 +556,7 @@ msgstr "Beatmapy"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
-msgstr "V nejlepším případě budeš zpracovaný"
+msgstr "V nejlepším případě bude hotovo <0/>"
 
 #: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
@@ -782,7 +782,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Datum dosažení"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
@@ -1096,15 +1096,15 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Graf"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Skupina"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "podíl držitelů"
 
 #: views/archive.php:124
 msgid ""
@@ -1223,7 +1223,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
-msgstr ""
+msgstr "Naposledy zpracováno <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
@@ -1409,7 +1409,7 @@ msgstr "medaile"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Medaile"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1517,7 +1517,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Jméno"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
@@ -1534,7 +1534,7 @@ msgstr "Podle nejnovějších"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Další strana"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1575,7 +1575,7 @@ msgstr "Žádný"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normální"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
@@ -1788,11 +1788,11 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Počet hráčů"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
-msgstr ""
+msgstr "odehraný čas"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
@@ -1955,11 +1955,11 @@ msgstr ""
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "vydáno {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "Vymazat"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
@@ -1971,7 +1971,7 @@ msgstr "Záznamy"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
-msgstr ""
+msgstr "záznamů zhlédnuto ostatními"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
@@ -2050,7 +2050,7 @@ msgstr "Hledat"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr ""
+msgstr "Vyhledat Badges"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
@@ -2116,11 +2116,11 @@ msgstr "Řešení"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Poznámka k řešení"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "Omlouváme se, ale k zobrazení této stránky je potřeba JavaScript!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
@@ -2140,7 +2140,7 @@ msgstr "Správci"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "standardizovaná přesnost"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
@@ -2151,11 +2151,11 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "standardizované pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Standardizované"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2316,11 +2316,11 @@ msgstr ""
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Celkově"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "celková přesnost"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
@@ -2331,7 +2331,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "celkový počet pp"
 
 #: views/home_saros.php:152
 msgid "Translators"
@@ -2410,7 +2410,7 @@ msgstr "Uživatelské jméno nebo ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "počet držitelů"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
@@ -2523,6 +2523,8 @@ msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Data z osu! postupně obnovujeme u všech hráčů, přednostně u těch nejlepších. "
+"Tady vidíš, kdy přijdeš na řadu. Změny se mohou projevit až za několik hodin."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
@@ -2647,7 +2649,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "V nejhorším případě bude hotovo <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
@@ -2699,7 +2701,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Jsi {position}. v pořadí."
 
 #: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
