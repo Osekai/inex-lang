@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:24+0000\n"
-"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
+"PO-Revision-Date: 2026-12-10 00:36+0000\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -1408,7 +1408,7 @@ msgstr "Passar Ihop Hexagoner..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "Max storlek <0>{maxSize}MB</0> | Max Antal Filer {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
@@ -2298,7 +2298,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr ""
+msgstr "Tänker väldigt hårt..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
@@ -2350,7 +2350,7 @@ msgstr "Översättare"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Skriv här..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
@@ -2738,7 +2738,7 @@ msgstr "Din biograf kan max vara {maxLength} tecken"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Din medalj dejt väntar..."
 
 #: templates/page.php:184
 msgid "Your profile"
