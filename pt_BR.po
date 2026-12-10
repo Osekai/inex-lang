@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-07 23:23+0000\n"
+"PO-Revision-Date: 2026-12-10 19:54+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
-"Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/osekai-"
-"inex/web/pt_BR/>\n"
+"Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
+"osekai-inex/web/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -413,7 +413,7 @@ msgstr "Se preferir, você pode me mandar um e-mail em archie@untone.uk"
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
 msgid "Alumni"
-msgstr "Ex-membros"
+msgstr "Ex-membro"
 
 #: views/profiles_home.php:21
 msgid ""
@@ -467,6 +467,9 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Você é um tradutor? Vincule sua conta do Weblate na janela pop-up de "
+"configurações (veja a barra de navegação)! Se você tiver mais de 100 strings "
+"traduzidas, aparecerá aqui."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -534,7 +537,7 @@ msgstr "No melhor caso, você será processado <0/>"
 
 #: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
-msgstr ""
+msgstr "Explorar versões"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -574,10 +577,8 @@ msgid "Category"
 msgstr "Categoria"
 
 #: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
-#, fuzzy
-#| msgid "Changelog"
 msgid "Change"
-msgstr "Registro de alterações"
+msgstr "Alterar"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
