@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 13:57+0000\n"
+"PO-Revision-Date: 2026-12-10 14:30+0000\n"
 "Last-Translator: RAiMEi_BOTTliUM <pettobotoruleiming@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -524,10 +524,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "問題がなければ<0/>に更新されます"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "最も古いバージョン"
+msgstr "バージョンを閲覧する"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -2486,7 +2484,7 @@ msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
-"Osekaiで翻訳を手伝ってみませんか？   <0>Discord</0>に参加して、#translator-"
+"Osekaiで翻訳を手伝ってみませんか？ <0>Discord</0>に参加して、#translator-"
 "signupチャンネルで声をかけてみてください！"
 
 #: frontend/src/js/layout/bug-reporter.js:109
