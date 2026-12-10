@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 06:36+0000\n"
+"PO-Revision-Date: 2026-12-10 11:12+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -253,7 +253,7 @@ msgid ""
 "{oldestYear} to now}}"
 msgstr ""
 "{versionCount, plural, one {mengarsipkan <0>#</0> versi osu! dari "
-"{oldestYear} hingga sekarang} other {mengarsip <0>#</0> versi osu! dari "
+"{oldestYear} hingga sekarang} other {mengarsipkan <0>#</0> versi osu! dari "
 "{oldestYear} hingga sekarang}}"
 
 #: views/profiles.php:57
@@ -469,8 +469,9 @@ msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
-"Apakah kamu seorang penerjemah? Tautkan akun Weblate-mu di dalam pengaturan "
-"di bagian kanan atas agar namamu tercantum disini."
+"Apakah kamu seorang penerjemah? Tautkanlah akun Weblate kamu pada popup "
+"pengaturan (yang ada di kolom navbar)! Apabila kamu sudah menerjemahkan "
+"lebih dari 100 string, namamu akan muncul pada daftar ini."
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
@@ -518,7 +519,7 @@ msgstr "Banner"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr "Upvote Saran Beatmap"
+msgstr "Dukungan Saran Beatmap"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
@@ -591,7 +592,7 @@ msgstr "Ubah tema"
 
 #: views/archive.php:211
 msgid "Changelog"
-msgstr "Riwayat perubahan"
+msgstr "Riwayat Perubahan"
 
 #: views/home_saros.php:85 views/home.php:52
 msgid ""
@@ -829,7 +830,7 @@ msgstr ""
 
 #: views/home_saros.php:206
 msgid "Donators"
-msgstr "Para Donatur"
+msgstr "Donatur"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
@@ -1009,7 +1010,7 @@ msgstr "Mode Permainan"
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
-"Raih 60 medali terlebih dulu, dan setelahnya kami baru akan bisa menampilkan "
+"Raih 60 medali terlebih dulu, dan lalu kami baru akan bisa menampilkan "
 "rekomendasi untukmu!"
 
 #: views/home_saros.php:95 views/home.php:61
@@ -1713,8 +1714,8 @@ msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
-"Osekai adalah kumpulan aplikasi untuk osu!, yang terutama ditujukan bagi "
-"para pemburu medali dan pemain yang memainkan semua mode!"
+"Osekai adalah kumpulan berbagai aplikasi untuk osu!, yang khususnya "
+"ditujukan bagi para pemburu medali dan pemain dari semua mode!"
 
 #: views/licences.php:80
 msgid ""
@@ -1722,7 +1723,7 @@ msgid ""
 "everyone who works on these!"
 msgstr ""
 "Osekai dirancang dengan didasarkan pada berbagai perangkat lunak open "
-"source. Terima kasih kepada semuanya yang turut berkontribusi pada perangkat-"
+"source. Terima kasih kepada semuanya yang sudah mengembangkan perangkat-"
 "perangkat lunak ini!"
 
 #: views/home_saros.php:120
@@ -1731,9 +1732,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
-"Osekai sepenuhnya bersifat open-source, yang berarti jika kamu mahir dalam "
-"PHP, JavaScript, atau bahasa pemrograman sejenisnya, kamu bisa langsung ikut "
-"serta dan membantu kami menjadikan Osekai semakin keren!"
+"Osekai sepenuhnya bersifat open-source, yang berarti apabila kamu mahir "
+"dalam PHP, JavaScript, atau bahasa pemrograman sejenisnya, kamu bisa "
+"langsung ikut serta dan membantu kami menjadikan Osekai semakin keren!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1757,7 +1758,7 @@ msgstr "solusi medali osu!"
 
 #: views/home_saros.php:56
 msgid "Our Apps!"
-msgstr "Aplikasi kami!"
+msgstr "Aplikasi-Aplikasi Kami!"
 
 #: views/home_saros.php:119
 msgid "Our Future & How to help!"
@@ -2499,7 +2500,7 @@ msgstr "Versi (misalnya b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr "versi yang diarsip"
+msgstr "versi yang diarsipkan"
 
 #: views/archive.php:229 views/medals.php:184
 msgid "Video"
@@ -2624,8 +2625,8 @@ msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
-"Kami telah mengembangkan Osekai sejak tahun 2020, dan terus menambahkan "
-"fitur-fitur baru serta bekerja sama erat dengan komunitas setiap tahunnya!"
+"Kami sudah mengembangkan Osekai sejak tahun 2020, dan terus menambahkan "
+"fitur-fitur baru serta bekerja erat dengan komunitas setiap tahunnya!"
 
 #: views/home.php:24
 msgid ""
@@ -2808,7 +2809,7 @@ msgstr "Profilmu di osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr "Foto profilmu"
+msgstr "Foto Profilmu"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
