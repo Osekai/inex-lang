@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 11:12+0000\n"
+"PO-Revision-Date: 2026-12-10 11:18+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -1449,7 +1449,7 @@ msgstr "Bu madalyaların ödülü"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Retro Achiever için gereken Madalyalar"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
@@ -1458,7 +1458,7 @@ msgstr "Elde Edilecek Madalyalar"
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Orta"
 
 #: views/home_saros.php:231
 msgid ""
@@ -1522,11 +1522,11 @@ msgstr "Ad"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "Boşver"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "Yeni Medals burada!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
@@ -1535,19 +1535,19 @@ msgstr "Önce en yenileri"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Sonraki sayfa"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Arama ile eşleşen madalya yok"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Hiç madalya kazanılmadı"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Şu an hiç madalya yok!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
@@ -1555,7 +1555,7 @@ msgstr "Henüz öneri yok"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Sonuç bulunamadı"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
@@ -1563,7 +1563,7 @@ msgstr "Kullanıcı bulunamadı"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
-msgstr ""
+msgstr "Burada henüz hiçbir sürüm yok!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
@@ -1574,11 +1574,11 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Hiçbiri"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
@@ -1594,12 +1594,12 @@ msgstr "Oturum açılmadı"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Not (opsiyonel)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Burada henüz bir şey yok"
 
 #: templates/page.php:114
 msgid "notifications"
@@ -1611,7 +1611,7 @@ msgstr "Bildirimler"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "oh olamaz, öyle bir sayfa yok!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
@@ -1619,7 +1619,7 @@ msgstr "Olamaz! Aradığın şeyi galiba bulamadık!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "TAMAM"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
