@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 16:36+0000\n"
+"PO-Revision-Date: 2026-12-10 11:12+0000\n"
 "Last-Translator: Nguyên Khôi <tungtungmango4@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -387,7 +387,7 @@ msgstr "còn gọi là {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "Bằng cách khác, bạn có thể gửi tôi một thư ở archie@untone.uk"
 
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
@@ -518,7 +518,7 @@ msgstr "Trường hợp tốt nhất bạn sẽ được xử lý trong <0/>"
 
 #: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
-msgstr ""
+msgstr "Duyệt các phiên bản"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -602,11 +602,11 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Đang kiểm tra các điểm tốt nhất của bạn..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Đang kiểm tra các điểm dở nhất của bạn..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -614,39 +614,39 @@ msgstr "Các ứng dụng ở phiên bản Classic/Eclipse"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Bấm ở đây để xem thông tìn nào được gửi."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "đóng"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
 #: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "Đóng"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Câu lạc bộ"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Cột"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "Sớm ra mắt!"
 
 #: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "Bình luận"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "Hướng dẫn cộng đồng"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
@@ -698,19 +698,19 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Không thể tải được phiên bản này, thử lại trong một lúc!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "Đất nước"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "Đất nước <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Xếp hạng đất nước"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -723,27 +723,27 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Phê bình"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "Đang được lựa chọn"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
-msgstr ""
+msgstr "Ngày"
 
 #: frontend/src/js/views/badges.js:421
 msgid "Date Achieved"
-msgstr ""
+msgstr "Ngày đạt được"
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Ngày đang lên"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Mặc định"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
@@ -755,11 +755,11 @@ msgstr ""
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Xóa"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Xóa mục tiêu"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
@@ -767,7 +767,7 @@ msgstr "Xóa biểu ngữ này?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Xóa mục tiêu này?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -776,11 +776,11 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Đang xóa"
 
 #: views/archive.php:204
 msgid "Description"
-msgstr ""
+msgstr "Miêu tả"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
