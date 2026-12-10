@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 22:46+0000\n"
+"PO-Revision-Date: 2026-12-10 23:02+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -216,13 +216,11 @@ msgstr ""
 "ответов}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
 msgstr ""
-"{badgeCount, plural, one {# награда} few {# награды} many {# наград} other "
-"{# наград}}"
+"{restCount, plural, one {Показать ещё # изменение} few {Показать ещё # "
+"изменения} many {Показать ещё # изменений} other {Показать ещё # изменений}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -773,7 +771,7 @@ msgstr "Основная команда Osekai"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Не удалось скачать эту версию, попробуйте ещё раз!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
