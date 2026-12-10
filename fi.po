@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 03:56+0000\n"
-"Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 13:57+0000\n"
+"Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
 "Language: fi\n"
@@ -533,7 +533,7 @@ msgstr "Parhaimmillaan tilisi prosessoidaan <0/>"
 
 #: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
-msgstr ""
+msgstr "Selaa versioita"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
