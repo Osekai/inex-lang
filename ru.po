@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:44+0000\n"
+"PO-Revision-Date: 2026-12-10 01:31+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1256,7 +1256,7 @@ msgstr "Присоединился к Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr "Присоединился к osu!"
+msgstr "Зарегистрировался в osu!"
 
 #: frontend/src/js/layout/navbar.js:292
 msgid "Language"
@@ -1393,11 +1393,11 @@ msgstr "Войдите в аккаунт, чтобы прислать верси
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr "Войдите в аккаунт, чтобы использовать фильтры"
+msgstr "Войдите в аккаунт, чтобы включить фильтры"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr "Войдите в аккаунт, чтобы использовать эту функцию"
+msgstr "Войдите в аккаунт, чтобы воспользоваться этой функцией"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
@@ -1444,7 +1444,7 @@ msgstr "Затемнить полученные"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr "Производим сопоставление шестиугольников..."
+msgstr "Сопоставляем шестиугольники..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
@@ -1890,9 +1890,9 @@ msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr ""
-"Пожалуйста, выберите раздел страницы, о котором вы хотите оставить отзыв! "
-"Если не можете, просто укажите «Ничего» и попытайтесь объяснить всё своими "
-"словами!"
+"Пожалуйста, выберите раздел страницы, о котором хотите оставить отзыв! Если "
+"выбор недоступен, оставьте текущую форму без изменений и нажмите "
+"«Продолжить»!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
@@ -1900,8 +1900,8 @@ msgid ""
 "submit with 'None' and try explain."
 msgstr ""
 "Пожалуйста, выберите раздел страницы, на котором вы столкнулись с проблемой! "
-"Если не можете, просто укажите «Ничего» и попытайтесь объяснить всё своими "
-"словами."
+"Если выбор недоступен, оставьте текущую форму без изменений и нажмите "
+"«Продолжить»."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
@@ -1933,7 +1933,7 @@ msgstr "Профиль"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
-msgstr "Ссылки в профиле"
+msgstr "Ссылка на профиль"
 
 #: views/404.php:48
 msgid "profiles"
@@ -2077,7 +2077,7 @@ msgstr "Сообщить об ошибке"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr "Сообщить об ошибке с {readableType}"
+msgstr "Сообщить об ошибке в {readableType}"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
@@ -2535,7 +2535,7 @@ msgstr "игроки, отсортированные по подписчикам
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr "использует тему {themeName}"
+msgstr "тема {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
@@ -2723,11 +2723,11 @@ msgstr "Что произошло?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr "Как можно воспроизвести эту ошибку? (необязательно)"
+msgstr "Как пошагово воспроизвести эту ошибку? (необязательно)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr "В чём проблема?"
+msgstr "В чём заключается проблема?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
@@ -2739,7 +2739,7 @@ msgstr "Куда нужно перейти, если вы нажали на пр
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr "Куда нужно перейти при посещении ссылки на игрока"
+msgstr "Куда ведёт ссылка на игрока"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
