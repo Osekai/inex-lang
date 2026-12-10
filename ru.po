@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 03:36+0000\n"
+"PO-Revision-Date: 2026-12-10 18:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1155,7 +1155,7 @@ msgstr "Помогите нам сделать Osekai лучше"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr "Привет! Хотите связаться с нами?"
+msgstr "Привет! Хочешь связаться с нами?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
