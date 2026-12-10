@@ -1,9 +1,16 @@
 msgid ""
 msgstr ""
+"PO-Revision-Date: 2026-12-10 19:54+0000\n"
+"Last-Translator: jenki <ujankovic49@gmail.com>\n"
+"Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/"
+"medal-solutions/sr/>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 5.11.4\n"
 
 #. 500 Combo
 msgctxt "medal 1"
@@ -28,7 +35,7 @@ msgstr ""
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
-msgstr ""
+msgstr "PFC bilo koju težinu na mapi <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -2545,7 +2552,7 @@ msgstr ""
 #. Courier Catapult
 msgctxt "medal 356"
 msgid "Drag and \"throw\" any notification to the left."
-msgstr ""
+msgstr "Privuci i \"baci\" bilo koju notifikaciju na levo."
 
 #. Waning Memory
 msgctxt "medal 357"
