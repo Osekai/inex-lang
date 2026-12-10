@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:09+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-10 02:23+0000\n"
+"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -541,7 +541,7 @@ msgstr "Se denna version!"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr "Bug rapport skickad!"
+msgstr "Bugg rapport skickad!"
 
 #: views/home.php:192
 msgid "Bugs?"
@@ -872,7 +872,7 @@ msgstr "Redigera tidslinje punkt"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr "Fel vid sändning av bug raport"
+msgstr "Fel vid sändning av bugg rapport"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
@@ -1199,7 +1199,7 @@ msgstr "om {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr "Information skickad med bug rapporter"
+msgstr "Information skickad med bugg rapporter"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
