@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-10 02:09+0000\n"
-"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -871,9 +871,8 @@ msgid "Edit timeline point"
 msgstr "Redigera tidslinje punkt"
 
 #: frontend/src/js/layout/bug-reporter.js:146
-#, fuzzy
 msgid "Error sending bug report"
-msgstr "Error skicka bug report"
+msgstr "Fel vid sändning av bug raport"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
