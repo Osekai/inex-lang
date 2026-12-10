@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 23:36+0000\n"
-"Last-Translator: buzz <buzz_o9@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-10 03:56+0000\n"
+"Last-Translator: Gaia Tripodo <tevodwastaken@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
 "Language: it\n"
@@ -942,7 +942,7 @@ msgstr "Feedback inviato!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr "Meno giocatori"
+msgstr "Meno giocatori prima"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -980,15 +980,15 @@ msgstr "Ottenuta per prima da"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "ottenuta la prima volta {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Ottenuta per prima {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Seguici!"
 
 #: views/home_saros.php:114
 msgid ""
@@ -998,7 +998,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Il divertimento aspetta!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
@@ -1006,7 +1006,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "Ottieni 60 medals, poi ne avremo alcune da mostrarti!"
 
 #: views/home_saros.php:95 views/home.php:61
 msgid ""
