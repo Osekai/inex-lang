@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 04:43+0000\n"
+"PO-Revision-Date: 2026-12-10 06:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -862,11 +862,11 @@ msgstr "Lepas untuk diunggah?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr "Ubah"
+msgstr "Sunting"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr "Ubah titik linimasa"
+msgstr "Sunting titik linimasa"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
@@ -2312,7 +2312,7 @@ msgid ""
 "prevent this."
 msgstr ""
 "Klien ini diatur untuk memperbarui diri secara otomatis. Untuk mencegah hal "
-"ini, kami sudah menambahkan berkas _staging."
+"ini, kami menambahkan berkas _staging ke dalamnya."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
@@ -2574,9 +2574,9 @@ msgid ""
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
 "Kami memperbarui data osu! semua pengguna secara perlahan, dengan "
-"memprioritaskan pemain yang berperingkat teratas terlebih dulu. Notifikasi "
-"ini akan muncul pada saat data milikmu adalah yang selanjutnya diproses. "
-"Perubahan yang ada bisa memerlukan waktu beberapa jam untuk muncul."
+"memprioritaskan pemain peringkat teratas terlebih dulu. Notifikasi ini akan "
+"muncul pada saat data milikmu adalah yang selanjutnya diproses. Perubahan "
+"yang ada bisa memerlukan waktu beberapa jam untuk muncul."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
@@ -2760,7 +2760,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr "Kamu belum menulis bio, tekan edit untuk menambahkan sesuatu!"
+msgstr "Kamu belum menulis bio. Klik tombol Sunting untuk menambahkan sesuatu!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
@@ -2788,7 +2788,7 @@ msgstr "Akunmu saat ini tidak diizinkan melakukan tindakan ini."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr "Bio-mu dapat ditulis sebanyak {maxLength} karakter"
+msgstr "Bio kamu bisa diisi dengan maksimal {maxLength} karakter"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
