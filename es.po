@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 23:15+0000\n"
-"Last-Translator: gris <gris@users.noreply.weblate.untone.uk>\n"
+"PO-Revision-Date: 2026-12-11 00:36+0000\n"
+"Last-Translator: Ladwick <kzkg2022@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
 "Language: es\n"
@@ -1744,7 +1744,7 @@ msgid ""
 "ranked maps, and more!"
 msgstr ""
 "¡Osekai Rankings te ofrece clasificaciones alternativas de medallas de osu!, "
-"mapas ranked y mucho más!"
+"mapas clasificados y mucho más!"
 
 #: views/archive.php:31
 msgid "osu! {version}, released {date}"
@@ -1962,7 +1962,7 @@ msgstr "Añadido recientemente"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
-msgstr "Visitados Recientemente"
+msgstr "Visitados recientemente"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
@@ -2679,7 +2679,7 @@ msgstr "¿Qué ha pasado?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr "¿Qué pasos hay que seguir para reproducir el bug? (Opcional)"
+msgstr "¿Qué pasos hay que seguir para reproducir el fallo? (Opcional)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
