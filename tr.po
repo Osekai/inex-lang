@@ -2757,9 +2757,8 @@ msgid "You're not in the queue."
 msgstr "Sırada değilsiniz."
 
 #: frontend/src/js/views/profiles/Goals.js:340
-#, fuzzy
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr "{goalValue}{typeName} hedefiniz sonsuza dek yok olacak."
+msgstr "{goalValue}{typeName} hedefin sonsuza dek yok olacak."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
