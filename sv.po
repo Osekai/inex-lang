@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:18+0000\n"
+"PO-Revision-Date: 2026-12-10 00:24+0000\n"
 "Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -119,7 +119,7 @@ msgstr "{medalName} · uppnådd {obtainedDate}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:503
 msgid "{medalName} video"
-msgstr "Video för {medalName}"
+msgstr "Video om {medalName}"
 
 #: frontend/src/js/views/profiles.js:355
 msgid ""
