@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:23+0000\n"
+"PO-Revision-Date: 2026-12-10 03:36+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1101,7 +1101,7 @@ msgstr "Korkea"
 
 #: views/404.php:44
 msgid "home"
-msgstr "kotisivu"
+msgstr "etusivu"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
@@ -1257,7 +1257,7 @@ msgstr "Linkitä Weblate"
 
 #: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
-msgstr "Linkitetty {username}:n"
+msgstr "Linkitetty käyttäjään {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1337,7 +1337,7 @@ msgstr "loved-kartat"
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Matala"
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
@@ -1386,7 +1386,7 @@ msgstr ""
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Mitali Historia"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
@@ -1453,7 +1453,7 @@ msgstr "Lisää tietoa"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Yleisin ensin"
 
 #: views/archive.php:132
 msgid "Most Downloaded"
@@ -1747,7 +1747,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Pelaaja Määrä"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
@@ -1813,7 +1813,7 @@ msgstr "Profiili"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
-msgstr ""
+msgstr "Profiili linkit"
 
 #: views/404.php:48
 msgid "profiles"
@@ -1895,7 +1895,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
-msgstr ""
+msgstr "julkaisupäivä"
 
 #: views/medals.php:200
 msgid "Release Date"
@@ -1908,15 +1908,15 @@ msgstr "julkaistu"
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "julkaistu {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "Poista"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr ""
+msgstr "Renderöity ajassa {time} / Sovellus versio {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -2140,19 +2140,19 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Tilaajat"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Ehdotus / Palaute"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "ehdotukset / bugit"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Järjestelmävirhe"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
@@ -2257,16 +2257,16 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Aikajana"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Tänään"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Yhteensä"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
