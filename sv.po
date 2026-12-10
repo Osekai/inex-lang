@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:44+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-10 01:31+0000\n"
+"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -292,7 +292,7 @@ msgstr "<0>{percentage}%</0> av användare"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr "<0>#{countryRank}</0> Land"
+msgstr "<0>#{countryRank}</0> Nationell"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
@@ -300,7 +300,7 @@ msgstr "<0>#{globalRank}</0> Global"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr "<0>#{stdevCountry}</0> Land"
+msgstr "<0>#{stdevCountry}</0> Nationell"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
@@ -308,7 +308,7 @@ msgstr "<0>#{stdevGlobal}</0> Global"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr "<0>#{totalCountry}</0> Land"
+msgstr "<0>#{totalCountry}</0> Nationell"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
@@ -732,7 +732,7 @@ msgstr "Land"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr "Land <0/>"
+msgstr "Nationell <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
@@ -1943,15 +1943,15 @@ msgstr "Uppnå Nivå <0>{value}</0>"
 
 #: views/archive.php:139
 msgid "Recently Added"
-msgstr "Nyligen Tillagda"
+msgstr "Senast Tillagda"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
-msgstr ""
+msgstr "Senast Visade"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
-msgstr ""
+msgstr "utgivningsdatum"
 
 #: views/medals.php:200
 msgid "Release Date"
@@ -1959,12 +1959,12 @@ msgstr "Utgivningsdatum"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
-msgstr ""
+msgstr "släppt"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:44
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "släppt {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
@@ -1984,7 +1984,7 @@ msgstr "repriser sedda"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Svar"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
@@ -2025,7 +2025,7 @@ msgstr ""
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "Försök igen"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
@@ -2043,7 +2043,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Skärmdump {screenshotNumber}"
 
 #: views/home_saros.php:41
 msgid "scroll!"
@@ -2063,7 +2063,7 @@ msgstr ""
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "Sök efter en användare..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
@@ -2113,7 +2113,7 @@ msgstr ""
 
 #: templates/page.php:41
 msgid "Skip to content"
-msgstr ""
+msgstr "Gå direkt till innehållet"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
@@ -2121,7 +2121,7 @@ msgstr ""
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
-msgstr ""
+msgstr "Lösning"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
@@ -2174,11 +2174,11 @@ msgstr "Påbörjad <0>{time}</0>"
 #: frontend/src/js/layout/bug-reporter.js:236
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
-msgstr ""
+msgstr "Skicka"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
-msgstr ""
+msgstr "Skicka in en version"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
@@ -2214,7 +2214,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
@@ -2265,7 +2265,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
@@ -2306,15 +2306,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Den här användaren finns inte"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Den här användaren har inga mål ännu."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Den här användaren har ännu inte lagt till något på sin tidslinje."
 
 #: views/profiles.php:151
 msgid "Timeline"
