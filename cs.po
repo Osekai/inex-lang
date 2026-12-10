@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 16:36+0000\n"
+"PO-Revision-Date: 2026-12-10 19:54+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -79,11 +79,11 @@ msgstr "{simple}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} další"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "získáno {got}/{total}"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
@@ -103,7 +103,7 @@ msgstr "{mapsCount, plural, one {# mapa} few {# may} other {# map}}"
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {# medaile} few {# medaile} other {# medailí}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
@@ -111,7 +111,7 @@ msgid ""
 "medals</0> ({percentage}%)}}"
 msgstr ""
 "{medalCount, plural, one {<0># medaile</0> ({percentage} %)} few {<0># "
-"medaile</0> ({percentage} %)} other {<0># medailí|</0> ({percentage} %)}}"
+"medaile</0> ({percentage} %)} other {<0># medailí</0> ({percentage} %)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -122,7 +122,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr "{medalName} · {percentage} % uživatelů toto má"
+msgstr "{medalName} · {percentage} % uživatelů toto vlastní"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
@@ -786,7 +786,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Datum zveřejnění"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
@@ -946,7 +946,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
-msgstr ""
+msgstr "Extra Informace"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
@@ -966,7 +966,7 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Filtrovat"
 
 #: views/home_saros.php:115
 msgid ""
@@ -996,7 +996,7 @@ msgstr ""
 
 #: views/medals.php:212
 msgid "First Achieved By"
-msgstr ""
+msgstr "První držitel"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
@@ -1048,7 +1048,7 @@ msgstr ""
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "<0/> globálně"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
@@ -1122,7 +1122,7 @@ msgstr "Ahoj! Chceš nás kontaktovat?"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Skrýt získané"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1273,7 +1273,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Level"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
@@ -1381,15 +1381,15 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mappeři"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Mapsety"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Označit získané"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
@@ -1413,7 +1413,7 @@ msgstr ""
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Držitelé medaile"
 
 #: views/profiles.php:220
 msgid "Medal History"
@@ -1425,7 +1425,7 @@ msgstr ""
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Seznam držitelů medaile"
 
 #: views/404.php:45
 msgid "medals"
@@ -1673,6 +1673,9 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai dokáže sledovat data pouze u omezeného počtu uživatelů, aniž by se "
+"doba zpracování vyšplhala do nebes. Proto nemůžeme vždy zobrazit všechny "
+"uživatele, kteří danou medaili mají."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
@@ -1721,6 +1724,8 @@ msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings je místo, kde nalezneš alternativní žebříčky pro osu! – "
+"třeba pro počet medailí, ranknutých map a mnohem více!"
 
 #: views/archive.php:31
 msgid "osu! {version}, released {date}"
@@ -1744,7 +1749,7 @@ msgstr "Náš příběh"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Naše doporučení pro tebe"
 
 #: views/home.php:138
 msgid "Our Team"
@@ -1791,7 +1796,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:35
 msgid "Playtime"
-msgstr ""
+msgstr "Odehráno"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
@@ -1802,6 +1807,8 @@ msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Nespamujte příliš mnoho uživatelů prosím! Pokud potřebujete přidat velké "
+"množství lidí, kontaktujte nás!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
@@ -1865,7 +1872,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "Pořadí"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
@@ -1891,7 +1898,7 @@ msgstr "Podle nejvzácnějších"
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "Nejvzácnější medaile"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
@@ -1899,7 +1906,7 @@ msgstr "Nejvzácnější medaile"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Vzácnost"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
@@ -1939,7 +1946,7 @@ msgstr ""
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr ""
+msgstr "Datum vydání"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
@@ -1960,7 +1967,7 @@ msgstr "Vykresleno za {time} / Revize aplikace {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
-msgstr ""
+msgstr "Záznamy"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
@@ -1968,7 +1975,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Odpovědí"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
@@ -2039,7 +2046,7 @@ msgstr "vyhledat"
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Hledat"
 
 #: views/badges.php:37
 msgid "Search Badges"
@@ -2081,7 +2088,7 @@ msgstr "Nastavení"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Zobrazit vše"
 
 #: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
@@ -2105,7 +2112,7 @@ msgstr ""
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
-msgstr ""
+msgstr "Řešení"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
@@ -2117,7 +2124,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "seřazeno dle <0>{sortName}</0>"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
@@ -2178,7 +2185,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Odběratelé"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
@@ -2371,11 +2378,11 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Hlasy pro"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Uživatel"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
@@ -2387,7 +2394,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "Uživatelské ID"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
@@ -2395,11 +2402,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Uživatelské jméno"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Uživatelské jméno nebo ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2408,7 +2415,7 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Uživatelé"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
@@ -2567,7 +2574,7 @@ msgstr "Weblate účet"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Vítej zpátky na Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
@@ -2576,7 +2583,7 @@ msgstr ""
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Vítejte na"
 
 #: views/archive.php:112
 msgid "Welcome to <0/>"
@@ -2651,6 +2658,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Můžeš tím přidat chybějící badge do Badges nebo nám pomoct zpřesnit naše "
+"data!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
