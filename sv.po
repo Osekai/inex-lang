@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-10 00:44+0000\n"
-"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -1412,7 +1412,7 @@ msgstr "Max storlek <0>{maxSize}MB</0> | Max Antal Filer {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr "kanske är det någonstans här nedanför du vill hamna?"
+msgstr "kanske är det någonstans här nedanför du vill vara?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1452,7 +1452,7 @@ msgstr "Medaljer"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "medaljer rankade efter sällsynthet"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
