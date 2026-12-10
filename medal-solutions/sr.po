@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-10 19:54+0000\n"
+"PO-Revision-Date: 2026-12-10 21:36+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/sr/>\n"
@@ -122,6 +122,9 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Dobij ocenu D sa rezultatom od preko 100,000, potom osvoji ocenu A ili bolje "
+"na istu mapu u roku od 24 sata.\n"
+"<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 
 #. Non-stop Dancer
 msgctxt "medal 17"
@@ -302,7 +305,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr ""
+msgstr "PFC bilo koju mapu sa preciznošću manjom od 85%."
 
 #. Jackpot
 msgctxt "medal 41"
@@ -392,7 +395,7 @@ msgstr ""
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr ""
+msgstr "Preći bilo koju Ranked mania mapu sa 100 ili više combo."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -400,6 +403,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Preći bilo koju Ranked <star-rating>1</star-rating> mapu (nakon mod-ova) bez "
+"korišćenja EZ/NF/HT mod-ova."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -2509,6 +2514,8 @@ msgid ""
 "Pass any difficulty of <i>Xyris - Nefelibata</i> with the Floating Fruits "
 "mod."
 msgstr ""
+"Preći bilo koju težinu na mapi <i>Xyris - Nefelibata</i> sa Floating Fruits "
+"mod."
 
 #. Up To Eleven
 msgctxt "medal 352"
@@ -2538,7 +2545,7 @@ msgstr ""
 #. Cyclone
 msgctxt "medal 354"
 msgid "Reach 477 spins per minute on a spinner."
-msgstr ""
+msgstr "Dostigni 477 obrtaja u minuti na spinner."
 
 #. Hamster Wheel
 msgctxt "medal 355"
@@ -2552,7 +2559,7 @@ msgstr ""
 #. Courier Catapult
 msgctxt "medal 356"
 msgid "Drag and \"throw\" any notification to the left."
-msgstr "Privuci i \"baci\" bilo koju notifikaciju na levo."
+msgstr "Prevuci i \"baci\" bilo koju notifikaciju na levo."
 
 #. Waning Memory
 msgctxt "medal 357"
@@ -2621,4 +2628,4 @@ msgstr ""
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
 msgid "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
-msgstr ""
+msgstr "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
