@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 08:27+0000\n"
-"Last-Translator: CloneWith <clonewith@qq.com>\n"
+"PO-Revision-Date: 2026-12-10 02:09+0000\n"
+"Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -181,11 +181,9 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# 条回复} other {# 条回复}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, other {# 个主页徽章}}"
+msgstr "{restCount, plural, one {显示 # 处更多更改} other {显示 # 处更多更改}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -525,10 +523,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "最好的情况下，处理将在<0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "最老版本"
+msgstr "浏览版本"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -711,7 +707,7 @@ msgstr "Osekai 核心团队"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "没法加载这个版本，稍后再试吧！"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1297,10 +1293,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "登录以查看你有没有该成就！"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "登录以提交版本"
+msgstr "登录以提交"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
@@ -1428,13 +1422,6 @@ msgid "Medium"
 msgstr "中"
 
 #: views/home_saros.php:231
-#, fuzzy
-#| msgid ""
-#| "Mention your osu! username in the message (and make it private if you "
-#| "want), and I'll give you a little heart on your profile and add you to "
-#| "the donators list! (might take a few days until i notice, be patient or "
-#| "poke me) - Please keep in mind that donating does not come with any extra "
-#| "features or benefits, it's just for support!"
 msgid ""
 "Mention your osu! username in the message and any public note you want to "
 "add (if any), and I'll give you a little heart on your profile and add you "
@@ -1442,9 +1429,10 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
-"在消息中提一下你的 osu! 用户名（如果你想的话也可以匿名），我就会给你的资料页"
-"点亮小红心，并将你加入捐赠者名单！（可能要几天我才会注意到，耐心一点，或者戳"
-"戳我）——但请记住，捐赠不会奖励任何附加功能或福利，只是用于支持而已！"
+"在消息中提一下你的 osu! "
+"用户名并附上任意你想公开的留言（如果有的话），我就会给你的资料页点亮小红心，"
+"并将你加入捐赠者名单！（可能要几天我才会注意到，耐心一点，或者戳戳我）——但请"
+"记住，捐赠不会奖励任何附加功能或福利，只是用于支持而已！"
 
 #: views/archive.php:220
 msgid "Mirrors"
@@ -2453,7 +2441,8 @@ msgstr "查看个人资料！"
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
-msgstr ""
+msgstr "想帮助翻译 Osekai 吗？加入我们的 <0>Discord</0> 并在 #translator-signup "
+"频道咨询！"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
