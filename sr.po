@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 13:25+0000\n"
+"PO-Revision-Date: 2026-12-10 19:54+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -19,7 +19,7 @@ msgstr ""
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr ""
+msgstr "(tekst licence nije pronađen)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
@@ -36,7 +36,7 @@ msgstr "{bannerName} će nestati, i svi njegovi linkovi će prestati sa radom."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# igrač} other {# igrači}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -56,6 +56,7 @@ msgstr ""
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# dan nakon izlaska)} other {(# dani nakon izlaska)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
@@ -101,6 +102,8 @@ msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medalja</0> ({percentage}%)} other {<0># "
+"medalje</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
@@ -126,12 +129,17 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {# medalja je potrebna da bi došao do {clubRank}% "
+"club!} other {# medalje su potrebne da bi došao do {clubRank}% club!}}"
 
 #: frontend/src/js/views/profiles.js:424
+#, fuzzy
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> medalja do <1/> <2/>} other {<0>#</0> "
+"medalje do <1/> <2/>}}"
 
 #: frontend/src/js/views/profiles.js:354
 msgid "{medalsToGoText} until <0/>"
@@ -168,7 +176,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:313
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
-msgstr ""
+msgstr "{replyCount, plural, one {# Odgovor} other {# Odgovori}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
 msgid ""
@@ -222,7 +230,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:66
 msgid "{value} level"
-msgstr ""
+msgstr "{value} nivo"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:65
 msgid ""
@@ -233,71 +241,73 @@ msgstr ""
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
-msgstr ""
+msgstr "#<0/> Svetski"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr ""
+msgstr "% Medalje"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/> Osvojeno"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> komentarisao za medalju"
 
 #: frontend/src/js/ui/notifications.js:51
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> komentarisao na verziji u Arhivi"
 
 #: frontend/src/js/ui/notifications.js:50
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> komentarisao na tvoj profil"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> odgovorio na komentar"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> odgovorio na tvoj komentar"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage}%</0> korisnika"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> Država"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> Svetski"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{stdevCountry}</0> Država"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{stdevGlobal}</0> Svetski"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{totalCountry}</0> Država"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> Svetski"
 
 #: views/retro_achiever.php:6
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
+"Lista svih potrebnih medalja za \"Retro Achiver\" medalju su na osu! Medal "
+"Hunters Discord serveru!"
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
