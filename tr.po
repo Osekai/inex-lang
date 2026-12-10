@@ -1445,7 +1445,7 @@ msgstr "nadirlik üzerinden sıralanmış madalyalar"
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Bu madalyaların ödülü"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
