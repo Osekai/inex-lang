@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:23+0000\n"
+"PO-Revision-Date: 2026-12-10 03:36+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -547,7 +547,7 @@ msgstr "Beatmapy"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "V nejlepším případě budeš zpracovaný"
 
 #: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
@@ -555,15 +555,15 @@ msgstr "Procházet verze"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "Odesláno hlášení o chybě!"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "Bugy?"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "Tato medaile nebyla nalezena!"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:168
 msgid "Can't find that version!"
@@ -632,7 +632,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
-msgstr ""
+msgstr "Kontroluji tvá nejlepší skóre..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
