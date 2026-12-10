@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:24+0000\n"
+"PO-Revision-Date: 2026-12-10 01:31+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -763,7 +763,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:403
 msgid "Date Posted"
-msgstr ""
+msgstr "Päivämäärä"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
@@ -1341,7 +1341,7 @@ msgstr ""
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Tehty rakkaudella ❤️ - Osekai tiimi"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
@@ -1846,20 +1846,20 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "Harvinaisin ensin"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "Harvinaisin Mitali"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "Harvinaisimmat mitalit"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Harvinaisuus"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
@@ -1928,11 +1928,11 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Vastaukset"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Vastaa"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
@@ -2079,7 +2079,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "Lajitteluperuste <0>{sortName}</0>"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
@@ -2328,7 +2328,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Tykkäykset"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
