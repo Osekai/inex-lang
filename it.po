@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 03:56+0000\n"
+"PO-Revision-Date: 2026-12-10 04:43+0000\n"
 "Last-Translator: Gaia Tripodo <tevodwastaken@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -1002,7 +1002,7 @@ msgstr "Il divertimento aspetta!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
-msgstr ""
+msgstr "Modalità di gioco"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
@@ -1013,6 +1013,8 @@ msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr ""
+"Ottieni informazioni sul tuo profilo osu! dettagliate, mappa il tuo passato "
+"in una linea cronologica, e crea obiettivi futuri!"
 
 #: frontend/src/js/layout/bug-reporter.js:308
 msgid "Give feedback"
@@ -1024,15 +1026,15 @@ msgstr ""
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "<0/> Globale"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Classifica Globale"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Obiettivi"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -1041,26 +1043,36 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Gli obiettivi sono un modo per tenere traccia di ciò a cui stai puntando su "
+"osu!, dal numero di medal e pp a badges e rank. Scegli un tipo di obiettivo, "
+"imposta un traguardo e clicca aggiungi, e noi terremo il tuo progresso "
+"aggiornato e lo contrassegneremo come completato una volta che lo raggiungi!"
 
 #: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Hai una versione che non abbiamo? Mandacela!"
 
 #: views/archive.php:123
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Hai una versione vecchia di osu!?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Hai una versione di osu! che non abbiamo di già? Mandaci un link e gli "
+"daremo un'occhiata. Per favore includi più informazioni possibili che puoi "
+"su da dove origina!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"Hai idee per una funzionalità che potrebbe andare qui, un modo per "
+"migliorare la UI, oppure semplicemente vuoi salutarci? Ci farebbe molto "
+"piacere sentire da te!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1072,11 +1084,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "Grafico"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Gruppo"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
@@ -1090,7 +1102,7 @@ msgstr ""
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "Aiutaci a rendere Osekai migliore"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
@@ -1098,7 +1110,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Nascondi Ottenute"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1107,11 +1119,11 @@ msgstr ""
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "pagina principale"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Quanto è importante questo per te?"
 
 #: views/home.php:189
 msgid "How to help"
@@ -1119,12 +1131,14 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Com'era la tua esperienza usando {readableType}?"
 
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr ""
+"Sto provando del mio meglio per capire dove tu sia, ma non ho la minima "
+"idea..."
 
 #: views/home_saros.php:230
 msgid ""
@@ -1156,7 +1170,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Importante"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
