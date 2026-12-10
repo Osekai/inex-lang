@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 12:36+0000\n"
+"PO-Revision-Date: 2026-12-10 12:40+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -2686,11 +2686,11 @@ msgstr "eyvah! nereye geldik?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "nereye vardın böyle?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "kendini nereye soktun?"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
@@ -2698,7 +2698,7 @@ msgstr "En kötü ihtimal <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "Önce bir şey yaz!"
 
 #: views/rankings_home.php:22
 msgid ""
@@ -2713,6 +2713,8 @@ msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Zaman çizelgende henüz hiçbir öğe yok, öğe eklemek için çizelge üzerinde "
+"herhangi bir yere tıkla!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
@@ -2747,9 +2749,8 @@ msgid "you seem to be lost!"
 msgstr "Kaybolmuş gibi görünüyorsun!"
 
 #: frontend/src/js/layout/navbar.js:250
-#, fuzzy
 msgid "You're #{position} in the queue."
-msgstr "{position}. sıradasınız."
+msgstr "{position}. sıradasın."
 
 #: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
