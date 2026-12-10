@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 11:12+0000\n"
+"PO-Revision-Date: 2026-12-10 12:36+0000\n"
 "Last-Translator: Niva/Nivalyx <nivalyx@gmail.com>\n"
 "Language-Team: Indonesian <http://weblate.untone.uk/projects/osekai-inex/web/"
 "id/>\n"
@@ -615,8 +615,8 @@ msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
-"Periksa <0>Github</0> kami atau bergabung dengan server Discord kami dimana "
-"kami membahas pengembangan <1>disini</1>!"
+"Kunjungi <0>Github</0> kami atau bergabunglah ke server Discord kami (di "
+"mana kami membahas seputar pengembangan) <1>di sini</1>!"
 
 #: views/profiles.php:22
 msgid ""
@@ -818,7 +818,7 @@ msgstr "Batalkan perubahanmu?"
 
 #: views/home_saros.php:122
 msgid "Don't know how to develop?"
-msgstr "Tidak tahu cara mengembangkan?"
+msgstr "Tidak tahu caranya mengembangkan?"
 
 #: views/404.php:28
 msgid ""
@@ -882,8 +882,8 @@ msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
 msgstr ""
-"Telusuri dan unduh arsip versi-versi terdahulu osu! kami, mulai dari 2007 "
-"hingga sekarang!"
+"Telusuri dan unduh arsip berbagai versi osu! lawas, mulai dari 2007 hingga "
+"sekarang!"
 
 #: views/home.php:31
 msgid "Explore INEX"
@@ -1010,7 +1010,7 @@ msgstr "Mode Permainan"
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
-"Raih 60 medali terlebih dulu, dan lalu kami baru akan bisa menampilkan "
+"Raih 60 medali terlebih dulu, dan kami baru akan bisa menampilkan "
 "rekomendasi untukmu!"
 
 #: views/home_saros.php:95 views/home.php:61
@@ -1732,9 +1732,9 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
-"Osekai sepenuhnya bersifat open-source, yang berarti apabila kamu mahir "
-"dalam PHP, JavaScript, atau bahasa pemrograman sejenisnya, kamu bisa "
-"langsung ikut serta dan membantu kami menjadikan Osekai semakin keren!"
+"Osekai sepenuhnya open-source, yang berarti apabila kamu mahir dalam PHP, "
+"JavaScript, atau bahasa pemrograman sejenisnya, kamu bisa langsung bergabung "
+"dan ikut membantu kami menjadikan Osekai semakin keren!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
@@ -1762,11 +1762,11 @@ msgstr "Aplikasi-Aplikasi Kami!"
 
 #: views/home_saros.php:119
 msgid "Our Future & How to help!"
-msgstr "Masa depan kami & cara membantu kami!"
+msgstr "Masa Depan & Cara Membantu Kami!"
 
 #: views/home_saros.php:112
 msgid "Our Past"
-msgstr "Masa lalu kami"
+msgstr "Masa Lalu Kami"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
@@ -2229,7 +2229,7 @@ msgstr "Kesalahan Sistem"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr "Sasaran"
+msgstr "Target"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
@@ -2532,7 +2532,7 @@ msgid ""
 "#translator-signup channel!"
 msgstr ""
 "Ingin membantu menerjemahkan Osekai? Bergabunglah ke server <0>Discord</0> "
-"kami dan ajukan permintaanmu di kanal #translator-signup!"
+"kami dan ajukan permintaanmu pada kanal #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
@@ -2575,9 +2575,9 @@ msgid ""
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
 "Kami memperbarui data osu! semua pengguna secara perlahan, dengan "
-"memprioritaskan pemain peringkat teratas terlebih dulu. Notifikasi ini akan "
-"muncul pada saat data milikmu adalah yang selanjutnya diproses. Perubahan "
-"yang ada bisa memerlukan waktu beberapa jam untuk muncul."
+"memprioritaskan pemain berperingkat teratas terlebih dulu. Notifikasi ini "
+"akan muncul pada saat data milikmu adalah yang selanjutnya diproses. "
+"Perubahan yang ada bisa memerlukan waktu beberapa jam untuk muncul."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
