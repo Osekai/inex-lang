@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 15:36+0000\n"
-"Last-Translator: Arsenic Asen <nguyenmanhthanhnhan600@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 11:12+0000\n"
+"Last-Translator: Nguyên Khôi <tungtungmango4@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/vi/>\n"
 "Language: vi\n"
@@ -1871,6 +1871,7 @@ msgstr ""
 msgctxt "medal 201"
 msgid "Pass <i>Culprate & Au5 - Impulse</i> with 70%+ accuracy."
 msgstr ""
+"Qua bài <i>Culprare & Au5 - Impulse</i> với độ chính xác 70% hoặc trở lên."
 
 #. Quick Maths
 msgctxt "medal 202"
@@ -2020,6 +2021,8 @@ msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> (after mods)."
 msgstr ""
+"PFC bất kỳ độ khó nào của bài <i>Cranky - Chandelier - King</i> mà <star-"
+"rating>4+</star-rating> (sau khi các mod)."
 
 #. Permadeath
 msgctxt "medal 220"
@@ -2027,6 +2030,8 @@ msgid ""
 "Pass any difficulty of <i>antiPLUR - One Life Left to Live</i> that is <star-"
 "rating>4+</star-rating> (after mods), using either of the mods below."
 msgstr ""
+"Qua bất kỳ độ khó của <i>antiPLUR - One Life Left to Live</i> mà <star-"
+"rating>4+</star-rating> (sau khi các mod), dùng một trong hai mod dưới đây."
 
 #. The Future Is Now
 msgctxt "medal 221"
