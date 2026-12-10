@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:09+0000\n"
+"PO-Revision-Date: 2026-12-10 02:23+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1406,7 +1406,7 @@ msgstr "mitalit"
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr "Mitalia"
+msgstr "Mitalit"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
