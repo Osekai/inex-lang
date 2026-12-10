@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 00:36+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-10 00:37+0000\n"
+"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -1412,7 +1412,7 @@ msgstr "Max storlek <0>{maxSize}MB</0> | Max Antal Filer {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr "kanske hittar du det du söker här nedanför?"
+msgstr "kanske är det någonstans här nedanför du vill hamna?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
