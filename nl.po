@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 21:24+0000\n"
-"Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 08:33+0000\n"
+"Last-Translator: Natan <natan.denhartog@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
 "Language: nl\n"
@@ -1976,11 +1976,11 @@ msgstr "Verwijderen"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr ""
+msgstr "Gerenderd in {time} / Applicatierevisie {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
-msgstr ""
+msgstr "Replays"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
@@ -1988,32 +1988,32 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Reacties"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Reageer"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
-msgstr ""
+msgstr "Rapporteer"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "Rapporteer {reportedUsername}'s opmerking"
 
 #: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "Rapporteer {songTitle}"
 
 #: templates/page.php:139
 msgid "report a bug"
-msgstr ""
+msgstr "een fout melden"
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
-msgstr ""
+msgstr "Een fout melden"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
@@ -2021,7 +2021,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Fouten melden"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
@@ -2035,15 +2035,15 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Opslaan"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "Je banner is opgeslagen!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "Aanpassingen worden opgeslagen!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
@@ -2059,15 +2059,15 @@ msgstr ""
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Zoeken"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr ""
+msgstr "Zoek Badges"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "Zoek naar een gebruiker..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
@@ -2090,22 +2090,22 @@ msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
+"Het versturen van deze melding zal informatie bevatten over je browser, OS "
+"en apparaat."
 
 #: templates/page.php:98
 msgid "settings"
-msgstr ""
+msgstr "instellingen"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
-msgstr ""
+msgstr "Instellingen"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Alles tonen"
 
 #: frontend/src/js/layout/navbar.js:340
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
 msgstr "Experimenteel"
 
@@ -2123,11 +2123,11 @@ msgstr ""
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
-msgstr ""
+msgstr "Rustig aan! Je verstuurt te veel verzoeken tegelijk."
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
-msgstr ""
+msgstr "Oplossing"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
@@ -2667,24 +2667,28 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Je kan dit gebruiken om ontbrekende badges toe te voegen aan Badges, of om "
+"onze data te verbeteren!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Je hebt nog niks op je tijdlijn staan. Klik ergens op je tijdlijn om er een "
+"toe te voegen!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Je hebt deze medaille nog niet."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Je hebt geen meldingen!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Je hebt deze medaille!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
