@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 12:40+0000\n"
+"PO-Revision-Date: 2026-12-10 13:25+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -52,8 +52,8 @@ msgstr ""
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
-"{count, plural, one {Získej <0>#</0> SS} few {Získej <0>#</0> SS} many {"
-"Získej <0>#</0> SS} other {Získej <0>#</0> SS}}"
+"{count, plural, one {Získat <0>#</0> SS} few {Získat <0>#</0> SS} other {"
+"Získat <0>#</0> SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -315,19 +315,19 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage} %</0> uživatelů"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> v zemi"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> globálně"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{stdevCountry}</0> v zemi"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
@@ -623,18 +623,24 @@ msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
 msgstr ""
+"Prohlédni si Osekai Profiles! Najdeš zde statistiky, medaile, osobní cíle, "
+"časovou osu a mnohem víc – pro každého osu! uživatele!"
 
 #: views/home_saros.php:121
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Koukni na náš <0>Github</0> nebo Discord server, kde aktivně probíráme vývoj "
+"Osekai. Připoj se <1>zde</1>!"
 
 #: views/profiles.php:22
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
 msgstr ""
+"Prohlédni si stránku uživatele {username} na Osekai Profiles! Najdeš tam "
+"statistiky, medaile, osobní cíle, časovou osu a mnohem víc!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
 msgid "Checking your best scores..."
@@ -642,7 +648,7 @@ msgstr "Kontroluji tvá nejlepší skóre..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
 msgid "Checking your worst scores..."
-msgstr ""
+msgstr "Kontroluji tvá nejhorší skóre..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
@@ -650,103 +656,103 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "Kliknutím zde zobrazíš, jaké informace se posílají."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
-msgstr ""
+msgstr "zavřít"
 
 #: frontend/src/js/layout/bug-reporter.js:148
 #: frontend/src/js/layout/bug-reporter.js:160
 #: frontend/src/js/layout/bug-reporter.js:264
 #: frontend/src/js/layout/navbar.js:317 views/badges.php:55
 msgid "Close"
-msgstr ""
+msgstr "Zavřít"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:148
 msgid "Club"
-msgstr ""
+msgstr "Klub"
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "Sloupec"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "Již brzy!"
 
 #: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
 msgid "Comments"
-msgstr ""
+msgstr "Komentáře"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "Zásady komunity"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
-msgstr ""
+msgstr "Kompaktní"
 
 #: frontend/src/js/views/profiles/Goals.js:220
 msgid "Completed"
-msgstr ""
+msgstr "Dokončeno"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "Dokončeno <0>{time}</0>"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
-msgstr ""
+msgstr "Potvrdit"
 
 #: views/elements/footer-inner.php:21
 msgid "Contact Us"
-msgstr ""
+msgstr "Kontaktujte nás"
 
 #: frontend/src/js/layout/bug-reporter.js:322
 msgid "Continue"
-msgstr ""
+msgstr "Pokračovat"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "Zkopírován odkaz na banner!"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
-msgstr ""
+msgstr "zkopírováno!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:138
 msgid "Copy"
-msgstr ""
+msgstr "Kopírovat"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:348
 msgid "Copy Link"
-msgstr ""
+msgstr "Kopírovat odkaz"
 
 #: views/home_saros.php:131 views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Hlavní přispěvatelé"
 
 #: views/home_saros.php:129
 msgid "Core Osekai Team"
-msgstr ""
+msgstr "Hlavní tým Osekai"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "Nelze načíst danou verzi, zkus to později!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
-msgstr ""
+msgstr "Země"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "<0/> v zemi"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "Rank v zemi"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
@@ -871,7 +877,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
-msgstr ""
+msgstr "Upravit"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
@@ -1032,7 +1038,7 @@ msgstr ""
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Osobní cíle"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -1177,11 +1183,11 @@ msgstr ""
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
-msgstr ""
+msgstr "Přidal se na Osekai"
 
 #: views/profiles.php:102
 msgid "Joined osu!"
-msgstr ""
+msgstr "Přidal se na osu!"
 
 #: frontend/src/js/layout/navbar.js:292
 msgid "Language"
@@ -1375,7 +1381,7 @@ msgstr ""
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "medaile"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
@@ -1407,7 +1413,7 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Medaile"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
@@ -1638,7 +1644,7 @@ msgstr ""
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Příspěvky na Osekai"
 
 #: views/home.php:139
 msgid ""
@@ -1803,7 +1809,7 @@ msgstr ""
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
@@ -1849,7 +1855,7 @@ msgstr ""
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "Nejvzácnější medaile"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
@@ -1861,23 +1867,23 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr ""
+msgstr "Získat <0>{value} %</0> všech medailí"
 
 #: frontend/src/js/views/profiles/Goals.js:116
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "Dosáhnout <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr ""
+msgstr "Dosáhnout <0>#{value}</0> v zemi"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr ""
+msgstr "Dosáhnout <0>#{value}</0> globálně"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
-msgstr ""
+msgstr "Dosáhnout levelu <0>{value}</0>"
 
 #: views/archive.php:139
 msgid "Recently Added"
@@ -2106,7 +2112,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Zahájeno <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2249,7 +2255,7 @@ msgstr ""
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Časová osa"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2623,7 +2629,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "Ještě jsi si nenapsal nic do bia. Klikni na upravit a přidej si ho!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
