@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 01:31+0000\n"
+"PO-Revision-Date: 2026-12-10 02:09+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -187,11 +187,11 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
-"{releaseCount, plural, one {Не получено ни одной медали; тем временем вышел "
-"# набор новых медалей} few {Не получено ни одной медали; тем временем вышло "
-"# набора новых медалей} many {Не получено ни одной медали; тем временем "
-"вышло # наборов новых медалей} other {Не получено ни одной медали; тем "
-"временем вышло # наборов новых медалей}}"
+"{releaseCount, plural, one {Не получено ни одной медали; тем временем вышел #"
+" набор новых медалей} few {Не получено ни одной медали; тем временем вышло # "
+"набора новых медалей} many {Не получено ни одной медали; тем временем вышло #"
+" наборов новых медалей} other {Не получено ни одной медали; тем временем "
+"вышло # наборов новых медалей}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -687,7 +687,8 @@ msgstr "Классические/Eclipse-приложения"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr "Нажмите сюда, чтобы узнать, какая информация отправляется."
+msgstr ""
+"Нажмите сюда, чтобы узнать, какие дополнительные данные будут отправлены."
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
@@ -1118,7 +1119,7 @@ msgid ""
 "want to say hi? We'd love to hear from you!"
 msgstr ""
 "У вас есть идеи по поводу новых функций, улучшения интерфейса, или же вы "
-"просто хотите передать нам привет? Мы рады услышать вас!"
+"просто хотите передать нам привет? Будем рады вашему сообщению!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1171,7 +1172,7 @@ msgstr "главная"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr "Насколько это важно для вас? (приоритет)"
+msgstr "Насколько это важно для вас? Выберите подходящий приоритет."
 
 #: views/home.php:189
 msgid "How to help"
@@ -1179,7 +1180,7 @@ msgstr "Как я могу помочь"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr "Вам понравилось использовать {readableType}?"
+msgstr "Каким был ваш опыт использования раздела {readableType}?"
 
 #: views/404.php:26
 msgid ""
@@ -1240,7 +1241,7 @@ msgstr "через {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
-msgstr "Информация, отправляемая вместе с отчётом об ошибке"
+msgstr "Данные, передаваемые вместе с сообщениями об ошибках"
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
@@ -2150,8 +2151,8 @@ msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
-"При отправке этого отчёта об ошибке он будет включать в себя информацию о "
-"вашем браузере, ОС и устройстве."
+"К этому сообщению будет приложена информация о вашем браузере, ОС и "
+"устройстве."
 
 #: templates/page.php:98
 msgid "settings"
@@ -2315,7 +2316,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr "Следующая информация будет отправлена:"
+msgstr "Будут переданы следующие данные:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
@@ -2555,11 +2556,11 @@ msgstr "посмотрите (почти) все награды в osu!"
 
 #: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
-msgstr "Посмотреть в osu!"
+msgstr "Открыть в osu!"
 
 #: views/home_saros.php:187
 msgid "View on Weblate"
-msgstr "Посмотреть на Weblate"
+msgstr "Открыть на Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
@@ -2579,7 +2580,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr "Мы также записываем, какой игрок сообщил об ошибке."
+msgstr "Мы также записываем, какой пользователь сообщил об ошибке."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
@@ -2591,18 +2592,18 @@ msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
-"Мы можем попытаться связаться с вами через Discord, e-mail или другие "
-"способы если нам понадобится дополнительная информация или если появятся "
-"новые сведения касаемо этой ошибки!"
+"Мы можем попытаться связаться с вами через Discord, e-mail или другим "
+"способом, если нам понадобится дополнительная информация или появятся новые "
+"сведения по этой ошибке!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
-"Мы можем попытаться связаться с вами через Discord, e-mail или другие "
-"способы если нам понадобится дополнительная информация или если появятся "
-"новые сведения касаемо этого!"
+"Мы можем попытаться связаться с вами через Discord, e-mail или другим "
+"способом, если нам понадобится дополнительная информация или появятся новые "
+"сведения по вашему преложению/отзыву!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
@@ -2715,7 +2716,7 @@ msgstr "Что такое цели?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr "Чего вы ожидали? (необязательно)"
+msgstr "Какое поведение вы ожидаете? (необязательно)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
