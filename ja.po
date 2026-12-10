@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-08 22:36+0000\n"
+"PO-Revision-Date: 2026-12-10 01:31+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
@@ -180,11 +180,9 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {#件の返信} other {#件の返信}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {#バッジ} other {#バッジ}}"
+msgstr "{restCount, plural, one {他#件の変更を表示} other {他#件の変更を表示}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
