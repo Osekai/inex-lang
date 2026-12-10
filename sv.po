@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-10 01:31+0000\n"
-"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -1473,13 +1473,6 @@ msgid "Medium"
 msgstr "Medium"
 
 #: views/home_saros.php:231
-#, fuzzy
-#| msgid ""
-#| "Mention your osu! username in the message (and make it private if you "
-#| "want), and I'll give you a little heart on your profile and add you to "
-#| "the donators list! (might take a few days until i notice, be patient or "
-#| "poke me) - Please keep in mind that donating does not come with any extra "
-#| "features or benefits, it's just for support!"
 msgid ""
 "Mention your osu! username in the message and any public note you want to "
 "add (if any), and I'll give you a little heart on your profile and add you "
@@ -1487,11 +1480,12 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
-"Nämn ditt osu! användarnamn i meddelandet (och gör det privat om du vill) så "
-"kommer jag att lägga till ett litet hjärta på din profil och lägga till dig "
-"till donatorer listan! (kan ta ett par dagar tills jag märker, så ha tålamod "
-"eller peta på mig) - Kom ihåg att donationer kommer inte med några extra "
-"funktioner eller förmåner, det är endast för stöd!"
+"Nämn ditt osu! användarnamn i meddelandet och om du vill lägga till en "
+"meddelande med din donation, så kommer jag att lägga till ett litet hjärta "
+"på din profil och lägga till dig till donatorer listan! (kan ta ett par "
+"dagar tills jag märker, så ha tålamod eller peta på mig) - Kom ihåg att "
+"donationer kommer inte med några extra funktioner eller förmåner, det är "
+"endast för stöd!"
 
 #: views/archive.php:220
 msgid "Mirrors"
@@ -1656,11 +1650,11 @@ msgstr "på {title} på Archive"
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr "på {title}s profil"
+msgstr "på {titlePossessive} profil"
 
 #: views/archive.php:144
 msgid "On This Day"
-msgstr ""
+msgstr "Idag"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
@@ -1668,7 +1662,7 @@ msgstr "Hoppsan, ser ut som att vi svängde fel någonstans!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "Hoppsan, ser ut som att den där sidan inte finns!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
@@ -1676,15 +1670,15 @@ msgstr "Hoppsan, fel sida!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "Hoppsan! Finns inte!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "hoppsan, ser ut som att den sida inte finns >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "eller klicka här för att ladda upp"
 
 #: views/medals.php:248
 msgid ""
