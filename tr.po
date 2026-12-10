@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 11:18+0000\n"
+"PO-Revision-Date: 2026-12-10 12:36+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/web/tr/"
 ">\n"
@@ -360,7 +360,7 @@ msgstr "Bir Kullanıcıyı Ekle"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "Bir tane daha ekle"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
@@ -372,7 +372,7 @@ msgstr "Beatmap ekle"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "{tipDate} ekle"
 
 #: views/rankings_home.php:20
 msgid ""
@@ -382,7 +382,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "Zaman çizelgesi noktası ekle"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -489,7 +489,7 @@ msgstr "Zirvede."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Automatically Updated"
-msgstr "Otomatik olarak güncel"
+msgstr "Otomatik olarak güncelleniyor"
 
 #: views/archive.php:153 views/medals.php:124
 msgid "Back"
@@ -1631,16 +1631,16 @@ msgstr "en eski sürüm"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "{title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "{title}"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr ""
+msgstr "{title} kullanıcısının profilinde"
 
 #: views/archive.php:144
 msgid "On This Day"
@@ -1668,7 +1668,7 @@ msgstr "ayy, bu sayfa mevcut değil >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "veya indirmek için buraya tıkla"
 
 #: views/medals.php:248
 msgid ""
@@ -1676,6 +1676,9 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai, işlem süreleri aşırı derecede uzamadan, ancak belirli sayıda "
+"kullanıcının verilerini takip edebilir. Bundan dolayı madalyaya sahip olan "
+"her oyuncuyu her zaman gösteremeyiz."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
@@ -1735,7 +1738,7 @@ msgstr ""
 
 #: views/archive.php:31
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, {date} tarihinde yayınlandı"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
@@ -1782,23 +1785,23 @@ msgstr "Favori madalyanı seç"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "aşağıda sunduğumuz leziz seçeneklerimizden birini seç!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Favori madalyanı seç"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Sabitlenmiş Yorum"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
-msgstr ""
+msgstr "Madalya çözümlerini planlıyoruz"
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Oyuncu Sayısı"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
@@ -1810,7 +1813,7 @@ msgstr "Oynama Süresi"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Lütfen hatayı olabildiğince detaylı bir şekilde açıklayın"
 
 #: views/rankings_home.php:30
 msgid ""
@@ -1822,35 +1825,39 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "Lütfen bağlantının doğruluğundan emin olun"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr ""
+"Lütfen sayfanın geri bildirim vermek istediğiniz bir bölümünü seçin! Eğer "
+"seçemiyorsanız 'Hiçbiri' seçeneğini seçin ve kendiniz anlatmaya çalışın!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"Lütfen sayfanın hata raporu göndermek istediğiniz bir bölümünü seçin! Eğer "
+"seçemiyorsanız 'Hiçbiri' seçeneğini seçin ve kendiniz anlatmaya çalışın."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "Önceki arşivlenen sürüm: {previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Önceki sayfa"
 
 #: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
-msgstr ""
+msgstr "Önceden: {role}"
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "Öncelik"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
@@ -1862,7 +1869,7 @@ msgstr "işlenme durumu"
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
@@ -1874,7 +1881,7 @@ msgstr "profiller"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr ""
+msgstr "Profiles Ana Sayfası"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
@@ -1887,7 +1894,7 @@ msgstr "ranked mapler"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Dereceli Skor"
 
 #: views/404.php:47
 msgid "rankings"
@@ -1895,7 +1902,7 @@ msgstr "sıralamalar"
 
 #: views/rankings.php:60
 msgid "Rankings"
-msgstr ""
+msgstr "Rankings"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
@@ -1916,7 +1923,7 @@ msgstr "Nadirlik"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
-msgstr ""
+msgstr "Ham Bağlantı"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
@@ -1944,19 +1951,19 @@ msgstr "Yeni Eklenenler"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
-msgstr ""
+msgstr "Yakın Zamanda Görüntülenenler"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
-msgstr ""
+msgstr "çıkış tarihi"
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr ""
+msgstr "Çıkış Tarihi"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
-msgstr ""
+msgstr "yayınlandı"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:44
@@ -1964,7 +1971,6 @@ msgid "released {releaseDate}"
 msgstr "{releaseDate} tarihinde yayınlandı"
 
 #: frontend/src/js/elements/image-drag-area.js:137
-#, fuzzy
 msgid "Remove"
 msgstr "Kaldır"
 
@@ -2011,7 +2017,7 @@ msgstr "Bir hatayı raporla"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "{readableType} ile bir hata raporla"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
@@ -2019,17 +2025,17 @@ msgstr "Hata Bildir"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
-msgstr ""
+msgstr "Sunucu Gerekiyor"
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "Yeniden Dene"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Kaydet"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
@@ -2037,11 +2043,11 @@ msgstr "Afişin kaydedildi!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "Değişiklikler kayıt ediliyor!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Ekran Görüntüsü {screenshotNumber}"
 
 #: views/home_saros.php:41
 msgid "scroll!"
@@ -2065,25 +2071,27 @@ msgstr "Bir kullanıcıyı ara..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr ""
+msgstr "Madalyalarını ara..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "Gönder"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "Hata raporu gönderiliyor"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "Geri bildirim gönderiliyor"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
+"Yollayacağınız bu rapor; tarayıcınız, işletim sisteminiz ve cihazınız "
+"hakkında bilgiler içerecektir."
 
 #: templates/page.php:98
 msgid "settings"
@@ -2107,15 +2115,15 @@ msgstr "En çok gurur duyduğun madalyayı sergile"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "İz göster"
 
 #: templates/page.php:41
 msgid "Skip to content"
-msgstr ""
+msgstr "İçeriğe atla"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
-msgstr ""
+msgstr "Yavaşla! İstek hızın sınırlandırılıyor."
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
@@ -2127,7 +2135,7 @@ msgstr "Çözüm Notu"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "Üzgünüm, Bu sayfayı görüntülemek için Javascript gerekiyor!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
@@ -2139,7 +2147,7 @@ msgstr "Kaynak Kodu"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Stable Farkları"
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
@@ -2166,7 +2174,7 @@ msgstr "Standart Sapma"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "<0>{time}</0> başladı"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2196,7 +2204,7 @@ msgstr "Abone Sayısı"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Öneri / Geri Bildirim"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
@@ -2204,29 +2212,29 @@ msgstr "öneriler / hatalar"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Sistem Hatası"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Hedef"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Metin"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Geri bildirimin için teşekkürler!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Rapor için teşekkürler! Yakında kontrol edeceğiz!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "Teşekkürler! Yakında kontrol edeceğiz."
 
 #: views/home_saros.php:123
 msgid ""
@@ -2242,73 +2250,83 @@ msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"osu! madalyaları, dereceli haritalar ve daha fazlası için alternatif "
+"sıralamalar bulmanız için en iyi yer!"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Sıradaki bilgiler gönderilir:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "Osekai'nin yapıldığı açık kaynaklı yazılım"
 
 #: views/contact.php:5
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Bunu yapmanın en hızlı yolu <0>Osekai Discord sunucusuna</0> katılmak veya "
+"doğrudan benimle (Tanza) @tanza3d kullanıcı adıyla iletişime geçmek!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
+"Hata raporunuzu gönderirken bir hata ile karşılaştık. Lütfen daha sonra "
+"tekrar deneyin."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr ""
+msgstr "Bu beatmap {submittedAgo} paylaşıldı. Artık çalışmıyor olabilir!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Bu geri alınamaz!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "Bu istemci, özel bir sunucuya bağlanmadan açılamaz."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Bu istemci başlangıçta otomatik olarak güncelleniyordu. Bunu önlemek için "
+"bir _staging dosyası uyguladık."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Bu bilgiler, hataları ayıklamamıza ve gidermemize yardımcı olması için "
+"gönderilir. Herhangi bir kişisel bilgi içermez."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr ""
+msgstr "Biraz zorlanıyoruz..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Bu oyuncu sıralamada yer almıyor"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Öyle bir kullanıcı yok"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Bu kullanıcının şu anda herhangi bir hedefi yok."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Bu kullanıcı zaman çizelgesine herhangi bir şey eklemedi."
 
 #: views/profiles.php:151
 msgid "Timeline"
@@ -2316,7 +2334,7 @@ msgstr "Zaman Çizelgesi"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Bugün"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
@@ -2325,11 +2343,11 @@ msgstr "Toplam"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "toplam isabet"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "toplam seviye"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
@@ -2344,11 +2362,11 @@ msgstr "Çevirmenler"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Buraya yaz..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "Abo, görünüşe göre bir çıkmaza geldik!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
@@ -2359,27 +2377,27 @@ msgstr "eyvah, görünüşe göre kayboldun!"
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Bilinmiyor"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
-msgstr ""
+msgstr "Bilinmeyen backend hatası, lütfen destek ile iletişime geçin"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "Bilinmeyen ülke"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Bilinmeyen Kullanıcı"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
-msgstr ""
+msgstr "Bağlantıyı Kaldır"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Derecesiz"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
@@ -2391,11 +2409,11 @@ msgstr "Kullanıcı"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "Kullanıcı {userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "Kullanıcı zaten mevcut"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
@@ -2403,7 +2421,7 @@ msgstr "Kullanıcı ID'si"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Kullanıcı bulunamadı"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
@@ -2427,17 +2445,16 @@ msgid "users ranked by accuracy - total and standard deviated!"
 msgstr "isabet üzerinden sıralanmış oyuncular - toplam ve standart sapmalı!"
 
 #: views/rankings.php:49
-#, fuzzy
 msgid "users ranked by badges"
-msgstr "rozetler üzerinden sıralanan oyuncular"
+msgstr "rozetler üzerinden sıralanan kullanıcılar"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "sahip olunan madalyalar üzerinden sıralanan kullanıcılar!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "seviye üzerinden sıralanan kullanıcılar - toplam ve standart sapmalı!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
@@ -2445,11 +2462,11 @@ msgstr "map setleri üzerinden sıralanan oyuncular"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "pp üzerinden sıralanan kullanıcılar - toplam ve standart sapmalı!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "izlenen tekrarlar üzerinden sıralanan kullanıcılar"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
@@ -2620,7 +2637,7 @@ msgstr "Burası <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Hedeflere Hoş Geldin"
 
 #: views/home_saros.php:50
 msgid "Welcome to Osekai!"
@@ -2632,31 +2649,32 @@ msgstr "Yeni Osekai'ye hoş geldiniz!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Hedefler nedir?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Ne olmasını bekliyorsun? (opsiyonel)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Ne oldu?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
 msgstr ""
+"Hata ile yeniden karşılaşmak için hangi adımları izleyebilirsin? (opsiyonel)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Sorun nedir?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Fikrin nedir?"
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "Bir profile tıklandığında nereye gidilmeli?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
