@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 21:49+0000\n"
+"PO-Revision-Date: 2026-12-11 22:13+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/sr/>\n"
@@ -35,7 +35,7 @@ msgstr ""
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
-msgstr "PFC било коју тежину на мапи <i>Chatmonchy - Make Up! Make Up!</i>."
+msgstr "PFC било коју тежину мапе <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -122,8 +122,8 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
-"Dobij ocenu D sa rezultatom od preko 100,000, potom osvoji ocenu A ili bolje "
-"na istu mapu u roku od 24 sata.\n"
+"Добиј оцену D са резултатом од преко 100,000, потом освоји оцену A или боље "
+"на исту мапу у року од 24 сата.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 
 #. Non-stop Dancer
@@ -305,7 +305,7 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr "PFC bilo koju mapu sa preciznošću manjom od 85%."
+msgstr "PFC било коју мапу са прецизношћу мањом од 85%."
 
 #. Jackpot
 msgctxt "medal 41"
@@ -395,7 +395,7 @@ msgstr ""
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr "Preći bilo koju Ranked mania mapu sa 100 ili više combo."
+msgstr "Прећи било коју Ranked mania мапу са 100 или више комбо."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -403,8 +403,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Preći bilo koju Ranked <star-rating>1</star-rating> mapu (nakon mod-ova) bez "
-"korišćenja EZ/NF/HT mod-ova."
+"Прећи било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -1082,12 +1082,12 @@ msgstr ""
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr ""
+msgstr "Прећи <i>LeaF - Evanescent</i> са прецизношћу од 90%+."
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
-msgstr ""
+msgstr "Прећи <i>Traktion - The Near Distant Future</i> са прецизношћу од 85%+."
 
 #. Meticulous
 msgctxt "medal 157"
@@ -1811,6 +1811,10 @@ msgid ""
 "<solution-note important>Difficulty reduction mods, including No Fail (NF), "
 "are not allowed.</solution-note>"
 msgstr ""
+"Прећи сваку тежину мапе <i>Thank You Scientist - Mr. Invisible</i>, "
+"користећи HD.\n"
+"<solution-note important>Олакшавајући модови, укључујући No Fail (NF), нису "
+"дозвољени.</solution-note>"
 
 #. Tribulation
 msgctxt "medal 272"
@@ -1874,22 +1878,22 @@ msgstr ""
 #. Not Again
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i> with exactly 1 miss and 99%+ accuracy."
-msgstr ""
+msgstr "Прећи <i>ARForest - Regret.</i> са тачно 1 промашај и 99%+ прецизност."
 
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
-msgstr ""
+msgstr "Прећи <i>Yooh - RPG [Divinity]</i> са прецизношћу од 92%+."
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr ""
+msgstr "Прећи <i>meganeko - Feral [Veracious]</i> са прецизношћу од 98%+."
 
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
-msgstr ""
+msgstr "погоди"
 
 #. Deliberation
 msgctxt "medal 285"
@@ -1971,7 +1975,7 @@ msgstr ""
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
 msgid "Don't guess"
-msgstr ""
+msgstr "Не погађај"
 
 #. Omoi Pack
 msgctxt "medal 295"
@@ -2031,6 +2035,10 @@ msgid ""
 "<solution-note advice>This medal is doable on converts, as long as the star "
 "rating of the convert is 100+.</solution-note>"
 msgstr ""
+"Прећи било коју мапу која је <star-rating>100+</star-rating> (након модова)."
+"\n"
+"<solution-note advice>Ова медаља је достижна на конверте, све док је оцена "
+"звезде конверта 100+.</solution-note>"
 
 #. You're Here Forever
 msgctxt "medal 302"
@@ -2101,6 +2109,8 @@ msgid ""
 "<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
 "'Comic Sans', cursive;\">:3</b>"
 msgstr ""
+"<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
+"'Comic Sans', cursive;\">:3</b>"
 
 #. Project Loved: Winter 2021
 msgctxt "medal 311"
@@ -2222,11 +2232,14 @@ msgid ""
 "<solution-note advice>Remember to enable storyboard and enjoy the experience!"
 "</solution-note>"
 msgstr ""
+"Прећи <i>KNOWER - Time Traveler</i> са прецизношћу од 75%+.\n"
+"<solution-note advice>Запамти да укључиш сториборд и уживај у искуству"
+"!</solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
 msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
-msgstr ""
+msgstr "Прећи <i>aran - Graces of Heaven</i> са прецизношћу од 72%+."
 
 #. Internment
 msgctxt "medal 323"
@@ -2265,7 +2278,7 @@ msgstr ""
 #. Anabasis
 msgctxt "medal 324"
 msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
-msgstr ""
+msgstr "Пређи <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 
 #. Project Loved: Summer 2023
 msgctxt "medal 325"
@@ -2499,6 +2512,8 @@ msgid ""
 "Pass any map with 15 or more mods enabled.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Прећи било коју мапу са 15 или више модова упаљених.\n"
+"<solution-note advice>Модови за олакшаванје су дозвољени.</solution-note>"
 
 #. Project Loved: Best of 2024
 msgctxt "medal 350"
@@ -2514,8 +2529,8 @@ msgid ""
 "Pass any difficulty of <i>Xyris - Nefelibata</i> with the Floating Fruits "
 "mod."
 msgstr ""
-"Preći bilo koju težinu na mapi <i>Xyris - Nefelibata</i> sa Floating Fruits "
-"mod."
+"Прећи било коју тежину мапе <i>Xyris - Nefelibata</i> са Floating Fruits "
+"модом."
 
 #. Up To Eleven
 msgctxt "medal 352"
@@ -2545,7 +2560,7 @@ msgstr ""
 #. Cyclone
 msgctxt "medal 354"
 msgid "Reach 477 spins per minute on a spinner."
-msgstr "Dostigni 477 obrtaja u minuti na spinner."
+msgstr "Достигни 477 обртаја у минути на спинер."
 
 #. Hamster Wheel
 msgctxt "medal 355"
@@ -2559,7 +2574,7 @@ msgstr ""
 #. Courier Catapult
 msgctxt "medal 356"
 msgid "Drag and \"throw\" any notification to the left."
-msgstr "Prevuci i \"baci\" bilo koju notifikaciju na levo."
+msgstr "Превуци и \"баци\" било које обавештење на лево."
 
 #. Waning Memory
 msgctxt "medal 357"
