@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 19:59+0000\n"
+"PO-Revision-Date: 2026-12-11 20:50+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -138,19 +138,15 @@ msgstr ""
 "\"Anime Pack vol. 2\" <...<. Você pode usar qualquer mods, incluindo NF."
 
 #. Catch 20,000 fruits
-#, fuzzy
-#| msgctxt "medal 13"
-#| msgid ""
-#| "Catch 20,000 fruits. Your profile on the osu! website will show you how "
-#| "many fruits you have caught so far."
 msgctxt "medal 13"
 msgid ""
 "Catch 20,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Pegue 20,000 frutas. Seu perfil no website do osu! vai mostrar quantas "
-"frutas você pegou até agora."
+"Pegue 20,000 frutas.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantas frutas você "
+"pegou até agora.</solution-note>"
 
 #. Video Game Pack vol.3
 #, fuzzy
@@ -251,79 +247,59 @@ msgstr ""
 "\"Rhythm Game Pack vol. 2\". Você pode usar qualquer mods, incluindo NF."
 
 #. 5,000 Plays
-#, fuzzy
-#| msgctxt "medal 20"
-#| msgid ""
-#| "Reach 5,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 20"
 msgid ""
 "Reach 5,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"Alcance 5,000 plays. Seu perfil no website do osu! Vai mostrar a quantidade "
-"de plays que você tem até agora."
+"Alcance 5,000 plays.\n"
+"<solution-note>Seu perfil no website do osu! Vai mostrar a quantidade de "
+"plays que você tem até agora.</solution-note>"
 
 #. 15,000 Plays
-#, fuzzy
-#| msgctxt "medal 21"
-#| msgid ""
-#| "Reach 15,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 21"
 msgid ""
 "Reach 15,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"Alcance 15,000 plays. Seu perfil no website do osu! Vai mostrar a quantidade "
-"de plays que você tem até agora."
+"Alcance 15,000 plays.\n"
+"<solution-note>Seu perfil no website do osu! Vai mostrar a quantidade de "
+"plays que você tem até agora.</solution-note>"
 
 #. 25,000 Plays
-#, fuzzy
-#| msgctxt "medal 22"
-#| msgid ""
-#| "Reach 25,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 22"
 msgid ""
 "Reach 25,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"Alcance 25,000 plays. Seu perfil no website do osu! Vai mostrar a quantidade "
-"de plays que você tem até agora."
+"Alcance 25,000 plays.\n"
+"<solution-note>Seu perfil no website do osu! Vai mostrar a quantidade de "
+"plays que você tem até agora.</solution-note>"
 
 #. Catch 200,000 fruits
-#, fuzzy
-#| msgctxt "medal 23"
-#| msgid ""
-#| "Catch 200,000 fruits. Your profile on the osu! website will show you how "
-#| "many fruits you have caught so far."
 msgctxt "medal 23"
 msgid ""
 "Catch 200,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Pegue 200,000 frutas. Seu perfil no website do osu! vai mostrar quantas "
-"frutas você pegou até agora."
+"Pegue 200,000 frutas.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantas frutas você "
+"pegou até agora</solution-note>"
 
 #. Catch 2,000,000 fruits
-#, fuzzy
-#| msgctxt "medal 24"
-#| msgid ""
-#| "Catch 2,000,000 fruits. Your profile on the osu! website will show you "
-#| "how many fruits you have caught so far."
 msgctxt "medal 24"
 msgid ""
 "Catch 2,000,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Pegue 2,000,000 frutas. Seu perfil no website do osu! vai mostrar quantas "
-"frutas você pegou até agora."
+"Pegue 2,000,000 frutas.S\n"
+"<solution-note>eu perfil no website do osu! vai mostrar quantas frutas você "
+"pegou até agora.</solution-note>"
 
 #. Anime Pack vol.3
 #, fuzzy
@@ -371,64 +347,48 @@ msgstr ""
 "\"Internet! Pack vol. 3\" XD. Você pode usar qualquer mods, incluindo NF."
 
 #. 50,000 Plays
-#, fuzzy
-#| msgctxt "medal 28"
-#| msgid ""
-#| "Reach 50,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 28"
 msgid ""
 "Reach 50,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"Alcance 50,000 plays. Seu perfil no website do osu! Vai mostrar a quantidade "
-"de plays que você tem até agora."
+"Alcance 50,000 plays.\n"
+"<solution-note>Seu perfil no website do osu! Vai mostrar a quantidade de "
+"plays que você tem até agora.</solution-note>"
 
 #. 30,000 Drum Hits
-#, fuzzy
-#| msgctxt "medal 31"
-#| msgid ""
-#| "Reach 30,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 31"
 msgid ""
 "Reach 30,000 Drum Hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
-"Alcance 30,000 Drum hits. Seu perfil no website do osu! vai mostrar quantos "
-"Drum hit você fez até agora."
+"Alcance 30,000 Drum hits.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantos Drum hit "
+"você fez até agora.</solution-note>"
 
 #. 300,000 Drum Hits
-#, fuzzy
-#| msgctxt "medal 32"
-#| msgid ""
-#| "Reach 300,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 32"
 msgid ""
 "Reach 300,000 Drum Hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
-"Alcance 300,000 Drum hits. Seu perfil no website do osu! vai mostrar quantos "
-"Drum hit você fez até agora."
+"Alcance 300,000 Drum hits.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantos Drum hit "
+"você fez até agora.</solution-note>"
 
 #. 3,000,000 Drum Hits
-#, fuzzy
-#| msgctxt "medal 33"
-#| msgid ""
-#| "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 33"
 msgid ""
 "Reach 3,000,000 Drum Hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
-"Alcance 3,000,000 Drum hits. Seu perfil no website do osu! vai mostrar "
-"quantos Drum hit você fez até agora."
+"Alcance 3,000,000 Drum hits.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantos Drum hit "
+"você fez até agora.</solution-note>"
 
 #. Anime Pack vol.4
 #, fuzzy
@@ -614,49 +574,37 @@ msgstr ""
 "plays que você tem até agora.</solution-note>"
 
 #. 40,000 Keys
-#, fuzzy
-#| msgctxt "medal 46"
-#| msgid ""
-#| "Reach 40,000 key hits. Your profile on the osu! website will show you how "
-#| "many keys you have hit so far."
 msgctxt "medal 46"
 msgid ""
 "Reach 40,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Alcance 40,000 key hits. Seu perfil no website do osu! vai mostrar quantos "
-"key hit você fez até agora."
+"Alcance 40,000 key hits.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantos key hit "
+"você fez até agora.</solution-note>"
 
 #. 400,000 Keys
-#, fuzzy
-#| msgctxt "medal 47"
-#| msgid ""
-#| "Reach 400,000 key hits. Your profile on the osu! website will show you "
-#| "how many keys you have hit so far."
 msgctxt "medal 47"
 msgid ""
 "Reach 400,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Alcance 400,000 key hits. Seu perfil no website do osu! vai mostrar quantos "
-"key hit você fez até agora."
+"Alcance 400,000 key hits.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantos key hit "
+"você fez até agora.</solution-note>"
 
 #. 4,000,000 Keys
-#, fuzzy
-#| msgctxt "medal 48"
-#| msgid ""
-#| "Reach 4,000,000 key hits. Your profile on the osu! website will show you "
-#| "how many keys you have hit so far."
 msgctxt "medal 48"
 msgid ""
 "Reach 4,000,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Alcance 4,000,000 key hits. Seu perfil no website do osu! vai mostrar "
-"quantos key hit você fez até agora."
+"Alcance 4,000,000 key hits.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantos key hit "
+"você fez até agora.</solution-note>"
 
 #. I Can See The Top
 msgctxt "medal 50"
@@ -1553,19 +1501,15 @@ msgstr ""
 "solution-note>"
 
 #. Sognare
-#, fuzzy
-#| msgctxt "medal 153"
-#| msgid ""
-#| "Complete <i>LeaF - Evanescent</i>, using the mods below. NF and other "
-#| "difficulty reduction mods are allowed."
 msgctxt "medal 153"
 msgid ""
 "Complete <i>LeaF - Evanescent</i>, using the mods below.\n"
 "<solution-note advice>NF and other difficulty reduction mods are allowed.</"
 "solution-note>"
 msgstr ""
-"Complete <i>LeaF - Evanescent</i>, usando os mods abaixo. NF e outros mods "
-"de redução de dificuldade são permitidos."
+"Complete <i>LeaF - Evanescent</i>, usando os mods abaixo. \n"
+"<solution-note advice>NF e outros mods de redução de dificuldade são "
+"permitidos.</solution-note>"
 
 #. Realtor Extraordinaire
 msgctxt "medal 154"
@@ -1857,6 +1801,9 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"Faça PFC de <i>Culprate - Relucent feat. ZES </i>.\n"
+"<stable-difference>Em osu! stable, você pode usar mods de keys ranqueado na "
+"conversão mania, ao contrário de Osu! Lazer</stable-difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
@@ -1871,6 +1818,8 @@ msgid ""
 "Pass any difficulty of <i>Gourski x Himmes - Silence</i> that is <star-"
 "rating>4+</star-rating> (after mods), using the mod below."
 msgstr ""
+"Passe qualquer dificuldade de <i>Gourski x Himmes - Silence</i> que é <star-"
+"rating>4+</star-rating> (com mods), usando os mods abaixo."
 
 #. Aeon
 msgctxt "medal 199"
@@ -2050,6 +1999,8 @@ msgid ""
 "PFC any map that is <star-rating>5+</star-rating> (after mods) with a play "
 "in which your 300 count is a multiple of 20."
 msgstr ""
+"Faça PFC de qualquer mapa que é<star-rating>5+</star-rating> (com mods) com "
+"uma play em que sua contagem seja múltiplo de 20 (???)."
 
 #. Kaleidoscope
 msgctxt "medal 223"
@@ -2068,6 +2019,10 @@ msgid ""
 "<solution-note important>This medal can only be achieved in Standard.</"
 "solution-note>"
 msgstr ""
+"Passe uma dificuldade em cada mapa listado.\n"
+"\n"
+"<solution-note important>Essa medalha pode ser conquista da apenas no "
+"standart.</solution-note>"
 
 #. Valediction
 #, fuzzy
@@ -2792,6 +2747,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
 "equal amount of circles and sliders."
 msgstr ""
+"Faça PFC de qualquer mapa que e <star-rating>3+</star-rating> (com mods) e "
+"que tem uma quantidade igual de círculos e sliders."
 
 #. In Memoriam
 msgctxt "medal 277"
@@ -2837,6 +2794,10 @@ msgid ""
 "<solution-note advice>Using additional mods (e.g. HTHR) is allowed.</"
 "solution-note>"
 msgstr ""
+"Faça PFC de qualquer mapa ranqueado ou Loved, com HT, que é<star-rating>6"
+"+</star-rating> (com mods).\n"
+"<solution-note advice>Usar mods adicionais(ex. HTHR) eh permitido.</solution-"
+"note>"
 
 #. Lightless
 msgctxt "medal 286"
@@ -2927,34 +2888,26 @@ msgstr ""
 "bad.gif\">"
 
 #. Catch 20,000,000 fruits
-#, fuzzy
-#| msgctxt "medal 24"
-#| msgid ""
-#| "Catch 2,000,000 fruits. Your profile on the osu! website will show you "
-#| "how many fruits you have caught so far."
 msgctxt "medal 292"
 msgid ""
 "Catch 20,000,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Pegue 2,000,000 frutas. Seu perfil no website do osu! vai mostrar quantas "
-"frutas você pegou até agora."
+"Pegue 2,000,000 frutas.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantas frutas você "
+"pegou até agora.</solution-note>"
 
 #. 40,000,000 Keys
-#, fuzzy
-#| msgctxt "medal 48"
-#| msgid ""
-#| "Reach 4,000,000 key hits. Your profile on the osu! website will show you "
-#| "how many keys you have hit so far."
 msgctxt "medal 293"
 msgid ""
 "Reach 40,000,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Alcance 4,000,000 key hits. Seu perfil no website do osu! vai mostrar "
-"quantos key hit você fez até agora."
+"Alcance 4,000,000 key hits.\n"
+"<solution-note>Seu perfil no website do osu! vai mostrar quantos key hit "
+"você fez até agora.</solution-note>"
 
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
@@ -2997,6 +2950,8 @@ msgid ""
 "Pass any difficulty of the Ranked mapsets of <i>Fleshgod Apocalypse - The "
 "Deceit</i> and <i>Fleshgod Apocalypse - The Violation</i>."
 msgstr ""
+"Passe qualquer dificuldade do mapset ranqueado dr <i>Fleshgod Apocalypse - "
+"The Deceit</i> e <i>Fleshgod Apocalypse - The Violation</i>."
 
 #. Dark Familiarity
 msgctxt "medal 298"
@@ -3241,6 +3196,10 @@ msgid ""
 "i>.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Passe o mapset de rrtyui em <i><Camellia vs Akira Complex - Reality "
+"Distortion</i>.\n"
+"<solution-note advice>mods de redução de dificuldade são permitidos"
+".</solution-note>"
 
 #. Autocreation
 msgctxt "medal 319"
@@ -3276,6 +3235,9 @@ msgid ""
 "<solution-note advice>Remember to enable storyboard and enjoy the experience!"
 "</solution-note>"
 msgstr ""
+"Passe <i>KNOWER - Time Traveler</i> com 75%+ de precisão.\n"
+"<solution-note advice>Lembra de ativar o storyboard e aproveitar a "
+"experiência do mapa aspire NÉ.<solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
@@ -3507,6 +3469,8 @@ msgid ""
 "Pass <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Aiobahn & Jh-Anu "
 "Remix)</i> with 95%+ accuracy."
 msgstr ""
+"Passe <i>Shawn Wasabi + YDG feat. YUNG GEMMY - Burnt Rice (Autobahn & Jh-Anu "
+"Remix)</i> com 95%+ de precisão."
 
 #. Stargazer
 msgctxt "medal 344"
