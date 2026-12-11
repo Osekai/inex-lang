@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:43+0000\n"
+"PO-Revision-Date: 2026-12-11 21:49+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2391,7 +2391,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr "Ми такође пратимо кој је корисник пријавио ову грешку."
+msgstr "Ми такође пратимо који је корисник пријавио ову грешку."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
@@ -2631,7 +2631,7 @@ msgstr "Твој Профил"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr "Твој профил на осу!"
+msgstr "Твој профил на osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
