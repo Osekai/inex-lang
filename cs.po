@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:38+0000\n"
+"PO-Revision-Date: 2026-12-11 21:40+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -1030,7 +1030,7 @@ msgstr "Herní mód"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "Nejprve získej 60 medailí, pak tu pro tebe něco budeme mít!"
 
 #: views/home_saros.php:95 views/home.php:61
 msgid ""
@@ -1046,7 +1046,7 @@ msgstr "Dát zpětnou vazbu"
 
 #: frontend/src/js/layout/bug-reporter.js:173
 msgid "Give feedback about {readableType}"
-msgstr ""
+msgstr "Dát zpětnou vazbu ohledně {readableType}"
 
 #: views/profiles.php:182
 msgid "Global <0/>"
@@ -1054,7 +1054,7 @@ msgstr "<0/> globálně"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Globální rank"
 
 #: views/profiles.php:158
 msgid "Goals"
