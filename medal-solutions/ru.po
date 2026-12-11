@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 16:41+0000\n"
+"PO-Revision-Date: 2026-12-11 16:44+0000\n"
 "Last-Translator: trace <blazinklegenda@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -221,19 +221,15 @@ msgstr ""
 "момент.</solution-note>"
 
 #. 25,000 Plays
-#, fuzzy
-#| msgctxt "medal 22"
-#| msgid ""
-#| "Reach 25,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 22"
 msgid ""
 "Reach 25,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"Достигните 25,000 игр. Ваш профиль в osu! покажет, сколько игр у вас на "
-"данный момент."
+"Достигните 25 000 игр.\n"
+" <solution-note>Ваш профиль в osu! покажет, сколько игр у вас на данный "
+"момент.</solution-note>"
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -242,8 +238,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Поймайте 200 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
-"на данный момент."
+"Поймайте 200 000 фруктов.\n"
+" <solution-note>Ваш профиль в osu! покажет, сколько фруктов у вас на данный "
+"момент.</solution-note>"
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
