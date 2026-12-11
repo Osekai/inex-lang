@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 19:57+0000\n"
+"PO-Revision-Date: 2026-12-11 19:59+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -3479,6 +3479,8 @@ msgid ""
 "Achieve a 30-day streak (or higher) in Daily Challenge, break it, and then "
 "start a new streak."
 msgstr ""
+"Conquiste uma sequência de 30 dias (ou maior) no Desafio Diário, Perda ela, "
+"e depois começe uma nova."
 
 #. Pioneer
 msgctxt "medal 342"
