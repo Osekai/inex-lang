@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 19:54+0000\n"
-"Last-Translator: jenki <ujankovic49@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 08:00+0000\n"
+"Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
 "Language: sr\n"
@@ -2590,11 +2590,11 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Ti si #{position} u redu"
 
 #: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Ti nisi u redu."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2602,7 +2602,7 @@ msgstr ""
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Tvoj nalog trenutno ne sme da izvrši ovu radnju."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
@@ -2614,23 +2614,23 @@ msgstr ""
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr ""
+msgstr "Tvoj profil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Tvoj Profil"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Tvoj profil na osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Tvoja profilna slika"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "od Z do A"
 
 #~ msgid "archived by"
 #~ msgstr "arhivirano od"
