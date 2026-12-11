@@ -1322,7 +1322,7 @@ msgstr "Caricando…"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr "Accedi (?)"
+msgstr "Accedi"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
