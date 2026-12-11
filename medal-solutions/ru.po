@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-11 16:35+0000\n"
-"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
+"Last-Translator: trace <blazinklegenda@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
 "Language: ru\n"
@@ -135,18 +135,13 @@ msgstr ""
 "vol. 2\" <...<. Все моды, включая NF, разрешены."
 
 #. Catch 20,000 fruits
-#, fuzzy
-#| msgctxt "medal 13"
-#| msgid ""
-#| "Catch 20,000 fruits. Your profile on the osu! website will show you how "
-#| "many fruits you have caught so far."
 msgctxt "medal 13"
 msgid ""
 "Catch 20,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Поймайте 20,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
+"Поймайте 20 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
 "на данный момент."
 
 #. Video Game Pack vol.3
@@ -292,33 +287,23 @@ msgstr ""
 "данный момент."
 
 #. Catch 200,000 fruits
-#, fuzzy
-#| msgctxt "medal 23"
-#| msgid ""
-#| "Catch 200,000 fruits. Your profile on the osu! website will show you how "
-#| "many fruits you have caught so far."
 msgctxt "medal 23"
 msgid ""
 "Catch 200,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Поймайте 200 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
+"Поймайте 200 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
 "на данный момент."
 
 #. Catch 2,000,000 fruits
-#, fuzzy
-#| msgctxt "medal 24"
-#| msgid ""
-#| "Catch 2,000,000 fruits. Your profile on the osu! website will show you "
-#| "how many fruits you have caught so far."
 msgctxt "medal 24"
 msgid ""
 "Catch 2,000,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Поймайте 2,000,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у "
+"Поймайте 2 000 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у "
 "вас на данный момент."
 
 #. Anime Pack vol.3
@@ -2980,18 +2965,13 @@ msgstr ""
 "bad.gif\">"
 
 #. Catch 20,000,000 fruits
-#, fuzzy
-#| msgctxt "medal 292"
-#| msgid ""
-#| "Catch 20,000,000 fruits. Your profile on the osu! website will show you "
-#| "how many fruits you have caught so far."
 msgctxt "medal 292"
 msgid ""
 "Catch 20,000,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Поймайте 20,000,000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у "
+"Поймайте 20 000 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у "
 "вас на данный момент."
 
 #. 40,000,000 Keys
