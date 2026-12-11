@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 03:18+0000\n"
+"PO-Revision-Date: 2026-12-11 16:35+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -46,8 +46,8 @@ msgid ""
 "Pack vol. 1\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
-"Поставьте рекорд на любой сложности каждой карты из набора "
-"\"Video Game Pack vol. 1\".\n"
+"Пройдите каждую карту на любой сложности из сборки \"Video Game Pack vol. 1\""
+".\n"
 "<solution-note advice>Разрешены все моды, включая NF.</solution-note>"
 
 #. Rhythm Game Pack vol.1
