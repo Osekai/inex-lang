@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 09:40+0000\n"
+"PO-Revision-Date: 2026-12-11 10:34+0000\n"
 "Last-Translator: Gaia Tripodo <tevodwastaken@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -1273,6 +1273,9 @@ msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"Cerchiamo di non irritarci troppo. Dai un’occhiata ad alcune delle nostre "
+"altre pagine qui sotto e vediamo se riusciamo a trovare ciò che stai "
+"cercando."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1330,57 +1333,57 @@ msgstr "Accedi"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
-msgstr ""
+msgstr "Esegui l’accesso per ricevere raccomandazioni per le medal!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Esegi l’accessk per vedere se hai questa medal!"
 
 #: views/archive.php:77
 msgid "Log in to submit"
-msgstr ""
+msgstr "Esegui l’accesso per inviare"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Esegui l’accesso per inviare una versione"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Esegi l’accesso per usare Filtri"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Esegui l’accesso oer usare questa funzione"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Esegui l’accesso per vedere e modificare il tuo profilo"
 
 #: templates/page.php:190
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Accedi con osu!"
 
 #: templates/page.php:187
 msgid "Log Out"
-msgstr ""
+msgstr "Esci"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "mappe loved"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Bassa"
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Fatto con ❤️ dal team Osekai."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "mappato da {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
