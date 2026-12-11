@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 01:39+0000\n"
+"PO-Revision-Date: 2026-12-11 19:04+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
-"Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/osekai-"
-"inex/medal-solutions/pt_BR/>\n"
+"Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
+"osekai-inex/medal-solutions/pt_BR/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2700,6 +2700,8 @@ msgid ""
 "PFC two different <star-rating>3+</star-rating> maps back to back, using "
 "either of the mods below."
 msgstr ""
+"Faça PFC de dois mapas diferentes de <star-rating>3+</star-rating> em "
+"sequência(?), usando qualquer um dos mods abaixo."
 
 #. Persistence Is Key
 #, fuzzy
@@ -2994,6 +2996,8 @@ msgid ""
 "PFC <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) [Lumiere]</i>, "
 "using the mods below."
 msgstr ""
+"Faça PFC de <i>Maduk ft. Veela - Ghost Assassin (Hourglass Bonusmix) "
+"[Lumiere] </i>, usando os mods abaixo."
 
 #. Creator's Gambit
 msgctxt "medal 299"
