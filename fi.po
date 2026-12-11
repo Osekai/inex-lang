@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 20:50+0000\n"
+"PO-Revision-Date: 2026-12-11 21:35+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -2033,15 +2033,15 @@ msgstr ""
 
 #: templates/page.php:98
 msgid "settings"
-msgstr ""
+msgstr "asetukset"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
-msgstr ""
+msgstr "Asetukset"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Näytä kaikki"
 
 #: frontend/src/js/layout/navbar.js:340
 #, fuzzy
@@ -2091,7 +2091,7 @@ msgstr ""
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Henkilökunta"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
@@ -2114,7 +2114,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Aloitettu <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2156,16 +2156,16 @@ msgstr "Järjestelmävirhe"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Kohde"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Teksti"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Kiitos palautteestasi!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
@@ -2289,7 +2289,7 @@ msgstr "Kääntäjät"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Kirjoita tähän..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
