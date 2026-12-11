@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:49+0000\n"
+"PO-Revision-Date: 2026-12-11 22:13+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1488,31 +1488,31 @@ msgstr ""
 
 #: views/archive.php:220
 msgid "Mirrors"
-msgstr ""
+msgstr "Reflexos"
 
 #: views/home_saros.php:143 views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Moderadores"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Mais informações"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Mais comuns primeiro"
 
 #: views/archive.php:132
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Mais baixado"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Primeiro, a maioria dos jogadores"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Mais visto"
 
 #: views/home_saros.php:113
 msgid ""
@@ -1521,114 +1521,118 @@ msgid ""
 "released the first new app: Osekai Medals, a home for all the medal "
 "solutions."
 msgstr ""
+"Mulraf criou o Osekai em 2020 apenas como um site de classificação de "
+"medalhas e todos os modos. Em 2021, com mais membros da equipe a bordo, "
+"lançamos o primeiro novo aplicativo: Osekai Medals, um lar para todas as "
+"soluções de medalhas."
 
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "Deixar pra lá"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "Novas medalhas estão aqui!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Mais recentes primeiro"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Próxima página"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
-msgstr ""
+msgstr "Nenhuma medalha corresponde a essa pesquisa"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:174
 msgid "No medals obtained"
-msgstr ""
+msgstr "Nenhuma medalha obtida"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:132
 msgid "No medals yet!"
-msgstr ""
+msgstr "Ainda não há medalhas!"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
 msgid "No recommendations yet"
-msgstr ""
+msgstr "Ainda não há recomendações"
 
 #: frontend/src/js/views/rankings.js:182
 msgid "No results found"
-msgstr ""
+msgstr "Nenhum resultado encontrado"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr ""
+msgstr "Nenhum usuário encontrado"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
-msgstr ""
+msgstr "Ainda não há versões aqui!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr ""
+msgstr "Ninguém no Osekai tem esta medalha ainda, volte mais tarde!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Nenhum"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Não é membro do Osekai"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Medalhas insuficientes para mostrar recomendações"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
-msgstr ""
+msgstr "Não logado"
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Nota (opcional)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Nada aqui ainda"
 
 #: templates/page.php:114
 msgid "notifications"
-msgstr ""
+msgstr "notificações"
 
 #: templates/page.php:132
 msgid "Notifications"
-msgstr ""
+msgstr "Notificações"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "ah, não, essa página não existe!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Ah, não! Não conseguimos encontrar o que você estava procurando!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Mais antigos primeiro"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
