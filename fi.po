@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:38+0000\n"
-"Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 22:13+0000\n"
+"Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
 "Language: fi\n"
@@ -48,7 +48,7 @@ msgstr ""
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
-"{count, plural, one {Saa <0>#</> SS-rank} other {Saa <0>#</0> SS-rankkia}}"
+"{count, plural, one {Saa <0>#</0> SS-rank} other {Saa <0>#</0> SS-rankkia}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
@@ -808,15 +808,15 @@ msgstr "Kuvaus"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Hylkää"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Haluatko hylätä muutoksesi?"
 
 #: views/home_saros.php:122
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Etkö osaa koodata?"
 
 #: views/404.php:28
 msgid ""
@@ -1297,7 +1297,7 @@ msgstr "Kirjaudu sisään saadaksesi mitalisuosituksia!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:658
 msgid "Log in to see if you have this medal!"
-msgstr ""
+msgstr "Kirjaudu sisään nähdäksesi onko sinulla tämä mitali!"
 
 #: views/archive.php:77
 #, fuzzy
@@ -1311,15 +1311,15 @@ msgstr ""
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
-msgstr ""
+msgstr "Kirjaudu sisään suodattaaksesi"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Kirjaudu sisään käyttääksesi tätä toimintoa"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Kirjaudu sisään nähdäksesi & muokataksesi profiiliasi"
 
 #: templates/page.php:190
 msgid "Log in with osu!"
@@ -1345,7 +1345,7 @@ msgstr "Tehty rakkaudella ❤️ - Osekai tiimi"
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "kartoittanut: {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
@@ -1358,7 +1358,7 @@ msgstr "Rytmikarttasetit"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Merkitse suoritetut"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
@@ -1486,7 +1486,7 @@ msgstr ""
 
 #: views/medals.php:87
 msgid "New Medals are here!"
-msgstr ""
+msgstr "Uusia mitaleja on saapunut!"
 
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
@@ -1577,15 +1577,15 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Vanhimmat ensin"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "vanhin versio"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1602,19 +1602,19 @@ msgstr "{title}:n profiilissa"
 
 #: views/archive.php:144
 msgid "On This Day"
-msgstr ""
+msgstr "Tänä päivänä"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Hups, vaikuttaa siltä että luimme karttaa väärin!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "hups, tuota sivua ei ole olemassa!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "hups, väärä paikka!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
@@ -2181,6 +2181,8 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Älä huoli! Jos satut löytämään bugeja, voit käyttää bugin ilmiantopainiketta "
+"ruudun vasemmassa yläkulmassa, tai ilmiantaa ne Githubissamme <0>täällä</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
