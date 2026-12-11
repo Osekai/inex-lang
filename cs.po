@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:35+0000\n"
+"PO-Revision-Date: 2026-12-11 21:38+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -990,11 +990,11 @@ msgstr "Hledáme pro tebe nejlepší shodu..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "Hledáme tvé nejméně oblíbené medaile..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "poprvé získáno <0>před dvěma roky</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
@@ -1002,11 +1002,11 @@ msgstr "První držitel"
 
 #: frontend/src/js/views/badges.js:236
 msgid "first awarded {awardedDate}"
-msgstr ""
+msgstr "poprvé uděleno {awardedDate}"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "Poprvé uděleno {date}"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
@@ -1022,7 +1022,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "Zábava čeká!"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
