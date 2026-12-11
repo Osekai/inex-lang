@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 08:01+0000\n"
+"PO-Revision-Date: 2026-12-11 08:35+0000\n"
 "Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2303,110 +2303,119 @@ msgstr ""
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Корисничко име или ИД"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "корисници"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Корисници"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "корисници рангирани по прецизности - total и standard девиирани!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "корисници рангирани по беџевима"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "корисници рангирани по томе колико медаља имају!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "корисници рангирани по level - total и standard девиирани!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "корисници рангирани по mapsets"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "корисници рангирани по pp - total и standard девиирани!"
 
 #: views/rankings.php:34
+#, fuzzy
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "корисници рангирани по гледаним replays"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "корисници рангирани по subscribers"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "користи се тема {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Верзија (на пример b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "архивиране верзије"
 
 #: views/archive.php:229 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Видео"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "види (скоро) све osu! беџеве"
 
 #: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Види на osu!"
 
 #: views/home_saros.php:187
 msgid "View on Weblate"
-msgstr ""
+msgstr "Види на Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Види ову верзију!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Види Профиле!"
 
 #: views/home_saros.php:199
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Да ли желиш да помогнеш у превођењу Osekai? Уђи у наш <0>Discord</0> и питај "
+"у каналу #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Ми такође пратимо кој је корисник пријавио ову грешку."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
+"Ми још увек не знамо никога ко је освојио ову медаљу, проверите поново "
+"касније!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Ми ћемо да се јавимо преко Discord, email, или уз помоћ других средстава ако "
+"нам буде било потребно још информација, или ако имамо новоси за овај проблем!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"Ми ћемо да се јавимо преко Discord, email, или уз помоћ других средстава ако "
+"нам буде било потребно још информација, или ако имамо новоси за ово!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
@@ -2564,37 +2573,38 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Немаш обавештења!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Имаш ову медаљу!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"Имаш несачуване промене на {bannerName}, отварање другог ће да их одбаци."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "Ниси још увек написао опис, притисни измени да га додаш!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Требаш да се улогујеш како би видео ово рангирање!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr "deluješ izgubljeno!"
+msgstr "делујеш изгубљено!"
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
-msgstr "Ti si #{position} u redu."
+msgstr "Ти си #{position} у реду."
 
 #: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
-msgstr "Ti nisi u redu."
+msgstr "Ти ниси у реду."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
@@ -2602,7 +2612,7 @@ msgstr ""
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr "Tvoj nalog trenutno ne sme da izvrši ovu radnju."
+msgstr "Твој налог тренутно не сме да изврши ову радњу."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
@@ -2614,23 +2624,23 @@ msgstr ""
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr "Tvoj profil"
+msgstr "Твој профил"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr "Tvoj Profil"
+msgstr "Твој Профил"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr "Tvoj profil na osu!"
+msgstr "Твој профил на осу!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr "Tvoja profilna slika"
+msgstr "Твоја профилна слика"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr "od Z do A"
+msgstr "од З до А"
 
 #~ msgid "archived by"
 #~ msgstr "arhivirano od"
