@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 23:19+0000\n"
+"PO-Revision-Date: 2026-12-12 00:01+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1735,13 +1735,15 @@ msgstr ""
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Rankings • Det bästa alternativa ranking systemet för osu!"
 
 #: views/rankings_home.php:14
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"Osekai Rankings är ett ställa att hitta alternativa rankings för osu! som "
+"medaljer, rankade beatmaps och mer!"
 
 #: views/archive.php:31
 msgid "osu! {version}, released {date}"
@@ -1757,7 +1759,7 @@ msgstr "Våra Appar!"
 
 #: views/home_saros.php:119
 msgid "Our Future & How to help!"
-msgstr "Våran Framtid & Hur Du Hjälper!"
+msgstr "Våran Framtid & Hur du kan hjälpa till!"
 
 #: views/home_saros.php:112
 msgid "Our Past"
