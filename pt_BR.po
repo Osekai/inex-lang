@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 23:28+0000\n"
+"PO-Revision-Date: 2026-12-11 23:33+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -2051,19 +2051,19 @@ msgstr "Seu banner foi salvo!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "Salvando as alterações!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Captura de tela {screenshotNumber}"
 
 #: views/home_saros.php:41
 msgid "scroll!"
-msgstr ""
+msgstr "rolar!"
 
 #: views/archive.php:70 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "pesquisar"
 
 #: views/rankings.php:77
 msgid "Search"
