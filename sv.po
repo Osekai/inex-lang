@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 23:06+0000\n"
+"PO-Revision-Date: 2026-12-11 23:19+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1720,6 +1720,8 @@ msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai är byggt på till stor del programvara med öppen källkod. Tack till "
+"alla som har arbetat på dessa!"
 
 #: views/home_saros.php:120
 msgid ""
