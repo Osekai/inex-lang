@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 16:37+0000\n"
+"PO-Revision-Date: 2026-12-11 16:38+0000\n"
 "Last-Translator: trace <blazinklegenda@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -101,19 +101,15 @@ msgstr ""
 " <solution-note advice>Все моды, включая NF, разрешены.</solution-note>"
 
 #. Anime Pack vol.2
-#, fuzzy
-#| msgctxt "medal 12"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Anime "
-#| "Pack vol. 2\" <...<. You can use any mods including NF."
 msgctxt "medal 12"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
 "vol. 2\" <...<.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
-"Поставьте рекорд на любой сложности каждой карты в наборе карт \"Anime Pack "
-"vol. 2\" <...<. Все моды, включая NF, разрешены."
+"Поставьте рекорд на любой сложности каждой карты в наборе карт "
+"\"Anime Pack vol. 2\" <...<.\n"
+" <solution-note advice>Все моды, включая NF, разрешены.</solution-note>"
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
