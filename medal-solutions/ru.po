@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 17:10+0000\n"
+"PO-Revision-Date: 2026-12-11 17:14+0000\n"
 "Last-Translator: trace <blazinklegenda@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -437,12 +437,6 @@ msgstr ""
 "квалифицированной карте."
 
 #. Obsessed
-#, fuzzy
-#| msgctxt "medal 43"
-#| msgid ""
-#| "Retry a map 100 or more times and then pass it, all within 24 hours.\n"
-#| "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
-#| "count as a play.</solution-note>"
 msgctxt "medal 43"
 msgid ""
 "Retry a map 100 or more times and then pass it, all within 24 hours.\n"
@@ -451,8 +445,8 @@ msgid ""
 msgstr ""
 "Сделайте 100 и больше попыток на карте и затем пройдите её, в течение 24 "
 "часов.\n"
-"<br><solution-note>Каждая 'попытка' должна иметь больше 10,000 очков, чтобы "
-"быть засчитанной.</solution-note>"
+"<solution-note>Каждая 'попытка' должна иметь больше 10,000 очков, чтобы быть "
+"засчитанной.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -471,13 +465,6 @@ msgstr ""
 "<br>(Да, там действительно 8:41, мы без понятия почему)</solution-note>"
 
 #. Jack of All Trades
-#, fuzzy
-#| msgctxt "medal 45"
-#| msgid ""
-#| "Reach over 5,000 playcount in each of the four gamemodes (Standard / "
-#| "Taiko / Mania / Catch the Beat).\n"
-#| "<br><solution-note>Your profile on the osu! website will show you how "
-#| "much playcount you have attained so far.</solution-note>"
 msgctxt "medal 45"
 msgid ""
 "Reach over 5,000 playcount in each of the four gamemodes (Standard / Taiko / "
@@ -485,40 +472,32 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
-"Достигните более 5,000 игр в каждом режиме (Standard / Taiko / Mania / Catch "
+"Достигните более 5 000 игр в каждом режиме (Standard / Taiko / Mania / Catch "
 "the Beat).\n"
-"<br><solution-note>В вашем профиле на сайте osu! указано, сколько игр у вас "
-"уже сыграно.</solution-note>"
+"<solution-note>В вашем профиле на сайте osu! указано, сколько игр у вас уже "
+"сыграно.</solution-note>"
 
 #. 40,000 Keys
-#, fuzzy
-#| msgctxt "medal 46"
-#| msgid ""
-#| "Reach 40,000 key hits. Your profile on the osu! website will show you how "
-#| "many keys you have hit so far."
 msgctxt "medal 46"
 msgid ""
 "Reach 40,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Достигните 40,000 попаданий в osu!mania. Ваш профиль в osu! покажет, сколько "
-"попаданий у вас на данный момент."
+"Достигните 40 000 попаданий в osu!mania.\n"
+"<solution-note>Ваш профиль в osu! покажет, сколько попаданий у вас на данный "
+"момент.</solution-note>"
 
 #. 400,000 Keys
-#, fuzzy
-#| msgctxt "medal 47"
-#| msgid ""
-#| "Reach 400,000 key hits. Your profile on the osu! website will show you "
-#| "how many keys you have hit so far."
 msgctxt "medal 47"
 msgid ""
 "Reach 400,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Достигните 400,000 попаданий в osu!mania. Ваш профиль в osu! покажет, "
-"сколько попаданий у вас на данный момент."
+"Достигните 400 000 попаданий в osu!mania.\n"
+"<solution-note>Ваш профиль в osu! покажет, сколько попаданий у вас на данный "
+"момент.</solution-note>"
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -527,28 +506,29 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Достигните 4,000,000 попаданий в osu!mania. <solution-note>Ваш профиль в "
-"osu! покажет, сколько попаданий у вас на данный момент.</solution-note>"
+"Достигните 4 000 000 попаданий в osu!mania.\n"
+"<solution-note>Ваш профиль в osu! покажет, сколько попаданий у вас на данный "
+"момент.</solution-note>"
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
-msgstr "Достигните ранга 50,000 по pp в любом режиме."
+msgstr "Достигните ранга 50 000 по pp в любом режиме."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
-msgstr "Достигните ранга 10,000 по pp в любом режиме."
+msgstr "Достигните ранга 10 000 по pp в любом режиме."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
-msgstr "Достигните ранга 5,000 по pp в любом режиме."
+msgstr "Достигните ранга 5 000 по pp в любом режиме."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
-msgstr "Достигните ранга 1,000 по pp в любом режиме."
+msgstr "Достигните ранга 1 000 по pp в любом режиме."
 
 #. Twin Perspectives
 msgctxt "medal 54"
