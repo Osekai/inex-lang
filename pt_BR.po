@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 23:19+0000\n"
+"PO-Revision-Date: 2026-12-11 23:28+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -2013,41 +2013,41 @@ msgstr "Denunciar o comentário de {reportedUsername}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "Denunciar {songTitle}"
 
 #: templates/page.php:139
 msgid "report a bug"
-msgstr ""
+msgstr "comunique um erro"
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
-msgstr ""
+msgstr "Comunique um erro"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "Comunicar um erro em {readableType}"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Denunciar bugs"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
-msgstr ""
+msgstr "Requer servidor"
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "Tentar novamente"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Salvar"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "Seu banner foi salvo!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
