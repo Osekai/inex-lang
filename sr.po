@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:41+0000\n"
+"PO-Revision-Date: 2026-12-11 21:43+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2520,11 +2520,11 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Шта је проблем?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Која је твоја идеја?"
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
@@ -2552,7 +2552,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "Прво напиши нешто!"
 
 #: views/rankings_home.php:22
 msgid ""
