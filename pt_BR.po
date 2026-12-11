@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:35+0000\n"
+"PO-Revision-Date: 2026-12-11 21:38+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1369,34 +1369,34 @@ msgstr "Faça login com osu!"
 
 #: templates/page.php:187
 msgid "Log Out"
-msgstr ""
+msgstr "Sair"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "loved maps"
-msgstr ""
+msgstr "mapas loved"
 
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Baixo"
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
-msgstr ""
+msgstr "Feito com ❤️ pelo time Osekai."
 
 #: frontend/src/js/views/medals/MedalsUI.js:82
 msgid "mapped by {mapperName}"
-msgstr ""
+msgstr "mapeado por {mapperName}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
 #: views/rankings.php:43
 msgid "Mappers"
-msgstr ""
+msgstr "Mappers"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
 msgid "Mapsets"
-msgstr ""
+msgstr "Mapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
