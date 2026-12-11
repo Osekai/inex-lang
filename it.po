@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 06:36+0000\n"
+"PO-Revision-Date: 2026-12-11 07:54+0000\n"
 "Last-Translator: Gaia Tripodo <tevodwastaken@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -1082,7 +1082,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "Ho fatto la mia prima giocata da 727pp!"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1249,20 +1249,24 @@ msgstr "riportiamoti alla pagina principale... oppure un'altra app, scelta tua:"
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr ""
+"Riportiamoti sulla strada giusta con alcune delle nostre pagine suggerite "
+"qui sotto."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "riportiamoti in carreggiata!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "riportiamoti in carreggiata."
 
 #: views/404.php:27
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr ""
+"Non perdiamo ancora le speranze. Dai un’occhiata ad alcune delle nostre "
+"pagine consigliate qui sotto."
 
 #: views/404.php:29
 msgid ""
@@ -1273,52 +1277,52 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Livello"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Licenze"
 
 #: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
-msgstr ""
+msgstr "Connettilo per venire creditato/a per le tue traduzioni"
 
 #: frontend/src/js/layout/navbar.js:140
 msgid "Link Weblate"
-msgstr ""
+msgstr "Connetti Weblate"
 
 #: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Connesso a {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
-msgstr ""
+msgstr "Carica di più"
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "carica di più?"
 
 #: views/archive.php:194 views/medals.php:263
 msgid "loading"
-msgstr ""
+msgstr "caricando"
 
 #: frontend/src/js/elements/advanced-text-field.js:12
 msgid "Loading editor"
-msgstr ""
+msgstr "Caricando editor"
 
 #: frontend/src/js/elements/advanced-text-field-v2.js:52
 msgid "Loading editor..."
-msgstr ""
+msgstr "Caricando editor…"
 
 #: frontend/src/js/utils/d2.js:431
 msgid "Loading..."
-msgstr ""
+msgstr "Caricando…"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
 msgid "Log in"
-msgstr ""
+msgstr "Accedi (?)"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
