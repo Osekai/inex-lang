@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 02:23+0000\n"
+"PO-Revision-Date: 2026-12-11 03:18+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -36,7 +36,7 @@ msgstr "Наберите как минимум 2 000 комбо на любой 
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
-"Сделайте идеальное полное комбо (PFC) на любой сложности <i>Chatmonchy - "
+"Наберите идеальное полное комбо (PFC) на любой сложности <i>Chatmonchy - "
 "Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
@@ -48,7 +48,6 @@ msgid ""
 msgstr ""
 "Поставьте рекорд на любой сложности каждой карты из набора "
 "\"Video Game Pack vol. 1\".\n"
-"\n"
 "<solution-note advice>Разрешены все моды, включая NF.</solution-note>"
 
 #. Rhythm Game Pack vol.1
