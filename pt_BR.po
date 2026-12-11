@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 23:33+0000\n"
+"PO-Revision-Date: 2026-12-12 00:01+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -2067,227 +2067,238 @@ msgstr "pesquisar"
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Pesquisar"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr ""
+msgstr "Pesquisar distintivos"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "Pesquisar um usuário..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr ""
+msgstr "Pesquisar suas medalhas..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "Enviando relatório de erro"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "Enviando feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
+"Enviar este relatório incluirá informações sobre seu navegador, sistema "
+"operacional e dispositivo."
 
 #: templates/page.php:98
 msgid "settings"
-msgstr ""
+msgstr "configurações"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
-msgstr ""
+msgstr "Configurações"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Mostrar tudo"
 
 #: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
-msgstr ""
+msgstr "Programa experimental"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Mostre aquele de que você mais se orgulha"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "Mostrar rastro"
 
 #: templates/page.php:41
 msgid "Skip to content"
-msgstr ""
+msgstr "Ir para o conteúdo"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
-msgstr ""
+msgstr "Vá mais devagar! Você está sendo limitado por taxa."
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
-msgstr ""
+msgstr "Solução"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Nota de solução"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
 msgstr ""
+"Desculpe, é necessário ter o JavaScript ativado para visualizar esta página!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "ordenar por <0>{sortName}</0>"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "Código-fonte"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Diferenças estáveis"
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Equipe"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "precisão padrão desviada"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "nível desviado do padrão"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "pp desviada padrão"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Desvio padrão"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Iniciado <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
-msgstr ""
+msgstr "Enviar"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
-msgstr ""
+msgstr "Enviar uma versão"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Enviado por <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "Enviando"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "assinantes"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Assinantes"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Sugestão / Feedback"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "sugestão / bugs"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Erro do sistema"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Alvo"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Texto"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Obrigado pelo seu feedback!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Obrigado por relatar! Analisaremos isso em breve!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "Obrigado! Analisaremos isso em breve."
 
 #: views/home_saros.php:123
 msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Tudo bem também! Se você encontrar algum bug, pode usar o botão de relatório "
+"de bugs na barra de navegação para nos avisar ou relatá-los em nosso GitHub "
+"<0>here</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"o melhor lugar para encontrar rankings alternativos de osu! para medalhas, "
+"mapas ranqueados e muito mais!"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "As seguintes informações são enviadas:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "O software de código aberto com o qual o Osekai é desenvolvido"
 
 #: views/contact.php:5
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"A maneira mais rápida é entrar no <0>Osekai Discord server</0> ou entrar em "
+"contato diretamente comigo (Tanza) pelo Discord, no endereço @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
+"Houve um erro ao enviar seu relatório de bug. Tente novamente mais tarde."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr ""
+msgstr "Este beatmap foi enviado {submittedAgo}. Talvez ele não funcione mais!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Isso não pode ser desfeito!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "Este cliente não pode ser aberto sem se conectar a um servidor privado."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
