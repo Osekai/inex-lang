@@ -798,11 +798,11 @@ msgstr "Готово"
 #: frontend/src/js/views/archive/ArchiveUI.js:79
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Преузми"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:74
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Преузми са Osekai сервера"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
