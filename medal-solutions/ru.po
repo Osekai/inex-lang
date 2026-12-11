@@ -118,8 +118,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"Поймайте 20 000 фруктов. Ваш профиль в osu! покажет, сколько фруктов у вас "
-"на данный момент."
+"Поймайте 20 000 фруктов.\n"
+"<solution-note> Ваш профиль в osu! покажет, сколько фруктов у вас на данный "
+"момент.</solution-note>"
 
 #. Video Game Pack vol.3
 #, fuzzy
