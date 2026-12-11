@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 16:04+0000\n"
+"PO-Revision-Date: 2026-12-11 16:35+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -175,21 +175,23 @@ msgstr "{replyCount, plural, one {# 則回覆} other {# 則回覆}}"
 #: frontend/src/js/views/archive/ArchiveUI.js:210
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr ""
+msgstr "{restCount, plural, one {顯示另外 # 項} other {顯示另外 # 項}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{stdevHours, plural, one {# 小時} other {# 小時}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:424
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# 位訂閱者} other {# 位訂閱者}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:323
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# 位使用者 (+{earnedCount})} other {# 位使用者 "
+"(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:245
@@ -763,7 +765,7 @@ msgstr "正在刪除"
 
 #: views/archive.php:204
 msgid "Description"
-msgstr "描述"
+msgstr "說明"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
