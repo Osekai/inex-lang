@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 22:20+0000\n"
+"PO-Revision-Date: 2026-12-11 22:32+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -2322,7 +2322,7 @@ msgstr "Tuntematon Käyttäjä"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
-msgstr ""
+msgstr "Poista linkki"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2342,15 +2342,15 @@ msgstr ""
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "Käyttäjä on jo olemassa"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr "Käyttäjä ID"
+msgstr "Käyttäjä-ID"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Käyttäjää ei löydy"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
@@ -2358,7 +2358,7 @@ msgstr "Käyttäjänimi"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Käyttäjänimi tai ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
@@ -2379,7 +2379,7 @@ msgstr "sijoitukset merkkien pohjalta"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "sijoitukset mitalien pohjalta!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
