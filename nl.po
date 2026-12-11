@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 08:54+0000\n"
-"Last-Translator: Natan <natan.denhartog@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 10:34+0000\n"
+"Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
 "Language: nl\n"
@@ -1976,7 +1976,7 @@ msgstr "Verwijderen"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr "Gerenderd in {time} / Applicatierevisie {revision}"
+msgstr "Weergegeven in {time} / Applicatierevisie {revision}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
@@ -1984,15 +1984,15 @@ msgstr "Replays"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
-msgstr ""
+msgstr "replays bekeken"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr "Reacties"
+msgstr "Antwoorden"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr "Reageer"
+msgstr "Antwoord"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
@@ -2009,27 +2009,27 @@ msgstr "Rapporteer {songTitle}"
 
 #: templates/page.php:139
 msgid "report a bug"
-msgstr "een fout melden"
+msgstr "een fout rapporteren"
 
 #: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
 msgid "Report a bug"
-msgstr "Een fout melden"
+msgstr "Een fout rapporteren"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "Rapporteer een bug met {readableType}"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr "Fouten melden"
+msgstr "Fouten rapporteren"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
-msgstr ""
+msgstr "Heeft Server Nodig"
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "Opnieuw"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
@@ -2047,15 +2047,15 @@ msgstr "Aanpassingen worden opgeslagen!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Screenshot {screenshotNumber}"
 
 #: views/home_saros.php:41
 msgid "scroll!"
-msgstr ""
+msgstr "scroll!"
 
 #: views/archive.php:70 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "zoeken"
 
 #: views/rankings.php:77
 msgid "Search"
@@ -2071,19 +2071,19 @@ msgstr "Zoek naar een gebruiker..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr ""
+msgstr "Zoeken naar jouw medailles..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "Stuur"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "Bugrapportage aan het sturen"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "Feedback aan het sturen"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
@@ -2111,15 +2111,15 @@ msgstr "Experimenteel"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Laat diegene zien waar je het meest trots op bent"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "Laat trace zien"
 
 #: templates/page.php:41
 msgid "Skip to content"
-msgstr ""
+msgstr "Sla over naar content"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
@@ -2131,7 +2131,7 @@ msgstr "Oplossing"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Oplossingsnotitie"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
@@ -2151,7 +2151,7 @@ msgstr "Verschillen met Stable"
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Personeel"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
