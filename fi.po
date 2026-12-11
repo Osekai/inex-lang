@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 18:36+0000\n"
+"PO-Revision-Date: 2026-12-11 20:50+0000\n"
 "Last-Translator: Tactic <professionalfragger69@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1536,7 +1536,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
-msgstr ""
+msgstr "Normaali"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
@@ -1937,15 +1937,15 @@ msgstr "Vastaa"
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
-msgstr ""
+msgstr "Ilmianna"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "Ilmianna käyttäjän {reportedUsername} kommentti"
 
 #: frontend/src/js/views/medals/MedalsUI.js:153
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "Ilmianna {songTitle}"
 
 #: templates/page.php:139
 msgid "report a bug"
@@ -1969,7 +1969,7 @@ msgstr ""
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
-msgstr ""
+msgstr "Yritä uudelleen"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:77
 #: frontend/src/js/views/profiles/Bio.js:80
@@ -1979,15 +1979,15 @@ msgstr "Tallenna"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "Bannerisi on tallennettu!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr ""
+msgstr "Tallennetaa muutoksia!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Kuvakaappaus {screenshotNumber}"
 
 #: views/home_saros.php:41
 msgid "scroll!"
@@ -1995,11 +1995,11 @@ msgstr ""
 
 #: views/archive.php:70 views/medals.php:32
 msgid "search"
-msgstr ""
+msgstr "haku"
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Haku"
 
 #: views/badges.php:37
 msgid "Search Badges"
@@ -2015,7 +2015,7 @@ msgstr ""
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "Lähetä"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
