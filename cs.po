@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 16:53+0000\n"
+"PO-Revision-Date: 2026-12-11 17:06+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -87,7 +87,7 @@ msgstr "získáno {got}/{total}"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# hodina} few {# hodiny} other {# hodin}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
@@ -307,13 +307,13 @@ msgstr "<0/> okomentoval/a tvůj profil"
 
 #: frontend/src/js/ui/notifications.js:59
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> odpověděl na komentář"
 
 #: frontend/src/js/ui/notifications.js:54
 #: frontend/src/js/ui/notifications.js:57
 #: frontend/src/js/ui/notifications.js:71
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> odpověděl na tvůj komentář"
 
 #: frontend/src/js/views/profiles.js:475
 msgid "<0>{percentage}%</0> of users"
@@ -657,7 +657,7 @@ msgstr "Kontroluji tvá nejhorší skóre..."
 
 #: views/home.php:67
 msgid "Classic/Eclipse Apps"
-msgstr ""
+msgstr "Klasické/Eclipse aplikace"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
@@ -761,16 +761,16 @@ msgstr "Rank v zemi"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Vytvořit banner"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Vytvořit banner"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "Kritický"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
@@ -790,7 +790,7 @@ msgstr "Datum zveřejnění"
 
 #: frontend/src/js/views/rankings.js:310
 msgid "Default"
-msgstr ""
+msgstr "Výchozí"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/elements/comments-section.js:245
