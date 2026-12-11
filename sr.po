@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 20:53+0000\n"
+"PO-Revision-Date: 2026-12-11 20:55+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -746,15 +746,15 @@ msgstr "Обриши"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Обриши циљ"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Обриши овај банер?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Обриши овај циљ?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
@@ -763,11 +763,11 @@ msgstr ""
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Брисање"
 
 #: views/archive.php:204
 msgid "Description"
-msgstr ""
+msgstr "Опис"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
@@ -789,11 +789,11 @@ msgstr ""
 
 #: views/home_saros.php:206
 msgid "Donators"
-msgstr ""
+msgstr "Донатори"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Готово"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:79
 #: frontend/src/js/views/archive/ArchiveUI.js:97
