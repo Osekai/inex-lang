@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 22:13+0000\n"
+"PO-Revision-Date: 2026-12-11 22:20+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/sr/>\n"
@@ -917,7 +917,7 @@ msgstr ""
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Прећи било коју мапу која је дугачка 7+ минута."
 
 #. Feel The Burn
 msgctxt "medal 133"
@@ -945,7 +945,7 @@ msgstr ""
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
-msgstr ""
+msgstr "Прећи било коју мапу, користећи само модове испод."
 
 #. To The Core
 msgctxt "medal 137"
@@ -962,7 +962,7 @@ msgstr ""
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Прећи било коју мапу, користећи модове испод."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -998,7 +998,7 @@ msgstr ""
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Прећи било коју мапу, користећи модове испод."
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -2278,7 +2278,7 @@ msgstr ""
 #. Anabasis
 msgctxt "medal 324"
 msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
-msgstr "Пређи <i>Kikuo - Sight, Noise, Life and the Earth</i>."
+msgstr "Прећи <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 
 #. Project Loved: Summer 2023
 msgctxt "medal 325"
