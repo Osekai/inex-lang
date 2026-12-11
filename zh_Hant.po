@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 18:36+0000\n"
+"PO-Revision-Date: 2026-12-11 13:06+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -1980,7 +1980,7 @@ msgstr "顯示全部"
 
 #: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
-msgstr "顯示實驗性功能"
+msgstr "顯示實驗性語言"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
