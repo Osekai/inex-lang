@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:40+0000\n"
+"PO-Revision-Date: 2026-12-11 21:41+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -2305,11 +2305,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Tento uživatel zatím nemá žádné cíle."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Tento uživatel si zatím nic nepřidal na časovou osu."
 
 #: views/profiles.php:151
 msgid "Timeline"
