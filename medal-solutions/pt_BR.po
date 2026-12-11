@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 19:04+0000\n"
+"PO-Revision-Date: 2026-12-11 19:12+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -2055,6 +2055,8 @@ msgid ""
 "Pass <i>The Flashbulb - DIDJ PVC [EX III]</i> with 80%+ accuracy, using the "
 "mods below."
 msgstr ""
+"Passe <i>The Flashbulb - DIDJ PVC [EX III]</i> com 80%+ de precisão, usando "
+"os mods abaixo."
 
 #. AHAHAHAHA
 msgctxt "medal 224"
@@ -3563,6 +3565,9 @@ msgid ""
 "Pass any map with 15 or more mods enabled.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
+"Passe qualquer mapa com 15 ou mais mods ativados (?????)\n"
+"<solution-note advice> mods de redução de dificuldade são permitidos"
+".</solution-note>"
 
 #. Project Loved: Best of 2024
 #, fuzzy
