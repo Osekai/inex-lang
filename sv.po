@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 20:50+0000\n"
+"PO-Revision-Date: 2026-12-11 23:06+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1705,7 +1705,7 @@ msgstr ""
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX är nästa generation av Osekai. Lär dig mer"
 
 #: views/home_saros.php:6 views/home_saros.php:51
 msgid ""
