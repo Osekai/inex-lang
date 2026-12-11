@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 15:37+0000\n"
+"PO-Revision-Date: 2026-12-11 15:41+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -153,6 +153,8 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {未獲得任何成就，期間共有 # 批新成就推出} other "
+"{未獲得任何成就，期間共有 # 批新成就推出}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
