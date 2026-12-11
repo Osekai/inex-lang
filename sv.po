@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:23+0000\n"
-"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
+"PO-Revision-Date: 2026-12-11 20:50+0000\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -1685,10 +1685,13 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai kan ändast hålla reda på datan av ett vist antal användare på samma "
+"gång utan att bearbetnings tiderna blir allt för höga. På grund av detta kan "
+"vi inte alltid visa alla användare som har en medalj."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Osekai Bidrag"
 
 #: views/home.php:139
 msgid ""
@@ -1696,6 +1699,9 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai har varit i konstant utveckling sedan 2019 och många otroliga "
+"personer har arbetat med det över åren! Vi har försökt dokumenterat alla som "
+"har hjälpt till här."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1753,7 +1759,7 @@ msgstr "Våran Framtid & Hur Du Hjälper!"
 
 #: views/home_saros.php:112
 msgid "Our Past"
-msgstr ""
+msgstr "Vår Historia"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
