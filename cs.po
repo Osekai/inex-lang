@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 17:06+0000\n"
+"PO-Revision-Date: 2026-12-11 21:35+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -802,40 +802,40 @@ msgstr "Výchozí"
 #: frontend/src/js/views/profiles/Timeline.js:301
 #: frontend/src/js/views/profiles/Timeline.js:439
 msgid "Delete"
-msgstr ""
+msgstr "Vymazat"
 
 #: frontend/src/js/views/profiles/Goals.js:230
 msgid "Delete goal"
-msgstr ""
+msgstr "Vymazat cíl"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "Vymazat tento banner?"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
-msgstr ""
+msgstr "Vymazat tento cíl?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Vymazat tento časový bod?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr ""
+msgstr "Mažu"
 
 #: views/archive.php:204
 msgid "Description"
-msgstr ""
+msgstr "Popisek"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Zrušit"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Chceš zrušit své změny?"
 
 #: views/home_saros.php:122
 msgid "Don't know how to develop?"
@@ -860,15 +860,15 @@ msgstr "Splněno"
 #: frontend/src/js/views/archive/ArchiveUI.js:79
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Stáhnout"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:74
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Stáhnout z Osekai serverů"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:28
 msgid "Download link"
-msgstr ""
+msgstr "Odkaz na stažení"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
@@ -876,11 +876,11 @@ msgstr "stažení"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
-msgstr ""
+msgstr "Přetáhni sem obrázek"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr ""
+msgstr "Pusť aby se nahrál?"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -888,15 +888,15 @@ msgstr "Upravit"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Změnit bod na časové ose"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Vyskytla se chyba při odesílání reportu"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Získány všechny medaile!"
 
 #: views/home_saros.php:105
 msgid ""
@@ -908,7 +908,7 @@ msgstr ""
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Prozkoumej INEX"
 
 #: views/home_saros.php:75 views/home.php:44
 msgid ""
@@ -920,15 +920,15 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Prozkoumej osu! žebříčky"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Prozkoumej náš archiv se staršími osu! verzemi, od roku 2007 do dnes!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
-msgstr ""
+msgstr "Prozkoumej Snapshoty"
 
 #: views/home_saros.php:65 views/home.php:36
 msgid ""
@@ -940,11 +940,11 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "Prozkoumej osu! badge"
 
 #: views/home.php:37
 msgid "Explore the Medals"
-msgstr ""
+msgstr "Prozkoumej medaile"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
 msgid "Extra Info"
@@ -952,7 +952,7 @@ msgstr "Extra Informace"
 
 #: frontend/src/js/views/profiles.js:608
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Oblíbená medaile"
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
@@ -964,7 +964,7 @@ msgstr "Odesláno!"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "Nejmenší počet hráčů jako první"
 
 #: views/medals.php:38
 msgid "Filter"
@@ -986,7 +986,7 @@ msgstr "Najít profil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "Hledáme pro tebe nejlepší shodu..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
