@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 21:36+0000\n"
+"PO-Revision-Date: 2026-12-11 02:05+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -278,7 +278,7 @@ msgid ""
 msgstr ""
 "{versionCount, plural, one {archivována <0>#</0> osu! verze z roku "
 "{oldestYear} do současnosti} few {archivovány <0>#</0> osu! verze z roku "
-"{oldestYear} do současnosti} other {archivovány <0>#</0> osu! verzí z roku "
+"{oldestYear} do současnosti} other {archivováno <0>#</0> osu! verzí z roku "
 "{oldestYear} do současnosti}}"
 
 #: views/profiles.php:57
@@ -480,7 +480,7 @@ msgstr "neznámý archivátor"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr "archivátoři"
+msgstr "archivátorů"
 
 #: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
@@ -526,7 +526,7 @@ msgstr "Zpět na bannery"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr "badges"
+msgstr "badge"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
@@ -870,7 +870,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "stažení"
 
 #: frontend/src/js/elements/image-drag-area.js:157
 msgid "Drag image here"
@@ -980,7 +980,7 @@ msgstr ""
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Najít profil"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
@@ -1072,7 +1072,7 @@ msgstr ""
 
 #: views/archive.php:123
 msgid "Got an old osu! version?"
-msgstr ""
+msgstr "Máš osu! ve starší verzi?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
@@ -1111,6 +1111,8 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
+"Pomoz nám udržovat historii živou. Pokud máš verzi, kterou zde ještě nemáme, "
+"pošli nám ji!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
@@ -1131,7 +1133,7 @@ msgstr ""
 
 #: views/404.php:44
 msgid "home"
-msgstr ""
+msgstr "domovská stránka"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
@@ -1227,7 +1229,7 @@ msgstr "Naposledy zpracováno <0/>"
 
 #: views/profiles_home.php:74
 msgid "Leaderboard"
-msgstr ""
+msgstr "Žebříček"
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
@@ -1256,7 +1258,7 @@ msgstr ""
 
 #: views/404.php:21
 msgid "let's get you back on track."
-msgstr ""
+msgstr "pojďme tě dostat zpátky na správnou cestu."
 
 #: views/404.php:27
 msgid ""
@@ -1269,6 +1271,8 @@ msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr ""
+"Nebudeme z toho dělat velkou věc. Podívej se na naše ostatní stránky, jestli "
+"se ti něco zalíbí, nebo jestli to je zrovna to, co hledáš."
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
@@ -1429,7 +1433,7 @@ msgstr "Seznam držitelů medaile"
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "medaile"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1493,7 +1497,7 @@ msgstr "Podle nejběžnějších"
 
 #: views/archive.php:132
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Nejvíce stahováno"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
@@ -1501,7 +1505,7 @@ msgstr ""
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Nejzobrazovanější"
 
 #: views/home_saros.php:113
 msgid ""
@@ -1624,7 +1628,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "nejstarší verze"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1645,7 +1649,7 @@ msgstr ""
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Ajaj! Vypadá to, že jsi nějak zabloudil!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
@@ -1653,7 +1657,7 @@ msgstr ""
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "ajaj, špatné místo!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
@@ -1764,7 +1768,7 @@ msgstr ""
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Výkon"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
@@ -1864,7 +1868,7 @@ msgstr "Odkaz na profil"
 
 #: views/404.php:48
 msgid "profiles"
-msgstr ""
+msgstr "profily"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
@@ -1885,7 +1889,7 @@ msgstr ""
 
 #: views/404.php:47
 msgid "rankings"
-msgstr ""
+msgstr "žebříčky"
 
 #: views/rankings.php:60
 msgid "Rankings"
@@ -1934,11 +1938,11 @@ msgstr "Dosáhnout levelu <0>{value}</0>"
 
 #: views/archive.php:139
 msgid "Recently Added"
-msgstr ""
+msgstr "Nově přidáno"
 
 #: views/profiles_home.php:65
 msgid "Recently Viewed"
-msgstr ""
+msgstr "Nedávno zobrazené"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
@@ -2054,7 +2058,7 @@ msgstr "Vyhledat Badges"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr ""
+msgstr "Vyhledat uživatele..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
@@ -2165,11 +2169,11 @@ msgstr "Zahájeno <0>{time}</0>"
 #: frontend/src/js/layout/bug-reporter.js:236
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
-msgstr ""
+msgstr "Nahrát"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
-msgstr ""
+msgstr "Nahrát verzi"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
@@ -2366,7 +2370,7 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Neznámý uživatel"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
@@ -2459,7 +2463,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "verzí archivováno"
 
 #: views/archive.php:229 views/medals.php:184
 msgid "Video"
@@ -2589,7 +2593,7 @@ msgstr "Vítejte na"
 
 #: views/archive.php:112
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Vítej na <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
@@ -2729,7 +2733,7 @@ msgstr "Tvůj profil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Tvůj profil"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
