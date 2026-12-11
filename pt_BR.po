@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:20+0000\n"
+"PO-Revision-Date: 2026-12-11 21:35+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1357,15 +1357,15 @@ msgstr "Faça login para usar o filtro"
 
 #: views/medals.php:44
 msgid "Log in to use this feature"
-msgstr ""
+msgstr "Fça login para usar este recurso"
 
 #: views/profiles_home.php:41
 msgid "Log in to view & edit your profile"
-msgstr ""
+msgstr "Faça login para visualizar e editar seu perfil"
 
 #: templates/page.php:190
 msgid "Log in with osu!"
-msgstr ""
+msgstr "Faça login com osu!"
 
 #: templates/page.php:187
 msgid "Log Out"
