@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 16:44+0000\n"
+"PO-Revision-Date: 2026-12-11 16:51+0000\n"
 "Last-Translator: trace <blazinklegenda@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -239,7 +239,7 @@ msgid ""
 "fruits you have caught so far.</solution-note>"
 msgstr ""
 "Поймайте 200 000 фруктов.\n"
-" <solution-note>Ваш профиль в osu! покажет, сколько фруктов у вас на данный "
+"<solution-note>Ваш профиль в osu! покажет, сколько фруктов у вас на данный "
 "момент.</solution-note>"
 
 #. Catch 2,000,000 fruits
