@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 22:13+0000\n"
+"PO-Revision-Date: 2026-12-11 22:20+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
 "Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/de/>\n"
@@ -43,7 +43,7 @@ msgstr ""
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
 msgstr ""
-"Erziele eine perfekte vollständige Combo (PFC) auf einem beliebigen "
+"Erziele eine perfekte vollständige Combo auf einem beliebigen "
 "Schwierigkeitsgrad von <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
@@ -440,8 +440,8 @@ msgstr ""
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
 msgstr ""
-"Erziele eine perfekte vollständige Combo (PFC) auf einer beliebigen Beatmap "
-"mit unter 85% Genauigkeit."
+"Erziele eine perfekte vollständige Combo auf einer beliebigen Beatmap mit "
+"unter 85% Genauigkeit."
 
 #. Jackpot
 msgctxt "medal 41"
