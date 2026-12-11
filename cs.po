@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 16:44+0000\n"
+"PO-Revision-Date: 2026-12-11 16:51+0000\n"
 "Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -846,6 +846,8 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Neboj se, pomůžeme ti. Vrať se na nějakou z populárních sekcí kliknutím na "
+"tlačítka níže."
 
 #: views/home_saros.php:206
 msgid "Donators"
@@ -853,7 +855,7 @@ msgstr "Dárci"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Splněno"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:79
 #: frontend/src/js/views/archive/ArchiveUI.js:97
@@ -2475,7 +2477,7 @@ msgstr ""
 
 #: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Zobrazit na osu!"
 
 #: views/home_saros.php:187
 msgid "View on Weblate"
