@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 19:12+0000\n"
+"PO-Revision-Date: 2026-12-11 19:55+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -2804,6 +2804,8 @@ msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod below."
 msgstr ""
+"Passe o mapset de val0108 no <i>Lily - Scarlet Rose</i> com 92%+ de "
+"precisão, usando o mod abaixo."
 
 #. Not Again
 msgctxt "medal 279"
@@ -3091,6 +3093,8 @@ msgid ""
 "Pass all of the osu! World Cup Grand Finals custom tiebreaker maps from 2020 "
 "to 2022."
 msgstr ""
+"Passe todos os mapas de desempate personalizados das finais da OWC de 2020 "
+"até de 2022."
 
 #. USAO Pack
 msgctxt "medal 308"
@@ -3456,6 +3460,8 @@ msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using any of the lazer "
 "mods below."
 msgstr ""
+"Passe qualquer mapa ranqueado, qualificado, loved, ou aprovado usando "
+"qualquer um dos mods lazer abaixo."
 
 #. Game Night
 msgctxt "medal 340"
