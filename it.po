@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 07:54+0000\n"
+"PO-Revision-Date: 2026-12-11 09:40+0000\n"
 "Last-Translator: Gaia Tripodo <tevodwastaken@gmail.com>\n"
 "Language-Team: Italian <http://weblate.untone.uk/projects/osekai-inex/web/it/"
 ">\n"
@@ -1326,7 +1326,7 @@ msgstr "Accedi (?)"
 
 #: frontend/src/js/views/rankings.js:260
 msgid "Log In"
-msgstr ""
+msgstr "Accedi"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
 msgid "Log in to get medal recommendations!"
