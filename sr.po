@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:20+0000\n"
+"PO-Revision-Date: 2026-12-11 21:35+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -1802,15 +1802,15 @@ msgstr "Најређа Медаља"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr ""
+msgstr "Најређе Медаље"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Реткост"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
-msgstr ""
+msgstr "Сиров линк"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
@@ -1867,24 +1867,24 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
 msgid "Replays"
-msgstr ""
+msgstr "Снимци"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:365
 msgid "replays watched"
-msgstr ""
+msgstr "одгледани снимци"
 
 #: frontend/src/js/elements/comments-section.js:398
 msgid "Replies"
-msgstr ""
+msgstr "Одговори"
 
 #: frontend/src/js/elements/comments-section.js:177
 msgid "Reply"
-msgstr ""
+msgstr "Одговор"
 
 #: frontend/src/js/elements/comments-section.js:191
 #: frontend/src/js/views/medals/MedalsUI.js:149
 msgid "Report"
-msgstr ""
+msgstr "Пријава"
 
 #: frontend/src/js/elements/comments-section.js:196
 msgid "Report {reportedUsername}'s comment"
@@ -1908,7 +1908,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Пријави Багове"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
@@ -1922,11 +1922,11 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:80
 #: frontend/src/js/views/profiles/Timeline.js:395
 msgid "Save"
-msgstr ""
+msgstr "Сачувај"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:347
 msgid "Saved your banner!"
-msgstr ""
+msgstr "Сачувај твој банер!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
@@ -1958,11 +1958,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr ""
+msgstr "Претражи твоје медаље..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
-msgstr ""
+msgstr "Пошаљи"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
@@ -1980,19 +1980,19 @@ msgstr ""
 
 #: templates/page.php:98
 msgid "settings"
-msgstr ""
+msgstr "подешавања"
 
 #: templates/page.php:29 templates/page.php:149
 msgid "Settings"
-msgstr ""
+msgstr "Подешавања"
 
 #: frontend/src/js/views/medals.js:203
 msgid "Show All"
-msgstr ""
+msgstr "Прикажи Све"
 
 #: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
-msgstr ""
+msgstr "Прикажи експериментално"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
@@ -2059,7 +2059,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Започето <0>{time}</0>"
 
 #: frontend/src/js/layout/bug-reporter.js:119
 #: frontend/src/js/layout/bug-reporter.js:236
@@ -2081,11 +2081,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "претплатници"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Претплатници"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
@@ -2101,11 +2101,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Мета"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
-msgstr ""
+msgstr "Текст"
 
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
@@ -2149,7 +2149,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Тема"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
@@ -2182,19 +2182,19 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr ""
+msgstr "Ово је тешко..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Овај играч није рангован овде"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Овај корисник не постоји"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Овај корисник нема никакве циљеве за сада."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
@@ -2206,35 +2206,35 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Данас"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Укупно"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "укупна прецизност"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "укупни ниво"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "укупни pp"
 
 #: views/home_saros.php:152
 msgid "Translators"
-msgstr ""
+msgstr "Преводиоци"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Напиши овде..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
@@ -2249,7 +2249,7 @@ msgstr ""
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Непознато"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
@@ -2277,27 +2277,27 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Корисник"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "Корисник {userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "Корисник већ постоји"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "Кориснички ИД"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Корисник није пронађен"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Име"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
@@ -2313,6 +2313,7 @@ msgid "Users"
 msgstr "Корисници"
 
 #: views/rankings.php:29
+#, fuzzy
 msgid "users ranked by accuracy - total and standard deviated!"
 msgstr "корисници рангирани по прецизности - total и standard девиирани!"
 
@@ -2337,13 +2338,12 @@ msgid "users ranked by pp - total and standard deviated!"
 msgstr "корисници рангирани по pp - total и standard девиирани!"
 
 #: views/rankings.php:34
-#, fuzzy
 msgid "users ranked by replays watched"
-msgstr "корисници рангирани по гледаним replays"
+msgstr "корисници рангирани по гледаним снимцима"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr "корисници рангирани по subscribers"
+msgstr "корисници рангирани по претплатницима"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
@@ -2405,7 +2405,8 @@ msgid ""
 "need more information or have updates for this issue!"
 msgstr ""
 "Ми ћемо да се јавимо преко Discord, email, или уз помоћ других средстава ако "
-"нам буде било потребно још информација, или ако имамо новоси за овај проблем!"
+"нам буде било потребно још информација, или ако имамо новости за овај "
+"проблем!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
@@ -2413,7 +2414,7 @@ msgid ""
 "need more information or have updates for this!"
 msgstr ""
 "Ми ћемо да се јавимо преко Discord, email, или уз помоћ других средстава ако "
-"нам буде било потребно још информација, или ако имамо новоси за ово!"
+"нам буде било потребно још информација, или ако имамо новости за ово!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
