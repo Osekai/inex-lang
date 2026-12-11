@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 08:00+0000\n"
+"PO-Revision-Date: 2026-12-11 08:01+0000\n"
 "Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2586,11 +2586,11 @@ msgstr ""
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "deluješ izgubljeno!"
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
-msgstr "Ti si #{position} u redu"
+msgstr "Ti si #{position} u redu."
 
 #: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
