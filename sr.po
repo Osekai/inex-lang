@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 20:56+0000\n"
+"PO-Revision-Date: 2026-12-11 20:57+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -842,11 +842,11 @@ msgstr ""
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
-msgstr "arhiviranje osu! verzija od 2007 sve do sad"
+msgstr "Истражи и преузми"
 
 #: views/home.php:31
 msgid "Explore INEX"
-msgstr ""
+msgstr "Истражи INEX"
 
 #: views/home_saros.php:75 views/home.php:44
 msgid ""
