@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 22:32+0000\n"
+"PO-Revision-Date: 2026-12-11 22:43+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1640,11 +1640,11 @@ msgstr "versão mais antiga"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
-msgstr ""
+msgstr "em {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "em {title} no Archive"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
