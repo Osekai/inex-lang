@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 08:35+0000\n"
-"Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 19:55+0000\n"
+"Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
 "Language: sr\n"
@@ -19,57 +19,56 @@ msgstr ""
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr "(tekst licence nije pronađen)"
+msgstr "(текст лиценце није пронађен)"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr "(na dan izlaska!)"
+msgstr "(на дан изласка!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr "{badgeCount, plural, one {# bedž} other {# bedževi}}"
+msgstr "{badgeCount, plural, one {# беџ} other {# беџеви}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
-msgstr "{bannerName} će nestati, i svi njegovi linkovi će prestati sa radom."
+msgstr "{bannerName} ће нестати, и сви његови линкови ће престати са радом."
 
 #: views/badges.php:20
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr "{count, plural, one {# igrač} other {# igrači}}: {users}"
+msgstr "{count, plural, one {# играч} other {# играчи}}: {users}"
 
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
-"{count, plural, one {Zarađen <0>#</0> Bedž} other {Zarađeno <0>#</0> "
-"Bedževi}}"
+"{count, plural, one {Зарађен <0>#</0> Беџ} other {Зарађена <0>#</0> Беџа}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
-"{count, plural, one {Dobij <0>#</0> Ocenu SS} other {Dobij <0>#</0> Ocene "
+"{count, plural, one {Добиј <0>#</0> Оцену SS} other {Добиј <0>#</0> Оцене "
 "SS}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
-"{days, plural, one {(# dan nakon izlaska)} other {(# dani nakon izlaska)}}"
+"{days, plural, one {(# дан након изласка)} other {(# дана након изласка)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr "{days, plural, one {# dan} other {# dani}}"
+msgstr "{days, plural, one {# дан} other {# дана}}"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr "{downloads, plural, one {# preuzimanje} other {# preuzimanja}}"
+msgstr "{downloads, plural, one {# преузимање} other {# преузимања}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: frontend/src/js/utils/timeago.js:166
 msgid "{duration} ago"
-msgstr "pre {duration}"
+msgstr "пре {duration}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
@@ -77,25 +76,25 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr "{got}/{total} osvojeno"
+msgstr "{got}/{total} освојено"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr "{hours, plural, one {# sat} other {# sati}}"
+msgstr "{hours, plural, one {# сат} other {# сати}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr "{lovedCount, plural, one {# loved mapa} other {# loved mape}}"
+msgstr "{lovedCount, plural, one {# loved мапа} other {# loved мапе}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr "{mapsCount, plural, one {# mapa} other {# mape}}"
+msgstr "{mapsCount, plural, one {# мапа} other {# мапе}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr "{medalCount, plural, one {# medalja} other {# medalje}}"
+msgstr "{medalCount, plural, one {# медаља} other {# медаље}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
@@ -245,11 +244,11 @@ msgstr "#<0/> Svetski"
 
 #: php/Data/Profiles/Goals.php:70
 msgid "% Medals"
-msgstr "% Medalje"
+msgstr "% Медаља"
 
 #: views/profiles.php:192
 msgid "<0/> Achieved"
-msgstr "<0/> Osvojeno"
+msgstr "<0/> Освојено"
 
 #: frontend/src/js/ui/notifications.js:49
 msgid "<0/> commented on a medal"
