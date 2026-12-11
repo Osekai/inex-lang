@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 18:28+0000\n"
+"PO-Revision-Date: 2026-12-11 18:29+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2776,27 +2776,27 @@ msgstr "Jouw beschrijving mag maar maximaal {maxLength} karakters zijn"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Jouw medailledatum wacht..."
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr ""
+msgstr "Jouw profiel"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Jouw Profiel"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Jouw profiel op osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Jouw Profielfoto"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "Z naar A"
 
 #~ msgid "Jump to a screenshot"
 #~ msgstr "Spring naar een screenshot"
