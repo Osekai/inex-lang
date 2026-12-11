@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 19:56+0000\n"
+"PO-Revision-Date: 2026-12-11 19:57+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -2844,6 +2844,8 @@ msgid ""
 "Pass <i>LeaF - MEPHISTO [Extra]</i>, using the mod below.\n"
 "<solution-note>You can do this in any mode.</solution-note>"
 msgstr ""
+"Passe <i>LeaF - MEPHISO [Extra]</i>, usando os mods abaixo.\n"
+"<solution-note> Vc pode fazer em qualquer modo</solution-note>"
 
 #. When You See It
 msgctxt "medal 287"
