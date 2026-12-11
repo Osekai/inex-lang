@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 18:26+0000\n"
+"PO-Revision-Date: 2026-12-11 18:28+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2756,23 +2756,23 @@ msgstr "het lijkt alsof je de weg kwijt bent!"
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Je bent #{position} in de wachtrij."
 
 #: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Je bent nog niet in de wachtrij."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Jouw{goalValue}{typeName} doel zal voor altijd weg zijn."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Jouw account is op dit moment niet toegestaan om deze actie te doen."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Jouw beschrijving mag maar maximaal {maxLength} karakters zijn"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
