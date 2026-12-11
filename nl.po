@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 18:12+0000\n"
+"PO-Revision-Date: 2026-12-11 18:15+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2550,24 +2550,33 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"We volgen alleen rond de 80 duizend spelers, dus rangen na #{rankCutoff} "
+"zijn niet accuraat"
 
 #: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Wij verversen langzaam de osu! data van iedereen, prioriteit aan topspelers "
+"eerst. Dit laat zien wanneer jij volgende bent. Veranderingen kunnen een "
+"paar uur duren totdat ze zichtbaar zijn."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"We checken welke medailles jij hebt, en vinden welke de beste zijn om "
+"volgende keer voor te gaan"
 
 #: views/home.php:190
 msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Wij zijn altijd op zoek voor nieuwe bijdragers om ons mee te helpen met de "
+"site, en we zijn altijd aan het kijken voor nieuwe ideeën om toe te voegen!"
 
 #: views/home.php:26
 msgid ""
