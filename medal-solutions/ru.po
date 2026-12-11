@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 16:40+0000\n"
+"PO-Revision-Date: 2026-12-11 16:41+0000\n"
 "Last-Translator: trace <blazinklegenda@gmail.com>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -188,49 +188,37 @@ msgstr ""
 " <solution-note advice>Все моды, включая NF, разрешены.</solution-note>"
 
 #. Rhythm Game Pack vol.2
-#, fuzzy
-#| msgctxt "medal 19"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Rhythm "
-#| "Game Pack vol. 2\". You can use any mods including NF."
 msgctxt "medal 19"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
 "Pack vol. 2\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
-"Поставьте рекорд на любой сложности каждой карты в наборе карт \"Rhythm Game "
-"Pack vol. 2\". Все моды, включая NF, разрешены."
+"Поставьте рекорд на любой сложности каждой карты в наборе карт "
+"\"Rhythm Game Pack vol. 2\".\n"
+" <solution-note advice>Все моды, включая NF, разрешены.</solution-note>"
 
 #. 5,000 Plays
-#, fuzzy
-#| msgctxt "medal 20"
-#| msgid ""
-#| "Reach 5,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 20"
 msgid ""
 "Reach 5,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"Достигните 5,000 игр. Ваш профиль в osu! покажет, сколько игр у вас на "
-"данный момент."
+"Достигните 5 000 игр.\n"
+" <solution-note>Ваш профиль в osu! покажет, сколько игр у вас на данный "
+"момент.</solution-note>"
 
 #. 15,000 Plays
-#, fuzzy
-#| msgctxt "medal 21"
-#| msgid ""
-#| "Reach 15,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 21"
 msgid ""
 "Reach 15,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"Достигните 15,000 игр. Ваш профиль в osu! покажет, сколько игр у вас на "
-"данный момент."
+"Достигните 15 000 игр.\n"
+" <solution-note>Ваш профиль в osu! покажет, сколько игр у вас на данный "
+"момент.</solution-note>"
 
 #. 25,000 Plays
 #, fuzzy
