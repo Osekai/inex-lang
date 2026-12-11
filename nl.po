@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 11:19+0000\n"
+"PO-Revision-Date: 2026-12-11 18:12+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2241,6 +2241,9 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Dat is ook prima! Als je bugs tegenkomt, kan je de bugrapporteur in de "
+"navbar gebruiken om ons te laten weten erover, of rapporteer ze op onze "
+"Github <0>hier</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
@@ -2263,265 +2266,285 @@ msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"De snelste manier is om lid te worden van de <0>Osekai Discord server</0> of "
+"contacteer mij (Tanza) direct op Discord bij @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
-msgstr ""
+msgstr "Thema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
+"Er was een fout met het sturen van je bugrapportage. Probeer later opnieuw."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
+"Deze beatmap was ingediend {submittedAgo}. Het zal misschien niet meer "
+"werken!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Dit kan niet meer ongedaan worden!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
 msgstr ""
+"Deze cliënt kan niet geopend worden zonder het verbinden met een "
+"privé-server."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Deze cliënt werd oorspronkelijk automatisch geüpdatet. We hebben een "
+"_staging bestand toeggepast om dit te voorkomen."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Deze informatie is gestuurd om ons te helpen met het opsporen en het fixen "
+"van bugs. Daar hoort geen persoonlijke informatie bij."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
-msgstr ""
+msgstr "Dit is moeilijk..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Deze speler is hier niet gerangschikt"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr ""
+msgstr "Deze gebruiker bestaat niet"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Deze gebruiker heeft nog geen doelen ingesteld."
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Deze gebruiker heeft nog niks aan hun tijdlijn toegevoegd."
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Tijdlijn"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
-msgstr ""
+msgstr "Vandaag"
 
 #: frontend/src/js/views/profiles.js:264
 #: frontend/src/js/views/rankings/RankingsUtils.js:44
 msgid "Total"
-msgstr ""
+msgstr "Totaal"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "total accuracy"
-msgstr ""
+msgstr "totale nauwkeurigheid"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "total level"
-msgstr ""
+msgstr "totale level"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "total pp"
-msgstr ""
+msgstr "totale pp"
 
 #: views/home_saros.php:152
 msgid "Translators"
-msgstr ""
+msgstr "Vertalers"
 
 #: frontend/src/js/elements/advanced-text-field.js:24
 msgid "Type here..."
-msgstr ""
+msgstr "Typ hier..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "Uh oh, het lijkt alsof we een dood einde hebben gevonden!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "uh oh, het lijkt alsof je verdwaald bent!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Onbekend"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
-msgstr ""
+msgstr "Onbekende backend fout, alsjeblieft contacteer support"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "Onbekend land"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Onbekende Gebruiker"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
-msgstr ""
+msgstr "Ontkoppelen"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Ongerangschikt"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Upvotes"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr ""
+msgstr "Gebruiker"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "Gebruiker {userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "Gebruiker bestaat al"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "Gebruikers-ID"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Gebruiker niet gevonden"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr ""
+msgstr "Gebruikersnaam"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr ""
+msgstr "Gebruikersnaam of ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr ""
+msgstr "gebruikers"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr ""
+msgstr "Gebruikers"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
 msgstr ""
+"gebruikers gerangschikt op nauwkeurigheid - totaal en standaardafgeweken!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "gebruikers gerangschikt op basis van badges"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "gebruikers gerangschikt op basis van hoeveel medailles ze hebben!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "gebruikers gerangschikt op level - totaal en standaardafgeweken!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "gebruikers gerangschikt op basis van mapsets"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "gebruikers gerangschikt op basis van pp - totaal en standaardafgeweken!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "gebruikers gerangschikt op basis van replays bekeken"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "gebruikers gerangschikt op basis van abonnees"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "{themeName} thema aan het gebruiken"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Versie (bijv. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "versies gearchiveerd"
 
 #: views/archive.php:229 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "bekijk (bijna) alles van osu!'s badges"
 
 #: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Bekijk op osu!"
 
 #: views/home_saros.php:187
 msgid "View on Weblate"
-msgstr ""
+msgstr "Bekijk op Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Bekijk deze versie!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Bezoek Profiles!"
 
 #: views/home_saros.php:199
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Wil je meehelpen met het vertalen van Osekai? Doe mee aan onze <0>Discord</"
+"0> en vraag in het #translator-signup kanaal!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "We leggen ook vast welke gebruiker de bug heeft gerapporteerd."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
+"We kennen nog niet iemand die deze medaille heeft behaald, kom later terug!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"We zouden kunnen in contact komen via Discord, e-mail, of andere methoden "
+"als we meer informaties of updates hebben voor dit probleem!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"Het zou kunnen dat we in contact proberen te komen via Discord, e-mail, of "
+"andere methoden als we meer informatie nodig hebben of updates hebben voor "
+"dit!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
