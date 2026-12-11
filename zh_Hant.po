@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 13:06+0000\n"
+"PO-Revision-Date: 2026-12-11 14:00+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -51,7 +51,7 @@ msgstr "{count, plural, one {獲得 <0>#</0> 次 SS 評價} other {獲得 <0>#</
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
-msgstr "{days, plural, one {（發布後 # 天）} other {（發布後 # 天）}}"
+msgstr "{days, plural, one {(發布後 # 天)} other {(發布後 # 天)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
@@ -68,40 +68,42 @@ msgstr "{duration}前"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} 與另外 {otherCount} 項"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "已獲得 {got}/{total}"
 
 #: frontend/src/js/utils/time.js:29
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# 小時} other {# 小時}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:400
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# 張社群喜愛圖譜} other {# 張社群喜愛圖譜}}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:204
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# 張圖譜} other {# 張圖譜}}"
 
 #: frontend/src/js/views/profiles_home.js:132
 #: frontend/src/js/views/rankings/RankingsUtils.js:131
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {# 項成就} other {# 項成就}}"
 
 #: frontend/src/js/views/profiles.js:345
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># 項成就</0> ({percentage}%)} other {<0># "
+"項成就</0> ({percentage}%)}}"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {<0>#</0> 項新成就} other {<0>#</0> 項新成就}}"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
