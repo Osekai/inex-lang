@@ -1967,7 +1967,7 @@ msgstr "data de lançamento"
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr ""
+msgstr "Data de lançamento"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
