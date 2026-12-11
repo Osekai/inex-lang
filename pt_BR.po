@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:41+0000\n"
+"PO-Revision-Date: 2026-12-11 21:43+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1408,31 +1408,31 @@ msgstr "Hexágonos correspondentes..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "Tamanho máximo <0>{maxSize}MB</0> | Arquivos máximos {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "talvez seja em algum lugar abaixo que você queira estar?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "medal"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Medalha"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Adoção de Medalha"
 
 #: views/profiles.php:220
 msgid "Medal History"
-msgstr ""
+msgstr "Histórico de Medalha"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:58
 msgid "Medal Name"
-msgstr ""
+msgstr "Nome da Medalha"
 
 #: views/medals.php:237
 msgid "Medal Owners"
