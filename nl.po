@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 10:42+0000\n"
+"PO-Revision-Date: 2026-12-11 11:19+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2170,7 +2170,7 @@ msgstr "standaard afgeweken pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Standaardafwijking"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
