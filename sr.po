@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 20:57+0000\n"
+"PO-Revision-Date: 2026-12-11 21:20+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -856,11 +856,11 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr ""
+msgstr "Истражи osu! рангове"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr ""
+msgstr "Истражи наше архиве верзија, датирајући од 2007 до сада!"
 
 #: views/home.php:74
 msgid "Explore Snapshots"
@@ -902,7 +902,7 @@ msgstr ""
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "Филтер"
 
 #: views/home_saros.php:115
 msgid ""
@@ -913,7 +913,7 @@ msgstr ""
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "Пронађи Профил"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
@@ -941,7 +941,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
-msgstr ""
+msgstr "Запрати нас!"
 
 #: views/home_saros.php:114
 msgid ""
@@ -977,15 +977,15 @@ msgstr ""
 
 #: views/profiles.php:182
 msgid "Global <0/>"
-msgstr ""
+msgstr "Глобални <0/>"
 
 #: php/Data/Profiles/Goals.php:33
 msgid "Global Rank"
-msgstr ""
+msgstr "Глобални Ранг"
 
 #: views/profiles.php:158
 msgid "Goals"
-msgstr ""
+msgstr "Циљеви"
 
 #: frontend/src/js/views/profiles/Goals.js:14
 msgid ""
@@ -1025,11 +1025,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
-msgstr ""
+msgstr "График"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:185
 msgid "Group"
-msgstr ""
+msgstr "Група"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
@@ -1051,7 +1051,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "Сакриј Достигнуте"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
@@ -1068,7 +1068,7 @@ msgstr ""
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Како помоћи"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1109,7 +1109,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Битно"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
@@ -1138,7 +1138,7 @@ msgstr ""
 
 #: frontend/src/js/layout/navbar.js:292
 msgid "Language"
-msgstr ""
+msgstr "Језик"
 
 #: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
@@ -1154,11 +1154,11 @@ msgstr ""
 
 #: frontend/src/js/elements/comments-section.js:47
 msgid "Leave a comment"
-msgstr ""
+msgstr "Остави коментар"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Остави одговор"
 
 #: views/home.php:172
 msgid "Legacy Donators"
@@ -1196,12 +1196,12 @@ msgstr ""
 #: frontend/src/js/views/rankings/RankingsUtils.js:29
 #: php/Data/Profiles/Goals.php:87 views/rankings.php:23
 msgid "Level"
-msgstr ""
+msgstr "Ниво"
 
 #: views/elements/footer-inner.php:23 views/licences.php:5
 #: views/licences.php:79
 msgid "Licences"
-msgstr ""
+msgstr "Лиценце"
 
 #: frontend/src/js/layout/navbar.js:139
 msgid "Link it to get credited for your translations"
@@ -1328,11 +1328,11 @@ msgstr ""
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
-msgstr ""
+msgstr "медаља"
 
 #: frontend/src/js/views/rankings.js:80
 msgid "Medal"
-msgstr ""
+msgstr "Медаља"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
@@ -1352,7 +1352,7 @@ msgstr ""
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "медаље"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1360,24 +1360,24 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Медаље"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "медаље рангиране по реткости"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Медаље потребне за"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Медаље потребне за Retro Achiever"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Медаље у Архиви"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
@@ -1449,7 +1449,7 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Следећа страна"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1511,19 +1511,19 @@ msgstr ""
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Ништа овде за сада"
 
 #: templates/page.php:114
 msgid "notifications"
-msgstr ""
+msgstr "обавештења"
 
 #: templates/page.php:132
 msgid "Notifications"
-msgstr ""
+msgstr "Обавештења"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "о не, та страница не постоји!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
@@ -1531,15 +1531,15 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "ОК"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Најстарије прво"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "најстарија верзија"
 
 #: frontend/src/js/ui/notifications.js:54
 msgid "on {title}"
@@ -1556,27 +1556,27 @@ msgstr ""
 
 #: views/archive.php:144
 msgid "On This Day"
-msgstr ""
+msgstr "На Овај Дан"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Упс, изгледа да смо негде погрешно скренули!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "упс, та страница не постоји!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "упс, погрешно место!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "упс! То не постоји!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "упси, ова страница не постоји >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
@@ -1651,15 +1651,15 @@ msgstr ""
 
 #: views/home_saros.php:112
 msgid "Our Past"
-msgstr ""
+msgstr "Наша Прошлост"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Наша препорука за тебе"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Наш Тим"
 
 #: views/home.php:25
 msgid ""
@@ -1732,15 +1732,15 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "Прошла архивирана верзија: {previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Претходна страница"
 
 #: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
-msgstr ""
+msgstr "Претходно: {role}"
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
@@ -1756,7 +1756,7 @@ msgstr ""
 
 #: views/profiles.php:80
 msgid "Profile"
-msgstr ""
+msgstr "Профил"
 
 #: frontend/src/js/layout/navbar.js:22
 msgid "Profile links"
@@ -1772,33 +1772,33 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
-msgstr ""
+msgstr "Ранг"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr ""
+msgstr "ranked мапе"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
-msgstr ""
+msgstr "Ranked Резултат"
 
 #: views/404.php:47
 msgid "rankings"
-msgstr ""
+msgstr "рангови"
 
 #: views/rankings.php:60
 msgid "Rankings"
-msgstr ""
+msgstr "Рангови"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr ""
+msgstr "Најређе прво"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:56
 #: frontend/src/js/views/rankings/RankingsUtils.js:139
 msgid "Rarest Medal"
-msgstr ""
+msgstr "Најређа Медаља"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
