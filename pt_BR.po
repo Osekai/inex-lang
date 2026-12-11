@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:43+0000\n"
+"PO-Revision-Date: 2026-12-11 21:49+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1436,11 +1436,11 @@ msgstr "Nome da Medalha"
 
 #: views/medals.php:237
 msgid "Medal Owners"
-msgstr ""
+msgstr "Proprietários de Medalhas"
 
 #: views/404.php:45
 msgid "medals"
-msgstr ""
+msgstr "medalhas"
 
 #: frontend/src/js/views/profiles.js:334
 #: frontend/src/js/views/rankings/RankingsUtils.js:16
@@ -1448,29 +1448,29 @@ msgstr ""
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr ""
+msgstr "Medalhas"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
-msgstr ""
+msgstr "medalhas ranqueadas pela raridade"
 
 #: views/retro_achiever.php:72
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
-msgstr ""
+msgstr "Medalhas necessárias para"
 
 #: views/retro_achiever.php:5
 msgid "Medals required for Retro Achiever"
-msgstr ""
+msgstr "Medalhas necessárias para Conquistador Retrô"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Medalhas a serem conquistadas"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Médio"
 
 #: views/home_saros.php:231
 msgid ""
@@ -1480,6 +1480,11 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
+"Mencione seu osu! nome de usuário na mensagem e qualquer nota pública que "
+"você queira adicionar (se houver), e eu lhe darei um pequeno coração no seu "
+"perfil e o adicionarei à lista de doadores! (pode levar alguns dias até que "
+"eu perceba, seja paciente ou me cutuque) - Tenha em mente que doar não traz "
+"nenhum recurso ou benefício extra, é apenas para suporte!"
 
 #: views/archive.php:220
 msgid "Mirrors"
