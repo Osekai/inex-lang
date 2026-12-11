@@ -177,19 +177,15 @@ msgstr ""
 "100,000 очков и более.</solution-note>"
 
 #. Internet! Pack vol.2
-#, fuzzy
-#| msgctxt "medal 18"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack "
-#| "\"Internet! Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgctxt "medal 18"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
 "Pack vol. 2\" roflcopter.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
-"Поставьте рекорд на любой сложности каждой карты в наборе карт \"Internet! "
-"Pack vol. 2\" roflcopter. Все моды, включая NF, разрешены."
+"Поставьте рекорд на любой сложности каждой карты в наборе карт "
+"\"Internet! Pack vol. 2\" roflcopter.\n"
+" <solution-note advice>Все моды, включая NF, разрешены.</solution-note>"
 
 #. Rhythm Game Pack vol.2
 #, fuzzy
