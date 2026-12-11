@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 18:24+0000\n"
+"PO-Revision-Date: 2026-12-11 18:25+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2698,11 +2698,11 @@ msgstr "waar ben jij terechtgekomen?"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "Ergste geval dat je <0/> geprocesseerd wordt"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "Schrijf eens iets eerst!"
 
 #: views/rankings_home.php:22
 msgid ""
@@ -2737,6 +2737,8 @@ msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"Je hebt onopgeslagen veranderingen op {bannerName}, een andere banner openen "
+"zal je voortgang laten verliezen."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
