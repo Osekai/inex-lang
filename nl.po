@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 18:25+0000\n"
+"PO-Revision-Date: 2026-12-11 18:26+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2743,14 +2743,16 @@ msgstr ""
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr ""
+"Je hebt nog geen beschrijving geschreven, klik op bewerken om eentje toe te "
+"voegen!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Je moet ingelogd zijn om deze ranglijst te bekijken!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "het lijkt alsof je de weg kwijt bent!"
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
