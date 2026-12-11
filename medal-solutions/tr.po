@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 09:42+0000\n"
+"PO-Revision-Date: 2026-12-11 10:34+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/tr/>\n"
@@ -176,11 +176,6 @@ msgid ""
 msgstr ""
 
 #. Internet! Pack vol.2
-#, fuzzy
-#| msgctxt "medal 18"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack "
-#| "\"Internet! Pack vol. 2\" roflcopter. You can use any mods including NF."
 msgctxt "medal 18"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
@@ -188,15 +183,10 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Internet! Pack vol. 2\" adlı beatmap paketindeki her haritada, herhangi "
-"bir zorluk seviyesinde bir skor elde et roflcopter. NF dahil her modu "
-"kullanabilirsin."
+"bir zorluk seviyesinde bir skor elde et roflcopter.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. Rhythm Game Pack vol.2
-#, fuzzy
-#| msgctxt "medal 19"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Rhythm "
-#| "Game Pack vol. 2\". You can use any mods including NF."
 msgctxt "medal 19"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
@@ -204,89 +194,65 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Rhythm Game Pack vol. 2\" adlı beatmap paketindeki her haritada, herhangi "
-"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
+"bir zorluk seviyesinde bir skor elde et.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. 5,000 Plays
-#, fuzzy
-#| msgctxt "medal 20"
-#| msgid ""
-#| "Reach 5,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 20"
 msgid ""
 "Reach 5,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"5,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
-"oynadığını gösterecek."
+"5,000 oynamaya ulaş.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek.</solution-note>"
 
 #. 15,000 Plays
-#, fuzzy
-#| msgctxt "medal 21"
-#| msgid ""
-#| "Reach 15,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 21"
 msgid ""
 "Reach 15,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"15,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
-"oynadığını gösterecek."
+"15,000 oynamaya ulaş.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek.</solution-note>"
 
 #. 25,000 Plays
-#, fuzzy
-#| msgctxt "medal 22"
-#| msgid ""
-#| "Reach 25,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 22"
 msgid ""
 "Reach 25,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"25,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
-"oynadığını gösterecek."
+"25,000 oynamaya ulaş.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek.</solution-note>"
 
 #. Catch 200,000 fruits
-#, fuzzy
-#| msgctxt "medal 23"
-#| msgid ""
-#| "Catch 200,000 fruits. Your profile on the osu! website will show you how "
-#| "many fruits you have caught so far."
 msgctxt "medal 23"
 msgid ""
 "Catch 200,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"200,000 meyve topla. osu! web sitesindeki profilin, şu ana kadar nekadar "
-"meyve topladığını gösterecek."
+"200,000 meyve topla.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar meyve "
+"topladığını gösterecek.</solution-note>"
 
 #. Catch 2,000,000 fruits
-#, fuzzy
-#| msgctxt "medal 24"
-#| msgid ""
-#| "Catch 2,000,000 fruits. Your profile on the osu! website will show you "
-#| "how many fruits you have caught so far."
 msgctxt "medal 24"
 msgid ""
 "Catch 2,000,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"2,000,000 meyve topla. osu! web sitesindeki profilin, şu ana kadar nekadar "
-"meyve topladığını gösterecek."
+"2,000,000 meyve topla.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar meyve "
+"topladığını gösterecek.</solution-note>"
 
 #. Anime Pack vol.3
-#, fuzzy
-#| msgctxt "medal 25"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Anime "
-#| "Pack vol. 3\" ^_^. You can use any mods including NF."
 msgctxt "medal 25"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
@@ -294,14 +260,10 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Anime Pack vol. 3\" adlı beatmap paketindeki her haritada, herhangi bir "
-"zorluk seviyesinde bir skor elde et ^_^. NF dahil her modu kullanabilirsin."
+"zorluk seviyesinde bir skor elde et ^_^.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. Rhythm Game Pack vol.3
-#, fuzzy
-#| msgctxt "medal 26"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Rhythm "
-#| "Game Pack vol. 3\". You can use any mods including NF."
 msgctxt "medal 26"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
@@ -309,14 +271,10 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Rhythm Game Pack vol. 3\" adlı beatmap paketindeki her haritada, herhangi "
-"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
+"bir zorluk seviyesinde bir skor elde et.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. Internet! Pack vol.3
-#, fuzzy
-#| msgctxt "medal 27"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack "
-#| "\"Internet! Pack vol. 3\" XD. You can use any mods including NF."
 msgctxt "medal 27"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
@@ -324,75 +282,54 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Internet! Pack vol. 3\" adlı beatmap paketindeki her haritada, herhangi "
-"bir zorluk seviyesinde bir skor elde et XD. NF dahil her modu "
-"kullanabilirsin."
+"bir zorluk seviyesinde bir skor elde et XD.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. 50,000 Plays
-#, fuzzy
-#| msgctxt "medal 28"
-#| msgid ""
-#| "Reach 50,000 plays. Your profile on the osu! website will show you how "
-#| "much playcount you have so far."
 msgctxt "medal 28"
 msgid ""
 "Reach 50,000 plays.\n"
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
-"50,000 oynamaya ulaş. osu! web sitesindeki profilin, şu ana kadar kaç kere "
-"oynadığını gösterecek."
+"50,000 oynamaya ulaş.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar kaç kere "
+"oynadığını gösterecek.</solution-note>"
 
 #. 30,000 Drum Hits
-#, fuzzy
-#| msgctxt "medal 31"
-#| msgid ""
-#| "Reach 30,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 31"
 msgid ""
 "Reach 30,000 Drum Hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
-"30,000 kere vur davula! osu! web sitesindeki profilin, şu ana kadar nekadar "
-"vurduğunu gösterecek."
+"30,000 kere vur davula!\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar vurduğunu "
+"gösterecek.</solution-note>"
 
 #. 300,000 Drum Hits
-#, fuzzy
-#| msgctxt "medal 32"
-#| msgid ""
-#| "Reach 300,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 32"
 msgid ""
 "Reach 300,000 Drum Hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
-"300,000 kere vur davula! osu! web sitesindeki profilin, şu ana kadar nekadar "
-"vurduğunu gösterecek."
+"300,000 kere vur davula!\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar vurduğunu "
+"gösterecek.</solution-note>"
 
 #. 3,000,000 Drum Hits
-#, fuzzy
-#| msgctxt "medal 33"
-#| msgid ""
-#| "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 33"
 msgid ""
 "Reach 3,000,000 Drum Hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
-"3,000,000 kere vur davula! osu! web sitesindeki profilin, şu ana kadar "
-"nekadar vurduğunu gösterecek."
+"3,000,000 kere vur davula!\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar vurduğunu "
+"gösterecek.</solution-note>"
 
 #. Anime Pack vol.4
-#, fuzzy
-#| msgctxt "medal 34"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Anime "
-#| "Pack vol. 4\" OwO. You can use any mods including NF."
 msgctxt "medal 34"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Anime Pack "
@@ -400,14 +337,10 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Anime Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi bir "
-"zorluk seviyesinde bir skor elde et OwO. NF dahil her modu kullanabilirsin."
+"zorluk seviyesinde bir skor elde et OwO.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. Rhythm Game Pack vol.4
-#, fuzzy
-#| msgctxt "medal 35"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Rhythm "
-#| "Game Pack vol. 4\". You can use any mods including NF."
 msgctxt "medal 35"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rhythm Game "
@@ -415,15 +348,10 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Rhythm Game Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi "
-"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
+"bir zorluk seviyesinde bir skor elde et.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. Internet! Pack vol.4
-#, fuzzy
-#| msgctxt "medal 36"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack "
-#| "\"Internet! Pack vol. 4\" Holy Guacamole. You can use any mods including "
-#| "NF."
 msgctxt "medal 36"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Internet! "
@@ -431,15 +359,10 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Internet! Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi "
-"bir zorluk seviyesinde bir skor elde et Holy Guacamole. NF dahil her modu "
-"kullanabilirsin."
+"bir zorluk seviyesinde bir skor elde et Holy Guacamole.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. Video Game Pack vol.4
-#, fuzzy
-#| msgctxt "medal 37"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 4\". You can use any mods including NF."
 msgctxt "medal 37"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
@@ -447,7 +370,8 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "\"Video Game Pack vol. 4\" adlı beatmap paketindeki her haritada, herhangi "
-"bir zorluk seviyesinde bir skor elde et. NF dahil her modu kullanabilirsin."
+"bir zorluk seviyesinde bir skor elde et.\n"
+"<solution-note advice>NF dahil her modu kullanabilirsin.</solution-note>"
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -485,12 +409,6 @@ msgstr ""
 "et."
 
 #. Jackpot
-#, fuzzy
-#| msgctxt "medal 41"
-#| msgid ""
-#| "Complete a map with a score above 100,000 where every digit of the score "
-#| "is identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other "
-#| "difficulty reduction mods are allowed."
 msgctxt "medal 41"
 msgid ""
 "Complete a map with a score above 100,000 where every digit of the score is "
@@ -498,9 +416,10 @@ msgid ""
 "<solution-note advice>NF and other difficulty reduction mods are allowed.</"
 "solution-note>"
 msgstr ""
-"Bir haritada, 100,000'in üzerinde ve her basamağın aynı olduğu (ör. "
-"222,222 / 7,777,777 / 99,999,999) bir skor elde et. NF veya başka zorluk "
-"düşürücü modlar serbesttir."
+"Bir haritada, 100,000'in üzerinde ve her basamağın aynı olduğu (ör. 222,222 /"
+" 7,777,777 / 99,999,999) bir skor elde et.\n"
+"<solution-note advice>NF veya başka zorluk düşürücü modlar serbesttir"
+".</solution-note>"
 
 #. Quick Draw
 msgctxt "medal 42"
@@ -508,12 +427,6 @@ msgid "Be the first to submit a score on any Ranked or Qualified map."
 msgstr "Dereceli veya nitelikli herhangi bir haritada, ilk skoru sen elde et."
 
 #. Obsessed
-#, fuzzy
-#| msgctxt "medal 43"
-#| msgid ""
-#| "Retry a map 100 or more times and then pass it, all within 24 hours.\n"
-#| "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
-#| "count as a play.</solution-note>"
 msgctxt "medal 43"
 msgid ""
 "Retry a map 100 or more times and then pass it, all within 24 hours.\n"
@@ -522,8 +435,8 @@ msgid ""
 msgstr ""
 "24 saat içerisinde, bir haritayı 100 veya daha fazla kez tekrar dene ve "
 "tamamla.\n"
-"<br><solution-note>Bir denemenin oynama olarak sayılması için en az 10,000 "
-"skor elde edilmesi gerekir.</solution-note>"
+"<solution-note>Bir denemenin oynama olarak sayılması için en az 10,000 skor "
+"elde edilmesi gerekir.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -536,13 +449,6 @@ msgid ""
 msgstr ""
 
 #. Jack of All Trades
-#, fuzzy
-#| msgctxt "medal 45"
-#| msgid ""
-#| "Reach over 5,000 playcount in each of the four gamemodes (Standard / "
-#| "Taiko / Mania / Catch the Beat).\n"
-#| "<br><solution-note>Your profile on the osu! website will show you how "
-#| "much playcount you have attained so far.</solution-note>"
 msgctxt "medal 45"
 msgid ""
 "Reach over 5,000 playcount in each of the four gamemodes (Standard / Taiko / "
@@ -552,53 +458,32 @@ msgid ""
 msgstr ""
 "Her dört oyun modunun (Standard / Taiko / Mania / Catch the Beat) her "
 "birinde, 5,000'den fazla oynamaya ulaş\n"
-"<br><solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar "
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar "
 "oynadığını gösterecek.</solution-note>"
 
 #. 40,000 Keys
-#, fuzzy
-#| msgctxt "medal 31"
-#| msgid ""
-#| "Reach 30,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 46"
 msgid ""
 "Reach 40,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"30,000 kere vur davula! osu! web sitesindeki profilin, şu ana kadar nekadar "
-"vurduğunu gösterecek."
 
 #. 400,000 Keys
-#, fuzzy
-#| msgctxt "medal 32"
-#| msgid ""
-#| "Reach 300,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 47"
 msgid ""
 "Reach 400,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"300,000 kere vur davula! osu! web sitesindeki profilin, şu ana kadar nekadar "
-"vurduğunu gösterecek."
 
 #. 4,000,000 Keys
-#, fuzzy
-#| msgctxt "medal 33"
-#| msgid ""
-#| "Reach 3,000,000 Drum Hits. Your profile on the osu! website will show you "
-#| "how many drum hits you have so far."
 msgctxt "medal 48"
 msgid ""
 "Reach 4,000,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"3,000,000 kere vur davula! osu! web sitesindeki profilin, şu ana kadar "
-"nekadar vurduğunu gösterecek."
 
 #. I Can See The Top
 msgctxt "medal 50"
@@ -852,6 +737,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Herhangi bir dereceli <star-rating>1</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla.\n"
+"<solution-note advice>fail yapma</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -859,6 +747,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>2</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -866,6 +756,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>3</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -873,6 +765,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>4</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -880,6 +774,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>5</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -887,6 +783,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>6</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -894,6 +792,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>7</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -901,6 +801,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>8</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. First Steps
 msgctxt "medal 87"
@@ -908,6 +810,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>1</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -915,6 +819,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>2</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -922,6 +828,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>3</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -929,6 +837,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>4</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -936,6 +846,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>5</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -943,6 +855,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>6</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -950,6 +864,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>7</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Maniac
 msgctxt "medal 94"
@@ -957,6 +873,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>8</star-rating> haritasını (mod sonrası), "
+"EZ/NF/HT modlarını kullanmadan tamamla."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -964,6 +882,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>1</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -971,6 +891,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>2</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -978,6 +900,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>3</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -985,6 +909,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>4</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -992,6 +918,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>5</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -999,6 +927,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>6</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -1006,6 +936,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>7</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -1013,6 +945,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>8</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -1020,6 +954,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>1</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -1027,6 +963,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>2</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -1034,6 +972,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>3</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -1041,6 +981,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>4</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Addicted
 msgctxt "medal 107"
@@ -1048,6 +990,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>5</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Quickening
 msgctxt "medal 108"
@@ -1055,6 +999,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>6</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -1062,6 +1008,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>7</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -1069,6 +1017,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>8</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -1076,6 +1026,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>1</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Keying In
 msgctxt "medal 112"
@@ -1083,6 +1035,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>2</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -1090,6 +1044,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>3</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -1097,6 +1053,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>4</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -1104,6 +1062,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>5</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -1111,6 +1071,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>6</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Step Up
 msgctxt "medal 117"
@@ -1118,6 +1080,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>7</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -1125,82 +1089,106 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Herhangi bir dereceli <star-rating>8</star-rating> haritasında (mod sonrası)"
+", EZ/NF/HT modlarını kullanmadan PFC (Mükemmel Kombo) elde et."
 
 #. Finality
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"SD modunu kullanarak tamamla."
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"PF modunu kullanarak tamamla."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"HR modunu kullanarak tamamla."
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"DT modunu kullanarak tamamla."
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"NC modunu kullanarak tamamla."
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"HD modunu kullanarak tamamla."
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"FL modunu kullanarak tamamla."
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"EZ modunu kullanarak tamamla."
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"NF modunu kullanarak tamamla."
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"HT modunu kullanarak tamamla."
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
+"Herhangi bir Nitelikli, Sevilen ya da Onaylanmış bir haritayı <b>sadece</b> "
+"SO modunu kullanarak tamamla."
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "7 dakikadan uzun, herhangi bir haritayı tamamla."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "7 dakikadan uzun, herhangi bir haritada PFC (Mükemmel Kombo) elde et."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -1236,11 +1224,13 @@ msgstr ""
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
 msgstr ""
+"Aşağıda belirtilen modları kullanarak, herhangi bir haritada PFC (Mükemmel "
+"Kombo) elde et."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr ""
+msgstr "Aşağıda belirtilen modları kullanarak, herhangi bir haritayı tamamla."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -2591,34 +2581,26 @@ msgstr ""
 "nekadar vurduğunu gösterecek."
 
 #. Catch 20,000,000 fruits
-#, fuzzy
-#| msgctxt "medal 292"
-#| msgid ""
-#| "Catch 20,000,000 fruits. Your profile on the osu! website will show you "
-#| "how many fruits you have caught so far."
 msgctxt "medal 292"
 msgid ""
 "Catch 20,000,000 fruits.\n"
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
-"20,000,000 meyve topla. osu! web sitesindeki profilin, şu ana kadar nekadar "
-"meyve topladığını gösterecek."
+"20,000,000 meyve topla.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar meyve "
+"topladığını gösterecek.</solution-note>"
 
 #. 40,000,000 Keys
-#, fuzzy
-#| msgctxt "medal 292"
-#| msgid ""
-#| "Catch 20,000,000 fruits. Your profile on the osu! website will show you "
-#| "how many fruits you have caught so far."
 msgctxt "medal 293"
 msgid ""
 "Reach 40,000,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"20,000,000 meyve topla. osu! web sitesindeki profilin, şu ana kadar nekadar "
-"meyve topladığını gösterecek."
+"20,000,000 meyve topla.\n"
+"<solution-note>osu! web sitesindeki profilin, şu ana kadar nekadar meyve "
+"topladığını gösterecek.</solution-note>"
 
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
