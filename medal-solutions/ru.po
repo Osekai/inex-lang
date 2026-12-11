@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 00:36+0000\n"
+"PO-Revision-Date: 2026-12-11 02:23+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
@@ -40,19 +40,16 @@ msgstr ""
 "Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
-#, fuzzy
-#| msgctxt "medal 7"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 1\". You can use any mods including NF."
 msgctxt "medal 7"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
 "Pack vol. 1\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
-"Поставьте рекорд на любой сложности каждой карты в наборе карт \"Video Game "
-"Pack vol. 1\". Все моды, включая NF, разрешены."
+"Поставьте рекорд на любой сложности каждой карты из набора "
+"\"Video Game Pack vol. 1\".\n"
+"\n"
+"<solution-note advice>Разрешены все моды, включая NF.</solution-note>"
 
 #. Rhythm Game Pack vol.1
 #, fuzzy
