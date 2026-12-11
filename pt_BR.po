@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 22:43+0000\n"
+"PO-Revision-Date: 2026-12-11 22:52+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1649,35 +1649,35 @@ msgstr "em {title} no Archive"
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
 msgid "on {titlePossessive} profile"
-msgstr "no perfil de {title}"
+msgstr "no perfil de {titlePossessive}"
 
 #: views/archive.php:144
 msgid "On This Day"
-msgstr ""
+msgstr "Neste dia"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
-msgstr ""
+msgstr "Opa, parece que erramos o caminho em algum lugar!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "ops, essa página não existe!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "ops, lugar errado!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "ops! Isso não existe!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "ops, esta página não existe >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
-msgstr ""
+msgstr "ou clique aqui para carregar"
 
 #: views/medals.php:248
 msgid ""
@@ -1685,10 +1685,13 @@ msgid ""
 "going through the roof. Beacuse of this, we can't always show every user "
 "which has a medal."
 msgstr ""
+"Osekai só consegue rastrear os dados de um número limitado de usuários sem "
+"que o tempo de processamento dispare. Por causa disso, nem sempre podemos "
+"mostrar todos os usuários que têm uma medalha."
 
 #: views/profiles.php:110
 msgid "Osekai Contributions"
-msgstr ""
+msgstr "Contribuições Osekai"
 
 #: views/home.php:139
 msgid ""
@@ -1696,22 +1699,29 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"O Osekai está em desenvolvimento constante desde 2019 e contou com muitas "
+"pessoas incríveis trabalhando nele ao longo dos anos! Tentamos documentar "
+"aqui todos que contribuíram."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr ""
+msgstr "Osekai INEX é a próxima geração do Osekai. Saiba mais"
 
 #: views/home_saros.php:6 views/home_saros.php:51
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr ""
+"Osekai é uma coleção de aplicativos para osu!, voltada principalmente para "
+"caçadores de medalhas e jogadores de todos os modos!"
 
 #: views/licences.php:80
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
+"Osekai é construído sobre muito software de código aberto. Agradecemos a "
+"todos que trabalham nesses projetos!"
 
 #: views/home_saros.php:120
 msgid ""
@@ -1719,44 +1729,49 @@ msgid ""
 "Javascript, or anything like that, you can hop in and help us make Osekai "
 "even awesomer!"
 msgstr ""
+"Osekai é totalmente de código aberto, o que significa que, se você manda bem "
+"em PHP, JavaScript ou algo do tipo, pode entrar e nos ajudar a deixar o "
+"Osekai ainda mais incrível!"
 
 #: views/rankings_home.php:5
 msgid "Osekai Rankings • The best alternative ranking for osu!"
-msgstr ""
+msgstr "Osekai Rankings • A melhor classificação alternativa para osu!"
 
 #: views/rankings_home.php:14
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr ""
+"O Osekai Rankings é um lugar para encontrar classificações alternativas de "
+"medalhas do osu!, mapas ranqueados e muito mais!"
 
 #: views/archive.php:31
 msgid "osu! {version}, released {date}"
-msgstr ""
+msgstr "osu! {version}, lançado em {date}"
 
 #: views/medals.php:14
 msgid "osu! medal solutions"
-msgstr ""
+msgstr "soluções para medalhas do osu!"
 
 #: views/home_saros.php:56
 msgid "Our Apps!"
-msgstr ""
+msgstr "Nossos aplicativos!"
 
 #: views/home_saros.php:119
 msgid "Our Future & How to help!"
-msgstr ""
+msgstr "Nosso futuro e como ajudar!"
 
 #: views/home_saros.php:112
 msgid "Our Past"
-msgstr ""
+msgstr "Nosso passado"
 
 #: views/medals.php:104
 msgid "Our recommendations for you"
-msgstr ""
+msgstr "Nossas recomendações para você"
 
 #: views/home.php:138
 msgid "Our Team"
-msgstr ""
+msgstr "Nosso time"
 
 #: views/home.php:25
 msgid ""
@@ -1764,26 +1779,29 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Ao longo dos anos, a versão anterior do Osekai, conhecida como “Eclipse”, "
+"tornou-se grande e difícil de manter, e, nesse estado, sentimos que valia a "
+"pena reescrevê-la!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr ""
+msgstr "Performance"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Escolha uma medalha favorita"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "escolha um lugar entre as opções incríveis abaixo!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
-msgstr ""
+msgstr "Escolha a sua medalha favorita"
 
 #: frontend/src/js/elements/comments-section.js:324
 msgid "Pinned Comment"
-msgstr ""
+msgstr "Comentário fixado"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
