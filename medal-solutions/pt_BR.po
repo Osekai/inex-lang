@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 19:55+0000\n"
+"PO-Revision-Date: 2026-12-11 19:56+0000\n"
 "Last-Translator: aaaayes <ryunseigaiun@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/medal-solutions/pt_BR/>\n"
@@ -1886,6 +1886,8 @@ msgid ""
 "Pass any difficulty of <i>Cranky - Hanaarashi</i> that is <star-rating>4+</"
 "star-rating> (after mods), using the mod below."
 msgstr ""
+"Passe qualquer dificuldade de <i>Cranky - Hanaarashi</i> que é <star-rating>4"
+"+</star-rating> (com mods), usando os mods abaixo."
 
 #. Vantage
 msgctxt "medal 201"
