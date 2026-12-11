@@ -2512,7 +2512,7 @@ msgstr "Шта очекујеш да ће се десити? (Опционалн
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Шта се десило?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
