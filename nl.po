@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 18:15+0000\n"
+"PO-Revision-Date: 2026-12-11 18:24+0000\n"
 "Last-Translator: best6digitever <finnleyveraart@gmail.com>\n"
 "Language-Team: Dutch <http://weblate.untone.uk/projects/osekai-inex/web/nl/>"
 "\n"
@@ -2583,42 +2583,53 @@ msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Wij hopen om het over te brengen naar Snapshots, maar me voelen ons niet "
+"goed zonder dat we het goed doen, dus voor die gaat het een beetje langer "
+"duren!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
+"Wij zijn nogsteeds deze speler's data van osu! aan het pakken, check in een "
+"paar minuten weer"
 
 #: views/profiles.php:48
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Wij zijn nogsteeds jouw profiel aan het voorbereiden dus een paar functies "
+"zijn niet beschikbaar, kom terug in een paar minuten!"
 
 #: views/home_saros.php:52
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Wij zijn sinds 2020 bezig met het maken van Osekai, en blijven elk jaar "
+"nieuwe functies toevoegen en nauw samenwerken met de community!"
 
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Wij zijn bezig met het herschrijven van de hele site vanaf het begin, en de "
+"herschrijving bevat momenteel Medals, Rankings, en Badges!"
 
 #: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
-msgstr ""
+msgstr "Weblate-account"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Welkom terug bij Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Welkom terug bij Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
@@ -2627,66 +2638,63 @@ msgstr "Welkom bij"
 
 #: views/archive.php:112
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Welkom bij <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Welkom bij Doelen"
 
 #: views/home_saros.php:50
-#, fuzzy
-#| msgctxt "app homepage, the app name is shown underneath"
-#| msgid "Welcome to"
 msgid "Welcome to Osekai!"
-msgstr "Welkom bij"
+msgstr "Welkom bij Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Welkom bij de nieuwe Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Wat zijn doelen?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Wat verwacht je wat gaat gebeuren? (Optioneel)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "Wat gebeurde er?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Welke stappen kan je nemen om de bug te reproduceren? (Optioneel)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Wat is het probleem?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Wat is jouw idee?"
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "Waar om heen te gaan wanneer je op een profiel klikt?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Waar om heen te gaan wanneer je een spelerslink bezoekt"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "Waar zijn wij beland?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "waar ben jij beland?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "waar ben jij terechtgekomen?"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
