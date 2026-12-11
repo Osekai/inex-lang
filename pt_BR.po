@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 21:36+0000\n"
+"PO-Revision-Date: 2026-12-11 21:20+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -974,7 +974,7 @@ msgstr "Encontrando suas medalhas menos favoritas..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr "obtida pela primeira vez há <0>2 anos</0>"
+msgstr "obtida pela primeira vez <0>2 anos</0>"
 
 #: views/medals.php:212
 msgid "First Achieved By"
