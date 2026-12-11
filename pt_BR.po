@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:38+0000\n"
+"PO-Revision-Date: 2026-12-11 21:41+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -1400,11 +1400,11 @@ msgstr "Mapsets"
 
 #: frontend/src/js/views/medals.js:204
 msgid "Mark Achieved"
-msgstr ""
+msgstr "Marca conquistada"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
 msgid "Matching Hexagons..."
-msgstr ""
+msgstr "Hexágonos correspondentes..."
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
