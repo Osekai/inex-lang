@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:38+0000\n"
+"PO-Revision-Date: 2026-12-11 21:40+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2475,36 +2475,36 @@ msgstr "Weblate налог"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr "Добро дошао назад у Osekai Medals, {name}!"
+msgstr "Добро дошли назад у Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr "Добро дошао назад у Osekai Medals!"
+msgstr "Добро дошли назад у Osekai Medals!"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr "Добро дошао у"
+msgstr "Добро дошли у"
 
 #: views/archive.php:112
 msgid "Welcome to <0/>"
-msgstr "Добро дошао у <0/>"
+msgstr "Добро дошли у <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr "Добро дошао у Циљеве"
+msgstr "Добро дошли у Циљеве"
 
 #: views/home_saros.php:50
 msgid "Welcome to Osekai!"
-msgstr "Добро дошао у Osekai!"
+msgstr "Добро дошли у Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Добро дошли у нови Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "Шта су циљеви?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
