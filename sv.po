@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 10:16+0000\n"
+"PO-Revision-Date: 2026-12-12 11:36+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1479,7 +1479,7 @@ msgstr ""
 
 #: views/archive.php:220
 msgid "Mirrors"
-msgstr ""
+msgstr "Speglar"
 
 #: views/home_saros.php:143 views/home.php:162
 msgid "Moderators"
@@ -2146,7 +2146,7 @@ msgstr "Källkod"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Stable Skillnader"
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
@@ -2288,13 +2288,15 @@ msgstr "Detta går inte att ångra!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "Denna klient går inte att öppna utan att ansluta till en privat server."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Orginellt uppdaterade denna klient automatiskt. Vi har lagt till en _staging "
+"fil för att förhindra detta."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
