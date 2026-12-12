@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-12 16:51+0000\n"
+"PO-Revision-Date: 2026-12-12 19:04+0000\n"
 "Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ja/>\n"
@@ -156,8 +156,8 @@ msgid ""
 "on the same map within 24 hours of that play.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
-"100,000点を超えるスコアでDランクを獲得し、その後同じマップで24時間以内にAやそ"
-"れ以上のランクを達成する。\n"
+"100,000点を超えるスコアでDランクを獲得し、その後24時間以内に同じマップでAラン"
+"クもしくはそれ以上のランクを獲得する。\n"
 "<solution-note advice>難易度低下modは使用可能です。</solution-note>"
 
 #. Non-stop Dancer
