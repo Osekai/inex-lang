@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 17:06+0000\n"
+"PO-Revision-Date: 2026-12-12 11:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -18,11 +18,11 @@ msgstr "，還有 {count} 項"
 
 #: views/licences.php:53
 msgid "(license text not found)"
-msgstr "（找不到授權條款內文）"
+msgstr "（找不到授權條款內容）"
 
 #: frontend/src/js/views/profiles/MedalHistory.js:61
 msgid "(on release day!)"
-msgstr "（發布當天！）"
+msgstr "(推出當天!)"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
@@ -51,7 +51,7 @@ msgstr "{count, plural, one {獲得 <0>#</0> 次 SS 評價} other {獲得 <0>#</
 #: frontend/src/js/views/profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
-msgstr "{days, plural, one {(發布後 # 天)} other {(發布後 # 天)}}"
+msgstr "{days, plural, one {(推出後 # 天)} other {(推出後 # 天)}}"
 
 #: frontend/src/js/utils/time.js:28
 msgid "{days, plural, one {# day} other {# days}}"
@@ -153,8 +153,8 @@ msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
-"{releaseCount, plural, one {未獲得任何成就，期間共有 # 批新成就推出} other "
-"{未獲得任何成就，期間共有 # 批新成就推出}}"
+"{releaseCount, plural, one {未獲得任何成就，期間共推出 # 批新成就} other "
+"{未獲得任何成就，期間共推出 # 批新成就}}"
 
 #: frontend/src/js/views/profiles.js:438
 msgid ""
@@ -1845,15 +1845,15 @@ msgstr "最近瀏覽"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:240
 msgid "release date"
-msgstr "發布日期"
+msgstr "推出日期"
 
 #: views/medals.php:200
 msgid "Release Date"
-msgstr "發布日期"
+msgstr "推出日期"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:237
 msgid "released"
-msgstr "發布"
+msgstr "推出"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:153
 #: frontend/src/js/views/archive/ArchiveUI.js:44
