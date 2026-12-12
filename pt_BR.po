@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 00:01+0000\n"
+"PO-Revision-Date: 2026-12-12 00:19+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -2298,13 +2298,13 @@ msgstr "Isso não pode ser desfeito!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
-msgstr "Este cliente não pode ser aberto sem se conectar a um servidor privado."
+msgstr "Este client não pode ser aberto sem se conectar a um servidor privado."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
-msgstr ""
+msgstr "Este cliente não pode ser aberto sem se conectar a um servidor privado."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
