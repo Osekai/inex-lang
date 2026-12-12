@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 00:41+0000\n"
+"PO-Revision-Date: 2026-12-12 01:24+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1583,7 +1583,7 @@ msgstr "Ingen på Osekai har fått denna medalj ännu, kolla igen senare!"
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr "Inget"
+msgstr "Ingen"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
@@ -1793,7 +1793,7 @@ msgstr "Välj en favorit medalj"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "välj en plats från vårat fina urval nedan!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
@@ -1805,7 +1805,7 @@ msgstr "Fäst Kommentar"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
 msgid "Planning your medal getaway"
-msgstr ""
+msgstr "Planerar din medalj semester"
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
@@ -1821,33 +1821,39 @@ msgstr "Speltid"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Var snäll att beskriva buggen med så mycket detaljer som möjligt"
 
 #: views/rankings_home.php:30
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr ""
+"Var snäll att inte spamma massor av användare! Om du har många personer att "
+"lägga till kontakta oss!"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "Please make sure the URL is correct"
-msgstr ""
+msgstr "Var snäll att se till att länken är korrekt"
 
 #: frontend/src/js/layout/bug-reporter.js:312
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr ""
+"Var snäll att välja en del av sidan att ge feedback på! Om du inte kan välj "
+"'Ingen' och försök att förklara!"
 
 #: frontend/src/js/layout/bug-reporter.js:310
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
+"Var snäll att välja en del av sidan att raportera en bug på! Om du inte kan "
+"välj 'Ingen' och försök att förklara."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:226
 msgid "Previous archived version: {previousVersion}"
-msgstr ""
+msgstr "Tidigare arkiverad version: {previousVersion}"
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
@@ -1867,7 +1873,7 @@ msgstr "Integritetspolicy"
 
 #: templates/page.php:90
 msgid "process state"
-msgstr "processstatus"
+msgstr "bearbetnings status"
 
 #: views/profiles.php:80
 msgid "Profile"
@@ -1883,7 +1889,7 @@ msgstr "profiler"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr ""
+msgstr "Profiles Home"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
@@ -1892,7 +1898,7 @@ msgstr "Rank"
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:399
 msgid "ranked maps"
-msgstr "ranked maps"
+msgstr "ranked beatmaps"
 
 #: php/Data/Profiles/Goals.php:116
 msgid "Ranked Score"
@@ -1917,7 +1923,7 @@ msgstr "Sällsyntaste Medaljen"
 
 #: views/profiles.php:207
 msgid "Rarest Medals"
-msgstr "Sälsyntaste Medaljer"
+msgstr "Sällsyntaste Medaljerna"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
@@ -1925,7 +1931,7 @@ msgstr "Sällsynthet"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
-msgstr ""
+msgstr "Ren Länk"
 
 #: frontend/src/js/views/profiles/Goals.js:106
 msgid "Reach <0>{value}%</0> of all Medals"
@@ -1974,7 +1980,7 @@ msgstr "släppt {releaseDate}"
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "Ta Bort"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
@@ -2027,7 +2033,7 @@ msgstr "Rapportera Buggar"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
-msgstr "Kräver en server"
+msgstr "Kräver en Server"
 
 #: frontend/src/js/ui/error.js:12
 msgid "Retry"
@@ -2045,7 +2051,7 @@ msgstr "Sparade din bandroll!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:337
 msgid "Saving changes!"
-msgstr "Sparar ändringarna!"
+msgstr "Sparar ändringar!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:255
 msgid "Screenshot {screenshotNumber}"
@@ -2053,7 +2059,7 @@ msgstr "Skärmdump {screenshotNumber}"
 
 #: views/home_saros.php:41
 msgid "scroll!"
-msgstr ""
+msgstr "skrolla!"
 
 #: views/archive.php:70 views/medals.php:32
 msgid "search"
@@ -2151,7 +2157,7 @@ msgstr ""
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Personal"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
