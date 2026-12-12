@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 01:24+0000\n"
+"PO-Revision-Date: 2026-12-12 02:02+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -2071,7 +2071,7 @@ msgstr "Sök"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr ""
+msgstr "Sök Märken"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
@@ -2079,7 +2079,7 @@ msgstr "Sök efter en användare..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
-msgstr ""
+msgstr "Sök igenom dina medaljer..."
 
 #: frontend/src/js/ui/reportOverlay.js:19
 msgid "Send"
@@ -2087,17 +2087,19 @@ msgstr "Skicka"
 
 #: frontend/src/js/layout/bug-reporter.js:129
 msgid "Sending bug report"
-msgstr ""
+msgstr "Skickar bug rapport"
 
 #: frontend/src/js/layout/bug-reporter.js:247
 msgid "Sending feedback"
-msgstr ""
+msgstr "Skickar feedback"
 
 #: frontend/src/js/layout/bug-reporter.js:95
 msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
+"När du skickar denna rapport kommer den inkludera information om din "
+"webbläsare, OS och enhet."
 
 #: templates/page.php:98
 msgid "settings"
@@ -2113,23 +2115,23 @@ msgstr "Visa Alla"
 
 #: frontend/src/js/layout/navbar.js:340
 msgid "Show experimental"
-msgstr ""
+msgstr "Visa experimentella"
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Visa upp den du är mest stolt över"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "Visa spårning"
 
 #: templates/page.php:41
 msgid "Skip to content"
-msgstr "Gå direkt till innehållet"
+msgstr "Direkt till innehåll"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
-msgstr ""
+msgstr "Sakna ner! Nu blir du hastighetsbegränsad."
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
@@ -2137,11 +2139,11 @@ msgstr "Lösning"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Lösnings Notering"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "Förlåt, Javascript krävs för att visa denna sida!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
@@ -2161,22 +2163,22 @@ msgstr "Personal"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "standard träffsäkerhets avikelse"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "standard nivå avvikelse"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "standard pp avvikelse"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Standard Avvikelse"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2194,35 +2196,35 @@ msgstr "Skicka in en version"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Inskickad av <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "Skickar in"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "följare"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
-msgstr ""
+msgstr "Följare"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Förslag / Feedback"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "förslag / buggar"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "System Fel"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
-msgstr ""
+msgstr "Mål"
 
 #: frontend/src/js/views/rankings.js:79
 msgid "Text"
@@ -2231,16 +2233,16 @@ msgstr "Text"
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Tack för din feedback!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Tack för rapporteringen! Vi kollar in det snart!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "Tack! Vi kollar in det snart."
 
 #: views/home_saros.php:123
 msgid ""
@@ -2261,7 +2263,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Följande information kommer att skickas:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
