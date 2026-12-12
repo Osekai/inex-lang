@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-10 01:32+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-12 23:23+0000\n"
+"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/sv/>\n"
 "Language: sv\n"
@@ -34,7 +34,7 @@ msgstr "Uppnå minst 2,000 Combo på valfri beatmap med valfria mods."
 #. Don't let the bunny distract you!
 msgctxt "medal 6"
 msgid "PFC any difficulty of <i>Chatmonchy - Make Up! Make Up!</i>."
-msgstr ""
+msgstr "PFC valfri svårighetsgrad av <i>Chatmonchy - Make Up! Make Up!</i>."
 
 #. Video Game Pack vol.1
 msgctxt "medal 7"
@@ -43,6 +43,10 @@ msgid ""
 "Pack vol. 1\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Video Game Pack vol. 1\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Rhythm Game Pack vol.1
 msgctxt "medal 8"
@@ -51,6 +55,10 @@ msgid ""
 "Pack vol. 1\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Rhythm Game Pack vol. 1\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Internet! Pack vol.1
 msgctxt "medal 9"
@@ -62,6 +70,13 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i-"
 "luv-my-computer-friends.gif\">"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Internet! Pack vol. 1\". lmao.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>\n"
+"\n"
+"<img src=\"https://media1.tenor.com/m/y92aJFoVLPsAAAAC/computer-friends-i"
+"-luv-my-computer-friends.gif\">"
 
 #. Anime Pack vol.1
 msgctxt "medal 10"
@@ -70,6 +85,10 @@ msgid ""
 "vol. 1\" uwu.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Anime Pack vol. 1\" uwu.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Video Game Pack vol.2
 msgctxt "medal 11"
@@ -78,6 +97,10 @@ msgid ""
 "Pack vol. 2\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Video Game Pack vol. 2\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Anime Pack vol.2
 msgctxt "medal 12"
@@ -86,6 +109,10 @@ msgid ""
 "vol. 2\" <...<.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Anime Pack vol. 2\" <...<.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Catch 20,000 fruits
 msgctxt "medal 13"
@@ -94,6 +121,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
+"Fånga 20 000 frukter.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många frukter du har "
+"fångat hittills.</solution-note>"
 
 #. Video Game Pack vol.3
 msgctxt "medal 14"
@@ -105,6 +135,13 @@ msgid ""
 "<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
 "width=\"250\">"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Video Game Pack vol. 3\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>\n"
+"<br><br>\n"
+"<img src=\"https://media1.tenor.com/m/-Iu8yrzRersAAAAd/gamer-memes.gif\" "
+"width=\"250\">"
 
 #. S-Ranker
 msgctxt "medal 15"
@@ -138,6 +175,10 @@ msgid ""
 "Pack vol. 2\" roflcopter.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Internet! Pack vol. 2\" roflcopter.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Rhythm Game Pack vol.2
 msgctxt "medal 19"
@@ -146,6 +187,10 @@ msgid ""
 "Pack vol. 2\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Rhythm Game Pack vol. 2\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. 5,000 Plays
 msgctxt "medal 20"
@@ -154,6 +199,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
+"Nå upp till 5 000 i antal gånger spelat.\n"
+"<solution-note>Din profil på osu!:s webbplats visar ditt nuvarande antal "
+"gånger spelat.</solution-note>"
 
 #. 15,000 Plays
 msgctxt "medal 21"
@@ -162,6 +210,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
+"Nå upp till 15 000 i antal gånger spelat.\n"
+"<solution-note>Din profil på osu!:s webbplats visar ditt nuvarande antal "
+"gånger spelat.</solution-note>"
 
 #. 25,000 Plays
 msgctxt "medal 22"
@@ -170,6 +221,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
+"Nå upp till 25 000 i antal gånger spelat.\n"
+"<solution-note>Din profil på osu!:s webbplats visar ditt nuvarande antal "
+"gånger spelat.</solution-note>"
 
 #. Catch 200,000 fruits
 msgctxt "medal 23"
@@ -178,6 +232,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
+"Fånga 200 000 frukter.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många frukter du har "
+"fångat hittills.</solution-note>"
 
 #. Catch 2,000,000 fruits
 msgctxt "medal 24"
@@ -186,6 +243,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
+"Fånga 2 000 000 frukter.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många frukter du har "
+"fångat hittills.</solution-note>"
 
 #. Anime Pack vol.3
 msgctxt "medal 25"
@@ -194,6 +254,10 @@ msgid ""
 "vol. 3\" ^_^.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Anime Pack vol. 3\" ^_^.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Rhythm Game Pack vol.3
 msgctxt "medal 26"
@@ -202,6 +266,10 @@ msgid ""
 "Pack vol. 3\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Rhythm Game Pack vol. 3\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Internet! Pack vol.3
 msgctxt "medal 27"
@@ -210,6 +278,10 @@ msgid ""
 "Pack vol. 3\" XD.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Internet! Pack vol. 3\" XD.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. 50,000 Plays
 msgctxt "medal 28"
@@ -218,6 +290,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have so far.</solution-note>"
 msgstr ""
+"Nå upp till 50 000 i antal gånger spelat.\n"
+"<solution-note>Din profil på osu!:s webbplats visar ditt nuvarande antal "
+"gånger spelat.</solution-note>"
 
 #. 30,000 Drum Hits
 msgctxt "medal 31"
@@ -226,6 +301,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
+"Nå upp till 30 000 Drum Hits.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många drum hits du "
+"har hittills.</solution-note>"
 
 #. 300,000 Drum Hits
 msgctxt "medal 32"
@@ -234,6 +312,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
+"Nå upp till 300 000 Drum Hits.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många drum hits du "
+"har hittills.</solution-note>"
 
 #. 3,000,000 Drum Hits
 msgctxt "medal 33"
@@ -242,6 +323,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many drum "
 "hits you have so far.</solution-note>"
 msgstr ""
+"Nå upp till 3 000 000 Drum Hits.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många drum hits du "
+"har hittills.</solution-note>"
 
 #. Anime Pack vol.4
 msgctxt "medal 34"
@@ -250,6 +334,10 @@ msgid ""
 "vol. 4\" OwO.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Anime Pack vol. 4\" OwO.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Rhythm Game Pack vol.4
 msgctxt "medal 35"
@@ -258,6 +346,10 @@ msgid ""
 "Pack vol. 4\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Rhythm Game Pack vol. 4\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Internet! Pack vol.4
 msgctxt "medal 36"
@@ -266,6 +358,10 @@ msgid ""
 "Pack vol. 4\" Holy Guacamole.\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Internet! Pack vol. 4\" Holy Guacamole.\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Video Game Pack vol.4
 msgctxt "medal 37"
@@ -274,6 +370,10 @@ msgid ""
 "Pack vol. 4\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Video Game Pack vol. 4\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -343,6 +443,10 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how much "
 "playcount you have attained so far.</solution-note>"
 msgstr ""
+"Nå över 5 000 i antal gånger spelat i vart och ett av de fyra spellägena ("
+"Standard / Taiko / Mania / Catch the Beat).\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många antal gånger "
+"spelat du har uppnått hittills.</solution-note>"
 
 #. 40,000 Keys
 msgctxt "medal 46"
@@ -351,6 +455,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
+"Nå upp till 40 000 tangenttryckningar.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många tangenter du "
+"har tryckt hittills.</solution-note>"
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -359,6 +466,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
+"Nå upp till 400 000 tangenttryckningar.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många tangenter du "
+"har tryckt hittills.</solution-note>"
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -367,26 +477,29 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
+"Nå upp till 4 000 000 tangenttryckningar.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många tangenter du "
+"har tryckt hittills.</solution-note>"
 
 #. I Can See The Top
 msgctxt "medal 50"
 msgid "Reach at least rank 50,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Nå minst rankning 50 000 på pp-rankningen i valfritt spelläge."
 
 #. The Gradual Rise
 msgctxt "medal 51"
 msgid "Reach at least rank 10,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Nå minst rankning 10 000 på pp-rankningen i valfritt spelläge."
 
 #. Scaling Up
 msgctxt "medal 52"
 msgid "Reach at least rank 5,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Nå minst rankning 5 000 på pp-rankningen i valfritt spelläge."
 
 #. Approaching The Summit
 msgctxt "medal 53"
 msgid "Reach at least rank 1,000 in the pp rankings for any gamemode."
-msgstr ""
+msgstr "Nå minst rankning 1 000 på pp-rankningen i valfritt spelläge."
 
 #. Twin Perspectives
 msgctxt "medal 54"
@@ -399,6 +512,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Constellation Prize
 msgctxt "medal 56"
@@ -406,6 +521,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -413,6 +530,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -420,6 +539,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -427,6 +548,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -434,6 +557,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -441,6 +566,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Absolution
 msgctxt "medal 62"
@@ -448,6 +575,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Totality
 msgctxt "medal 63"
@@ -455,6 +584,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -462,6 +593,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -469,6 +602,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -476,6 +611,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -483,6 +620,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -490,6 +629,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -497,6 +638,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Aberration
 msgctxt "medal 70"
@@ -504,6 +647,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. My First Don
 msgctxt "medal 71"
@@ -511,6 +656,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -518,6 +665,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -525,6 +674,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -532,6 +683,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -539,6 +692,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -546,6 +701,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -553,6 +710,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -560,6 +719,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -568,6 +729,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Klara valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods.\n"
+"<solution-note advice>misslycka inte</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -575,6 +739,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -582,6 +748,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -589,6 +757,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -596,6 +766,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -603,6 +775,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -610,6 +784,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -617,6 +793,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. First Steps
 msgctxt "medal 87"
@@ -624,6 +802,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -631,6 +811,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -638,6 +820,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -645,6 +829,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -652,6 +838,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -659,6 +847,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -666,6 +856,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Maniac
 msgctxt "medal 94"
@@ -673,6 +865,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -680,6 +874,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -687,6 +883,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -694,6 +892,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -701,6 +901,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -708,6 +910,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -715,6 +919,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -722,6 +928,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -729,6 +937,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -736,6 +946,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -743,6 +955,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -750,6 +964,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -757,6 +973,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Addicted
 msgctxt "medal 107"
@@ -764,6 +982,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Quickening
 msgctxt "medal 108"
@@ -771,6 +991,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -778,6 +1000,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -785,6 +1009,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -792,6 +1018,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>1</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Keying In
 msgctxt "medal 112"
@@ -799,6 +1027,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>2</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -806,6 +1036,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>3</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -813,6 +1045,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>4</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -820,6 +1054,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>5</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -827,6 +1063,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>6</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Step Up
 msgctxt "medal 117"
@@ -834,6 +1072,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>7</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -841,82 +1081,106 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>8</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Finality
 msgctxt "medal 119"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SD."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda SD."
 
 #. Perfectionist
 msgctxt "medal 120"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> PF."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda PF."
 
 #. Rock Around The Clock
 msgctxt "medal 121"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HR."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda HR."
 
 #. Time And A Half
 msgctxt "medal 122"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> DT."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda DT."
 
 #. Sweet Rave Party
 msgctxt "medal 123"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NC."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda NC."
 
 #. Blindsight
 msgctxt "medal 124"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HD."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda HD."
 
 #. Are You Afraid Of The Dark?
 msgctxt "medal 125"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> FL."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda FL."
 
 #. Dial It Right Back
 msgctxt "medal 126"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> EZ."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda EZ."
 
 #. Risk Averse
 msgctxt "medal 127"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> NF."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda NF."
 
 #. Slowboat
 msgctxt "medal 128"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> HT."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda HT."
 
 #. Burned Out
 msgctxt "medal 131"
 msgid ""
 "Pass any Ranked, Qualified, Loved, or Approved map using <b>only</b> SO."
 msgstr ""
+"Klara valfri Rankad-, Kvalificerad-, Älskade- eller Godkänd-map genom att "
+"<b>bara</b> använda SO."
 
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr ""
+msgstr "Klara valfri map som är minst 7+ minuter lång."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "PFC valfri map som är minst 7+ minuter lång."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -964,6 +1228,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC valfri map som har minst <star-rating>3+</star-rating> (efter mods) "
+"genom att använda mods nedan."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -983,6 +1249,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC valfri map som har minst <star-rating>4+</star-rating> (efter mods) "
+"genom att använda mods nedan."
 
 #. Up For The Challenge
 msgctxt "medal 143"
@@ -1036,6 +1304,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC valfri map som har minst <star-rating>3+</star-rating> (efter mods) "
+"genom att använda mods nedan."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
@@ -1048,6 +1318,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC valfri map som har minst <star-rating>3+</star-rating> (efter mods) "
+"genom att använda mods nedan."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1089,6 +1361,8 @@ msgid ""
 "Pass any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"Klara valfri map som har minst <star-rating>3+</star-rating> (efter mods) "
+"genom att använda mods nedan."
 
 #. Infinitesimal
 msgctxt "medal 158"
@@ -1112,6 +1386,9 @@ msgid ""
 "mods below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"Klara valfri map som har minst <star-rating>4+</star-rating> (efter mods) "
+"genom att använda mods nedan.\n"
+"<solution-note advice>DT och NC kan användas omväxlande.</solution-note>"
 
 #. Elite
 msgctxt "medal 161"
@@ -1147,6 +1424,7 @@ msgstr ""
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"PFC valfri <star-rating>4+</star-rating>-map genom att använda mods här nere."
 
 #. True Torment
 msgctxt "medal 173"
@@ -1201,6 +1479,10 @@ msgid ""
 "\"MOtOLOiD\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"MOtOLOiD\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mappers' Guild Pack I
 msgctxt "medal 185"
@@ -1209,6 +1491,10 @@ msgid ""
 "Guild Pack I\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers Guild Pack I\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Cranky
 msgctxt "medal 189"
@@ -1216,6 +1502,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Cranky\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Cranky\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mappers' Guild Pack II
 msgctxt "medal 190"
@@ -1224,6 +1514,10 @@ msgid ""
 "Guild Pack II\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers Guild Pack II\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. High Tea Music
 msgctxt "medal 191"
@@ -1232,6 +1526,10 @@ msgid ""
 "Music\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"High Tea Music\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Skylord
 msgctxt "medal 192"
@@ -1322,6 +1620,10 @@ msgid ""
 "\"Culprate\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Culprate\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Fall 2018 Beatmap Spotlights
 msgctxt "medal 207"
@@ -1336,6 +1638,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"HyuN\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"HyuN\"."
+"\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Winter 2019 Beatmap Spotlights
 msgctxt "medal 209"
@@ -1358,6 +1664,10 @@ msgid ""
 "Circus Dead Decadence\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Imperial Circus Dead Decadence\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. tieff
 msgctxt "medal 214"
@@ -1365,6 +1675,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"tieff\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"tieff\""
+".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Summer 2019 Beatmap Spotlights
 msgctxt "medal 215"
@@ -1389,6 +1703,8 @@ msgid ""
 "PFC any map with song artist <i>The Flashbulb</i> that is <star-rating>4+</"
 "star-rating> (after mods)."
 msgstr ""
+"PFC valfri map med artisten <i>The Flashbulb</i> som har minst <star-rating>4"
+"+</star-rating> (efter mods)."
 
 #. Regicide
 msgctxt "medal 219"
@@ -1396,6 +1712,8 @@ msgid ""
 "PFC any difficulty of <i>Cranky - Chandelier - King</i> that is <star-"
 "rating>4+</star-rating> (after mods)."
 msgstr ""
+"PFC valfri svårighetsgrad av <i>Cranky - Chandelier - King</i> som har minst "
+"<star-rating>4+</star-rating> (efter mods)."
 
 #. Permadeath
 msgctxt "medal 220"
@@ -1450,6 +1768,10 @@ msgid ""
 "Guild Pack III\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers Guild Pack III\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mappers' Guild Pack IV
 msgctxt "medal 227"
@@ -1458,6 +1780,10 @@ msgid ""
 "Guild Pack IV\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers Guild Pack IV\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Autumn 2019 Beatmap Spotlights
 msgctxt "medal 228"
@@ -1473,6 +1799,10 @@ msgid ""
 "\"Afterparty\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Afterparty\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Ben Briggs
 msgctxt "medal 230"
@@ -1481,6 +1811,10 @@ msgid ""
 "Briggs\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Ben Briggs\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Carpool Tunnel
 msgctxt "medal 231"
@@ -1489,6 +1823,10 @@ msgid ""
 "Tunnel\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Carpool Tunnel\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Creo
 msgctxt "medal 232"
@@ -1496,6 +1834,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Creo\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"Creo\"."
+"\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. cYsmix
 msgctxt "medal 233"
@@ -1503,6 +1845,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"cYsmix\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"cYsmix\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Fractal Dreamers
 msgctxt "medal 234"
@@ -1511,6 +1857,10 @@ msgid ""
 "Dreamers\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Fractal Dreamers\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. LukHash
 msgctxt "medal 235"
@@ -1518,6 +1868,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LukHash\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"LukHash\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. *namirin
 msgctxt "medal 236"
@@ -1526,6 +1880,10 @@ msgid ""
 "\"*namirin\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"*namirin\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. onumi
 msgctxt "medal 237"
@@ -1533,6 +1891,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"onumi\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"onumi\""
+".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. The Flashbulb
 msgctxt "medal 238"
@@ -1541,6 +1903,10 @@ msgid ""
 "Flashbulb\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"The Flashbulb\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Undead Corporation
 msgctxt "medal 239"
@@ -1549,6 +1915,10 @@ msgid ""
 "Corporation\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Undead Corporation\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Wisp X
 msgctxt "medal 240"
@@ -1556,6 +1926,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Wisp X\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Wisp X\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Winter 2020 Beatmap Spotlights
 msgctxt "medal 241"
@@ -1570,6 +1944,8 @@ msgid ""
 "Pass any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>9</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Chosen
 msgctxt "medal 243"
@@ -1577,6 +1953,8 @@ msgid ""
 "PFC any Ranked <star-rating>9</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>9</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Phantasm
 msgctxt "medal 244"
@@ -1584,6 +1962,8 @@ msgid ""
 "Pass any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Klara valfri Rankad <star-rating>10</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Unfathomable
 msgctxt "medal 245"
@@ -1591,6 +1971,8 @@ msgid ""
 "PFC any Ranked <star-rating>10</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC valfri Rankad <star-rating>10</star-rating>-map (efter mods) utan att "
+"använda EZ/NF/HT-mods."
 
 #. Camellia I
 msgctxt "medal 246"
@@ -1599,6 +1981,10 @@ msgid ""
 "Sets Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Camellia Sets Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Camellia II
 msgctxt "medal 247"
@@ -1608,6 +1994,10 @@ msgid ""
 "<solution-note important>Difficulty reducing mods are not allowed for this "
 "pack!</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Camellia Challenges Pack\".\n"
+"<solution-note important>Mods som sänker svårighetsgraden är inte tillåtna "
+"för det här paketet!</solution-note>"
 
 #. Celldweller
 msgctxt "medal 248"
@@ -1616,6 +2006,10 @@ msgid ""
 "\"Celldweller\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Celldweller\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Cranky II
 msgctxt "medal 249"
@@ -1624,6 +2018,10 @@ msgid ""
 "II\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Cranky II\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Cute Anime Girls
 msgctxt "medal 250"
@@ -1632,6 +2030,10 @@ msgid ""
 "Girls\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Cute Anime Girls\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. ELFENSJoN
 msgctxt "medal 251"
@@ -1640,6 +2042,10 @@ msgid ""
 "\"ELFENSJoN\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"ELFENSJoN\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Hyper Potions
 msgctxt "medal 252"
@@ -1648,6 +2054,10 @@ msgid ""
 "Potions\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Hyper Potions\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Kola Kid
 msgctxt "medal 253"
@@ -1656,6 +2066,10 @@ msgid ""
 "Kid\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Kola Kid\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. LeaF
 msgctxt "medal 254"
@@ -1663,6 +2077,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"LeaF\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"LeaF\"."
+"\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Panda Eyes
 msgctxt "medal 255"
@@ -1671,6 +2089,10 @@ msgid ""
 "Eyes\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Panda Eyes\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. PUP
 msgctxt "medal 256"
@@ -1678,6 +2100,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"PUP\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"PUP\"."
+"\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Ricky Montgomery
 msgctxt "medal 257"
@@ -1686,6 +2112,10 @@ msgid ""
 "Montgomery\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Ricky Montgomery\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Rin
 msgctxt "medal 258"
@@ -1693,6 +2123,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Rin\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"Rin\"."
+"\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. S3RL
 msgctxt "medal 259"
@@ -1700,6 +2134,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"S3RL\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet \"S3RL\"."
+"\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Sound Souler
 msgctxt "medal 260"
@@ -1708,6 +2146,10 @@ msgid ""
 "Souler\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Sound Souler\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Teminite
 msgctxt "medal 261"
@@ -1716,6 +2158,10 @@ msgid ""
 "\"Teminite\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Teminite\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. VINXIS
 msgctxt "medal 262"
@@ -1723,6 +2169,10 @@ msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"VINXIS\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"VINXIS\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mappers' Guild Pack V
 msgctxt "medal 263"
@@ -1731,6 +2181,10 @@ msgid ""
 "Guild Pack V\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers Guild Pack V\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mappers' Guild Pack VI
 msgctxt "medal 264"
@@ -1739,6 +2193,10 @@ msgid ""
 "Guild Pack VI\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers Guild Pack VI\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mappers' Guild Pack VII
 msgctxt "medal 265"
@@ -1748,6 +2206,10 @@ msgid ""
 "<solution-note important>Difficulty reducing mods are not allowed for this "
 "pack!</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers' Guild Pack VII\".\n"
+"<solution-note important>Mods som sänker svårighetsgraden är inte tillåtna "
+"för det här paketet!</solution-note>"
 
 #. Mappers' Guild Pack VIII
 msgctxt "medal 266"
@@ -1757,6 +2219,10 @@ msgid ""
 "<solution-note important>Difficulty reducing mods are not allowed for this "
 "pack! uwu</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers' Guild Pack VIII\".\n"
+"<solution-note important>Mods som sänker svårighetsgraden är inte tillåtna "
+"för det här paketet! uwu</solution-note>"
 
 #. Mappers' Guild Pack IX
 msgctxt "medal 267"
@@ -1766,6 +2232,10 @@ msgid ""
 "<solution-note important>Difficulty reducing mods are not allowed for this "
 "pack!</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mappers' Guild Pack IX\".\n"
+"<solution-note important>Mods som sänker svårighetsgraden är inte tillåtna "
+"för det här paketet!</solution-note>"
 
 #. Ten To One
 msgctxt "medal 268"
@@ -1857,6 +2327,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC valfri map som har minst <star-rating>3+</star-rating> (efter mods) "
+"genom att använda mods nedan."
 
 #. Sanguine
 msgctxt "medal 278"
@@ -1878,12 +2350,12 @@ msgstr ""
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr ""
+msgstr "Klara <i>meganeko - Feral [Veracious]</i> med 98%+ träffsäkerhet."
 
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
-msgstr ""
+msgstr "gissa"
 
 #. Deliberation
 msgctxt "medal 285"
@@ -1918,6 +2390,10 @@ msgid ""
 "Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Vocaloid Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Maduk Pack
 msgctxt "medal 289"
@@ -1926,6 +2402,10 @@ msgid ""
 "Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Maduk Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Aitsuki Nakuru Pack
 msgctxt "medal 290"
@@ -1934,6 +2414,10 @@ msgid ""
 "Nakuru Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Aitsuki Nakuru Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. 30,000,000 Drum Hits
 msgctxt "medal 291"
@@ -1945,6 +2429,12 @@ msgid ""
 "<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-"
 "bad.gif\">"
 msgstr ""
+"Nå upp till 30 000 000 Drum Hits.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många drum hits du "
+"har hittills.</solution-note>\n"
+"\n"
+"<img src=\"https://c.tenor.com/W-Vpc3IOfgYAAAAC/just-play-more-your-bad.gif\""
+">"
 
 #. Catch 20,000,000 fruits
 msgctxt "medal 292"
@@ -1953,6 +2443,9 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many "
 "fruits you have caught so far.</solution-note>"
 msgstr ""
+"Fånga 20 000 000 frukter.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många frukter du har "
+"fångat hittills.</solution-note>"
 
 #. 40,000,000 Keys
 msgctxt "medal 293"
@@ -1961,11 +2454,14 @@ msgid ""
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
+"Nå upp till 40 000 000 tangenttryckningar.\n"
+"<solution-note>Din profil på osu!:s webbplats visar hur många tangenter du "
+"har tryckt hittills.</solution-note>"
 
 #. Ariabl'eyeS Pack
 msgctxt "medal 294"
 msgid "Don't guess"
-msgstr ""
+msgstr "Gissa inte"
 
 #. Omoi Pack
 msgctxt "medal 295"
@@ -1974,6 +2470,10 @@ msgid ""
 "Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Omoi Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Chill Pack
 msgctxt "medal 296"
@@ -1982,6 +2482,10 @@ msgid ""
 "Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Chill Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mortal Coils
 msgctxt "medal 297"
@@ -2065,6 +2569,8 @@ msgid ""
 "PFC any map with song artist <i>II-L</i> that is <star-rating>6+</star-"
 "rating> (after mods)."
 msgstr ""
+"PFC valfri map med artisten <i>II-L</i> som har minst <star-rating>6+</star-"
+"rating> (efter mods)."
 
 #. Superfan
 msgctxt "medal 306"
@@ -2095,6 +2601,8 @@ msgid ""
 "<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
 "'Comic Sans', cursive;\">:3</b>"
 msgstr ""
+"<b style=\"font-size:300px; line-height: 0.7; font-family: 'Comic Sans MS', "
+"'Comic Sans', cursive;\">:3</b>"
 
 #. Project Loved: Winter 2021
 msgctxt "medal 311"
@@ -2103,6 +2611,10 @@ msgid ""
 "Loved: Winter 2021\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Winter 2021\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Project Loved: Spring 2022
 msgctxt "medal 312"
@@ -2111,6 +2623,10 @@ msgid ""
 "Loved: Spring 2022\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Spring 2022\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Project Loved: Summer 2022
 msgctxt "medal 313"
@@ -2180,6 +2696,10 @@ msgid ""
 "Loved: Autumn 2022\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Autumn 2022\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Project Loved: Winter 2022
 msgctxt "medal 315"
@@ -2188,6 +2708,10 @@ msgid ""
 "Loved: Winter 2022\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Winter 2022\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Project Loved: Spring 2023
 msgctxt "medal 316"
@@ -2196,6 +2720,10 @@ msgid ""
 "Loved: Spring 2023\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Spring 2023\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Resurgence
 msgctxt "medal 317"
@@ -2248,7 +2776,7 @@ msgstr ""
 #. Abrogation
 msgctxt "medal 322"
 msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
-msgstr ""
+msgstr "Klara <i>aran - Graces of Heaven</i> med 72%+ träffsäkerhet."
 
 #. Internment
 msgctxt "medal 323"
@@ -2287,7 +2815,7 @@ msgstr ""
 #. Anabasis
 msgctxt "medal 324"
 msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
-msgstr ""
+msgstr "Klara <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 
 #. Project Loved: Summer 2023
 msgctxt "medal 325"
@@ -2296,6 +2824,10 @@ msgid ""
 "Loved: Summer 2023\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Summer 2023\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Festive Fever
 msgctxt "medal 326"
@@ -2404,17 +2936,17 @@ msgstr ""
 #. Daily Sprout
 msgctxt "medal 336"
 msgid "Achieve a 1-day streak in Daily Challenge."
-msgstr ""
+msgstr "Uppnå en 1-dagars streak i Daily Challenge."
 
 #. Weekly Sapling
 msgctxt "medal 337"
 msgid "Achieve a 7-day streak in Daily Challenge."
-msgstr ""
+msgstr "Uppnå en 7-dagars streak i Daily Challenge."
 
 #. Monthly Shrub
 msgctxt "medal 338"
 msgid "Achieve a 30-day streak in Daily Challenge."
-msgstr ""
+msgstr "Uppnå en 30-dagars streak i Daily Challenge."
 
 #. Gear Shift
 msgctxt "medal 339"
@@ -2529,6 +3061,10 @@ msgid ""
 "Loved: Best of 2024\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Best of 2024\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Weather Reverie
 msgctxt "medal 351"
@@ -2565,7 +3101,7 @@ msgstr ""
 #. Cyclone
 msgctxt "medal 354"
 msgid "Reach 477 spins per minute on a spinner."
-msgstr ""
+msgstr "Nå upp till 477 varv per minut på en spinner."
 
 #. Hamster Wheel
 msgctxt "medal 355"
@@ -2612,6 +3148,10 @@ msgid ""
 "Loved: Best of 2025\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Project Loved: Best of 2025\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Chroma Pack
 msgctxt "medal 360"
@@ -2620,6 +3160,10 @@ msgid ""
 "Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Chroma Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Mili Pack
 msgctxt "medal 361"
@@ -2628,6 +3172,10 @@ msgid ""
 "Pack\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"Mili Pack\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. 4K Globetrotter
 msgctxt "medal 362"
@@ -2636,6 +3184,10 @@ msgid ""
 "Globetrotter\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"4K Globetrotter\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. 7K World Cup Anthology
 msgctxt "medal 363"
@@ -2644,8 +3196,12 @@ msgid ""
 "Cup Anthology\".\n"
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
+"Få en score på valfri svårighetsgrad på varje map i beatmap-paketet "
+"\"7K World Cup Anthology\".\n"
+"<solution-note advice>Du får använda vilka mods som helst, även NF"
+".</solution-note>"
 
 #. Autumn 2026 Beatmap Spotlights
 msgctxt "medal 364"
 msgid "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
-msgstr ""
+msgstr "![](https://tanza.me/int/auto-up/9kEiG6dz/images.jpg)"
