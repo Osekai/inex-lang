@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 00:01+0000\n"
+"PO-Revision-Date: 2026-12-12 00:41+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -1779,10 +1779,13 @@ msgid ""
 "large and unmaintainable, and in such a state we felt a rewrite was worth "
 "the effort!"
 msgstr ""
+"Den förra versionen av Osekai känd som \"Eclipse\", växte för stort och blev "
+"svår att underhålla. I tillståndet det var i kände vi att en full "
+"omskrivning av koden var värt det!"
 
 #: views/profiles_home.php:79
 msgid "Performance"
-msgstr "Prestanda"
+msgstr "Prestation"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
