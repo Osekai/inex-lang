@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 22:32+0000\n"
+"PO-Revision-Date: 2026-12-12 12:22+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -295,7 +295,7 @@ msgstr "<0>{percentage}%</0> käyttäjistä"
 
 #: frontend/src/js/views/profiles.js:340
 msgid "<0>#{countryRank}</0> Country"
-msgstr "<0>#{countryRank}</0> Maanlaajuinen"
+msgstr "<0>#{countryRank}</0> Maakohtainen sijoitus"
 
 #: frontend/src/js/views/profiles.js:339
 msgid "<0>#{globalRank}</0> Global"
@@ -303,7 +303,7 @@ msgstr "<0>#{globalRank}</0> Maailmanlaajuinen"
 
 #: frontend/src/js/views/profiles.js:274
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr "<0>#{stdevCountry}</0> Maanlaajuinen"
+msgstr "<0>#{stdevCountry}</0> Maakohtainen"
 
 #: frontend/src/js/views/profiles.js:273
 msgid "<0>#{stdevGlobal}</0> Global"
@@ -311,7 +311,7 @@ msgstr "<0>#{stdevGlobal}</0> Maailmanlaajuinen"
 
 #: frontend/src/js/views/profiles.js:288
 msgid "<0>#{totalCountry}</0> Country"
-msgstr "<0>#{totalCountry}</0> Maanlaajuinen"
+msgstr "<0>#{totalCountry}</0> Maakohtainen"
 
 #: frontend/src/js/views/profiles.js:287
 msgid "<0>#{totalGlobal}</0> Global"
@@ -734,7 +734,7 @@ msgstr "Maa <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr "Maanlaajuinen sijoitus"
+msgstr "Maakohtainen sijoitus"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
