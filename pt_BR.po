@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 00:41+0000\n"
+"PO-Revision-Date: 2026-12-12 01:24+0000\n"
 "Last-Translator: fentary <isac123lggj@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <http://weblate.untone.uk/projects/"
 "osekai-inex/web/pt_BR/>\n"
@@ -187,11 +187,11 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# resposta} other {# respostas}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# badge} other {# badges}}"
+msgstr ""
+"{restCount, plural, one {Mostrar # mais alteração} other {Mostrar # mais "
+"alterações}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -2488,118 +2488,148 @@ msgstr "Versão (ex.: b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "versões arquivadas"
 
 #: views/archive.php:229 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "visualizar (quase) todos os emblemas do osu!"
 
 #: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
-msgstr ""
+msgstr "Ver no osu!"
 
 #: views/home_saros.php:187
 msgid "View on Weblate"
-msgstr ""
+msgstr "Ver no Weblate"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Ver esta versão!"
 
 #: views/home.php:62
 msgid "Visit Profiles!"
-msgstr ""
+msgstr "Visitar o Profiles!"
 
 #: views/home_saros.php:199
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Quer ajudar a traduzir o Osekai? Entre no nosso <0>Discord</0> e peça acesso "
+"no canal #translator-signup!"
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Também registramos qual usuário relatou o bug."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
+"Ainda não conhecemos ninguém que tenha conquistado esta medalha. Volte mais "
+"tarde!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Também podemos tentar entrar em contato por Discord, e-mail ou outros meios "
+"caso precisemos de mais informações ou tenhamos atualizações sobre este "
+"problema!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"Podemos tentar entrar em contato por Discord, e-mail ou outros meios caso "
+"precisemos de mais informações ou tenhamos atualizações sobre isso!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Acompanhamos apenas cerca de 80 mil jogadores, então os rankings acima de "
+"#{rankCutoff} não são precisos"
 
 #: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Atualizamos gradualmente os dados de osu! de todos os jogadores, priorizando "
+"os melhores colocados. Aqui você pode ver quando será a próxima atualização "
+"dos seus dados. As alterações podem levar algumas horas para aparecer."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"Vamos verificar quais medalhas você possui e descobrir quais seriam as "
+"melhores para você tentar conquistar em seguida"
 
 #: views/home.php:190
 msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Estamos sempre em busca de novos colaboradores para nos ajudar com o site e "
+"também de novas ideias para implementar!"
 
 #: views/home.php:26
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Esperamos trazer o Snapshots em breve, mas não achamos certo fazer isso sem "
+"garantir que tudo seja feito da maneira adequada. Por isso, ainda vai "
+"demorar um pouco mais!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
+"Ainda estamos buscando os dados deste jogador no osu!. Volte em alguns "
+"minutos"
 
 #: views/profiles.php:48
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Ainda estamos preparando seu perfil, então alguns recursos podem estar "
+"indisponíveis. Volte em alguns minutos!"
 
 #: views/home_saros.php:52
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Estamos desenvolvendo o Osekai desde 2020 e continuamos adicionando novos "
+"recursos e trabalhando em estreita colaboração com a comunidade todos os "
+"anos!"
 
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Estamos trabalhando na reformulação completa do site desde o início, e a "
+"nova versão já conta com Medalhas, Rankings e Badges!"
 
 #: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
-msgstr ""
+msgstr "Conta do Weblate"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr "Bem-vindo de volta ao Osekai Medals, {name}!"
+msgstr "Boas-vindas de volta ao Osekai Medals, {name}!"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
@@ -2608,160 +2638,167 @@ msgstr "Bem-vindo de volta ao Osekai Medals!"
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Bem-vindo ao"
 
 #: views/archive.php:112
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Bem-vindo ao <0/>"
 
 #: frontend/src/js/views/profiles/Goals.js:10
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Bem-vindo ao Goals"
 
 #: views/home_saros.php:50
-#, fuzzy
-#| msgid "Welcome back to Osekai Medals!"
 msgid "Welcome to Osekai!"
-msgstr "Bem-vindo de volta ao Osekai Medals!"
+msgstr "Bem-vindo de volta ao Osekai!"
 
 #: views/home.php:23
 msgid "Welcome to the new Osekai!"
-msgstr ""
+msgstr "Bem-vindo ao novo Osekai!"
 
 #: views/profiles.php:159
 msgid "What are goals?"
-msgstr ""
+msgstr "O que são metas?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "O que você espera que aconteça? (Opcional)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
-msgstr ""
+msgstr "O que aconteceu?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Quais etapas você pode seguir para reproduzir o bug? (Opcional)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Qual é o problema?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
-msgstr ""
+msgstr "Qual é a sua ideia?"
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "Para onde ir ao clicar em um perfil?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Para onde ir ao acessar o link de um jogador"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "aonde fomos parar?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "onde você foi parar?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "onde você foi parar?"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "Na pior das hipóteses, você será processado <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
-msgstr ""
+msgstr "Escreva algo primeiro!"
 
 #: views/rankings_home.php:22
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Você pode usar isso para adicionar badges que estão faltando ao Badges ou "
+"melhorar a precisão dos nossos dados!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Você ainda não tem nenhum item na sua linha do tempo. Clique em qualquer "
+"ponto dela para adicionar um!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Você ainda não possui esta medalha."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Você não tem nenhuma notificação!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:648
 msgid "You have this medal!"
-msgstr ""
+msgstr "Você possui esta medalha!"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"Você tem alterações não salvas em {bannerName}. Abrir outro banner fará com "
+"que elas sejam perdidas."
 
 #: frontend/src/js/views/profiles/Bio.js:51
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr ""
+"Você ainda não escreveu uma biografia. Clique em editar para adicionar uma!"
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Você precisa fazer login para visualizar este ranking!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "Parece que você está perdido!"
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Você está na posição #{position} da fila."
 
 #: frontend/src/js/layout/navbar.js:220
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Você não está na fila."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Sua meta de {goalValue} {typeName} será excluída permanentemente."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
-msgstr ""
+msgstr "Sua conta não está autorizada no momento a realizar esta ação."
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
 msgstr ""
+"{maxLength} characters Sua biografia pode ter no máximo {maxLength} "
+"caracteres."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "A data da sua medalha está chegando..."
 
 #: templates/page.php:184
 msgid "Your profile"
-msgstr ""
+msgstr "Seu perfil"
 
 #: views/profiles_home.php:31
 msgid "Your Profile"
-msgstr ""
+msgstr "Seu perfil"
 
 #: templates/page.php:186
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Seu perfil no osu!"
 
 #: templates/page.php:165 templates/page.php:175
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Sua foto de perfil"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "De Z a A"
