@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 02:02+0000\n"
+"PO-Revision-Date: 2026-12-12 10:16+0000\n"
 "Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
@@ -404,7 +404,6 @@ msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
 msgstr "Alternativt kan du skicka ett mail till archie@untone.uk"
 
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
-#, fuzzy
 msgctxt "former team member"
 msgid "Alumni"
 msgstr "Alumni"
@@ -521,9 +520,8 @@ msgid "Beatmap Suggestions"
 msgstr "Beatmap Förslag"
 
 #: frontend/src/js/views/medals.js:118
-#, fuzzy
 msgid "Beatmap URL"
-msgstr "Beatmap URL"
+msgstr "Beatmap länk"
 
 #: views/medals.php:172
 msgid "Beatmaps"
@@ -534,10 +532,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "I bästa fall blir du bearbetad <0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "View this version!"
 msgid "Browse versions"
-msgstr "Se denna version!"
+msgstr "Kolla igenom versioner"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -577,10 +573,8 @@ msgid "Category"
 msgstr "Kategori"
 
 #: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
-#, fuzzy
-#| msgid "Change theme"
 msgid "Change"
-msgstr "Byt tema"
+msgstr "Byt"
 
 #: frontend/src/js/views/profiles.js:626
 msgid "Change favourite medal"
@@ -802,7 +796,7 @@ msgstr "Ta bort denna tidslinje punkt?"
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
 msgid "Deleting"
-msgstr "Tar bort"
+msgstr "Raderar"
 
 #: views/archive.php:204
 msgid "Description"
@@ -858,7 +852,6 @@ msgid "Drag image here"
 msgstr "Dra bild hit"
 
 #: frontend/src/js/elements/image-drag-area.js:171
-#, fuzzy
 msgid "Drop to upload?"
 msgstr "Drag för att ladda upp?"
 
@@ -927,7 +920,6 @@ msgid "Explore the Medals"
 msgstr "Utforska medaljerna"
 
 #: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
-#, fuzzy
 msgid "Extra Info"
 msgstr "Extra Info"
 
@@ -952,15 +944,14 @@ msgid "Filter"
 msgstr "Filtrera"
 
 #: views/home_saros.php:115
-#, fuzzy
 msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
-"Som sist, i 2024, den senaste versionen, \"Inex,\" startade sin utveckling "
-"med Tanza som ledde mestadels av utvecklingen och design, och senare i 2026 "
-"blev alla andra appar också portade!"
+"Till slut, i 2024, började utvecklingen av den senaste versionen \"Inex\" "
+"med Tanza som ledde största delen av utvecklingen och designen. Senare i "
+"2026 blev alla andra appar också portade!"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
@@ -1423,7 +1414,7 @@ msgstr "Medalj"
 
 #: views/medals.php:225
 msgid "Medal Adoption"
-msgstr ""
+msgstr "Medalj uppnådd av"
 
 #: views/profiles.php:220
 msgid "Medal History"
@@ -2267,7 +2258,7 @@ msgstr "Följande information kommer att skickas:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "Programvaran med öppen källkod Osekai är byggd med"
 
 #: views/contact.php:5
 msgid ""
@@ -2283,16 +2274,17 @@ msgstr "Tema"
 
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
-msgstr ""
+msgstr "Ett fel uppstod när din bug rapport skulle skickas. Försök igen senare."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
+"Denna beatmap var inskickad {submittedAgo}. Den kanske inte funkar längre!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Detta går inte att ångra!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
@@ -2309,6 +2301,8 @@ msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Denna information är skickad för att hjälpa oss fixa buggar. Den inkluderar "
+"ingen personlig information."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
@@ -2316,7 +2310,7 @@ msgstr "Tänker väldigt hårt..."
 
 #: frontend/src/js/views/profiles.js:67
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Denna spelare är inte rankad här"
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
@@ -2368,42 +2362,42 @@ msgstr "Skriv här..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "Ojdå, det här ser ut som en återvändsgränd!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "Åh eh, du ser ut att ha gått vilse!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:239
 #: frontend/src/js/views/profiles/Timeline.js:89
 msgid "Unknown"
-msgstr ""
+msgstr "Okänd"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
-msgstr ""
+msgstr "Okänd backend error, var snäll kontakta support"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr "Ukänt land"
+msgstr "Okänt land"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Okänd Användare"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
-msgstr ""
+msgstr "Koppla Bort"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Orankad"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Likes"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
@@ -2411,19 +2405,19 @@ msgstr "Användare"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr ""
+msgstr "Användare {userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr ""
+msgstr "Användare finns redan"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr ""
+msgstr "Användar ID"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr ""
+msgstr "Användare inte hittad"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
@@ -2444,35 +2438,35 @@ msgstr "Användare"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "användare rankade efter träffsäkerhet - total och standard avvikelse!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr ""
+msgstr "användare rankade efter märken"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "användare rankade efter mängd medaljer de har!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "användare rankade efter nivå - total och standard avvikelse!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "användare rankade efter mapsets"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "användare rankade efter pp - total och standard avvikelse!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "användare rankade efter repriser sedda"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "användare rankade efter följare"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
@@ -2480,19 +2474,19 @@ msgstr "använder tema {themeName}"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Version (e.g. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "versioner arkiverade"
 
 #: views/archive.php:229 views/medals.php:184
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "kolla in (nästan) alla osu!s märken"
 
 #: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
@@ -2520,11 +2514,12 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:109
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Vi håller också koll på vilken användare som raporterade buggen."
 
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
+"Vi vet inte om någon som har uppnått denna medalj än, kolla igen senare!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
@@ -2546,18 +2541,24 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Vi håller endast koll på ungefär 80k spelare, så ranker efter #{rankCutoff} "
+"är inte exakta"
 
 #: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Vi uppdaterar allas data långsamt och vi prioriterar top spelare först. "
+"Detta visar när det är din tur. Ändringar can ta ett par timmar att visas."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"Vi kollar in vilka medaljer du har och hittar vilka som är bäst för dig att "
+"gå för här näst"
 
 #: views/home.php:190
 msgid ""
@@ -2589,18 +2590,24 @@ msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Vi förbereder fortfarande din profil så visa funktioner kan vara "
+"otillgängliga, kom tillbaka om ett par minuter!"
 
 #: views/home_saros.php:52
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Vi har skappat Osekai sedan 2020, vi fortsätter att lägga till funktioner "
+"och jobba nära med gemenskapen varje år!"
 
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Vi har arbetat med att skriva om hela sidan från grunden och omskrivningen "
+"innehåller för närvarande Medaljer, Rankings och Märken!"
 
 #: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
@@ -2641,7 +2648,7 @@ msgstr "Vad är mål?"
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Vad antar du ska hända? (Frivilligt)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
@@ -2649,7 +2656,7 @@ msgstr "Vad hände?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "På vilket sätt får man buggen att hända? (Frivilligt)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
@@ -2692,7 +2699,7 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Du kan använda det här för att lägga till märken som saknas till \"Badges\", "
+"Du kan använda det här för att lägga till märken som saknas till 'Badges' "
 "eller förbättra noggranheten på våran data!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
@@ -2730,7 +2737,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:259
 msgid "You need to log in to view this ranking!"
-msgstr "Du måste logga in för att se denna ranking!"
+msgstr "Du måste logga in för att se denna rankning!"
 
 #: views/404.php:12
 msgid "you seem to be lost!"
