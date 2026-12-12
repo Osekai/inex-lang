@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-09 13:36+0000\n"
+"PO-Revision-Date: 2026-12-12 12:39+0000\n"
 "Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Catalan <http://weblate.untone.uk/projects/osekai-inex/web/ca/"
 ">\n"
@@ -188,11 +188,10 @@ msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# resposta} other {# respostes}}"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:210
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
-msgstr "{badgeCount, plural, one {# insígnia} other {# insígnies}}"
+msgstr ""
+"{restCount, plural, one {Mostrar # canvi més} other {Mostrar # canvis més}}"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:476
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -540,10 +539,8 @@ msgid "Best case you'll be processed <0/>"
 msgstr "En el millor dels casos, les teves dades es processaran <0/>"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "versió més antiga"
+msgstr "Cerca versions"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
@@ -729,6 +726,7 @@ msgstr "Equip principal d'Osekai"
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
 msgstr ""
+"No s'ha pogut carregar aquesta versió, torna a provar-ho d'aquí a una estona!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -1350,10 +1348,8 @@ msgid "Log in to see if you have this medal!"
 msgstr "Inicia sessió per veure si tens aquesta medalla!"
 
 #: views/archive.php:77
-#, fuzzy
-#| msgid "Log in to submit versions"
 msgid "Log in to submit"
-msgstr "Inicia sessió per enviar versions"
+msgstr "Inicia sessió per enviar"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
