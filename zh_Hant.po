@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 11:36+0000\n"
+"PO-Revision-Date: 2026-12-12 12:22+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -239,6 +239,8 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {收錄自 {oldestYear} 年至今共 <0>#</0> 個 osu! "
+"版本} other {收錄自 {oldestYear} 年至今共 <0>#</0> 個 osu! 版本}}"
 
 #: views/profiles.php:57
 msgid "#<0/> Global"
@@ -2468,11 +2470,11 @@ msgstr "Weblate 帳號"
 
 #: views/medals.php:69
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr "歡迎回到 Osekai 成就， {name}！"
+msgstr "歡迎回到 Osekai Medals，{name}！"
 
 #: views/medals.php:71
 msgid "Welcome back to Osekai Medals!"
-msgstr "歡迎回到 Osekai 成就！"
+msgstr "歡迎回到 Osekai Medals！"
 
 #: views/profiles_home.php:19 views/rankings_home.php:12
 msgctxt "app homepage, the app name is shown underneath"
