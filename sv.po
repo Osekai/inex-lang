@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 11:36+0000\n"
-"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
+"PO-Revision-Date: 2026-12-12 23:23+0000\n"
+"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/web/sv/"
 ">\n"
 "Language: sv\n"
@@ -893,7 +893,7 @@ msgstr ""
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
-msgstr "Utforska osu! Rankings!"
+msgstr "Utforska osu!:s rankings"
 
 #: views/home.php:73
 msgid "Explore our archive of osu! versions, dating from 2007 to now!"
@@ -1644,7 +1644,7 @@ msgstr "på {titlePossessive} profil"
 
 #: views/archive.php:144
 msgid "On This Day"
-msgstr "Idag"
+msgstr "Denna Dag"
 
 #: views/404.php:17
 msgid "Oops, looks like we took a wrong turn somewhere!"
@@ -1880,7 +1880,7 @@ msgstr "profiler"
 
 #: frontend/src/js/views/profiles.js:102
 msgid "Profiles Home"
-msgstr "Profiles Home"
+msgstr "Profiles Startsida"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:103
 msgid "Rank"
