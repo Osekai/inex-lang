@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-12 23:23+0000\n"
+"PO-Revision-Date: 2026-12-13 22:19+0000\n"
 "Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/sv/>\n"
@@ -1534,7 +1534,7 @@ msgstr ""
 #. Skylord
 msgctxt "medal 192"
 msgid "SS <i>James Portland - Sky [Master]</i>."
-msgstr ""
+msgstr "Nå SS på <i>James Portland - Sky [Master]</i>."
 
 #. B-Rave
 msgctxt "medal 193"
