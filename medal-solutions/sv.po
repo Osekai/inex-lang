@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-13 22:19+0000\n"
-"Last-Translator: Philip Huynh <wuflerz@outlook.com>\n"
+"Last-Translator: MagicPanda <pontus.normark@icloud.com>\n"
 "Language-Team: Swedish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/sv/>\n"
 "Language: sv\n"
@@ -150,6 +150,9 @@ msgid ""
 "<solution-note advice>Silver S (S+) and Silver SS (SS+) ranks, which are "
 "achieved when using HD or FL, also work.</solution-note>"
 msgstr ""
+"Få fem S (eller SS) ranker på olika maps inom 24 timmar.\n"
+"<solution-note advice>Silver S (S+) och Silver SS (SS+) ranker, som man får "
+"med HD eller FL, funkar också.</solution-note>"
 
 #. Most Improved
 msgctxt "medal 16"
