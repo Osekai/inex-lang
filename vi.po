@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 11:12+0000\n"
+"PO-Revision-Date: 2026-12-14 12:36+0000\n"
 "Last-Translator: Nguyên Khôi <tungtungmango4@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
@@ -582,17 +582,20 @@ msgstr ""
 "và khi nào!"
 
 #: views/profiles_home.php:11
-#, fuzzy
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
-msgstr "Hãy xem Osekai Profiles!"
+msgstr ""
+"Hãy xem Osekai Profiles! Giới thiệu phân tích, huy chương, mục đích, điểm "
+"mốc thời gian và thêm nữa, cho mỗi người chơi osu!!"
 
 #: views/home_saros.php:121
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
 msgstr ""
+"Hãy xem <0>Github</0> hoặc tham gia máy chủ Discord mà chúng tôi bàn luận về "
+"sự phát triển <1>ở đây</1>!"
 
 #: views/profiles.php:22
 msgid ""
@@ -690,11 +693,11 @@ msgstr "Sao chép đường link"
 
 #: views/home_saros.php:131 views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "Người đóng góp chính"
 
 #: views/home_saros.php:129
 msgid "Core Osekai Team"
-msgstr ""
+msgstr "Đội Osekai chính"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
@@ -714,11 +717,11 @@ msgstr "Xếp hạng đất nước"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "Tạo biểu ngữ"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "Tạo biểu ngữ"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
@@ -771,7 +774,7 @@ msgstr "Xóa mục tiêu này?"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "Xóa điểm mốc thời gian này?"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
@@ -784,15 +787,15 @@ msgstr "Miêu tả"
 
 #: frontend/src/js/views/profiles/Banners.js:122
 msgid "Discard"
-msgstr ""
+msgstr "Hủy"
 
 #: frontend/src/js/views/profiles/Banners.js:121
 msgid "Discard your changes?"
-msgstr ""
+msgstr "Hủy các thay đổi của bản?"
 
 #: views/home_saros.php:122
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "Không biêt cách để phát triển?"
 
 #: views/404.php:28
 msgid ""
@@ -802,16 +805,16 @@ msgstr ""
 
 #: views/home_saros.php:206
 msgid "Donators"
-msgstr ""
+msgstr "Người quyên góp"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
-msgstr ""
+msgstr "Xong"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:79
 #: frontend/src/js/views/archive/ArchiveUI.js:97
 msgid "Download"
-msgstr ""
+msgstr "Tải về"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:74
 msgid "Download from Osekai servers"
@@ -922,11 +925,14 @@ msgid "Filter"
 msgstr "Bộ lọc"
 
 #: views/home_saros.php:115
+#, fuzzy
 msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
 "getting all the apps ported!"
 msgstr ""
+"Cuối cùng, vào năm 2024, phiên bản mới nhất \"Inex\" bất đầu phát triển với "
+"Tanza chính nhất phần phát triển và thiết kế"
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
