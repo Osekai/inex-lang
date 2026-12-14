@@ -371,7 +371,7 @@ msgstr "新增時間點"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
-msgstr ""
+msgstr "已新增圖譜！"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
