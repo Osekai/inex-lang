@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-13 06:04+0000\n"
-"Last-Translator: Yanshuu <retniwvya@gmail.com>\n"
+"PO-Revision-Date: 2026-12-14 11:06+0000\n"
+"Last-Translator: axeuskie <axeuskie@users.noreply.weblate.untone.uk>\n"
 "Language-Team: French <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/fr/>\n"
 "Language: fr\n"
@@ -1531,7 +1531,7 @@ msgstr ""
 #. 50/50
 msgctxt "medal 168"
 msgid "Get 50 x 50's on any map."
-msgstr ""
+msgstr "Obtenez 50 \"50\" sur une map."
 
 #. Thrill of the Chase
 msgctxt "medal 170"
@@ -1541,21 +1541,32 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"Réalisez un « PFC » sur <i>cYsmix - Classic Pursuit</i> qui est à <star-"
+"rating>2.5+</star-rating> (après mods), en utilisant les deux mods ci-"
+"dessous.\n"
+"<solution-note>DT et NC sont interchangeables, et utiliser d'autre mods à "
+"côté de DT/NC (e.g. HDSDDT, SDNCHR) est autorisé.</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
 msgid "Get 151 max combo and 95%+ accuracy on <i>S3RL - Pika Girl</i>."
 msgstr ""
+"Obtenez 151 de combo max et une précision de 95% ou plus sur <i>S3RL - Pika "
+"Girl</i>."
 
 #. You Can't Hide
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"Réalisez un « PFC» sur une map <star-rating>4+</star-rating> en utilisant "
+"les mods ci-dessous."
 
 #. True Torment
 msgctxt "medal 173"
 msgid "Pass <i>Helblinde - The Solace of Oblivion</i> with 70%+ accuracy."
 msgstr ""
+"Passez <i>Helblinde - The Solace of Oblivion</i> avec une précision de 70% "
+"ou plus."
 
 #. The Firmament Moves
 msgctxt "medal 174"
