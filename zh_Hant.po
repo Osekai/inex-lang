@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-14 16:38+0000\n"
+"PO-Revision-Date: 2026-12-14 16:39+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -375,7 +375,7 @@ msgstr "已新增圖譜！"
 
 #: frontend/src/js/views/rankings_home.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "已將玩家新增至排行榜"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
