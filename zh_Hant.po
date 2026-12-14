@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-14 16:39+0000\n"
+"PO-Revision-Date: 2026-12-14 18:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -190,7 +190,7 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# 位使用者 (+{earnedCount})} other {# 位使用者 "
+"{userCount, plural, one {# 位玩家 (+{earnedCount})} other {# 位玩家 "
 "(+{earnedCount})}}"
 
 #: frontend/src/js/views/profiles.js:477
@@ -379,15 +379,15 @@ msgstr "已將玩家新增至排行榜"
 
 #: frontend/src/js/views/medals/SolutionElements.js:57
 msgid "Advice"
-msgstr ""
+msgstr "建議"
 
 #: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
 msgid "also known as {names}"
-msgstr ""
+msgstr "又稱 {names}"
 
 #: views/contact.php:6
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
-msgstr ""
+msgstr "或者你也可以發送電子郵件至：archie@untone.uk"
 
 #: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
 msgctxt "former team member"
@@ -1478,7 +1478,7 @@ msgstr "找不到結果"
 
 #: frontend/src/js/views/profiles_home.js:50
 msgid "No users found"
-msgstr "找不到使用者"
+msgstr "找不到玩家"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
@@ -1959,7 +1959,7 @@ msgstr ""
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
-msgstr "搜尋使用者..."
+msgstr "搜尋玩家..."
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
 msgid "Search your medals..."
@@ -2195,15 +2195,15 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:100
 msgid "This user does not exist"
-msgstr "該使用者不存在"
+msgstr "此玩家不存在"
 
 #: frontend/src/js/views/profiles/Goals.js:151
 msgid "This user doesn't have any goals yet."
-msgstr "該使用者還沒有任何目標。"
+msgstr "此玩家還沒有任何目標。"
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr "該使用者還沒有在時間軸中新增任何內容。"
+msgstr "此玩家還沒有在時間軸中新增任何內容。"
 
 #: views/profiles.php:151
 msgid "Timeline"
@@ -2266,7 +2266,7 @@ msgstr "未知國家"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr "未知使用者"
+msgstr "未知玩家"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
@@ -2282,40 +2282,40 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
-msgstr "使用者"
+msgstr "玩家"
 
 #: frontend/src/js/views/profiles_home.js:99
 msgid "User {userId}"
-msgstr "使用者 {userId}"
+msgstr "玩家 {userId}"
 
 #: php/Data/Rankings.php:287
 msgid "User already exists"
-msgstr "使用者已存在"
+msgstr "玩家已存在"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:55
 msgid "User ID"
-msgstr "使用者 ID"
+msgstr "玩家 ID"
 
 #: php/Data/Rankings.php:285
 msgid "User not found"
-msgstr "找不到使用者"
+msgstr "找不到玩家"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:54
 msgid "Username"
-msgstr "使用者名稱"
+msgstr "玩家名稱"
 
 #: views/rankings_home.php:25
 msgid "Username or ID"
-msgstr "使用者名稱或 ID"
+msgstr "玩家名稱或 ID"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:205
 msgid "users"
-msgstr "使用者數"
+msgstr "玩家數"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
 #: views/rankings.php:8
 msgid "Users"
-msgstr "使用者"
+msgstr "玩家"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
