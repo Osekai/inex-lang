@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-14 14:36+0000\n"
+"PO-Revision-Date: 2026-12-14 16:38+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -312,7 +312,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:101
 msgid "A to Z"
-msgstr ""
+msgstr "按字母順序"
 
 #: views/profiles.php:142
 msgid "About"
@@ -328,46 +328,46 @@ msgstr "準確率"
 
 #: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "於 {obtainedDate} 達成"
 
 #: frontend/src/js/views/medals/MedalsUI.js:355
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "於 {achievedAt} 達成"
 
 #: frontend/src/js/views/medals.js:123
 #: frontend/src/js/views/profiles/Goals.js:274
 #: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
 msgid "Add"
-msgstr ""
+msgstr "新增"
 
 #: views/rankings_home.php:18
 msgid "Add A User"
-msgstr ""
+msgstr "新增玩家"
 
 #: frontend/src/js/views/profiles/Timeline.js:317
 msgid "Add another"
-msgstr ""
+msgstr "繼續新增"
 
 #: frontend/src/js/views/medals.js:117
 msgid "Add beatmap"
-msgstr ""
+msgstr "新增圖譜"
 
 #: views/medals.php:173
 msgid "Add Beatmap"
-msgstr ""
+msgstr "新增圖譜"
 
 #: frontend/src/js/views/profiles/Timeline.js:189
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "在 {tipDate} 新增"
 
 #: views/rankings_home.php:20
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
-msgstr ""
+msgstr "將玩家新增至 Osekai - 大約需要 1-5 天的時間才會顯示在排行榜上！"
 
 #: frontend/src/js/views/profiles/Timeline.js:358
 msgid "Add timeline point"
-msgstr ""
+msgstr "新增時間點"
 
 #: frontend/src/js/views/medals.js:135
 msgid "Added beatmap!"
@@ -2633,7 +2633,7 @@ msgstr "你的個人頭像"
 
 #: frontend/src/js/views/badges.js:102
 msgid "Z to A"
-msgstr ""
+msgstr "按字母倒序"
 
 #~ msgid "Jump to a screenshot"
 #~ msgstr "跳至截圖"
