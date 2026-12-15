@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:43+0000\n"
-"Last-Translator: Lukáš D <ludrahor@seznam.cz>\n"
+"PO-Revision-Date: 2026-12-15 15:43+0000\n"
+"Last-Translator: silver tail <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
 "Language: cs\n"
@@ -1070,7 +1070,7 @@ msgstr ""
 
 #: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
-msgstr ""
+msgstr "Máš verzi kterou nemáme? Pošli nám ji!"
 
 #: views/archive.php:123
 msgid "Got an old osu! version?"
@@ -1090,7 +1090,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "Chápu"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
@@ -1131,7 +1131,7 @@ msgstr "Skrýt získané"
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
 msgid "High"
-msgstr ""
+msgstr "Vysoký"
 
 #: views/404.php:44
 msgid "home"
@@ -1139,11 +1139,11 @@ msgstr "domovská stránka"
 
 #: frontend/src/js/layout/bug-reporter.js:190
 msgid "How important is this to you?"
-msgstr ""
+msgstr "Jak důležité to pro tebe je?"
 
 #: views/home.php:189
 msgid "How to help"
-msgstr ""
+msgstr "Jak pomoci"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
@@ -1152,7 +1152,7 @@ msgstr ""
 #: views/404.php:26
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
-msgstr ""
+msgstr "Opravdu se snažím zjistit kam jsi chtěl jít, ale nějak nevím..."
 
 #: views/home_saros.php:230
 msgid ""
@@ -1203,7 +1203,7 @@ msgstr ""
 
 #: views/404.php:16
 msgid "It appears you've stumbled upon a page that doesn't exist!"
-msgstr ""
+msgstr "Vypadá to, že jsi se dostal na neexistující stránku!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
@@ -1247,12 +1247,12 @@ msgstr ""
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
-msgstr ""
+msgstr "pojď se vrátit zpět... nebo na jinou aplikaci, je to tvoje volba:"
 
 #: views/404.php:30
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
-msgstr ""
+msgstr "Pojďme tě přesměrovat na správnou stránku z výběru níže."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
@@ -1266,7 +1266,7 @@ msgstr "pojďme tě dostat zpátky na správnou cestu."
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
-msgstr ""
+msgstr "Nevzdávejme to. Podívej se na jednu z našich stránek níže."
 
 #: views/404.php:29
 msgid ""
@@ -1655,7 +1655,7 @@ msgstr "Ajaj! Vypadá to, že jsi nějak zabloudil!"
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "ups, tato stránka neexistuje!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
@@ -1667,7 +1667,7 @@ msgstr ""
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
-msgstr ""
+msgstr "jejda, tato stránka neexistuje >w<"
 
 #: frontend/src/js/elements/image-drag-area.js:158
 msgid "or click here to upload"
@@ -2643,11 +2643,11 @@ msgstr "Kam tě přesměrujeme po kliknutí na profil hráče"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "kampak jsme to zabloudili?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "kde jsi to skončil?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
