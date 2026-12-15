@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-14 12:36+0000\n"
-"Last-Translator: Nguyên Khôi <tungtungmango4@gmail.com>\n"
+"PO-Revision-Date: 2026-12-15 09:13+0000\n"
+"Last-Translator: Dương Phúc Thiện Nhân <duongphucthiennhan.8@gmail.com>\n"
 "Language-Team: Vietnamese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "vi/>\n"
 "Language: vi\n"
@@ -1441,27 +1441,27 @@ msgstr ""
 
 #: views/home_saros.php:143 views/home.php:162
 msgid "Moderators"
-msgstr ""
+msgstr "Quản trị viên"
 
 #: frontend/src/js/utils/requests.js:102
 msgid "More Info"
-msgstr ""
+msgstr "Thông tin thêm"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:11
 msgid "Most common first"
-msgstr ""
+msgstr "Phổ biến nhất trước"
 
 #: views/archive.php:132
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Được Tải Về Nhiều Nhất"
 
 #: frontend/src/js/views/badges.js:105
 msgid "Most players first"
-msgstr ""
+msgstr "Nhiều người chơi trước"
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Được Xem Nhiều Nhất"
 
 #: views/home_saros.php:113
 msgid ""
@@ -1474,7 +1474,7 @@ msgstr ""
 #: frontend/src/js/views/badges.js:422
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:47
 msgid "Name"
-msgstr ""
+msgstr "Tên"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
@@ -1487,11 +1487,11 @@ msgstr ""
 #: frontend/src/js/views/badges.js:98
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:13
 msgid "Newest first"
-msgstr ""
+msgstr "Mới nhất trước"
 
 #: frontend/src/js/elements/pagination-el.js:119
 msgid "Next page"
-msgstr ""
+msgstr "Trang tiếp theo"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
 msgid "No medals match that search"
@@ -1528,7 +1528,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
 msgid "None"
-msgstr ""
+msgstr "Không"
 
 #: frontend/src/js/views/badges.js:456
 msgid "Normal"
@@ -1548,48 +1548,49 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Ghi chú (tùy chọn)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Chưa có gì ở đây cả"
 
 #: templates/page.php:114
 msgid "notifications"
-msgstr ""
+msgstr "thông báo"
 
 #: templates/page.php:132
 msgid "Notifications"
-msgstr ""
+msgstr "Thông Báo"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "ôi không, trang đó hiện không tồn tại!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Ôi không! Chúng tôi không thể tìm thấy những gì bạn đang tìm kiếm!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: frontend/src/js/views/badges.js:97
 msgid "Oldest first"
-msgstr ""
+msgstr "Cũ nhất trước"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:71
 msgid "oldest version"
-msgstr ""
+msgstr "phiên bản cũ nhất"
 
 #: frontend/src/js/ui/notifications.js:54
+#, fuzzy
 msgid "on {title}"
-msgstr ""
+msgstr "tại {title}"
 
 #: frontend/src/js/ui/notifications.js:71
 msgid "on {title} on Archive"
-msgstr ""
+msgstr "tại {title} trong Kho lưu trữ"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
 #: frontend/src/js/ui/notifications.js:65
@@ -1606,15 +1607,16 @@ msgstr ""
 
 #: views/404.php:11
 msgid "oops, that page doesn't exist!"
-msgstr ""
+msgstr "ối, trang đó hiện không tồn tại!"
 
 #: views/404.php:6
 msgid "oops, wrong place!"
-msgstr ""
+msgstr "ối, sai địa điểm!"
 
 #: views/404.php:8
+#, fuzzy
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "ối! nó không tồn tại!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
@@ -1743,7 +1745,7 @@ msgstr ""
 
 #: frontend/src/js/views/badges.js:423
 msgid "Player Count"
-msgstr ""
+msgstr "Số Người Chơi"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:473
 msgid "playtime"
@@ -1797,7 +1799,7 @@ msgstr ""
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Chính Sách Quyền Riêng Tư"
 
 #: templates/page.php:90
 msgid "process state"
@@ -1855,7 +1857,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
 msgid "Rarity"
-msgstr ""
+msgstr "Độ hiếm"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:103
 msgid "Raw Link"
@@ -1908,7 +1910,7 @@ msgstr ""
 
 #: frontend/src/js/elements/image-drag-area.js:137
 msgid "Remove"
-msgstr ""
+msgstr "Xóa"
 
 #: templates/page.php:219 views/elements/footer-inner.php:36
 msgid "Rendered in {time} / Application Revision {revision}"
@@ -1953,11 +1955,11 @@ msgstr "Báo cáo lỗi"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "Báo cáo lỗi với {readableType}"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
-msgstr ""
+msgstr "Báo Cáo Lỗi"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "Requires Server"
@@ -1995,7 +1997,7 @@ msgstr ""
 
 #: views/rankings.php:77
 msgid "Search"
-msgstr ""
+msgstr "Tìm kiếm"
 
 #: views/badges.php:37
 msgid "Search Badges"
