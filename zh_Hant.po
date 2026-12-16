@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 12:31+0000\n"
+"PO-Revision-Date: 2026-12-16 16:21+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -516,7 +516,7 @@ msgstr "瀏覽版本"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
-msgstr ""
+msgstr "錯誤回報已送出！"
 
 #: views/home.php:192
 msgid "Bugs?"
