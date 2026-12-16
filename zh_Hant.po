@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 18:08+0000\n"
+"PO-Revision-Date: 2026-12-16 18:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -605,7 +605,7 @@ msgstr "經典/Eclipse 應用"
 
 #: frontend/src/js/layout/bug-reporter.js:96
 msgid "Click here to view what information is sent."
-msgstr ""
+msgstr "點擊這裡查看所傳送的資訊。"
 
 #: frontend/src/js/utils/requests.js:125
 msgid "close"
