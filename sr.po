@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-11 21:49+0000\n"
-"Last-Translator: jenki <ujankovic49@gmail.com>\n"
+"PO-Revision-Date: 2026-12-16 07:30+0000\n"
+"Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
 "Language: sr\n"
@@ -2000,62 +2000,62 @@ msgstr ""
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
-msgstr ""
+msgstr "Покажи траг"
 
 #: templates/page.php:41
 msgid "Skip to content"
-msgstr ""
+msgstr "Прескочи на садржај"
 
 #: frontend/src/js/utils/requests.js:93
 msgid "Slow down! You are being rate limited."
-msgstr ""
+msgstr "Усппори! Успоравамо те."
 
 #: views/medals.php:151 views/medals.php:152
 msgid "Solution"
-msgstr ""
+msgstr "Решење"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr ""
+msgstr "Белешка Решења"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
-msgstr ""
+msgstr "Извините, Javascript је потребан како би се видела ова страница!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
-msgstr ""
+msgstr "сортирај по <0>{sortName}</0>"
 
 #: views/elements/footer-inner.php:26
 msgid "Source Code"
-msgstr ""
+msgstr "Изворни Код"
 
 #: frontend/src/js/views/medals/SolutionElements.js:51
 msgid "Stable Differences"
-msgstr ""
+msgstr "Разлике Stable"
 
 #: views/home_saros.php:137 views/home.php:152
 msgid "Staff"
-msgstr ""
+msgstr "Особље"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:324
 msgid "standard deviated accuracy"
-msgstr ""
+msgstr "standard девиирана прецизност"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:283
 msgid "standard deviated level"
-msgstr ""
+msgstr "standard девииран ниво"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/js/views/rankings/RankingsUtils.js:231
 #: frontend/src/js/views/rankings/RankingsUtils.js:241
 msgid "standard deviated pp"
-msgstr ""
+msgstr "standard девииран pp"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:43
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Standard Девиација"
 
 #: frontend/src/js/views/profiles/Goals.js:223
 msgid "Started <0>{time}</0>"
@@ -2065,19 +2065,19 @@ msgstr "Започето <0>{time}</0>"
 #: frontend/src/js/layout/bug-reporter.js:236
 #: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
 msgid "Submit"
-msgstr ""
+msgstr "Пошаљи"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
 msgid "Submit a version"
-msgstr ""
+msgstr "Пошаљи верзију"
 
 #: frontend/src/js/views/medals/MedalsUI.js:128
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Послато од <0/>"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:43
 msgid "Submitting"
-msgstr ""
+msgstr "Слање"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
@@ -2089,15 +2089,15 @@ msgstr "Претплатници"
 
 #: frontend/src/js/layout/bug-reporter.js:185
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Препорука / Повратна информација"
 
 #: templates/page.php:106
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "препоруке / грешке"
 
 #: views/system_error.php:3
 msgid "System Error"
-msgstr ""
+msgstr "Системска Грешка"
 
 #: frontend/src/js/views/profiles/Goals.js:261
 msgid "Target"
@@ -2110,16 +2110,16 @@ msgstr "Текст"
 #: frontend/src/js/layout/bug-reporter.js:159
 #: frontend/src/js/layout/bug-reporter.js:263
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Хвала вам за вашу повратну информацију!"
 
 #: frontend/src/js/elements/comments-section.js:207
 #: frontend/src/js/views/medals/MedalsUI.js:161
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Хвала вам за пријаву! Ускоро ћемо да је прегледамо!"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:49
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "Хвала вам! Ускоро ћемо да погледамо."
 
 #: views/home_saros.php:123
 msgid ""
