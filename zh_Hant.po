@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 09:38+0000\n"
+"PO-Revision-Date: 2026-12-16 11:00+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -437,27 +437,28 @@ msgstr ""
 
 #: views/archive.php:28
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "收錄 2007 年至今的 osu! 版本"
 
 #: views/home_saros.php:198
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
-msgstr ""
+msgstr "你是翻譯者嗎？在設定彈出視窗（見導覽列）中連結你的 Weblate 帳號！"
+"如果你翻譯超過 100 則字串，就會顯示在這裡。"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "你確定要刪除這則貼文嗎？"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: frontend/src/js/utils/timeago.js:102
 msgid "around {number}"
-msgstr ""
+msgstr "約 {number}"
 
 #: views/404.php:53
 msgid "art by {artist}"
-msgstr ""
+msgstr "由 {artist} 繪製"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
