@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 11:00+0000\n"
+"PO-Revision-Date: 2026-12-16 12:31+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -462,11 +462,11 @@ msgstr "由 {artist} 繪製"
 
 #: frontend/src/js/views/profiles.js:357
 msgid "At the top."
-msgstr ""
+msgstr "已達最高。"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid "Automatically Updated"
-msgstr ""
+msgstr "自動更新"
 
 #: views/archive.php:153 views/medals.php:124
 msgid "Back"
@@ -474,29 +474,29 @@ msgstr "返回"
 
 #: frontend/src/js/views/profiles/Banners.js:33
 msgid "Back to banners"
-msgstr ""
+msgstr "回到橫幅"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr ""
+msgstr "獎牌"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr ""
+msgstr "獎牌"
 
 #: views/profiles.php:88
 msgid "Banners"
-msgstr ""
+msgstr "橫幅"
 
 #: views/profiles.php:124
 msgid "Beatmap Suggestion Upvotes"
-msgstr ""
+msgstr "圖譜推薦獲讚數"
 
 #: views/profiles.php:120
 msgid "Beatmap Suggestions"
-msgstr ""
+msgstr "圖譜推薦"
 
 #: frontend/src/js/views/medals.js:118
 msgid "Beatmap URL"
@@ -508,13 +508,11 @@ msgstr "圖譜"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
-msgstr ""
+msgstr "最理想的情況下，將於 <0/> 處理"
 
 #: views/archive.php:64 views/archive.php:116
-#, fuzzy
-#| msgid "oldest version"
 msgid "Browse versions"
-msgstr "最舊版本"
+msgstr "瀏覽版本"
 
 #: frontend/src/js/layout/bug-reporter.js:158
 msgid "Bug report sent!"
