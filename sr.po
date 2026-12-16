@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 07:41+0000\n"
+"PO-Revision-Date: 2026-12-16 07:54+0000\n"
 "Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2282,11 +2282,11 @@ msgstr "Одвежи"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr "Unranked"
+msgstr "Нерангирано"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
-msgstr ""
+msgstr "Горе гласови"
 
 #: frontend/src/js/views/rankings.js:78
 msgid "User"
@@ -2433,54 +2433,69 @@ msgstr ""
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Пратимо само 80k играча, тако да рангови изнад {rankCutoff} нису прецизни"
 
 #: frontend/src/js/layout/navbar.js:227
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Полако освежавамо свачије osu! податке, прво освежавамо top играче. Ово "
+"показује када су твоји следећи. Промене могу да потрају пар сати да се "
+"прикажу."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"Проверићемо које медаље имаш, и проверити које ће следеће бити најбоље добити"
 
 #: views/home.php:190
 msgid ""
 "We're always looking for new contributors to help us out with the site, and "
 "we're always looking for new ideas to implement!"
 msgstr ""
+"Увек тражимо нове сараднике да нам помогну са сајтом, и увек тражимо нове "
+"идеје да их убацимо!"
 
 #: views/home.php:26
 msgid ""
 "We're hoping to bring over Snapshots soon, but we don't feel right doing it "
 "without doing it properly, so it'll be a little while longer for those!"
 msgstr ""
+"Надамо се да ћемо враатити Snapshots ускоро, али не желимо да их урадимо "
+"лоше, тако да ће мало да потраје додавање!"
 
 #: frontend/src/js/views/profiles.js:66
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
-msgstr ""
+msgstr "Још увек скупљамо osu! податке овог играча, проверите за пар минута"
 
 #: views/profiles.php:48
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Још увек припремамо твој профил тако да ће пар ствари да фали, проверите за "
+"пар минута!"
 
 #: views/home_saros.php:52
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Правимо Osekai од 2020, и настављамо да додајемо нове ствари и да радимо са "
+"нашом заједницом сваке године!"
 
 #: views/home.php:24
 msgid ""
 "We've been working on rewriting the entire site from the ground up, and the "
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
+"Радимо на поновном писању целог сајта изпочетка, тренутно поново радимо "
+"Медаље, Рангове и Беџеве!"
 
 #: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
@@ -2529,7 +2544,7 @@ msgstr "Шта се десило?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Које кораке радиш да се деси та грешка? (Опционо)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
@@ -2541,27 +2556,27 @@ msgstr "Која је твоја идеја?"
 
 #: templates/page.php:151
 msgid "Where to go when clicking on a profile?"
-msgstr ""
+msgstr "Где отићи приликом клика на профил?"
 
 #: frontend/src/js/layout/navbar.js:23
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Кде отићи приликом приступања линку играча"
 
 #: views/404.php:4
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "докле смо догурали?"
 
 #: views/404.php:13
 msgid "where've you ended up?"
-msgstr ""
+msgstr "где си завршио?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "где си то завршио?"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "Најгори сценарио је да ћеш бити процесуиран <0/>"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
@@ -2572,12 +2587,16 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Можеш да користиш ово да додаш беџеве који фале у Беџеви, или да поправиш "
+"нашу прецизност података!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Немаш ништа на својој временској линији, кликни било где на њој да додаш "
+"нешто!"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
