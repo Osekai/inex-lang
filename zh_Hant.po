@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 16:21+0000\n"
+"PO-Revision-Date: 2026-12-16 16:44+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -520,15 +520,15 @@ msgstr "錯誤回報已送出！"
 
 #: views/home.php:192
 msgid "Bugs?"
-msgstr ""
+msgstr "發現錯誤？"
 
 #: views/medals.php:53
 msgid "Can't find that medal!"
-msgstr ""
+msgstr "找不到成就！"
 
 #: frontend/src/js/views/archive/ui/ArchiveSidebar.js:168
 msgid "Can't find that version!"
-msgstr ""
+msgstr "找不到版本！"
 
 #: frontend/src/js/elements/comments-section.js:228
 #: frontend/src/js/layout/bug-reporter.js:120
