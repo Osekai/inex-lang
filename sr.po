@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 07:30+0000\n"
+"PO-Revision-Date: 2026-12-16 07:31+0000\n"
 "Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2126,16 +2126,21 @@ msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"То је такође у реду! Ако наиђеш на било какве грешке, можеш да их пријавиш у "
+"пријављивач грешака како бисмо знали за њих, а такође можеш да их прихавиш "
+"на Github <0>овде</0>!"
 
 #: views/rankings_home.php:6
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"најбоље место за наллажеље другачијих osu! ранг листа, медаља, ranked мапа и "
+"још тога!"
 
 #: frontend/src/js/layout/bug-reporter.js:103
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Следећа информација је послата:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
