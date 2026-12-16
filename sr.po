@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 07:54+0000\n"
+"PO-Revision-Date: 2026-12-16 07:58+0000\n"
 "Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2600,7 +2600,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:650
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Немаш још увек ову медаљу."
 
 #: frontend/src/js/ui/notifications.js:202
 msgid "You have no notifications!"
@@ -2639,7 +2639,7 @@ msgstr "Ти ниси у реду."
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Твој {goalValue} {typeName} циљ биће трајно уклоњен."
 
 #: frontend/src/js/utils/requests.js:88
 msgid "Your account is not currently allowed to do this action."
@@ -2647,11 +2647,11 @@ msgstr "Твој налог тренутно не сме да изврши ов�
 
 #: frontend/src/js/views/profiles/Bio.js:84
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Твој опис може бити највише {maxLength} карактера дугачак"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Ваш датум за медаљу чека..."
 
 #: templates/page.php:184
 msgid "Your profile"
