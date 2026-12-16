@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 07:31+0000\n"
+"PO-Revision-Date: 2026-12-16 07:41+0000\n"
 "Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -2144,13 +2144,15 @@ msgstr "Следећа информација је послата:"
 
 #: views/licences.php:6
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "Уз помоћ ових open source софтвера је Osekai направљен"
 
 #: views/contact.php:5
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Најбржи начин je да уђеш у <0>Osekai Discord server</0> или да ме "
+"контактираш (Tanza) дирекно на Discord @tanza3d!"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:52
 msgid "Theme"
@@ -2159,31 +2161,37 @@ msgstr "Тема"
 #: frontend/src/js/layout/bug-reporter.js:147
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
+"Дошло је до грешке у слању твоје пријаве за грешку. Молим те покушај поново "
+"касније."
 
 #: frontend/src/js/views/medals/MedalsUI.js:70
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
-msgstr ""
+msgstr "Ова мапа је послата {submittedAgo}. Можда не ради више!"
 
 #: frontend/src/js/elements/comments-section.js:214
 #: frontend/src/js/views/medals/MedalsUI.js:40
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Ово не може бити опозвано!"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:143
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "Овај client не може бити отворен без повезивање на приватан сервер."
 
 #: frontend/src/js/views/archive/ArchiveUI.js:140
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Овај client се аутоматски ажурирао. Ми смо ставили _staging file како би смо "
+"то спречили."
 
 #: frontend/src/js/layout/bug-reporter.js:102
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Ова информација је послата да нам помогне да истражимо и поправимо грешке. "
+"Не садржи никакве личне податке."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
 msgid "This is hard..."
@@ -2203,11 +2211,11 @@ msgstr "Овај корисник нема никакве циљеве за са
 
 #: frontend/src/js/views/profiles/Timeline.js:266
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Овај корисник није додао нишна на својој временској линији."
 
 #: views/profiles.php:151
 msgid "Timeline"
-msgstr ""
+msgstr "Временска линија"
 
 #: frontend/src/js/views/profiles/Timeline.js:48
 msgid "Today"
@@ -2243,11 +2251,11 @@ msgstr "Напиши овде..."
 
 #: views/404.php:14
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "О не, ударили смо у ћорсокак!"
 
 #: views/404.php:5
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "о не, делујеш изгубљено!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:492
 #: frontend/src/js/views/profiles.js:238
@@ -2258,23 +2266,23 @@ msgstr "Непознато"
 
 #: frontend/src/js/utils/requests.js:100
 msgid "Unknown backend error, please contact support"
-msgstr ""
+msgstr "Непозната backend грешка, молим те контакритај помоћ"
 
 #: frontend/src/js/views/profiles.js:208
 msgid "Unknown country"
-msgstr ""
+msgstr "Непозната држава"
 
 #: frontend/src/js/elements/comments-section.js:125
 msgid "Unknown User"
-msgstr ""
+msgstr "Непознат Корисник"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
-msgstr ""
+msgstr "Одвежи"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr ""
+msgstr "Unranked"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
