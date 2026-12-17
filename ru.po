@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 23:15+0000\n"
+"PO-Revision-Date: 2026-12-17 23:47+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -28,8 +28,8 @@ msgstr "(в день выхода!)"
 #: frontend/src/js/views/rankings/RankingsUtils.js:448
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgstr ""
-"{badgeCount, plural, one {# награда} few {# награды} many {# наград} other "
-"{# наград}}"
+"{badgeCount, plural, one {# значок} few {# значка} many {# значков} other {# "
+"значков}}"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid ""
@@ -47,8 +47,8 @@ msgstr ""
 #: frontend/src/js/views/profiles/Goals.js:112
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
-"{count, plural, one {Получить <0>#</0> награду} few {Получить <0>#</0> "
-"награды} many {Получить <0>#</0> наград} other {Получить <0>#</0> наград}}"
+"{count, plural, one {Получить <0>#</0> значок} few {Получить <0>#</0> значка}"
+" many {Получить <0>#</0> значков} other {Получить <0>#</0> значков}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/js/views/profiles/Goals.js:111
@@ -549,13 +549,13 @@ msgstr "Назад к баннерам"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
 msgid "badges"
-msgstr "Награды"
+msgstr "Значки"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:18
 #: frontend/src/js/views/rankings/RankingsUtils.js:34
 #: php/Data/Profiles/Goals.php:128 views/rankings.php:48
 msgid "Badges"
-msgstr "Награды"
+msgstr "Значки"
 
 #: views/profiles.php:88
 msgid "Banners"
@@ -643,7 +643,7 @@ msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
-"Изучите каждую награду за всю историю osu!, каким игрокам они принадлежат, и "
+"Изучите каждый значок за всю историю osu!, каким игрокам они принадлежат, и "
 "когда они их получили!"
 
 #: views/profiles_home.php:11
@@ -962,7 +962,7 @@ msgstr ""
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr "Изучить награды в osu!"
+msgstr "Изучить значки в osu!"
 
 #: views/home.php:37
 msgid "Explore the Medals"
@@ -1090,7 +1090,7 @@ msgid ""
 "get there!"
 msgstr ""
 "Цели - это способ отслеживать свой прогресс в osu!: от количества медалей и "
-"pp до наград и мест в рейтингах. Выберите категорию цели, установите "
+"pp до значков и мест в рейтингах. Выберите категорию цели, установите "
 "числовое значение, и мы будем обновлять ваш прогресс и отметим её "
 "достигнутой, когда это случится!"
 
@@ -2119,7 +2119,7 @@ msgstr "Поиск"
 
 #: views/badges.php:37
 msgid "Search Badges"
-msgstr "Поиск по наградам"
+msgstr "Поиск по значкам"
 
 #: views/profiles_home.php:52
 msgid "Search for a user..."
@@ -2503,7 +2503,7 @@ msgstr "игроки, отсортированные по точности - о�
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr "игроки, отсортированные по наградам"
+msgstr "игроки, отсортированные по значкам"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
@@ -2547,7 +2547,7 @@ msgstr "Видео"
 
 #: views/badges.php:8
 msgid "view (almost) all of osu!'s badges"
-msgstr "изучите все (почти) награды в osu!"
+msgstr "изучите все (почти) значки в osu!"
 
 #: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
 msgid "View on osu!"
@@ -2670,7 +2670,7 @@ msgid ""
 "rewrite currently features Medals, Rankings, and Badges!"
 msgstr ""
 "Мы работали над переписыванием всего сайта с нуля, и сейчас новая версия "
-"поддерживает медали, рейтинги и награды!"
+"поддерживает медали, рейтинги и значки!"
 
 #: frontend/src/js/layout/navbar.js:116
 msgid "Weblate account"
@@ -2762,7 +2762,7 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Также, этим можно добавить недостающие награды в раздел «Награды» или просто "
+"Также, этим можно добавить недостающие значки в раздел «Значки» или просто "
 "улучшить точность наших данных!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
