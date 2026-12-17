@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-17 17:13+0000\n"
+"PO-Revision-Date: 2026-12-17 17:22+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -793,7 +793,7 @@ msgstr "別擔心，有我們在。不妨看看以下頁面，或許能找到你
 
 #: views/home_saros.php:206
 msgid "Donators"
-msgstr ""
+msgstr "贊助者"
 
 #: frontend/src/js/views/profiles/Goals.js:190
 msgid "Done"
