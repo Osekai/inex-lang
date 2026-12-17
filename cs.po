@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-17 20:18+0000\n"
+"PO-Revision-Date: 2026-12-17 20:57+0000\n"
 "Last-Translator: silver tail <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -1220,7 +1220,7 @@ msgstr "Vypadá to, že jsi se dostal na neexistující stránku!"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "It'll be gone for good."
-msgstr ""
+msgstr "Bude to nadobro pryč."
 
 #: views/profiles.php:106
 msgid "Joined Osekai"
@@ -1236,7 +1236,7 @@ msgstr "Jazyk"
 
 #: frontend/src/js/layout/navbar.js:215
 msgid "Last processed"
-msgstr ""
+msgstr "Naposledy zpracováno"
 
 #: frontend/src/js/layout/navbar.js:259
 msgid "Last processed <0/>"
@@ -1252,11 +1252,11 @@ msgstr "Napište komentář"
 
 #: frontend/src/js/elements/comments-section.js:49
 msgid "Leave a reply"
-msgstr ""
+msgstr "Zanech odpověď"
 
 #: views/home.php:172
 msgid "Legacy Donators"
-msgstr ""
+msgstr "Dárci z minulosti"
 
 #: views/404.php:24
 msgid "let's get you back home... or another app, your choice:"
@@ -1269,7 +1269,7 @@ msgstr "Pojďme tě přesměrovat na správnou stránku z výběru níže."
 
 #: views/404.php:25
 msgid "let's get you back on track!"
-msgstr ""
+msgstr "pojďme se vrátit na správnou cestu!"
 
 #: views/404.php:21
 msgid "let's get you back on track."
@@ -1420,7 +1420,7 @@ msgstr ""
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "možná někde níže je to místo, kde bys chtěl být?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1676,7 +1676,7 @@ msgstr "ajaj, špatné místo!"
 
 #: views/404.php:8
 msgid "oops! that doesn't exist!"
-msgstr ""
+msgstr "ups! to neexistuje!"
 
 #: views/404.php:10
 msgid "oopsies, this page doesn't exist >w<"
@@ -1791,7 +1791,7 @@ msgstr ""
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
-msgstr ""
+msgstr "vyber si místo kam jít z naší nabídky níže!"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
 msgid "Pick your favourite medal"
@@ -2669,7 +2669,7 @@ msgstr "kde jsi to skončil?"
 
 #: views/404.php:7
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "kam ses to zvládl dostat?"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
@@ -2721,7 +2721,7 @@ msgstr ""
 
 #: views/404.php:12
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "vypadá to, že ses ztratil!"
 
 #: frontend/src/js/layout/navbar.js:250
 msgid "You're #{position} in the queue."
