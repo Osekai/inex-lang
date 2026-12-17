@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-17 17:35+0000\n"
+"PO-Revision-Date: 2026-12-17 17:51+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -822,7 +822,7 @@ msgstr "將圖片拖曳至此處"
 
 #: frontend/src/js/elements/image-drag-area.js:171
 msgid "Drop to upload?"
-msgstr "放開後上傳？"
+msgstr "鬆開上傳？"
 
 #: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
 msgid "Edit"
@@ -830,15 +830,15 @@ msgstr "編輯"
 
 #: frontend/src/js/views/profiles/Timeline.js:360
 msgid "Edit timeline point"
-msgstr ""
+msgstr "編輯時間點"
 
 #: frontend/src/js/layout/bug-reporter.js:146
 msgid "Error sending bug report"
-msgstr ""
+msgstr "傳送錯誤回報失敗"
 
 #: frontend/src/js/views/profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "已獲得所有成就！"
 
 #: views/home_saros.php:105
 msgid ""
