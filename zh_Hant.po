@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-16 18:36+0000\n"
+"PO-Revision-Date: 2026-12-17 14:51+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -624,11 +624,11 @@ msgstr ""
 
 #: frontend/src/js/views/rankings.js:84
 msgid "Column"
-msgstr ""
+msgstr "欄位"
 
 #: views/profiles_home.php:6 views/profiles.php:3
 msgid "Coming Soon!"
-msgstr ""
+msgstr "即將推出！"
 
 #: views/archive.php:193 views/medals.php:262 views/profiles.php:113
 #: views/profiles.php:131
@@ -637,7 +637,7 @@ msgstr "評論"
 
 #: views/elements/footer-inner.php:22
 msgid "Community Guidelines"
-msgstr ""
+msgstr "社群規範"
 
 #: frontend/src/js/views/badges.js:455
 msgid "Compact"
@@ -649,7 +649,7 @@ msgstr "已完成"
 
 #: frontend/src/js/views/profiles/Goals.js:218
 msgid "Completed <0>{time}</0>"
-msgstr ""
+msgstr "於 <0>{time}</0> 完成"
 
 #: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
 msgid "Confirm"
@@ -665,7 +665,7 @@ msgstr "繼續"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:141
 msgid "Copied banner link!"
-msgstr ""
+msgstr "已複製橫幅連結！"
 
 #: frontend/src/js/utils/d2.js:343
 msgid "copied!"
@@ -681,15 +681,15 @@ msgstr "複製連結"
 
 #: views/home_saros.php:131 views/home.php:142
 msgid "Core Contributors"
-msgstr ""
+msgstr "核心貢獻者"
 
 #: views/home_saros.php:129
 msgid "Core Osekai Team"
-msgstr ""
+msgstr "Osekai 核心團隊"
 
 #: frontend/src/js/views/archive/ArchiveUI.js:431
 msgid "Couldn't load this version, try again in a bit!"
-msgstr ""
+msgstr "無法載入此版本，請稍後再試！"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:57
 msgid "Country"
@@ -697,24 +697,24 @@ msgstr "國家"
 
 #: views/profiles.php:186
 msgid "Country <0/>"
-msgstr ""
+msgstr "國內排名 <0/>"
 
 #: php/Data/Profiles/Goals.php:45
 msgid "Country Rank"
-msgstr ""
+msgstr "國內排名"
 
 #: frontend/src/js/views/profiles/Banners.js:164
 msgid "Create a banner"
-msgstr ""
+msgstr "建立橫幅"
 
 #: frontend/src/js/views/profiles/Banners.js:109
 msgid "Create Banner"
-msgstr ""
+msgstr "建立橫幅"
 
 #: frontend/src/js/layout/bug-reporter.js:71
 #: frontend/src/js/layout/bug-reporter.js:211
 msgid "Critical"
-msgstr ""
+msgstr "嚴重"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
