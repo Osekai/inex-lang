@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-15 15:43+0000\n"
+"PO-Revision-Date: 2026-12-17 20:18+0000\n"
 "Last-Translator: silver tail <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -1067,6 +1067,10 @@ msgid ""
 "hit add, and we'll keep your progress updated and mark it complete once you "
 "get there!"
 msgstr ""
+"Osobní cíle ti pomůžou sledovat, na čem v osu! pracuješ, od počtu medailí a "
+"pp až po badge a pořadí. Vyber typ cíle, nastav hodnotu a klikni na „Přidat“"
+". My pak budeme tvůj pokrok průběžně aktualizovat a jakmile cíle dosáhneš, "
+"označíme ho jako splněný!"
 
 #: views/archive.php:75
 msgid "Got a version we don't have? Send it to us!"
@@ -1081,12 +1085,16 @@ msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
+"Máš verzi osu! kterou ještě nemáme? Pošli nám odkaz a podíváme se. Napište "
+"prosím k tomu co nejvíce informací co k dané verzi máte!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
+"Máš nápad na funkci která by se sem hodila, možnost jak vylepšit design "
+"stránek, nebo bys chtěl jen pokecat? Rádi bychom to od tebe slyšeli!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1147,7 +1155,7 @@ msgstr "Jak pomoci"
 
 #: frontend/src/js/layout/bug-reporter.js:177
 msgid "How was your experience using {readableType}?"
-msgstr ""
+msgstr "Jaká byla tvoje zkušenost s používáním {readableType}?"
 
 #: views/404.php:26
 msgid ""
@@ -1170,6 +1178,8 @@ msgid ""
 "If you find any bugs, please report them on our github repository at "
 "<0>https://github.com/osekai/inex/issues</0>!"
 msgstr ""
+"Pokud najdeš nějaké bugy nebo chyby, prosím nahlaš je na našem githubu! - "
+"<0>https://github.com/osekai/inex/issues</0>"
 
 #: views/home.php:191
 msgid ""
@@ -1177,6 +1187,9 @@ msgid ""
 "at <0>https://github.com/osekai/inex</0> or join our development discord at "
 "<1>discord.gg/zJY3W5smpU</1>"
 msgstr ""
+"Pokud bys měl zájem přispět k vývoji, podívej se na github <0>https://"
+"github.com/osekai/inex</0> nebo se připoj na náš discord <1>discord.gg/"
+"zJY3W5smpU</1>"
 
 #: views/home_saros.php:124
 msgid ""
@@ -1190,12 +1203,12 @@ msgstr ""
 
 #: frontend/src/js/views/medals/SolutionElements.js:67
 msgid "Important"
-msgstr ""
+msgstr "Důležité"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
 #: frontend/src/js/utils/timeago.js:159
 msgid "in {duration}"
-msgstr ""
+msgstr "za {duration}"
 
 #: frontend/src/js/layout/bug-reporter.js:101
 msgid "Information sent with bug reports"
@@ -1296,7 +1309,7 @@ msgstr "Propojit s Weblate"
 
 #: frontend/src/js/layout/navbar.js:146
 msgid "Linked to {username}"
-msgstr ""
+msgstr "Propojeno s {username}"
 
 #: frontend/src/js/views/medals/MedalsUI.js:372
 msgid "Load More"
@@ -1374,7 +1387,7 @@ msgstr ""
 #: frontend/src/js/layout/bug-reporter.js:56
 #: frontend/src/js/layout/bug-reporter.js:196
 msgid "Low"
-msgstr ""
+msgstr "Nizký"
 
 #: views/home_saros.php:243
 msgid "Made with ❤️ by the Osekai team."
@@ -1465,7 +1478,7 @@ msgstr "Zbývající medaile"
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
 msgid "Medium"
-msgstr ""
+msgstr "Střední"
 
 #: views/home_saros.php:231
 msgid ""
@@ -1806,7 +1819,7 @@ msgstr "Odehráno"
 
 #: frontend/src/js/layout/bug-reporter.js:32
 msgid "Please describe the bug in as much detail as possible"
-msgstr ""
+msgstr "Prosím, popište bug nebo chybu co nejdetailněji"
 
 #: views/rankings_home.php:30
 msgid ""
@@ -1850,7 +1863,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:50
 msgid "Priority"
-msgstr ""
+msgstr "Priorita"
 
 #: views/elements/footer-inner.php:20
 msgid "Privacy Policy"
@@ -2010,7 +2023,7 @@ msgstr "Nahlásit bug / chybu"
 
 #: frontend/src/js/layout/bug-reporter.js:30
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "Nahlášení bugu ohledně"
 
 #: views/elements/footer-inner.php:27
 msgid "Report Bugs"
@@ -2083,6 +2096,8 @@ msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
+"Se zasláním tohoto reportu se pošlou informace ohledně tvého prohlížeče, "
+"operačního systému a zařízení."
 
 #: templates/page.php:98
 msgid "settings"
@@ -2376,7 +2391,7 @@ msgstr "Neznámý uživatel"
 
 #: frontend/src/js/layout/navbar.js:148
 msgid "Unlink"
-msgstr ""
+msgstr "Odpojit"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
@@ -2461,7 +2476,7 @@ msgstr ""
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:25
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Verze (např. b20140127)"
 
 #: frontend/src/js/views/archive/ArchiveHome.js:68
 msgid "versions archived"
@@ -2512,6 +2527,9 @@ msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Možná se stane, že se budeme chtít spojit přes Discord, e-mail nebo jinak, "
+"pokud budeme potřebovat více informací, nebo k novinkám ohledně tohoto "
+"problému!"
 
 #: frontend/src/js/layout/bug-reporter.js:240
 msgid ""
@@ -2615,7 +2633,7 @@ msgstr ""
 
 #: frontend/src/js/layout/bug-reporter.js:43
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Co očekáváš že se stane? (Nepovinné)"
 
 #: frontend/src/js/views/profiles/Timeline.js:375
 msgid "What happened?"
@@ -2623,11 +2641,11 @@ msgstr "Co se stalo?"
 
 #: frontend/src/js/layout/bug-reporter.js:39
 msgid "What steps can you take to reproduce the bug? (Optional)"
-msgstr ""
+msgstr "Jaké kroky musíš podniknout k tomu abys bug předvedl? (Nepovinné)"
 
 #: frontend/src/js/layout/bug-reporter.js:35
 msgid "What's the problem?"
-msgstr ""
+msgstr "Co je za problém?"
 
 #: frontend/src/js/layout/bug-reporter.js:186
 msgid "What's your idea?"
