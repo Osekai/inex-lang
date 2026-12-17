@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-17 14:51+0000\n"
+"PO-Revision-Date: 2026-12-17 17:13+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -718,7 +718,7 @@ msgstr "嚴重"
 
 #: frontend/src/js/layout/bug-reporter.js:315
 msgid "Currently Selected"
-msgstr ""
+msgstr "目前已選擇"
 
 #: frontend/src/js/views/profiles/Timeline.js:365
 msgid "Date"
@@ -754,7 +754,7 @@ msgstr "刪除目標"
 
 #: frontend/src/js/views/profiles/banners/BannerEditor.js:360
 msgid "Delete this banner?"
-msgstr ""
+msgstr "刪除此橫幅？"
 
 #: frontend/src/js/views/profiles/Goals.js:340
 msgid "Delete this goal?"
@@ -762,7 +762,7 @@ msgstr "刪除此目標？"
 
 #: frontend/src/js/views/profiles/Timeline.js:438
 msgid "Delete this timeline point?"
-msgstr ""
+msgstr "刪除此時間點？"
 
 #: frontend/src/js/elements/comments-section.js:216
 #: frontend/src/js/views/medals/MedalsUI.js:43
@@ -783,13 +783,13 @@ msgstr "捨棄變更？"
 
 #: views/home_saros.php:122
 msgid "Don't know how to develop?"
-msgstr ""
+msgstr "不知道該如何開發嗎？"
 
 #: views/404.php:28
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
-msgstr ""
+msgstr "別擔心，有我們在。不妨看看以下頁面，或許能找到你感興趣的。"
 
 #: views/home_saros.php:206
 msgid "Donators"
