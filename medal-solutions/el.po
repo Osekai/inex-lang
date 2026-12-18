@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-18 18:22+0000\n"
+"PO-Revision-Date: 2026-12-18 18:38+0000\n"
 "Last-Translator: Boko <thatbokoguy@gmail.com>\n"
 "Language-Team: Greek <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/el/>\n"
@@ -392,11 +392,6 @@ msgstr ""
 "το NF.</solution-note>"
 
 #. Video Game Pack vol.4
-#, fuzzy
-#| msgctxt "medal 37"
-#| msgid ""
-#| "Get a score on any difficulty of every map in the beatmap pack \"Video "
-#| "Game Pack vol. 4\". You can use any mods including NF."
 msgctxt "medal 37"
 msgid ""
 "Get a score on any difficulty of every map in the beatmap pack \"Video Game "
@@ -404,8 +399,9 @@ msgid ""
 "<solution-note advice>You can use any mods including NF.</solution-note>"
 msgstr ""
 "Κάνε ένα σκορ σε οποιαδήποτε δυσκολία από κάθε beatmap του πακέτου «Video "
-"Game Pack vol. 4». Μπορείς να χρησιμοποιήσεις οποιαδήποτε mods, ακόμα και το "
-"NF."
+"Game Pack vol. 4».\n"
+"<solution-note advice>Μπορείς να χρησιμοποιήσεις οποιαδήποτε mods, ακόμα και "
+"το NF.»</solution-note>"
 
 #. Consolation Prize
 msgctxt "medal 38"
@@ -451,12 +447,6 @@ msgid "PFC any map with less than 85% accuracy."
 msgstr "Κάνε PFC σε οποιοδήποτε beatmap με ακρίβεια μικρότερη από 85%."
 
 #. Jackpot
-#, fuzzy
-#| msgctxt "medal 41"
-#| msgid ""
-#| "Complete a map with a score above 100,000 where every digit of the score "
-#| "is identical (e.g. 222,222 / 7,777,777 / 99,999,999). NF and other "
-#| "difficulty reduction mods are allowed."
 msgctxt "medal 41"
 msgid ""
 "Complete a map with a score above 100,000 where every digit of the score is "
@@ -465,8 +455,9 @@ msgid ""
 "solution-note>"
 msgstr ""
 "Ολοκλήρωσε ένα beatmap με σκορ μεγαλύτερο από 100.000, στο οποίο όλα τα "
-"ψηφία του σκορ είναι ολόιδια (π.χ. 222.222 / 7.777.777 / 99.999.999). "
-"Επιτρέπεται το NF και άλλα mods μείωσης δυσκολίας."
+"ψηφία του σκορ είναι ολόιδια (π.χ. 222.222 / 7.777.777 / 99.999.999).\n"
+"<solution-note advice>Επιτρέπεται το NF και άλλα mods μείωσης δυσκολίας"
+".</solution-note>"
 
 #. Quick Draw
 msgctxt "medal 42"
@@ -476,12 +467,6 @@ msgstr ""
 "beatmap."
 
 #. Obsessed
-#, fuzzy
-#| msgctxt "medal 43"
-#| msgid ""
-#| "Retry a map 100 or more times and then pass it, all within 24 hours.\n"
-#| "<br><solution-note>Each 'retry' must have at least 10,000 score for it to "
-#| "count as a play.</solution-note>"
 msgctxt "medal 43"
 msgid ""
 "Retry a map 100 or more times and then pass it, all within 24 hours.\n"
@@ -490,8 +475,8 @@ msgid ""
 msgstr ""
 "Κάνε 100 ή περισσότερες επαναλήψεις σε ένα beatmap και μετά ολοκλήρωσέ το, "
 "όλα μέσα σε 24 ώρες.\n"
-"<br><solution-note>Κάθε «επανάληψη» πρέπει να έχει σκορ τουλάχιστον 10.000 "
-"για να μετρήσει ως προσπάθεια.</solution-note>"
+"<solution-note>Κάθε «επανάληψη» πρέπει να έχει σκορ τουλάχιστον 10.000 για "
+"να μετρήσει ως προσπάθεια.</solution-note>"
 
 #. Nonstop
 msgctxt "medal 44"
@@ -510,13 +495,6 @@ msgstr ""
 "<br>(Ναι, είναι όντως 8:41. Ούτε εμείς ξέρουμε γιατί χαχα.)</solution-note>"
 
 #. Jack of All Trades
-#, fuzzy
-#| msgctxt "medal 45"
-#| msgid ""
-#| "Reach over 5,000 playcount in each of the four gamemodes (Standard / "
-#| "Taiko / Mania / Catch the Beat).\n"
-#| "<br><solution-note>Your profile on the osu! website will show you how "
-#| "much playcount you have attained so far.</solution-note>"
 msgctxt "medal 45"
 msgid ""
 "Reach over 5,000 playcount in each of the four gamemodes (Standard / Taiko / "
@@ -526,23 +504,19 @@ msgid ""
 msgstr ""
 "Φτάσε τις 5.000 ή περισσότερες προσπάθειες σε κάθε ένα από τα τέσσερα "
 "gamemodes (Standard / Taiko / Mania / Catch the Beat).\n"
-"<br><solution-note>Το προφίλ σου στην ιστοσελίδα του osu! θα σου δείξει "
-"πόσες προσπάθειες έχεις συγκεντρώσει μέχρι στιγμής.</solution-note>"
+"<solution-note>Το προφίλ σου στην ιστοσελίδα του osu! θα σου δείξει πόσες "
+"προσπάθειες έχεις συγκεντρώσει μέχρι στιγμής.</solution-note>"
 
 #. 40,000 Keys
-#, fuzzy
-#| msgctxt "medal 46"
-#| msgid ""
-#| "Reach 40,000 key hits. Your profile on the osu! website will show you how "
-#| "many keys you have hit so far."
 msgctxt "medal 46"
 msgid ""
 "Reach 40,000 key hits.\n"
 "<solution-note>Your profile on the osu! website will show you how many keys "
 "you have hit so far.</solution-note>"
 msgstr ""
-"Φτάσε τα 40.000 Key Hits. Στο προφίλ σου στην ιστοσελίδα του osu! μπορείς να "
-"δεις πόσα Key Hits έχεις κάνει μέχρι στιγμής."
+"Φτάσε τα 40.000 Key Hits.\n"
+"<solution-note>Στο προφίλ σου στην ιστοσελίδα του osu! μπορείς να δεις πόσα "
+"Key Hits έχεις κάνει μέχρι στιγμής.</solution-note>"
 
 #. 400,000 Keys
 msgctxt "medal 47"
@@ -553,7 +527,7 @@ msgid ""
 msgstr ""
 "Φτάσε τα 400.000 Key Hits.\n"
 "<solution-note>Στο προφίλ σου στην ιστοσελίδα του osu! μπορείς να δεις πόσα "
-"Key Hits έχεις κάνει μέχρι στιγμής.<solution-note>"
+"Key Hits έχεις κάνει μέχρι στιγμής.</solution-note>"
 
 #. 4,000,000 Keys
 msgctxt "medal 48"
@@ -564,7 +538,7 @@ msgid ""
 msgstr ""
 "Φτάσε τα 4.000.000 Key Hits.\n"
 "<solution-note>Στο προφίλ σου στην ιστοσελίδα του osu! μπορείς να δεις πόσα "
-"Key Hits έχεις κάνει μέχρι στιγμής.<solution-note>"
+"Key Hits έχεις κάνει μέχρι στιγμής.</solution-note>"
 
 #. I Can See The Top
 msgctxt "medal 50"
