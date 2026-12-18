@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-17 20:57+0000\n"
+"PO-Revision-Date: 2026-12-18 12:35+0000\n"
 "Last-Translator: silver tail <ludrahor@seznam.cz>\n"
 "Language-Team: Czech <http://weblate.untone.uk/projects/osekai-inex/web/cs/>"
 "\n"
@@ -1456,7 +1456,7 @@ msgstr "medaile"
 #: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
 #: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
 msgid "Medals"
-msgstr "Medaile"
+msgstr "Medailí"
 
 #: views/rankings.php:14
 msgid "medals ranked by rarity"
@@ -1787,7 +1787,7 @@ msgstr "Výkon"
 
 #: frontend/src/js/views/profiles.js:594
 msgid "Pick a favourite medal"
-msgstr ""
+msgstr "Vyber si oblíbenou medaili"
 
 #: views/404.php:23
 msgid "pick a place from our nice selection below!"
@@ -2117,7 +2117,7 @@ msgstr ""
 
 #: frontend/src/js/views/profiles.js:595
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Vystav zde tu, na kterou jsi nejvíce hrdý"
 
 #: frontend/src/js/ui/error.js:20
 msgid "Show trace"
