@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 02:09+0000\n"
+"PO-Revision-Date: 2026-12-19 16:36+0000\n"
 "Last-Translator: YHSabc233 <yhsabc233@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hans/>\n"
@@ -520,7 +520,7 @@ msgstr "谱面"
 
 #: frontend/src/js/layout/navbar.js:252
 msgid "Best case you'll be processed <0/>"
-msgstr "最好的情况下，处理将在<0/>"
+msgstr "最好的情况下，处理将在<0/>完成"
 
 #: views/archive.php:64 views/archive.php:116
 msgid "Browse versions"
@@ -2606,7 +2606,7 @@ msgstr "前面的区域，以后再来探索吧！"
 
 #: frontend/src/js/layout/navbar.js:255
 msgid "Worst case you'll be processed <0/>"
-msgstr "最坏的情况下，处理将在<0/>"
+msgstr "最坏的情况下，处理将在<0/>完成"
 
 #: frontend/src/js/views/profiles/Timeline.js:408
 msgid "Write something first!"
