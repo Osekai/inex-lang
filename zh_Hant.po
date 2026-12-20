@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-17 17:51+0000\n"
+"PO-Revision-Date: 2026-12-20 02:18+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -854,7 +854,7 @@ msgstr "探索 INEX"
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
-msgstr ""
+msgstr "探索成就、製圖、全模式 pp 等各類排行榜"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
