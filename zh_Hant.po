@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-20 02:18+0000\n"
+"PO-Revision-Date: 2026-12-20 10:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -872,11 +872,11 @@ msgstr "探索快照"
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
-msgstr ""
+msgstr "在這裡探索 osu! 每項成就的解法、發表評論並推薦圖譜！"
 
 #: views/home.php:53
 msgid "Explore the badges of osu!"
-msgstr ""
+msgstr "探索 osu! 獎牌"
 
 #: views/home.php:37
 msgid "Explore the Medals"
