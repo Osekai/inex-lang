@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-21 17:14+0000\n"
+"PO-Revision-Date: 2026-12-21 18:40+0000\n"
 "Last-Translator: he <anoomalyhasbigdick@gmail.com>\n"
 "Language-Team: Turkish <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/tr/>\n"
@@ -1224,6 +1224,14 @@ msgid ""
 "total runtime! You can see a map's drain time by hovering your mouse over "
 "the runtime on the map's beatmap page.</solution-note>"
 msgstr ""
+"8 dakika veya daha uzun herhangi bir haritayı (mod sonrası), aşağıdaki "
+"modlardan herhangi birini kullanarak tamamla.\n"
+"NF dışındaki zorluk düşürücü modlar serbesttir.\n"
+"<solution-note advice>Harita, DT/NC modları eklenmeden önce en az 12 dakika "
+"olmalıdır.</solution-note>\n"
+"<solution-note>Haritanın toplam süresi değil, drain süresine baktığına emin "
+"ol! Beatmap sayfasında toplam sürenin üzerine imlecini getirerek drain "
+"süresini kontrol edebilirsin.</solution-note>"
 
 #. Just One Second
 msgctxt "medal 135"
@@ -1316,6 +1324,13 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"DTHR modlarını kullanarak sadece HR ile en az AR10, OD10 ve HP10 olan ve DT "
+"ile en az 240BPM olan hehrangi bir haritayı tamamla.\n"
+"<solution-note advice>osu!lazer'da, oran değişimi sonrası yukarıdaki şartlar "
+"sağlandığı sürece <b>DT oranını değiştirmek SERBESTTİR</b></solution-note>\n"
+"<solution-note>Harita, modlardan önce en az AR7.2, OD7.2, HP7.2 ve en az "
+"160BPM olmalıdır. Aşağıdaki modları kullanmalısın; HD vb. başka modlar "
+"serbesttir.</solution-note>"
 
 #. Is This Real Life?
 msgctxt "medal 146"
@@ -1329,6 +1344,13 @@ msgid ""
 "at least 160BPM before mods. You must use the mods below; other mods such as "
 "HD are also allowed.</solution-note>"
 msgstr ""
+"DTHR modlarını kullanarak sadece HR ile en az AR10, OD10 ve HP10 olan ve DT "
+"ile en az 240BPM olan hehrangi bir haritada PFC (Mükemmel Kombo) elde et.\n"
+"<solution-note advice>osu!lazer'da, oran değişimi sonrası yukarıdaki şartlar "
+"sağlandığı sürece <b>DT oranını değiştirmek SERBESTTİR</b></solution-note>\n"
+"<solution-note>Harita, modlardan önce en az AR7.2, OD7.2, HP7.2 ve en az "
+"160BPM olmalıdır. Aşağıdaki modları kullanmalısın; HD vb. başka modlar "
+"serbesttir.</solution-note>"
 
 #. Camera Shy
 msgctxt "medal 147"
@@ -1851,6 +1873,9 @@ msgid ""
 "Pass any difficulty of <i>antiPLUR - One Life Left to Live</i> that is <star-"
 "rating>4+</star-rating> (after mods), using either of the mods below."
 msgstr ""
+"<i>antiPLUR - One Life Left to Live</i> haritasının <star-rating>4+</star-"
+"rating> olan herhangi bir zorluğunu (mod sonrası), aşağıdaki modlardan "
+"herhangi birini kullanarak tamamla."
 
 #. The Future Is Now
 msgctxt "medal 221"
@@ -2379,6 +2404,8 @@ msgid ""
 "PFC two different <star-rating>3+</star-rating> maps back to back, using "
 "either of the mods below."
 msgstr ""
+"Arka arkaya 2 tane <star-rating>3+</star-rating> haritasında, aşağındaki "
+"modlardan herhangi birini kullanarak PFC (Mükemmel Kombo) elde et."
 
 #. Persistence Is Key
 msgctxt "medal 270"
@@ -2405,6 +2432,10 @@ msgid ""
 "<solution-note important>Difficulty reduction mods, including No Fail (NF), "
 "are not allowed.</solution-note>"
 msgstr ""
+"<i>Thank You Scientist - Mr. Invisible</i> haritasının her zorluğunu, HD "
+"kullanarak tamamla\n"
+"<solution-note important>No Fail (NF) dahil, zorluk düşürücü modlar yasaktır"
+".</solution-note>"
 
 #. Tribulation
 msgctxt "medal 272"
@@ -2414,6 +2445,11 @@ msgid ""
 "over 100 playcount on, and play that difficulty in a converted gamemode "
 "(e.g. a standard map on taiko), it will count.</solution-note>"
 msgstr ""
+"100'den fazla oynadığın ama tamamlayamadığın bir haritayı tamamla.\n"
+"<solution-note>Kodlamadaki bazı tuhaflıklar nedeniyle, 100'den fazla kez "
+"oynadığın bir haritaya gidip o zorluk seviyesini dönüştürülmüş bir oyun "
+"modunda (ör. standard modundaki bir haritayı taiko modunda) oynarsan da "
+"sayılır.</solution-note>"
 
 #. Right On Time
 msgctxt "medal 273"
@@ -2450,6 +2486,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods) and has an "
 "equal amount of circles and sliders."
 msgstr ""
+"<star-rating>3+</star-rating> olan (mod sonrası) ve eşit sayıda circle ve "
+"slider olan herhangi bir haritada, PFC (Mükemmel Kombo) elde et."
 
 #. In Memoriam
 msgctxt "medal 277"
@@ -2457,6 +2495,8 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"<star-rating>4+</star-rating> olan (mod sonrası) herhangi bir haritada, "
+"aşağıdaki modları kullanarak PFC (Mükemmel Kombo) elde et."
 
 #. Sanguine
 msgctxt "medal 278"
@@ -2464,26 +2504,35 @@ msgid ""
 "Pass val0108's mapset of <i>Lily - Scarlet Rose</i> with 92%+ accuracy, "
 "using the mod below."
 msgstr ""
+"val0108'in <i>Lily - Scarlet Rose</i> mapsetini, aşağıdaki modu kullanarak "
+"%92+ bir isabet ile tamamla."
 
 #. Not Again
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i> with exactly 1 miss and 99%+ accuracy."
 msgstr ""
+"<i>ARForest - Regret.</i> haritasını, tam olarak 1 ıska ve %99+ isabet ile "
+"tamamla."
 
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
 msgstr ""
+"<i>Yooh - RPG [Divinity]</i> haritasını %92'den fazla bir isabet ile tamamla."
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
 msgstr ""
+"<i>meganeko - Feral [Veracious]</i> haritasını %98'den fazla bir isabet ile "
+"tamamla."
 
 #. MUZZ Pack
 msgctxt "medal 284"
 msgid "guess"
 msgstr ""
+"MUZZ beatmap paketinin tamamını oyna; skor gönderirken herhangi bir zorluk "
+"azaltıcı mod kullanman gerekmez."
 
 #. Deliberation
 msgctxt "medal 285"
