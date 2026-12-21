@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 12:22+0000\n"
+"PO-Revision-Date: 2026-12-21 15:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -2076,6 +2076,7 @@ msgstr "Ratkaisuhuomautus"
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
 msgstr ""
+"Anteeksi, tarkastellaksesi tätä sivua, sinulla on oltava Javascript päällä!"
 
 #: frontend/src/js/elements/comments-section.js:443
 msgid "sort by <0>{sortName}</0>"
@@ -2136,7 +2137,7 @@ msgstr ""
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:423
 msgid "subscribers"
-msgstr ""
+msgstr "tilaajat"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
 msgid "Subscribers"
