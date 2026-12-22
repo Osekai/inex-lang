@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-22 09:03+0000\n"
+"PO-Revision-Date: 2026-12-22 09:06+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -939,7 +939,7 @@ msgstr "於 {awardedDate} 首次頒發"
 
 #: views/badges.php:19
 msgid "First awarded {date}"
-msgstr ""
+msgstr "於 {date} 首次頒發"
 
 #: views/elements/footer-inner.php:8
 msgid "Follow us!"
