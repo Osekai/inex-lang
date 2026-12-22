@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-22 10:36+0000\n"
+"PO-Revision-Date: 2026-12-22 14:53+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -1041,19 +1041,19 @@ msgstr "持有率"
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
-msgstr ""
+msgstr "協助我們延續 osu! 的歷史。如果你有我們尚未收錄的版本，歡迎提供給我們！"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
-msgstr ""
+msgstr "協助我們讓 Osekai 變得更好"
 
 #: views/contact.php:4
 msgid "Hi! Want to get in touch?"
-msgstr ""
+msgstr "嗨！想聯繫我們嗎？"
 
 #: frontend/src/js/views/medals.js:205
 msgid "Hide Achieved"
-msgstr ""
+msgstr "隱藏已達成"
 
 #: frontend/src/js/layout/bug-reporter.js:66
 #: frontend/src/js/layout/bug-reporter.js:206
