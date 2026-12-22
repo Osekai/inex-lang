@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-22 18:36+0000\n"
+"PO-Revision-Date: 2026-12-22 20:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -938,7 +938,7 @@ msgid ""
 "more"
 msgstr ""
 "Изучайте интерактивные рейтинги игроков по медалям, маппингу, pp во всех "
-"режимах и многому другому"
+"режимах и другим показателям"
 
 #: views/home.php:45
 msgid "Explore osu!'s rankings"
