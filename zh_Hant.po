@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-22 09:06+0000\n"
+"PO-Revision-Date: 2026-12-22 10:36+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -953,7 +953,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
 msgid "Fun awaits!"
-msgstr ""
+msgstr "有趣的事等著你！"
 
 #: frontend/src/js/views/profiles/Timeline.js:381
 msgid "Gamemode"
@@ -961,7 +961,7 @@ msgstr "遊戲模式"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
 msgid "Get 60 medals first, and then we'll have some to show you!"
-msgstr ""
+msgstr "先獲得 60 個成就，我們就能推薦一些給你！"
 
 #: views/home_saros.php:95 views/home.php:61
 msgid ""
@@ -1019,11 +1019,11 @@ msgstr ""
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
-msgstr ""
+msgstr "我知道了"
 
 #: frontend/src/js/views/profiles/Timeline.js:376
 msgid "Got my first 727pp play!"
-msgstr ""
+msgstr "第一次打出 727pp！"
 
 #: frontend/src/js/views/rankings.js:81
 msgid "Graph"
@@ -1035,7 +1035,7 @@ msgstr "分類"
 
 #: frontend/src/js/views/rankings/RankingsUtils.js:195
 msgid "held by"
-msgstr ""
+msgstr "持有率"
 
 #: views/archive.php:124
 msgid ""
