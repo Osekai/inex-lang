@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-21 15:36+0000\n"
+"PO-Revision-Date: 2026-12-22 20:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1265,7 +1265,7 @@ msgstr ""
 
 #: frontend/src/js/ui/notifications.js:211
 msgid "load more?"
-msgstr ""
+msgstr "ladataanko lisää?"
 
 #: views/archive.php:194 views/medals.php:263
 msgid "loading"
@@ -1307,7 +1307,7 @@ msgstr "Kirjaudu sisään osu!lla"
 
 #: views/archive.php:128
 msgid "Log in to submit a version"
-msgstr ""
+msgstr "Kirjaudu sisään lähettääksesi version"
 
 #: views/medals.php:43
 msgid "Log in to use Filter"
@@ -1366,11 +1366,11 @@ msgstr ""
 
 #: frontend/src/js/elements/image-drag-area.js:162
 msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr ""
+msgstr "Maksimikoko <0>{maxSize}MB</0> | Tiedostojen maksimimäärä: {maxFiles}"
 
 #: views/404.php:22
 msgid "maybe somewhere below is where you want to be?"
-msgstr ""
+msgstr "olisiko jokin alla olevistasi määränpääsi?"
 
 #: frontend/src/js/elements/medal-icon.js:30
 msgid "medal"
@@ -1423,7 +1423,7 @@ msgstr "Tarvittavat mitalit Retro Achiever:ia varten"
 
 #: views/profiles.php:226
 msgid "Medals to Achieve"
-msgstr ""
+msgstr "Saavutettavat mitalit"
 
 #: frontend/src/js/layout/bug-reporter.js:61
 #: frontend/src/js/layout/bug-reporter.js:201
@@ -1465,7 +1465,7 @@ msgstr ""
 
 #: views/profiles_home.php:59
 msgid "Most Viewed"
-msgstr ""
+msgstr "Katsotuimmat"
 
 #: views/home_saros.php:113
 msgid ""
@@ -1482,7 +1482,7 @@ msgstr "Nimi"
 
 #: frontend/src/js/views/medals.js:124
 msgid "Nevermind"
-msgstr ""
+msgstr "hylkää"
 
 #: views/medals.php:87
 msgid "New Medals are here!"
@@ -1528,6 +1528,7 @@ msgstr ""
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr ""
+"Kenelläkään Osekaissa ei vielä ole tätä mitalia, palaa takaisin myöhemmin!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1540,11 +1541,11 @@ msgstr "Normaali"
 
 #: frontend/src/js/views/profiles.js:245
 msgid "Not an Osekai member"
-msgstr ""
+msgstr "Ei ole Osekain jäsen"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
 msgid "Not enough medals to show recommendations"
-msgstr ""
+msgstr "Et ole ansainnut tarpeeksi mitaleja saadaksesi suosituksia"
 
 #: views/profiles_home.php:40
 msgid "Not logged in"
@@ -1552,7 +1553,7 @@ msgstr ""
 
 #: frontend/src/js/views/medals.js:119
 msgid "Note (optional)"
-msgstr ""
+msgstr "Merkintä (valinnainen)"
 
 #: frontend/src/js/views/profiles_home.js:89
 #: frontend/src/js/views/profiles_home.js:124
@@ -1561,19 +1562,19 @@ msgstr ""
 
 #: templates/page.php:114
 msgid "notifications"
-msgstr ""
+msgstr "ilmoitukset"
 
 #: templates/page.php:132
 msgid "Notifications"
-msgstr ""
+msgstr "Ilmoitukset"
 
 #: views/404.php:9
 msgid "oh no, that page doesn't exist!"
-msgstr ""
+msgstr "voi ei, tuota sivua ei ole olemassa!"
 
 #: views/404.php:15
 msgid "Oh no! We couldn't find what you were looking for!"
-msgstr ""
+msgstr "Voi ei! Emme löytäneet mitä etsit!"
 
 #: frontend/src/js/layout/bug-reporter.js:110
 msgid "OK"
@@ -1645,6 +1646,9 @@ msgid ""
 "various amazing people working on it over the years! We've tried to document "
 "everyone who's contributed here."
 msgstr ""
+"Osekai on ollut jatkuvassa kehityksessä vuodesta 2019 lähtien. Useat "
+"mahtavat ihmiset ovat työstäneet sitä vuosien varrella! Olemme yrittäneet "
+"listata jokaisen, joka on auttanut Osekain kehityksessä."
 
 #: views/home.php:6
 msgid "Osekai INEX is the next generation of Osekai. Learn More"
@@ -1789,7 +1793,7 @@ msgstr ""
 
 #: frontend/src/js/elements/pagination-el.js:120
 msgid "Previous page"
-msgstr ""
+msgstr "Edellinen sivu"
 
 #: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
 msgid "Previously: {role}"
