@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-20 10:36+0000\n"
+"PO-Revision-Date: 2026-12-22 08:55+0000\n"
 "Last-Translator: fua <fuafuaalt@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <http://weblate.untone.uk/"
 "projects/osekai-inex/web/zh_Hant/>\n"
@@ -892,7 +892,7 @@ msgstr "最喜歡的成就"
 
 #: templates/page.php:112
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "功能請求 / 其他意見回饋"
 
 #: frontend/src/js/layout/bug-reporter.js:262
 msgid "Feedback sent!"
@@ -900,11 +900,11 @@ msgstr "已傳送回饋！"
 
 #: frontend/src/js/views/badges.js:104
 msgid "Fewest players first"
-msgstr ""
+msgstr "最少玩家優先"
 
 #: views/medals.php:38
 msgid "Filter"
-msgstr ""
+msgstr "篩選"
 
 #: views/home_saros.php:115
 msgid ""
@@ -915,19 +915,19 @@ msgstr ""
 
 #: views/profiles_home.php:49
 msgid "Find a Profile"
-msgstr ""
+msgstr "尋找個人檔案"
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
 msgid "Finding the best match for you..."
-msgstr ""
+msgstr "正在尋找最符合你的結果..."
 
 #: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
 msgid "Finding your least favourite medals..."
-msgstr ""
+msgstr "正在尋找你最不喜歡的成就..."
 
 #: views/badges.php:72
 msgid "first achieved <0>2 years ago</0>"
-msgstr ""
+msgstr "於 <0>2 年前</0> 首次達成"
 
 #: views/medals.php:212
 msgid "First Achieved By"
