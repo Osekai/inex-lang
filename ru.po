@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-23 00:39+0000\n"
+"PO-Revision-Date: 2026-12-23 01:46+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1107,16 +1107,16 @@ msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
-"У вас есть версия osu!, которой пока нет у нас? Отправьте нам ссылку, и мы "
-"её проверим. И, пожалуйста, расскажите как можно подробнее о том, откуда она!"
+"У вас есть версия osu!, которой у нас ещё нет? Отправьте нам ссылку, и мы её "
+"проверим. И, пожалуйста, расскажите как можно подробнее о том, откуда она!"
 
 #: frontend/src/js/layout/bug-reporter.js:174
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr ""
-"У вас есть идеи по поводу новых функций, улучшения интерфейса, или же вы "
-"просто хотите передать нам привет? Будем рады вашему сообщению!"
+"Есть идеи, что сюда добавить или как улучшить интерфейс. А может, вы просто "
+"хотите поздороваться? Будем рады вашему сообщению!"
 
 #: frontend/src/js/views/profiles/Goals.js:69
 msgid "Got it"
@@ -1143,8 +1143,8 @@ msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr ""
-"Помогите нам сохранить историю osu!. Если у вас есть версия, которой нет у "
-"нас - отправьте её нам!"
+"Помогите нам сохранить историю osu!. Если у вас есть версия, которой у нас "
+"ещё нет - отправьте её нам!"
 
 #: templates/page.php:110
 msgid "Help us make Osekai better"
@@ -1616,7 +1616,7 @@ msgstr "Пока что здесь нет никаких версий!"
 
 #: frontend/src/js/views/medals/MedalsUI.js:367
 msgid "Nobody on Osekai has this medal yet, check back later!"
-msgstr "Ни у кого на Osekai ещё нет этой медали, загляните сюда позже!"
+msgstr "Ни у кого на Osekai ещё нет этой медали. Загляните сюда позже!"
 
 #: frontend/src/js/layout/bug-reporter.js:316
 #: frontend/src/js/layout/bug-reporter.js:394
@@ -1758,8 +1758,8 @@ msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr ""
-"Osekai построен на множестве проектов с открытым исходным кодом. Благодарим "
-"всех, кто над ними работает!"
+"Osekai построен на множестве проектов с открытым исходным кодом. Мы "
+"благодарим всех, кто над ними работает!"
 
 #: views/home_saros.php:120
 msgid ""
@@ -2490,35 +2490,35 @@ msgstr "Игроки"
 
 #: views/rankings.php:29
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr "игроки, отсортированные по точности - общей и нормированной!"
+msgstr "рейтинг игроков по точности - общей и нормированной!"
 
 #: views/rankings.php:49
 msgid "users ranked by badges"
-msgstr "игроки, отсортированные по значкам"
+msgstr "рейтинг игроков по значкам"
 
 #: views/rankings.php:9
 msgid "users ranked by how many medals they have!"
-msgstr "игроки, отсортированные по количеству их медалей!"
+msgstr "рейтинг игроков по количеству полученных ими медалей!"
 
 #: views/rankings.php:24
 msgid "users ranked by level - total and standard deviated!"
-msgstr "игроки, отсортированные по уровню - общему и нормированному!"
+msgstr "рейтинг игроков по уровню - общему и нормированному!"
 
 #: views/rankings.php:39
 msgid "users ranked by mapsets"
-msgstr "игроки, отсортированные по картам"
+msgstr "рейтинг игроков по картам"
 
 #: views/rankings.php:19
 msgid "users ranked by pp - total and standard deviated!"
-msgstr "игроки, отсортированные по pp - общим и нормированным!"
+msgstr "рейтинг игроков по pp - общему и нормированному!"
 
 #: views/rankings.php:34
 msgid "users ranked by replays watched"
-msgstr "игроки, отсортированные по просмотрам записей игр"
+msgstr "рейтинг игроков по просмотрам записей игр"
 
 #: views/rankings.php:44
 msgid "users ranked by subscribers"
-msgstr "игроки, отсортированные по подписчикам"
+msgstr "рейтинг игроков по подписчикам"
 
 #: frontend/src/js/views/profiles/Banners.js:85
 msgid "using theme {themeName}"
@@ -2571,7 +2571,7 @@ msgstr "Мы также записываем, какой пользовател�
 #: frontend/src/js/views/medals/MedalsUI.js:329
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
-"Пока мы не знаем никого, кто получил бы эту медаль, загляните сюда позже!"
+"Пока мы не знаем никого, кто получил бы эту медаль. Загляните сюда позже!"
 
 #: frontend/src/js/layout/bug-reporter.js:123
 msgid ""
@@ -2589,7 +2589,7 @@ msgid ""
 msgstr ""
 "Мы можем попытаться связаться с вами через Discord, e-mail или другим "
 "способом, если нам понадобится дополнительная информация или появятся новые "
-"сведения по вашему преложению/отзыву!"
+"сведения по вашему предложению/отзыву!"
 
 #: frontend/src/js/views/profiles.js:70
 msgid ""
@@ -2645,7 +2645,7 @@ msgid ""
 "check back in a few minutes!"
 msgstr ""
 "Мы всё ещё подготавливаем ваш профиль, поэтому некоторые функции могут быть "
-"недоступны, загляните сюда через пару минут!"
+"недоступны. Загляните сюда через пару минут!"
 
 #: views/home_saros.php:52
 msgid ""
@@ -2753,8 +2753,8 @@ msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
-"Также, этим можно добавить недостающие значки в раздел «Значки» или просто "
-"улучшить точность наших данных!"
+"Также, с помощью этой функции можно добавить недостающие значки в раздел "
+"«Значки» или просто улучшить точность наших данных!"
 
 #: frontend/src/js/views/profiles/Timeline.js:264
 msgid ""
