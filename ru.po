@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-23 00:38+0000\n"
+"PO-Revision-Date: 2026-12-23 00:39+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -2445,7 +2445,7 @@ msgstr "Отвязать"
 
 #: frontend/src/js/views/profiles.js:221
 msgid "Unranked"
-msgstr "Без рейтинга"
+msgstr "Нет рейтинга"
 
 #: frontend/src/js/elements/comments-section.js:393
 msgid "Upvotes"
