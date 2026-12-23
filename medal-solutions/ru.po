@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-13 22:19+0000\n"
-"Last-Translator: trace <blazinklegenda@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 03:51+0000\n"
+"Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/ru/>\n"
 "Language: ru\n"
@@ -414,7 +414,8 @@ msgstr ""
 #. Stumbler
 msgctxt "medal 40"
 msgid "PFC any map with less than 85% accuracy."
-msgstr "Сделайте PFC на любой карте с точностью ниже 85%."
+msgstr ""
+"Наберите идеальное полное комбо (PFC) на любой карте с точностью ниже 85%."
 
 #. Jackpot
 msgctxt "medal 41"
