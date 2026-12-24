@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-23 01:46+0000\n"
+"PO-Revision-Date: 2026-12-24 09:36+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1100,7 +1100,7 @@ msgstr "У вас есть версия, которой нет у нас? Отп
 
 #: views/archive.php:123
 msgid "Got an old osu! version?"
-msgstr "У вас есть старая версия osu! ?"
+msgstr "У вас есть старая версия osu!?"
 
 #: frontend/src/js/views/archive/ArchiveSubmit.js:22
 msgid ""
