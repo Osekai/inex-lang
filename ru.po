@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-24 18:37+0000\n"
+"PO-Revision-Date: 2026-12-24 19:00+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -2179,7 +2179,7 @@ msgstr "Решение"
 
 #: frontend/src/js/views/medals/SolutionElements.js:46
 msgid "Solution Note"
-msgstr "Примечание к решению"
+msgstr "Примечание"
 
 #: templates/base.php:8
 msgid "Sorry, Javascript is required to view this page!"
