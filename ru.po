@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-24 09:36+0000\n"
+"PO-Revision-Date: 2026-12-24 18:37+0000\n"
 "Last-Translator: Loreos <55p2yor29yc0@mail.ru>\n"
 "Language-Team: Russian <http://weblate.untone.uk/projects/osekai-inex/web/ru/"
 ">\n"
@@ -1983,11 +1983,11 @@ msgstr "Достигнуть <0>{value}</0> {typeName}"
 
 #: frontend/src/js/views/profiles/Goals.js:105
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr "Выйти на <0>#{value}</0> место в стране"
+msgstr "Занять <0>#{value}</0> место в стране"
 
 #: frontend/src/js/views/profiles/Goals.js:104
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr "Выйти на <0>#{value}</0> место в мире"
+msgstr "Занять <0>#{value}</0> место в мире"
 
 #: frontend/src/js/views/profiles/Goals.js:107
 msgid "Reach Level <0>{value}</0>"
