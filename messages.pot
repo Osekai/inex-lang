@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: @lingui/cli\n"
 
-#: site/Routes/Views/Badges/{badge}.php:27
+#: site/Routes/Views/Badges/{badge}.php:30
 msgid ", +{count} more"
 msgstr ""
 
@@ -22,7 +22,7 @@ msgstr ""
 msgid "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
 
-#: site/Routes/Views/Badges/{badge}.php:33
+#: site/Routes/Views/Badges/{badge}.php:36
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr ""
 
@@ -193,7 +193,7 @@ msgstr ""
 msgid "#<0/> Global"
 msgstr ""
 
-#: app/Profiles/Goals.php:72
+#: site/DataControllers/Profiles/Goals.php:73
 msgid "% Medals"
 msgstr ""
 
@@ -357,7 +357,7 @@ msgstr ""
 msgid "archive"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:77
+#: site/Routes/Views/Archive/{id}.php:79
 msgid "Archive Home"
 msgstr ""
 
@@ -378,7 +378,7 @@ msgstr ""
 msgid "archivers"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:40
+#: site/Routes/Views/Archive/{id}.php:42
 msgid "archiving osu! versions from 2007 to now"
 msgstr ""
 
@@ -407,7 +407,7 @@ msgstr ""
 msgid "Automatically Updated"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:157
+#: site/Routes/Views/Archive/{id}.php:159
 #: site/Routes/Views/Medals/{medal}.php:130
 msgid "Back"
 msgstr ""
@@ -421,9 +421,9 @@ msgstr ""
 msgid "badges"
 msgstr ""
 
-#: app/Profiles/Goals.php:130
 #: frontend/src/JS/Rankings/RankingTypes.js:16
 #: frontend/src/JS/Rankings/RankingTypes.js:32
+#: site/DataControllers/Profiles/Goals.php:131
 #: site/Routes/Views/Rankings/{ranking}.php:58
 msgid "Badges"
 msgstr ""
@@ -452,8 +452,8 @@ msgstr ""
 msgid "Best case you'll be processed <0/>"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:68
-#: site/Routes/Views/Archive/{id}.php:120
+#: site/Routes/Views/Archive/{id}.php:70
+#: site/Routes/Views/Archive/{id}.php:122
 msgid "Browse versions"
 msgstr ""
 
@@ -500,7 +500,7 @@ msgstr ""
 msgid "Change theme"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:215
+#: site/Routes/Views/Archive/{id}.php:217
 msgid "Changelog"
 msgstr ""
 
@@ -534,7 +534,7 @@ msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:14
 #: frontend/src/JS/UI/Settings.js:124
-#: site/Routes/Views/Badges/{badge}.php:68
+#: site/Routes/Views/Badges/{badge}.php:71
 msgid "Close"
 msgstr ""
 
@@ -546,7 +546,7 @@ msgstr ""
 msgid "Column"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:197
+#: site/Routes/Views/Archive/{id}.php:199
 #: site/Routes/Views/Medals/{medal}.php:268
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:118
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:136
@@ -613,7 +613,7 @@ msgstr ""
 msgid "Country <0/>"
 msgstr ""
 
-#: app/Profiles/Goals.php:47
+#: site/DataControllers/Profiles/Goals.php:48
 msgid "Country Rank"
 msgstr ""
 
@@ -676,7 +676,7 @@ msgstr ""
 msgid "Deleting"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:208
+#: site/Routes/Views/Archive/{id}.php:210
 msgid "Description"
 msgstr ""
 
@@ -791,7 +791,7 @@ msgstr ""
 msgid "Finding your least favourite medals..."
 msgstr ""
 
-#: site/Routes/Views/Badges/{badge}.php:85
+#: site/Routes/Views/Badges/{badge}.php:88
 msgid "first achieved <0>2 years ago</0>"
 msgstr ""
 
@@ -803,7 +803,7 @@ msgstr ""
 msgid "first awarded {awardedDate}"
 msgstr ""
 
-#: site/Routes/Views/Badges/{badge}.php:32
+#: site/Routes/Views/Badges/{badge}.php:35
 msgid "First awarded {date}"
 msgstr ""
 
@@ -843,7 +843,7 @@ msgstr ""
 msgid "Global <0/>"
 msgstr ""
 
-#: app/Profiles/Goals.php:35
+#: site/DataControllers/Profiles/Goals.php:36
 msgid "Global Rank"
 msgstr ""
 
@@ -855,11 +855,11 @@ msgstr ""
 msgid "Goals are a way to keep track of what you're working towards in osu!, from medal counts and pp to badges and rank. Pick a goal type, set a target and hit add, and we'll keep your progress updated and mark it complete once you get there!"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:79
+#: site/Routes/Views/Archive/{id}.php:81
 msgid "Got a version we don't have? Send it to us!"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:127
+#: site/Routes/Views/Archive/{id}.php:129
 msgid "Got an old osu! version?"
 msgstr ""
 
@@ -891,7 +891,7 @@ msgstr ""
 msgid "held by"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:128
+#: site/Routes/Views/Archive/{id}.php:130
 msgid "Help us keep osu!'s history alive. If you've got a version we don't have yet, send it our way!"
 msgstr ""
 
@@ -1012,8 +1012,8 @@ msgstr ""
 msgid "Let's try not to get too upset about it. Check out some of our other pages below and see if we can find what you're looking for."
 msgstr ""
 
-#: app/Profiles/Goals.php:89
 #: frontend/src/JS/Rankings/RankingTypes.js:27
+#: site/DataControllers/Profiles/Goals.php:90
 #: site/Routes/Views/Rankings/{ranking}.php:33
 msgid "Level"
 msgstr ""
@@ -1044,7 +1044,7 @@ msgstr ""
 msgid "load more?"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:198
+#: site/Routes/Views/Archive/{id}.php:200
 #: site/Routes/Views/Medals/{medal}.php:269
 msgid "loading"
 msgstr ""
@@ -1069,11 +1069,11 @@ msgstr ""
 msgid "Log in to see if you have this medal!"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:81
+#: site/Routes/Views/Archive/{id}.php:83
 msgid "Log in to submit"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:132
+#: site/Routes/Views/Archive/{id}.php:134
 msgid "Log in to submit a version"
 msgstr ""
 
@@ -1165,10 +1165,10 @@ msgstr ""
 msgid "medals"
 msgstr ""
 
-#: app/Profiles/Goals.php:59
 #: frontend/src/JS/Rankings/RankingTypes.js:14
 #: frontend/src/JS/Rankings/RankingTypes.js:112
 #: frontend/src/JS/Views/Profile.js:328
+#: site/DataControllers/Profiles/Goals.php:60
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:89
 #: site/Routes/Views/Profiles/Index.php:81
 #: site/Routes/Views/Rankings/{ranking}.php:18
@@ -1201,7 +1201,7 @@ msgstr ""
 msgid "Mention your osu! username in the message and any public note you want to add (if any), and I'll give you a little heart on your profile and add you to the donators list! (might take a few days until i notice, be patient or poke me) - Please keep in mind that donating does not come with any extra features or benefits, it's just for support!"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:224
+#: site/Routes/Views/Archive/{id}.php:226
 msgid "Mirrors"
 msgstr ""
 
@@ -1213,7 +1213,7 @@ msgstr ""
 msgid "Most common first"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:136
+#: site/Routes/Views/Archive/{id}.php:138
 msgid "Most Downloaded"
 msgstr ""
 
@@ -1354,7 +1354,7 @@ msgstr ""
 msgid "on {titlePossessive} profile"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:148
+#: site/Routes/Views/Archive/{id}.php:150
 msgid "On This Day"
 msgstr ""
 
@@ -1407,7 +1407,7 @@ msgstr ""
 msgid "Osekai Rankings is a place to find alternative rankings for osu! medals, ranked maps, and more!"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:43
+#: site/Routes/Views/Archive/{id}.php:45
 msgid "osu! {version}, released {date}"
 msgstr ""
 
@@ -1477,7 +1477,7 @@ msgid "Please describe the bug in as much detail as possible"
 msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:30
-#: site/DataControllers/Feedback.php:20
+#: site/Routes/Api/Feedback.php:18
 msgid "Please describe the problem first"
 msgstr ""
 
@@ -1486,7 +1486,7 @@ msgid "Please do not spam lots of users! If you have lots of people to add, cont
 msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:59
-#: site/DataControllers/Feedback.php:56
+#: site/Routes/Api/Feedback.php:54
 msgid "Please leave a rating or write something first"
 msgstr ""
 
@@ -1543,7 +1543,7 @@ msgstr ""
 msgid "ranked maps"
 msgstr ""
 
-#: app/Profiles/Goals.php:118
+#: site/DataControllers/Profiles/Goals.php:119
 msgid "Ranked Score"
 msgstr ""
 
@@ -1597,7 +1597,7 @@ msgstr ""
 msgid "Reach Level <0>{value}</0>"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:143
+#: site/Routes/Views/Archive/{id}.php:145
 msgid "Recently Added"
 msgstr ""
 
@@ -1703,7 +1703,7 @@ msgstr ""
 msgid "scroll!"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:74
+#: site/Routes/Views/Archive/{id}.php:76
 #: site/Routes/Views/Medals/{medal}.php:39
 msgid "search"
 msgstr ""
@@ -1712,7 +1712,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: site/Routes/Views/Badges/{badge}.php:50
+#: site/Routes/Views/Badges/{badge}.php:53
 msgid "Search Badges"
 msgstr ""
 
@@ -1823,12 +1823,12 @@ msgstr ""
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:35
 #: frontend/src/JS/UI/BugReporter.js:12
-#: site/Routes/Views/Archive/{id}.php:79
+#: site/Routes/Views/Archive/{id}.php:81
 msgid "Submit"
 msgstr ""
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:19
-#: site/Routes/Views/Archive/{id}.php:130
+#: site/Routes/Views/Archive/{id}.php:132
 msgid "Submit a version"
 msgstr ""
 
@@ -2017,7 +2017,7 @@ msgstr ""
 msgid "User {userId}"
 msgstr ""
 
-#: app/Rankings.php:323
+#: site/DataControllers/Rankings.php:324
 msgid "User already exists"
 msgstr ""
 
@@ -2025,7 +2025,7 @@ msgstr ""
 msgid "User ID"
 msgstr ""
 
-#: app/Rankings.php:318
+#: site/DataControllers/Rankings.php:319
 msgid "User not found"
 msgstr ""
 
@@ -2042,7 +2042,7 @@ msgid "users"
 msgstr ""
 
 #: frontend/src/JS/Rankings/RankingTypes.js:24
-#: site/Routes/Views/Badges/{badge}.php:90
+#: site/Routes/Views/Badges/{badge}.php:93
 #: site/Routes/Views/Rankings/{ranking}.php:18
 msgid "Users"
 msgstr ""
@@ -2095,16 +2095,16 @@ msgstr ""
 msgid "versions archived"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:233
+#: site/Routes/Views/Archive/{id}.php:235
 #: site/Routes/Views/Medals/{medal}.php:190
 msgid "Video"
 msgstr ""
 
-#: site/Routes/Views/Badges/{badge}.php:19
+#: site/Routes/Views/Badges/{badge}.php:22
 msgid "view (almost) all of osu!'s badges"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:216
+#: site/Routes/Views/Archive/{id}.php:218
 #: site/Routes/Views/Index.php:195
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:96
 msgid "View on osu!"
@@ -2180,7 +2180,7 @@ msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr ""
 
-#: site/Routes/Views/Archive/{id}.php:116
+#: site/Routes/Views/Archive/{id}.php:118
 msgid "Welcome to <0/>"
 msgstr ""
 
