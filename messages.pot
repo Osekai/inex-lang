@@ -18,7 +18,7 @@ msgstr ""
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners/BannerEditor.js:361
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:358
 msgid "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
 
@@ -320,7 +320,7 @@ msgstr ""
 msgid "Added beatmap!"
 msgstr ""
 
-#: frontend/src/JS/Views/RankingsHome.js:52
+#: frontend/src/JS/Views/RankingsHome.js:53
 msgid "Added user to ranking"
 msgstr ""
 
@@ -471,7 +471,7 @@ msgstr ""
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:50
 #: frontend/src/JS/Profiles/Banners.js:125
-#: frontend/src/JS/Profiles/Banners/BannerEditor.js:366
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:363
 #: frontend/src/JS/Profiles/Bio.js:77
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:111
 #: frontend/src/JS/Profiles/Goals.js:343
@@ -589,7 +589,7 @@ msgstr ""
 msgid "Copy"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners/BannerEditor.js:349
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:346
 msgid "Copy Link"
 msgstr ""
 
@@ -648,7 +648,7 @@ msgstr ""
 #: frontend/src/JS/Elements/CommentsSection.js:341
 #: frontend/src/JS/Medals/MedalBeatmaps.js:175
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:80
-#: frontend/src/JS/Profiles/Banners/BannerEditor.js:362
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:359
 #: frontend/src/JS/Profiles/Goals.js:339
 #: frontend/src/JS/Profiles/Timeline.js:301
 #: frontend/src/JS/Profiles/Timeline.js:440
@@ -660,7 +660,7 @@ msgstr ""
 msgid "Delete goal"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners/BannerEditor.js:361
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:358
 msgid "Delete this banner?"
 msgstr ""
 
@@ -1687,11 +1687,11 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners/BannerEditor.js:348
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:345
 msgid "Saved your banner!"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners/BannerEditor.js:338
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:335
 msgid "Saving changes!"
 msgstr ""
 
