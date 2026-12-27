@@ -12,92 +12,88 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: views/badges.php:15
+#: site/Routes/Views/Badges/{badge}.php:30
 msgid ", +{count} more"
 msgstr "，还有 {count} 项"
 
-#: views/licences.php:53
-msgid "(license text not found)"
-msgstr "(未找到许可文本)"
-
-#: frontend/src/js/views/profiles/MedalHistory.js:61
+#: frontend/src/JS/Profiles/MedalHistory.js:61
 msgid "(on release day!)"
 msgstr "(在发布时！)"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:448
+#: frontend/src/JS/Rankings/RankingTypes.js:430
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgstr "{badgeCount, plural, other {# 个主页徽章}}"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:360
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:358
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr "{bannerName} 将会彻底消失，且任何指向它的链接都将失效。"
 
-#: views/badges.php:20
+#: site/Routes/Views/Badges/{badge}.php:36
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# 名玩家} other {# 名玩家}}: {users}"
 
-#: frontend/src/js/views/profiles/Goals.js:112
+#: frontend/src/JS/Profiles/Goals.js:110
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
 "{count, plural, one {获得 <0>#</0> 枚主页徽章} other {获得 <0>#</0> 枚主页徽"
 "章}}"
 
 #. SS is an osu! rank, keep it in English
-#: frontend/src/js/views/profiles/Goals.js:111
+#: frontend/src/JS/Profiles/Goals.js:109
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
 "{count, plural, one {获得 <0>#</0> 次 SS 评级} other {获得 <0>#</0> 次 SS 评"
 "级}}"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:62
+#: frontend/src/JS/Profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr "{days, plural, one {(发布后 # 天)} other {(发布后 # 天)}}"
 
-#: frontend/src/js/utils/time.js:28
+#: frontend/src/JS/Utils/PlayTime.js:11
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr "{days, plural, other {# 天}}"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:120
+#: frontend/src/JS/Archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgstr "{downloads, plural, other {# 次下载}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
-#: frontend/src/js/utils/timeago.js:166
+#: vendor/tirian/framework/frontend/src/translations/time.js:78
 msgid "{duration} ago"
 msgstr "{duration} 前"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:220
+#: frontend/src/JS/Profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
 msgstr "{firstName} 和另外 {otherCount} 个"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:245
+#: frontend/src/JS/Profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
 msgstr "已获得 {got}/{total}"
 
-#: frontend/src/js/utils/time.js:29
+#: frontend/src/JS/Utils/PlayTime.js:14
 msgid "{hours, plural, one {# hour} other {# hours}}"
 msgstr "{hours, plural, one {# 小时} other {# 小时}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
-#: frontend/src/js/views/rankings/RankingsUtils.js:400
+#: frontend/src/JS/Rankings/RankingTypes.js:382
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 msgstr ""
 "{lovedCount, plural, one {# 张社区喜爱 (Loved) 谱面} other {# 张社区喜爱 "
 "(Loved) 谱面}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:204
+#: frontend/src/JS/Medals/MedalBeatmaps.js:63
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
 msgstr "{mapsCount, plural, one {# 张谱面} other {# 张谱面}}"
 
-#: frontend/src/js/views/profiles_home.js:132
-#: frontend/src/js/views/rankings/RankingsUtils.js:131
+#: frontend/src/JS/Rankings/RankingTypes.js:113
+#: frontend/src/JS/Views/ProfilesHome.js:134
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
 msgstr "{medalCount, plural, one {# 项成就} other {# 项成就}}"
 
-#: frontend/src/js/views/profiles.js:345
+#: frontend/src/JS/Views/Profile.js:339
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
@@ -105,25 +101,25 @@ msgstr ""
 "{medalCount, plural, one {<0># 项成就</0> ({percentage}%)} other {<0># 项成就"
 "</0> ({percentage}%)}}"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:185
+#: frontend/src/JS/Profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
 "{medalCount, plural, one {<0>#</0> 项新成就} other {<0>#</0> 项新成就}}"
 
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:134
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
 msgstr "{medalName} · {percentage}% 的用户拥有此成就"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:56
+#: frontend/src/JS/Profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
 msgstr "{medalName} · 达成于 {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:503
+#: frontend/src/JS/Views/Medals.js:193
 msgid "{medalName} video"
 msgstr "{medalName} 视频"
 
-#: frontend/src/js/views/profiles.js:355
+#: frontend/src/JS/Views/Profile.js:349
 msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
@@ -131,7 +127,7 @@ msgstr ""
 "{medalsToGo, plural, one {你还需要再达成 # 项成就以到达 {clubRank}% Club！} "
 "other {你还需要再达成 # 项成就以到达 {clubRank}% Club！}}"
 
-#: frontend/src/js/views/profiles.js:424
+#: frontend/src/JS/Views/Profile.js:418
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
@@ -139,24 +135,24 @@ msgstr ""
 "{medalsToGo, plural, one {还需 <0>#</0> 项成就 <1/> <2/>} other {还需 <0>#</"
 "0> 项成就 <1/> <2/>}}"
 
-#: frontend/src/js/views/profiles.js:354
+#: frontend/src/JS/Views/Profile.js:348
 msgid "{medalsToGoText} until <0/>"
 msgstr "还需 {medalsToGoText} 项 <0/>"
 
-#: frontend/src/js/utils/time.js:30
+#: frontend/src/JS/Utils/PlayTime.js:17
 msgid "{mins, plural, one {# minute} other {# minutes}}"
 msgstr "{mins, plural, one {# 分钟} other {# 分钟}}"
 
-#: frontend/src/js/views/badges.js:237
+#: frontend/src/JS/Badges/BadgesGrid.js:186
 msgid "{playerCount, plural, one {# player} other {# players}}"
 msgstr "{playerCount, plural, one {# 位玩家} other {# 位玩家}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
-#: frontend/src/js/views/rankings/RankingsUtils.js:400
+#: frontend/src/JS/Rankings/RankingTypes.js:382
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
 msgstr "{rankedCount, plural, one {# 张上架谱面} other {# 张上架谱面}}"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:176
+#: frontend/src/JS/Profiles/MedalHistory.js:176
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
@@ -164,7 +160,7 @@ msgstr ""
 "{releaseCount, plural, one {没有获得成就，但有 # 批新成就出炉} other {没有获"
 "得成就，但有 # 批新成就出炉}}"
 
-#: frontend/src/js/views/profiles.js:438
+#: frontend/src/JS/Views/Profile.js:432
 msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
@@ -172,28 +168,28 @@ msgstr ""
 "{releasedCount, plural, one {已达成成就 <0>{achieved}</0>/<1>#</1>} other {已"
 "达成成就 <0>{achieved}</0>/<1>#</1>}}"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:366
+#: frontend/src/JS/Rankings/RankingTypes.js:348
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
 msgstr "{replayCount, plural, one {被观看 # 次回放} other {被观看 # 次回放}}"
 
-#: frontend/src/js/elements/comments-section.js:313
+#: frontend/src/JS/Elements/CommentsSection.js:271
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
 msgstr "{replyCount, plural, one {# 条回复} other {# 条回复}}"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:210
+#: frontend/src/JS/Archive/ArchiveUI.js:209
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
 msgstr "{restCount, plural, one {显示 # 处更多更改} other {显示 # 处更多更改}}"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:476
+#: frontend/src/JS/Rankings/RankingTypes.js:458
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
 msgstr "{stdevHours, plural, other {# 小时}}"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:424
+#: frontend/src/JS/Rankings/RankingTypes.js:406
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
 msgstr "{subscriberCount, plural, one {# 名关注者} other {# 名关注者}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:323
+#: frontend/src/JS/Medals/MedalExtra.js:81
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
@@ -201,12 +197,12 @@ msgstr ""
 "{userCount, plural, one {# 位用户 (+{earnedCount})} other {# 位用户 (+"
 "{earnedCount})}}"
 
-#: frontend/src/js/views/profiles.js:477
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:245
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:245
+#: frontend/src/JS/Views/Profile.js:475
 msgid "{userCount, plural, one {# user} other {# users}}"
 msgstr "{userCount, plural, one {# 用户} other {# 用户}}"
 
-#: frontend/src/js/views/profiles.js:615
+#: frontend/src/JS/Views/Profile.js:630
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
@@ -214,12 +210,11 @@ msgstr ""
 "{userCount, plural, one {<0>{percentage}%</0> 的用户 · # 位用户} other "
 "{<0>{percentage}%</0> 的用户 · # 位用户}}"
 
-#: frontend/src/js/views/badges.js:55
-#: frontend/src/js/views/medals/MedalsUI.js:334
+#: frontend/src/JS/Medals/MedalExtra.js:95 frontend/src/JS/Views/Badges.js:110
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
 msgstr "{userCount, plural, one {<0>#</0> 位用户} other {<0>#</0> 位用户}}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:338
+#: frontend/src/JS/Medals/MedalExtra.js:96
 msgid ""
 "{userCount, plural, one {This list contains <0>{maxAdoption}</0> out of "
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
@@ -228,19 +223,19 @@ msgstr ""
 "{userCount, plural, one {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位"
 "用户。} other {已列出拥有该成就的 <0>{maxAdoption}</0>/<1>#</1> 位用户。}}"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:72
+#: frontend/src/JS/Rankings/RankingColumns.js:15
 msgid "{value, plural, one {# hour} other {# hours}}"
 msgstr "{value, plural, one {# 小时} other {# 小时}}"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:69
+#: frontend/src/JS/Rankings/RankingColumns.js:12
 msgid "{value} accuracy"
 msgstr "{value} 准确率"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:66
+#: frontend/src/JS/Rankings/RankingColumns.js:9
 msgid "{value} level"
 msgstr "{value} 等级"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:65
+#: frontend/src/JS/Archive/ArchiveHome.js:65
 msgid ""
 "{versionCount, plural, one {archiving <0>#</0> osu! version from "
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
@@ -249,69 +244,69 @@ msgstr ""
 "{versionCount, plural, one {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! 版"
 "本} other {存储从 {oldestYear} 年至今的 <0>#</0> 个 osu! 版本}}"
 
-#: views/profiles.php:57
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:62
 msgid "#<0/> Global"
 msgstr "全球排名 #<0/>"
 
-#: php/Data/Profiles/Goals.php:70
+#: site/DataControllers/Profiles/Goals.php:73
 msgid "% Medals"
 msgstr "成就达成率"
 
-#: views/profiles.php:192
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:197
 msgid "<0/> Achieved"
 msgstr "<0/> 达成率"
 
-#: frontend/src/js/ui/notifications.js:49
+#: frontend/src/JS/UI/Notifications.js:42
 msgid "<0/> commented on a medal"
 msgstr "<0/> 评论了成就"
 
-#: frontend/src/js/ui/notifications.js:51
+#: frontend/src/JS/UI/Notifications.js:44
 msgid "<0/> commented on a version on Archive"
 msgstr "<0/> 评论了存档版本"
 
-#: frontend/src/js/ui/notifications.js:50
+#: frontend/src/JS/UI/Notifications.js:43
 msgid "<0/> commented on your profile"
 msgstr "<0/> 评论了你的资料"
 
-#: frontend/src/js/ui/notifications.js:59
+#: frontend/src/JS/UI/Notifications.js:52
 msgid "<0/> replied to a comment"
 msgstr "<0/> 回复了评论"
 
-#: frontend/src/js/ui/notifications.js:54
-#: frontend/src/js/ui/notifications.js:57
-#: frontend/src/js/ui/notifications.js:71
+#: frontend/src/JS/UI/Notifications.js:47
+#: frontend/src/JS/UI/Notifications.js:50
+#: frontend/src/JS/UI/Notifications.js:64
 msgid "<0/> replied to your comment"
 msgstr "<0/> 回复了你的评论"
 
-#: frontend/src/js/views/profiles.js:475
+#: frontend/src/JS/Views/Profile.js:473
 msgid "<0>{percentage}%</0> of users"
 msgstr "用户占比 <0>{percentage}%</0>"
 
-#: frontend/src/js/views/profiles.js:340
+#: frontend/src/JS/Views/Profile.js:334
 msgid "<0>#{countryRank}</0> Country"
 msgstr "地区排名 <0>#{countryRank}</0>"
 
-#: frontend/src/js/views/profiles.js:339
+#: frontend/src/JS/Views/Profile.js:333
 msgid "<0>#{globalRank}</0> Global"
 msgstr "全球排名 <0>#{globalRank}</0>"
 
-#: frontend/src/js/views/profiles.js:274
+#: frontend/src/JS/Views/Profile.js:268
 msgid "<0>#{stdevCountry}</0> Country"
 msgstr "地区排名 <0>#{stdevCountry}</0>"
 
-#: frontend/src/js/views/profiles.js:273
+#: frontend/src/JS/Views/Profile.js:267
 msgid "<0>#{stdevGlobal}</0> Global"
 msgstr "全球排名 <0>#{stdevGlobal}</0>"
 
-#: frontend/src/js/views/profiles.js:288
+#: frontend/src/JS/Views/Profile.js:282
 msgid "<0>#{totalCountry}</0> Country"
 msgstr "地区排名 <0>#{totalCountry}</0>"
 
-#: frontend/src/js/views/profiles.js:287
+#: frontend/src/JS/Views/Profile.js:281
 msgid "<0>#{totalGlobal}</0> Global"
 msgstr "全球排名 <0>#{totalGlobal}</0>"
 
-#: views/retro_achiever.php:6
+#: site/Routes/Views/Omh/RetroAchiever.php:13
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
@@ -319,97 +314,99 @@ msgstr ""
 "要获得 osu! Medal Hunters Discord 服务器的“Retro Achiever”奖牌，所需的所有成"
 "就！"
 
-#: frontend/src/js/views/badges.js:101
+#: frontend/src/JS/Views/Badges.js:19
 msgid "A to Z"
 msgstr "字母表正序"
 
-#: views/profiles.php:142
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
 msgid "About"
 msgstr "关于"
 
-#: views/profiles.php:99
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:104
 msgid "Account"
 msgstr "账户"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:30 views/rankings.php:28
+#: frontend/src/JS/Rankings/RankingTypes.js:28
+#: site/Routes/Views/Rankings/{ranking}.php:38
 msgid "Accuracy"
 msgstr "准确率"
 
-#: frontend/src/js/views/profiles.js:481 frontend/src/js/views/profiles.js:618
+#: frontend/src/JS/Views/Profile.js:479 frontend/src/JS/Views/Profile.js:633
 msgid "Achieved {obtainedDate}"
 msgstr "达成于 {obtainedDate}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:355
+#: frontend/src/JS/Medals/MedalExtra.js:142
 msgid "Achieved at {achievedAt}"
 msgstr "在 {achievedAt} 达成"
 
-#: frontend/src/js/views/medals.js:123
-#: frontend/src/js/views/profiles/Goals.js:274
-#: frontend/src/js/views/profiles/Timeline.js:395 views/rankings_home.php:28
+#: frontend/src/JS/Medals/MedalBeatmaps.js:200
+#: frontend/src/JS/Profiles/Goals.js:272
+#: frontend/src/JS/Profiles/Timeline.js:396
+#: site/Routes/Views/Rankings/Index.php:32
 msgid "Add"
 msgstr "添加"
 
-#: views/rankings_home.php:18
+#: site/Routes/Views/Rankings/Index.php:22
 msgid "Add A User"
 msgstr "添加用户"
 
-#: frontend/src/js/views/profiles/Timeline.js:317
+#: frontend/src/JS/Profiles/Timeline.js:318
 msgid "Add another"
 msgstr "继续添加"
 
-#: frontend/src/js/views/medals.js:117
+#: frontend/src/JS/Medals/MedalBeatmaps.js:196
 msgid "Add beatmap"
 msgstr "添加谱面"
 
-#: views/medals.php:173
+#: site/Routes/Views/Medals/{medal}.php:179
 msgid "Add Beatmap"
 msgstr "添加谱面"
 
-#: frontend/src/js/views/profiles/Timeline.js:189
+#: frontend/src/JS/Profiles/Timeline.js:188
 msgid "Add on {tipDate}"
 msgstr "在 {tipDate} 添加"
 
-#: views/rankings_home.php:20
+#: site/Routes/Views/Rankings/Index.php:24
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr "将玩家添加到 Osekai - 过 1-5 天就会显示在排行榜！"
 
-#: frontend/src/js/views/profiles/Timeline.js:358
+#: frontend/src/JS/Profiles/Timeline.js:359
 msgid "Add timeline point"
 msgstr "添加时间点"
 
-#: frontend/src/js/views/medals.js:135
+#: frontend/src/JS/Medals/MedalBeatmaps.js:218
 msgid "Added beatmap!"
 msgstr "已添加谱面！"
 
-#: frontend/src/js/views/rankings_home.js:53
+#: frontend/src/JS/Views/RankingsHome.js:53
 msgid "Added user to ranking"
 msgstr "已添加用户至排行榜"
 
-#: frontend/src/js/views/medals/SolutionElements.js:57
+#: frontend/src/JS/Medals/SolutionElements.js:42
 msgid "Advice"
 msgstr "建议"
 
-#: php/Data/Home/Member.php:61 php/Data/Home/Member.php:97
+#: app/Home/Member.php:65
 msgid "also known as {names}"
 msgstr "也叫 {names}"
 
-#: views/contact.php:6
+#: site/Routes/Views/Legal/Contact.php:12
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
 msgstr "或者你也可以发封邮件给我：archie@untone.uk"
 
-#: php/Data/Home/Member.php:64 php/Data/Home/Member.php:116
+#: app/Home/Member.php:84
 msgctxt "former team member"
 msgid "Alumni"
 msgstr "名人堂"
 
-#: views/profiles_home.php:21
+#: site/Routes/Views/Profiles/Index.php:22
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr "深度分析你的 osu! 资料，成就、时间线、目标等等——都在 INEX！"
 
-#: views/home_saros.php:116
+#: site/Routes/Views/Index.php:126
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
@@ -417,40 +414,40 @@ msgstr ""
 "就这样，你现在正在浏览我们的主页！希望你喜欢使用我们的网站，期待未来能带来更"
 "多精彩内容！"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:31
+#: frontend/src/JS/Archive/ArchiveSubmit.js:29
 msgid "Anything else we should know? (optional)"
 msgstr "我们还应该知道什么？（可选）"
 
-#: views/404.php:49
+#: site/Routes/Views/*404.php:55
 msgid "archive"
 msgstr "存档"
 
-#: views/archive.php:73
+#: site/Routes/Views/Archive/{id}.php:79
 msgid "Archive Home"
 msgstr "存档首页"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:156
+#: frontend/src/JS/Archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
 msgstr "由 {archiverName} 存档"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:55
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:26
+#: frontend/src/JS/Archive/ArchiveUI.js:54
+#: frontend/src/JS/Archive/ui/ArchiveSidebar.js:26
 msgid "archived by <0/>"
 msgstr "由 <0/> 存档"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:58
+#: frontend/src/JS/Archive/ArchiveUI.js:57
 msgid "archiver unknown"
 msgstr "未知存档者"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:70
+#: frontend/src/JS/Archive/ArchiveHome.js:70
 msgid "archivers"
 msgstr "存档者"
 
-#: views/archive.php:28
+#: site/Routes/Views/Archive/{id}.php:42
 msgid "archiving osu! versions from 2007 to now"
 msgstr "保存从 2007 年至今的 osu! 版本"
 
-#: views/home_saros.php:198
+#: site/Routes/Views/Index.php:207
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
@@ -458,134 +455,127 @@ msgstr ""
 "你是翻译者吗？在设置弹窗（看看导航栏）中关联 Weblate 账户！如果你翻译的字符串"
 "数超过 100 条，就会在这里显示出来。"
 
-#: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:40
+#: frontend/src/JS/UI/DeleteModal.js:7
 msgid "Are you sure you want to delete this post?"
 msgstr "你确定要删除这篇帖子吗？"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
-#: frontend/src/js/utils/timeago.js:102
+#: vendor/tirian/framework/frontend/src/translations/time.js:30
 msgid "around {number}"
 msgstr "约 {number}"
 
-#: views/404.php:53
+#: site/Routes/Views/*404.php:59
 msgid "art by {artist}"
 msgstr "由 {artist} 绘制"
 
-#: frontend/src/js/views/profiles.js:357
+#: frontend/src/JS/Views/Profile.js:351
 msgid "At the top."
 msgstr "你已登上巅峰。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/JS/Archive/ArchiveUI.js:139
 msgid "Automatically Updated"
 msgstr "自动更新"
 
-#: views/archive.php:153 views/medals.php:124
+#: site/Routes/Views/Archive/{id}.php:159
+#: site/Routes/Views/Medals/{medal}.php:130
 msgid "Back"
 msgstr "返回"
 
-#: frontend/src/js/views/profiles/Banners.js:33
+#: frontend/src/JS/Profiles/Banners.js:31
 msgid "Back to banners"
 msgstr "回到横幅"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:447 views/404.php:46
+#: frontend/src/JS/Rankings/RankingTypes.js:429 site/Routes/Views/*404.php:52
 msgid "badges"
 msgstr "主页徽章"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:18
-#: frontend/src/js/views/rankings/RankingsUtils.js:34
-#: php/Data/Profiles/Goals.php:128 views/rankings.php:48
+#: frontend/src/JS/Rankings/RankingTypes.js:16
+#: frontend/src/JS/Rankings/RankingTypes.js:32
+#: site/DataControllers/Profiles/Goals.php:131
+#: site/Routes/Views/Rankings/{ranking}.php:58
 msgid "Badges"
 msgstr "主页徽章"
 
-#: views/profiles.php:88
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:93
 msgid "Banners"
 msgstr "横幅"
 
-#: views/profiles.php:124
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:129
 msgid "Beatmap Suggestion Upvotes"
 msgstr "点赞谱面推荐"
 
-#: views/profiles.php:120
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:125
 msgid "Beatmap Suggestions"
 msgstr "谱面推荐"
 
-#: frontend/src/js/views/medals.js:118
+#: frontend/src/JS/Medals/MedalBeatmaps.js:197
 msgid "Beatmap URL"
 msgstr "谱面 URL"
 
-#: views/medals.php:172
+#: site/Routes/Views/Medals/{medal}.php:178
 msgid "Beatmaps"
 msgstr "谱面"
 
-#: frontend/src/js/layout/navbar.js:252
+#: frontend/src/JS/UI/Process.js:55
 msgid "Best case you'll be processed <0/>"
 msgstr "最好的情况下，处理将在<0/>完成"
 
-#: views/archive.php:64 views/archive.php:116
+#: site/Routes/Views/Archive/{id}.php:70 site/Routes/Views/Archive/{id}.php:122
 msgid "Browse versions"
 msgstr "浏览版本"
 
-#: frontend/src/js/layout/bug-reporter.js:158
+#: frontend/src/JS/UI/BugReporter.js:43
 msgid "Bug report sent!"
 msgstr "问题报告已发送！"
 
-#: views/home.php:192
-msgid "Bugs?"
-msgstr "遇到问题？"
-
-#: views/medals.php:53
+#: site/Routes/Views/Medals/{medal}.php:59
 msgid "Can't find that medal!"
 msgstr "找不到成就！"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:168
+#: frontend/src/JS/Archive/ui/ArchiveSidebar.js:168
 msgid "Can't find that version!"
 msgstr "找不到版本！"
 
-#: frontend/src/js/elements/comments-section.js:228
-#: frontend/src/js/layout/bug-reporter.js:120
-#: frontend/src/js/layout/bug-reporter.js:237
-#: frontend/src/js/layout/bug-reporter.js:319
-#: frontend/src/js/ui/reportOverlay.js:18
-#: frontend/src/js/views/archive/ArchiveSubmit.js:52
-#: frontend/src/js/views/medals/MedalsUI.js:56
-#: frontend/src/js/views/profiles/Banners.js:127
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:365
-#: frontend/src/js/views/profiles/Bio.js:76
-#: frontend/src/js/views/profiles/FavouriteMedalPicker.js:113
-#: frontend/src/js/views/profiles/Goals.js:345
-#: frontend/src/js/views/profiles/Timeline.js:392
-#: frontend/src/js/views/profiles/Timeline.js:443
+#: frontend/src/JS/Archive/ArchiveSubmit.js:50
+#: frontend/src/JS/Profiles/Banners.js:125
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:363
+#: frontend/src/JS/Profiles/Bio.js:77
+#: frontend/src/JS/Profiles/FavouriteMedalPicker.js:111
+#: frontend/src/JS/Profiles/Goals.js:343
+#: frontend/src/JS/Profiles/Timeline.js:393
+#: frontend/src/JS/Profiles/Timeline.js:444
+#: frontend/src/JS/UI/BugReporter.js:13 frontend/src/JS/UI/DeleteModal.js:15
+#: frontend/src/JS/UI/ReportOverlay.js:13
 msgid "Cancel"
 msgstr "取消"
 
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:10
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:10
 msgid "Category"
 msgstr "分类"
 
-#: frontend/src/js/layout/navbar.js:297 frontend/src/js/layout/navbar.js:313
+#: frontend/src/JS/UI/Settings.js:113 frontend/src/JS/UI/Settings.js:120
 msgid "Change"
 msgstr "更改"
 
-#: frontend/src/js/views/profiles.js:626
+#: frontend/src/JS/Views/Profile.js:641
 msgid "Change favourite medal"
 msgstr "更改最喜欢的成就"
 
-#: frontend/src/js/views/profiles/Banners.js:140
+#: frontend/src/JS/Profiles/Banners.js:138
 msgid "Change theme"
 msgstr "更改主题"
 
-#: views/archive.php:211
+#: site/Routes/Views/Archive/{id}.php:217
 msgid "Changelog"
 msgstr "更新日志"
 
-#: views/home_saros.php:85 views/home.php:52
+#: site/Routes/Views/Index.php:95
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr "看看全 osu! 的所有主页徽章，以及拥有它们的玩家与获得时间！"
 
-#: views/profiles_home.php:11
+#: site/Routes/Views/Profiles/Index.php:12
 msgid ""
 "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
 "more, for every single osu! user!"
@@ -593,7 +583,7 @@ msgstr ""
 "试试 Osekai Profiles！有统计数据、成就、目标、时间线，还有更多，所有 osu! 用"
 "户都可以！"
 
-#: views/home_saros.php:121
+#: site/Routes/Views/Index.php:131
 msgid ""
 "Check out our <0>Github</0> or join our Discord server where we discuss "
 "development <1>here</1>!"
@@ -601,7 +591,7 @@ msgstr ""
 "来看看我们的 <0>GitHub</0>，也可以加入 Discord 服务器，在<1>这里</1>交流开发"
 "工作！"
 
-#: views/profiles.php:22
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:25
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
@@ -609,322 +599,268 @@ msgstr ""
 "看看 {username} 的 Osekai Profiles 页面！有统计数据、成就、目标、时间线，还有"
 "更多！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:39
+#: frontend/src/JS/Medals/MedalsSuggestions.js:66
 msgid "Checking your best scores..."
 msgstr "正在查看你的最佳成绩..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:40
+#: frontend/src/JS/Medals/MedalsSuggestions.js:67
 msgid "Checking your worst scores..."
 msgstr "正在查看你的最差成绩..."
 
-#: views/home.php:67
-msgid "Classic/Eclipse Apps"
-msgstr "经典/Eclipse 应用"
-
-#: frontend/src/js/layout/bug-reporter.js:96
+#: frontend/src/JS/UI/BugReporter.js:35
 msgid "Click here to view what information is sent."
 msgstr "点击这里来查看发送了什么信息。"
 
-#: frontend/src/js/utils/requests.js:125
-msgid "close"
-msgstr "关闭"
-
-#: frontend/src/js/layout/bug-reporter.js:148
-#: frontend/src/js/layout/bug-reporter.js:160
-#: frontend/src/js/layout/bug-reporter.js:264
-#: frontend/src/js/layout/navbar.js:317 views/badges.php:55
+#: frontend/src/JS/UI/BugReporter.js:14 frontend/src/JS/UI/Settings.js:124
+#: site/Routes/Views/Badges/{badge}.php:71
 msgid "Close"
 msgstr "关闭"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:148
+#: frontend/src/JS/Rankings/RankingTypes.js:130
 msgid "Club"
 msgstr "Club"
 
-#: frontend/src/js/views/rankings.js:84
+#: frontend/src/JS/Views/Rankings.js:273
 msgid "Column"
 msgstr "列"
 
-#: views/profiles_home.php:6 views/profiles.php:3
-msgid "Coming Soon!"
-msgstr "即将推出！"
-
-#: views/archive.php:193 views/medals.php:262 views/profiles.php:113
-#: views/profiles.php:131
+#: site/Routes/Views/Archive/{id}.php:199
+#: site/Routes/Views/Medals/{medal}.php:268
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:118
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:136
 msgid "Comments"
 msgstr "评论"
 
-#: views/elements/footer-inner.php:22
+#: site/Routes/Partials/Footer.php:29
 msgid "Community Guidelines"
 msgstr "社区方针"
 
-#: frontend/src/js/views/badges.js:455
+#: frontend/src/JS/Badges/BadgesGrid.js:10
 msgid "Compact"
 msgstr "紧凑"
 
-#: frontend/src/js/views/profiles/Goals.js:220
+#: frontend/src/JS/Profiles/Goals.js:218
 msgid "Completed"
 msgstr "已完成"
 
-#: frontend/src/js/views/profiles/Goals.js:218
+#: frontend/src/JS/Profiles/Goals.js:216
 msgid "Completed <0>{time}</0>"
 msgstr "<0>{time}</0> 完成"
 
-#: frontend/src/js/views/profiles/FavouriteMedalPicker.js:116
+#: frontend/src/JS/Profiles/FavouriteMedalPicker.js:114
 msgid "Confirm"
 msgstr "确认"
 
-#: views/elements/footer-inner.php:21
+#: site/Routes/Partials/Footer.php:28
 msgid "Contact Us"
 msgstr "联系我们"
 
-#: frontend/src/js/layout/bug-reporter.js:322
+#: frontend/src/JS/UI/BugReporter.js:18
 msgid "Continue"
 msgstr "继续"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:141
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:139
 msgid "Copied banner link!"
 msgstr "已复制横幅链接！"
 
-#: frontend/src/js/utils/d2.js:343
-msgid "copied!"
-msgstr "已复制！"
-
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:138
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:136
 msgid "Copy"
 msgstr "复制"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:348
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:346
 msgid "Copy Link"
 msgstr "复制链接"
 
-#: views/home_saros.php:131 views/home.php:142
+#: site/Routes/Views/Index.php:141
 msgid "Core Contributors"
 msgstr "核心贡献者"
 
-#: views/home_saros.php:129
+#: site/Routes/Views/Index.php:139
 msgid "Core Osekai Team"
 msgstr "Osekai 核心团队"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:431
+#: frontend/src/JS/Archive/ArchiveUI.js:430
 msgid "Couldn't load this version, try again in a bit!"
 msgstr "没法加载这个版本，稍后再试吧！"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:57
+#: frontend/src/JS/Rankings/RankingTypes.js:55
 msgid "Country"
 msgstr "国家/地区"
 
-#: views/profiles.php:186
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:191
 msgid "Country <0/>"
 msgstr "地区排名 <0/>"
 
-#: php/Data/Profiles/Goals.php:45
+#: site/DataControllers/Profiles/Goals.php:48
 msgid "Country Rank"
 msgstr "地区排名"
 
-#: frontend/src/js/views/profiles/Banners.js:164
+#: frontend/src/JS/Profiles/Banners.js:164
 msgid "Create a banner"
 msgstr "创建横幅"
 
-#: frontend/src/js/views/profiles/Banners.js:109
+#: frontend/src/JS/Profiles/Banners.js:107
 msgid "Create Banner"
 msgstr "创建横幅"
 
-#: frontend/src/js/layout/bug-reporter.js:71
-#: frontend/src/js/layout/bug-reporter.js:211
+#: frontend/src/JS/UI/BugReporter.js:11
 msgid "Critical"
 msgstr "严重"
 
-#: frontend/src/js/layout/bug-reporter.js:315
+#: frontend/src/JS/UI/BugReporter.js:16
 msgid "Currently Selected"
 msgstr "当前选中"
 
-#: frontend/src/js/views/profiles/Timeline.js:365
+#: frontend/src/JS/Profiles/Timeline.js:366
 msgid "Date"
 msgstr "日期"
 
-#: frontend/src/js/views/badges.js:421
+#: frontend/src/JS/Views/Badges.js:11
 msgid "Date Achieved"
 msgstr "达成日期"
 
-#: frontend/src/js/elements/comments-section.js:403
+#: frontend/src/JS/Elements/CommentsSection.js:30
 msgid "Date Posted"
 msgstr "发送日期"
 
-#: frontend/src/js/views/rankings.js:310
-msgid "Default"
-msgstr "默认"
-
-#: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/elements/comments-section.js:245
-#: frontend/src/js/views/medals/MedalsUI.js:41
-#: frontend/src/js/views/medals/MedalsUI.js:140
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:82
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:361
-#: frontend/src/js/views/profiles/Goals.js:341
-#: frontend/src/js/views/profiles/Timeline.js:301
-#: frontend/src/js/views/profiles/Timeline.js:439
+#: frontend/src/JS/Elements/CommentsSection.js:341
+#: frontend/src/JS/Medals/MedalBeatmaps.js:175
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:80
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:359
+#: frontend/src/JS/Profiles/Goals.js:339
+#: frontend/src/JS/Profiles/Timeline.js:301
+#: frontend/src/JS/Profiles/Timeline.js:440 frontend/src/JS/UI/DeleteModal.js:8
 msgid "Delete"
 msgstr "删除"
 
-#: frontend/src/js/views/profiles/Goals.js:230
+#: frontend/src/JS/Profiles/Goals.js:228
 msgid "Delete goal"
 msgstr "删除目标"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:360
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:358
 msgid "Delete this banner?"
 msgstr "删除此横幅？"
 
-#: frontend/src/js/views/profiles/Goals.js:340
+#: frontend/src/JS/Profiles/Goals.js:338
 msgid "Delete this goal?"
 msgstr "删除此目标？"
 
-#: frontend/src/js/views/profiles/Timeline.js:438
+#: frontend/src/JS/Profiles/Timeline.js:439
 msgid "Delete this timeline point?"
 msgstr "删除该时间线节点？"
 
-#: frontend/src/js/elements/comments-section.js:216
-#: frontend/src/js/views/medals/MedalsUI.js:43
+#: frontend/src/JS/UI/DeleteModal.js:10
 msgid "Deleting"
 msgstr "正在删除"
 
-#: views/archive.php:204
+#: site/Routes/Views/Archive/{id}.php:210
 msgid "Description"
 msgstr "描述"
 
-#: frontend/src/js/views/profiles/Banners.js:122
+#: frontend/src/JS/Profiles/Banners.js:120
 msgid "Discard"
 msgstr "放弃"
 
-#: frontend/src/js/views/profiles/Banners.js:121
+#: frontend/src/JS/Profiles/Banners.js:119
 msgid "Discard your changes?"
 msgstr "放弃更改？"
 
-#: views/home_saros.php:122
+#: site/Routes/Views/Index.php:132
 msgid "Don't know how to develop?"
 msgstr "不知道如何开发？"
 
-#: views/404.php:28
+#: site/Routes/Views/*404.php:34
 msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr "别担心，有我们呢。看看以下热门页面，找到你感兴趣的。"
 
-#: views/home_saros.php:206
+#: site/Routes/Views/Index.php:215
 msgid "Donators"
 msgstr "捐赠者"
 
-#: frontend/src/js/views/profiles/Goals.js:190
+#: frontend/src/JS/Profiles/Goals.js:188
 msgid "Done"
 msgstr "完成"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:79
-#: frontend/src/js/views/archive/ArchiveUI.js:97
+#: frontend/src/JS/Archive/ArchiveUI.js:78
+#: frontend/src/JS/Archive/ArchiveUI.js:96
 msgid "Download"
 msgstr "下载"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:74
+#: frontend/src/JS/Archive/ArchiveUI.js:73
 msgid "Download from Osekai servers"
 msgstr "从 Osekai 服务器下载"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:28
+#: frontend/src/JS/Archive/ArchiveSubmit.js:26
 msgid "Download link"
 msgstr "下载链接"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:69
+#: frontend/src/JS/Archive/ArchiveHome.js:69
 msgid "downloads"
 msgstr "次下载"
 
-#: frontend/src/js/elements/image-drag-area.js:157
-msgid "Drag image here"
-msgstr "拖拽图片至此处"
-
-#: frontend/src/js/elements/image-drag-area.js:171
-msgid "Drop to upload?"
-msgstr "松开上传？"
-
-#: frontend/src/js/views/profiles/Timeline.js:295 views/profiles.php:143
+#: frontend/src/JS/Profiles/Timeline.js:294
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:148
 msgid "Edit"
 msgstr "编辑"
 
-#: frontend/src/js/views/profiles/Timeline.js:360
+#: frontend/src/JS/Profiles/Timeline.js:361
 msgid "Edit timeline point"
 msgstr "编辑时间线节点"
 
-#: frontend/src/js/layout/bug-reporter.js:146
+#: frontend/src/JS/UI/BugReporter.js:44
 msgid "Error sending bug report"
 msgstr "发送问题报告时出错"
 
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:143
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
 msgstr "所有成就均已获得！"
 
-#: views/home_saros.php:105
+#: site/Routes/Views/Index.php:115
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
 msgstr "探索并下载我们的 osu! 旧版本存档，从 2007 年至今！"
 
-#: views/home.php:31
-msgid "Explore INEX"
-msgstr "探索 INEX"
-
-#: views/home_saros.php:75 views/home.php:44
+#: site/Routes/Views/Index.php:85
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr "探索涵盖成就、作图、全模式表现分等维度的互动式玩家排行榜"
 
-#: views/home.php:45
-msgid "Explore osu!'s rankings"
-msgstr "探索 osu! 排行榜"
-
-#: views/home.php:73
-msgid "Explore our archive of osu! versions, dating from 2007 to now!"
-msgstr "探索我们的 osu! 版本存档，从 2007 年至今！"
-
-#: views/home.php:74
-msgid "Explore Snapshots"
-msgstr "探索快照"
-
-#: views/home_saros.php:65 views/home.php:36
+#: site/Routes/Views/Index.php:75
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr "一站式寻找攻略，写评论，以及为每项成就推荐谱面！"
 
-#: views/home.php:53
-msgid "Explore the badges of osu!"
-msgstr "探索 osu! 主页徽章"
-
-#: views/home.php:37
-msgid "Explore the Medals"
-msgstr "探索成就"
-
-#: frontend/src/js/views/medals/SolutionElements.js:62 views/medals.php:194
+#: frontend/src/JS/Medals/SolutionElements.js:47
+#: site/Routes/Views/Medals/{medal}.php:200
 msgid "Extra Info"
 msgstr "额外信息"
 
-#: frontend/src/js/views/profiles.js:608
+#: frontend/src/JS/Views/Profile.js:623
 msgid "Favourite Medal"
 msgstr "最喜爱成就"
 
-#: templates/page.php:112
+#: site/Routes/Partials/Navbar.php:89
 msgid "Feature request / Other feedback"
 msgstr "请求功能 / 其他反馈"
 
-#: frontend/src/js/layout/bug-reporter.js:262
+#: frontend/src/JS/UI/BugReporter.js:63
 msgid "Feedback sent!"
 msgstr "反馈已发送！"
 
-#: frontend/src/js/views/badges.js:104
+#: frontend/src/JS/Views/Badges.js:25
 msgid "Fewest players first"
 msgstr "最少玩家在前"
 
-#: views/medals.php:38
+#: site/Routes/Views/Medals/{medal}.php:45
 msgid "Filter"
 msgstr "过滤"
 
-#: views/home_saros.php:115
+#: site/Routes/Views/Index.php:125
 msgid ""
 "Finally, in 2024, the latest version, \"Inex\", began development with Tanza "
 "leading most the development and design, with it just recently in late 2026 "
@@ -933,39 +869,39 @@ msgstr ""
 "最终在 2024 年，最新版本“Inex”开发启动，Tanza 领导了多数开发与设计工作，并在 "
 "2026 年末移植了所有应用！"
 
-#: views/profiles_home.php:49
+#: site/Routes/Views/Profiles/Index.php:50
 msgid "Find a Profile"
 msgstr "查找个人资料"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:37
+#: frontend/src/JS/Medals/MedalsSuggestions.js:64
 msgid "Finding the best match for you..."
 msgstr "正在为你匹配最佳结果..."
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:42
+#: frontend/src/JS/Medals/MedalsSuggestions.js:69
 msgid "Finding your least favourite medals..."
 msgstr "寻找你最不喜欢的成就..."
 
-#: views/badges.php:72
+#: site/Routes/Views/Badges/{badge}.php:88
 msgid "first achieved <0>2 years ago</0>"
 msgstr "首位达成于 <0>2 年前</0>"
 
-#: views/medals.php:212
+#: site/Routes/Views/Medals/{medal}.php:218
 msgid "First Achieved By"
 msgstr "首位达成者"
 
-#: frontend/src/js/views/badges.js:236
+#: frontend/src/JS/Badges/BadgesGrid.js:185
 msgid "first awarded {awardedDate}"
 msgstr "首次颁发于 {awardedDate}"
 
-#: views/badges.php:19
+#: site/Routes/Views/Badges/{badge}.php:35
 msgid "First awarded {date}"
 msgstr "首次获得日期：{date}"
 
-#: views/elements/footer-inner.php:8
+#: site/Routes/Partials/Footer.php:15
 msgid "Follow us!"
 msgstr "关注我们！"
 
-#: views/home_saros.php:114
+#: site/Routes/Views/Index.php:124
 msgid ""
 "From there, after a large rewrite of the site called \"Eclipse\", came "
 "Osekai Profiles, and later even Snapshots and Badges!"
@@ -973,45 +909,45 @@ msgstr ""
 "从那开始，对名为“Eclipse”的网站大幅重写后，Osekai Profiles 上线了，随后又有"
 "了 Snapshots 与 Badges！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:41
+#: frontend/src/JS/Medals/MedalsSuggestions.js:68
 msgid "Fun awaits!"
 msgstr "好戏还在前头！"
 
-#: frontend/src/js/views/profiles/Timeline.js:381
+#: frontend/src/JS/Profiles/Timeline.js:382
 msgid "Gamemode"
 msgstr "游戏模式"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:27
+#: frontend/src/JS/Medals/MedalsSuggestions.js:23
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "拿到 60 个成就，我们会给你点惊喜！"
 
-#: views/home_saros.php:95 views/home.php:61
+#: site/Routes/Views/Index.php:105
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
 msgstr "深入了解您的 osu! 个人资料，通过时间轴梳理过往经历，并制定未来目标！"
 
-#: frontend/src/js/layout/bug-reporter.js:308
+#: frontend/src/JS/UI/BugReporter.js:52
 msgid "Give feedback"
 msgstr "提供反馈"
 
-#: frontend/src/js/layout/bug-reporter.js:173
+#: frontend/src/JS/UI/BugReporter.js:54
 msgid "Give feedback about {readableType}"
 msgstr "为 {readableType} 提供反馈"
 
-#: views/profiles.php:182
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:187
 msgid "Global <0/>"
 msgstr "全球排名 <0/>"
 
-#: php/Data/Profiles/Goals.php:33
+#: site/DataControllers/Profiles/Goals.php:36
 msgid "Global Rank"
 msgstr "全球排名"
 
-#: views/profiles.php:158
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:163
 msgid "Goals"
 msgstr "目标"
 
-#: frontend/src/js/views/profiles/Goals.js:14
+#: frontend/src/JS/Profiles/Goals.js:12
 msgid ""
 "Goals are a way to keep track of what you're working towards in osu!, from "
 "medal counts and pp to badges and rank. Pick a goal type, set a target and "
@@ -1022,92 +958,87 @@ msgstr ""
 "个目标类型、设定目标、点击“添加”，我们就会持续更新你的进度，直到你达成目标、"
 "将其标为完成！"
 
-#: views/archive.php:75
+#: site/Routes/Views/Archive/{id}.php:81
 msgid "Got a version we don't have? Send it to us!"
 msgstr "发现没存档的版本？发给我们吧！"
 
-#: views/archive.php:123
+#: site/Routes/Views/Archive/{id}.php:129
 msgid "Got an old osu! version?"
 msgstr "有 osu! 旧版本？"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:22
+#: frontend/src/JS/Archive/ArchiveSubmit.js:20
 msgid ""
 "Got an osu! version we don't have yet? Send us a link and we'll take a look. "
 "Please include as much info as you can about where it's from!"
 msgstr ""
 "发现我们没有的 osu! 版本？发条链接，我们会看。拜托尽量添加你所知的来源信息！"
 
-#: frontend/src/js/layout/bug-reporter.js:174
+#: frontend/src/JS/UI/BugReporter.js:55
 msgid ""
 "Got ideas for a feature that could go here, a way to improve the ui, or just "
 "want to say hi? We'd love to hear from you!"
 msgstr "对新功能、UI 改善有想法，或者只是想问个好？我们都很乐意听！"
 
-#: frontend/src/js/views/profiles/Goals.js:69
+#: frontend/src/JS/Profiles/Goals.js:67
 msgid "Got it"
 msgstr "了解"
 
-#: frontend/src/js/views/profiles/Timeline.js:376
+#: frontend/src/JS/Profiles/Timeline.js:377
 msgid "Got my first 727pp play!"
 msgstr "第一次获得 727pp！"
 
-#: frontend/src/js/views/rankings.js:81
+#: frontend/src/JS/Views/Rankings.js:271
 msgid "Graph"
 msgstr "图表"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:185
+#: frontend/src/JS/Rankings/RankingTypes.js:167
 msgid "Group"
 msgstr "分组"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:195
+#: frontend/src/JS/Rankings/RankingTypes.js:177
 msgid "held by"
 msgstr "持有"
 
-#: views/archive.php:124
+#: site/Routes/Views/Archive/{id}.php:130
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
 msgstr "请帮助我们延续 osu! 的历史。如果你有我们尚未收录的版本，请发送给我们！"
 
-#: templates/page.php:110
+#: site/Routes/Partials/Navbar.php:87
 msgid "Help us make Osekai better"
 msgstr "帮助我们让 Osekai 变得更好"
 
-#: views/contact.php:4
+#: site/Routes/Views/Legal/Contact.php:10
 msgid "Hi! Want to get in touch?"
 msgstr "嗨！想联系我们吗？"
 
-#: frontend/src/js/views/medals.js:205
+#: frontend/src/JS/Views/Medals.js:250
 msgid "Hide Achieved"
 msgstr "隐藏已获取"
 
-#: frontend/src/js/layout/bug-reporter.js:66
-#: frontend/src/js/layout/bug-reporter.js:206
+#: frontend/src/JS/UI/BugReporter.js:10
 msgid "High"
 msgstr "高"
 
-#: views/404.php:44
+#: site/Routes/Views/*404.php:50
 msgid "home"
 msgstr "主页"
 
-#: frontend/src/js/layout/bug-reporter.js:190
+#: frontend/src/JS/UI/BugReporter.js:60
 msgid "How important is this to you?"
 msgstr "对于你的重要性？"
 
-#: views/home.php:189
-msgid "How to help"
-msgstr "如何提供帮助"
-
-#: frontend/src/js/layout/bug-reporter.js:177
+#: frontend/src/JS/UI/BugReporter.js:56
 msgid "How was your experience using {readableType}?"
 msgstr "你的 {readableType} 使用体验如何？"
 
-#: views/404.php:26
+#: site/Routes/Views/*404.php:32
 msgid ""
 "I'm trying my best to figure out where you are, but I just have no clue..."
 msgstr "我已经尽力弄明白你在哪了，就是没有线索..."
 
-#: views/home_saros.php:230
+#: site/Routes/Views/Index.php:239
 msgid ""
 "If you feel like financially supporting Osekai, you can support me (Tanza) "
 "personally <0>here</0>! I've been pretty much single handedly developing the "
@@ -1118,24 +1049,7 @@ msgstr ""
 "里，我几乎是一人独力开发这个网站，而且大部分基础设施费用都是自掏腰包支付的，"
 "因此无论什么形式的帮助我都非常感激！"
 
-#: views/home.php:193
-msgid ""
-"If you find any bugs, please report them on our github repository at "
-"<0>https://github.com/osekai/inex/issues</0>!"
-msgstr ""
-"如果你遇到任何问题，请在 <0>https://github.com/osekai/inex/issues</0> 向我们"
-"报告！"
-
-#: views/home.php:191
-msgid ""
-"If you're interested in contributing, please check out the github repository "
-"at <0>https://github.com/osekai/inex</0> or join our development discord at "
-"<1>discord.gg/zJY3W5smpU</1>"
-msgstr ""
-"如果你有兴趣参与贡献，请查看我们的 GitHub 仓库：<0>https://github.com/osekai/"
-"inex</0>，或者加入我们的 Discord 开发频道：<1>discord.gg/zJY3W5smpU</1>"
-
-#: views/home_saros.php:124
+#: site/Routes/Views/Index.php:134
 msgid ""
 "If you're particularly knowledgeable about Medals, old osu! versions, or "
 "anything like that, feel free to get in touch on our Discord, we're always "
@@ -1144,284 +1058,273 @@ msgstr ""
 "如果你对成就、osu! 旧版本之类的东西稍有了解，可以用 Discord 与我们联系，我们"
 "一直在寻找更多人协助网站运营，并使其一切向好！"
 
-#: frontend/src/js/views/medals/SolutionElements.js:67
+#: frontend/src/JS/Medals/SolutionElements.js:52
 msgid "Important"
 msgstr "重要"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the future. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "in 4 years".
-#: frontend/src/js/utils/timeago.js:159
+#: vendor/tirian/framework/frontend/src/translations/time.js:73
 msgid "in {duration}"
 msgstr "{duration} 后"
 
-#: frontend/src/js/layout/bug-reporter.js:101
+#: frontend/src/JS/UI/BugReporter.js:36
 msgid "Information sent with bug reports"
 msgstr "随问题报告发送的信息"
 
-#: views/404.php:16
+#: site/Routes/Views/*404.php:22
 msgid "It appears you've stumbled upon a page that doesn't exist!"
 msgstr "你似乎碰上了不存在的页面！"
 
-#: frontend/src/js/views/profiles/Timeline.js:438
+#: frontend/src/JS/Profiles/Timeline.js:439
 msgid "It'll be gone for good."
 msgstr "它将会永远消失。"
 
-#: views/profiles.php:106
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:111
 msgid "Joined Osekai"
 msgstr "加入 Osekai 于"
 
-#: views/profiles.php:102
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:107
 msgid "Joined osu!"
 msgstr "加入 osu! 于"
 
-#: frontend/src/js/layout/navbar.js:292
+#: frontend/src/JS/UI/Settings.js:111
 msgid "Language"
 msgstr "语言"
 
-#: frontend/src/js/layout/navbar.js:215
+#: frontend/src/JS/UI/Process.js:18
 msgid "Last processed"
 msgstr "上次处理于"
 
-#: frontend/src/js/layout/navbar.js:259
+#: frontend/src/JS/UI/Process.js:62
 msgid "Last processed <0/>"
 msgstr "上次处理于 <0/>"
 
-#: views/profiles_home.php:74
+#: site/Routes/Views/Profiles/Index.php:75
 msgid "Leaderboard"
 msgstr "排行榜"
 
-#: frontend/src/js/elements/comments-section.js:47
+#: frontend/src/JS/Elements/CommentsSection.js:42
 msgid "Leave a comment"
 msgstr "留下一条评论"
 
-#: frontend/src/js/elements/comments-section.js:49
+#: frontend/src/JS/Elements/CommentsSection.js:230
 msgid "Leave a reply"
 msgstr "留下一条回复"
 
-#: views/home.php:172
-msgid "Legacy Donators"
-msgstr "Legacy 捐赠者"
-
-#: views/404.php:24
+#: site/Routes/Views/*404.php:30
 msgid "let's get you back home... or another app, your choice:"
 msgstr "让我们回到主页……或者其他地方，你来决定："
 
-#: views/404.php:30
+#: site/Routes/Views/*404.php:36
 msgid ""
 "Let's get you back on the right path with some of our suggested pages below."
 msgstr "让我们带你回去，下面是推荐页面。"
 
-#: views/404.php:25
+#: site/Routes/Views/*404.php:31
 msgid "let's get you back on track!"
 msgstr "让我们重回正轨！"
 
-#: views/404.php:21
+#: site/Routes/Views/*404.php:27
 msgid "let's get you back on track."
 msgstr "让我们带你回去。"
 
-#: views/404.php:27
+#: site/Routes/Views/*404.php:33
 msgid ""
 "Let's not give up hope just yet. Take a look at some of our recommended "
 "pages below."
 msgstr "先别放弃希望。从下面的推荐页面中选一个吧。"
 
-#: views/404.php:29
+#: site/Routes/Views/*404.php:35
 msgid ""
 "Let's try not to get too upset about it. Check out some of our other pages "
 "below and see if we can find what you're looking for."
 msgstr "别急。看看下面这些页面，说不定能找到你想要的东西。"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:29
-#: php/Data/Profiles/Goals.php:87 views/rankings.php:23
+#: frontend/src/JS/Rankings/RankingTypes.js:27
+#: site/DataControllers/Profiles/Goals.php:90
+#: site/Routes/Views/Rankings/{ranking}.php:33
 msgid "Level"
 msgstr "等级"
 
-#: views/elements/footer-inner.php:23 views/licences.php:5
-#: views/licences.php:79
+#: site/Routes/Partials/Footer.php:30 site/Routes/Views/Legal/Licences.php:9
+#: site/Routes/Views/Legal/Licences.php:25
 msgid "Licences"
 msgstr "许可协议"
 
-#: frontend/src/js/layout/navbar.js:139
+#: frontend/src/JS/UI/Settings.js:11
 msgid "Link it to get credited for your translations"
 msgstr "关联账户来表彰你的翻译贡献"
 
-#: frontend/src/js/layout/navbar.js:140
+#: frontend/src/JS/UI/Settings.js:12
 msgid "Link Weblate"
 msgstr "关联 Weblate"
 
-#: frontend/src/js/layout/navbar.js:146
+#: frontend/src/JS/UI/Settings.js:13
 msgid "Linked to {username}"
 msgstr "已关联 {username}"
 
-#: frontend/src/js/views/medals/MedalsUI.js:372
+#: frontend/src/JS/Medals/MedalExtra.js:110
 msgid "Load More"
 msgstr "加载更多"
 
-#: frontend/src/js/ui/notifications.js:211
+#: frontend/src/JS/UI/Notifications.js:167
 msgid "load more?"
 msgstr "加载更多？"
 
-#: views/archive.php:194 views/medals.php:263
+#: site/Routes/Views/Archive/{id}.php:200
+#: site/Routes/Views/Medals/{medal}.php:269
 msgid "loading"
 msgstr "加载中"
 
-#: frontend/src/js/elements/advanced-text-field.js:12
-msgid "Loading editor"
-msgstr "正在加载编辑器"
-
-#: frontend/src/js/elements/advanced-text-field-v2.js:52
+#: frontend/src/JS/Profiles/Bio.js:68
 msgid "Loading editor..."
 msgstr "正在加载编辑器..."
 
-#: frontend/src/js/utils/d2.js:431
-msgid "Loading..."
-msgstr "加载中..."
-
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:19
+#: frontend/src/JS/Medals/MedalsSuggestions.js:19
 msgid "Log in"
 msgstr "登录"
 
-#: frontend/src/js/views/rankings.js:260
+#: frontend/src/JS/Views/Rankings.js:236
 msgid "Log In"
 msgstr "登录"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:17
+#: frontend/src/JS/Medals/MedalsSuggestions.js:18
 msgid "Log in to get medal recommendations!"
 msgstr "登录以获得成就推荐！"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:658
+#: frontend/src/JS/Rankings/RankingColumns.js:129
 msgid "Log in to see if you have this medal!"
 msgstr "登录以查看你有没有该成就！"
 
-#: views/archive.php:77
+#: site/Routes/Views/Archive/{id}.php:83
 msgid "Log in to submit"
 msgstr "登录以提交"
 
-#: views/archive.php:128
+#: site/Routes/Views/Archive/{id}.php:134
 msgid "Log in to submit a version"
 msgstr "登录以提交版本"
 
-#: views/medals.php:43
+#: site/Routes/Views/Medals/{medal}.php:49
 msgid "Log in to use Filter"
 msgstr "登录以使用过滤功能"
 
-#: views/medals.php:44
+#: site/Routes/Views/Medals/{medal}.php:50
 msgid "Log in to use this feature"
 msgstr "登录以使用该功能"
 
-#: views/profiles_home.php:41
+#: site/Routes/Views/Profiles/Index.php:42
 msgid "Log in to view & edit your profile"
 msgstr "登录以查看 & 编辑你的资料"
 
-#: templates/page.php:190
+#: site/Routes/Partials/Navbar.php:132
 msgid "Log in with osu!"
 msgstr "用 osu! 登录"
 
-#: templates/page.php:187
+#: site/Routes/Partials/Navbar.php:130
 msgid "Log Out"
 msgstr "登出"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
-#: frontend/src/js/views/rankings/RankingsUtils.js:399
+#: frontend/src/JS/Rankings/RankingTypes.js:381
 msgid "loved maps"
 msgstr "社区喜爱谱面"
 
-#: frontend/src/js/layout/bug-reporter.js:56
-#: frontend/src/js/layout/bug-reporter.js:196
+#: frontend/src/JS/UI/BugReporter.js:8
 msgid "Low"
 msgstr "低"
 
-#: views/home_saros.php:243
+#: site/Routes/Views/Index.php:252
 msgid "Made with ❤️ by the Osekai team."
 msgstr "由 Osekai 团队用 ❤️ 制作。"
 
-#: frontend/src/js/views/medals/MedalsUI.js:82
+#: frontend/src/JS/Medals/MedalBeatmaps.js:101
 msgid "mapped by {mapperName}"
 msgstr "谱师：{mapperName}"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:17 views/rankings.php:38
-#: views/rankings.php:43
+#: frontend/src/JS/Rankings/RankingTypes.js:15
+#: site/Routes/Views/Rankings/{ranking}.php:48
+#: site/Routes/Views/Rankings/{ranking}.php:53
 msgid "Mappers"
 msgstr "谱师"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:32 views/rankings.php:38
+#: frontend/src/JS/Rankings/RankingTypes.js:30
+#: site/Routes/Views/Rankings/{ranking}.php:48
 msgid "Mapsets"
 msgstr "谱面集"
 
-#: frontend/src/js/views/medals.js:204
+#: frontend/src/JS/Views/Medals.js:249
 msgid "Mark Achieved"
 msgstr "标注已获取"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:36
+#: frontend/src/JS/Medals/MedalsSuggestions.js:63
 msgid "Matching Hexagons..."
 msgstr "正在匹配六边形..."
 
-#: frontend/src/js/elements/image-drag-area.js:162
-msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
-msgstr "大小上限 <0>{maxSize}MB</0> | 文件上限 {maxFiles}"
-
-#: views/404.php:22
+#: site/Routes/Views/*404.php:28
 msgid "maybe somewhere below is where you want to be?"
 msgstr "也许你想去这些地方？"
 
-#: frontend/src/js/elements/medal-icon.js:30
+#: frontend/src/JS/Elements/MedalIcon.js:102
 msgid "medal"
 msgstr "成就"
 
-#: frontend/src/js/views/rankings.js:80
+#: frontend/src/JS/Views/Rankings.js:270
 msgid "Medal"
 msgstr "成就"
 
-#: views/medals.php:225
+#: site/Routes/Views/Medals/{medal}.php:231
 msgid "Medal Adoption"
 msgstr "成就趋势"
 
-#: views/profiles.php:220
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:231
 msgid "Medal History"
 msgstr "成就历史"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:58
+#: frontend/src/JS/Rankings/RankingTypes.js:56
 msgid "Medal Name"
 msgstr "成就名"
 
-#: views/medals.php:237
+#: site/Routes/Views/Medals/{medal}.php:243
 msgid "Medal Owners"
 msgstr "成就获得者"
 
-#: views/404.php:45
+#: site/Routes/Views/*404.php:51
 msgid "medals"
 msgstr "成就"
 
-#: frontend/src/js/views/profiles.js:334
-#: frontend/src/js/views/rankings/RankingsUtils.js:16
-#: frontend/src/js/views/rankings/RankingsUtils.js:130
-#: php/Data/Profiles/Goals.php:57 views/profiles_home.php:80
-#: views/profiles.php:84 views/rankings.php:8 views/rankings.php:13
+#: frontend/src/JS/Rankings/RankingTypes.js:14
+#: frontend/src/JS/Rankings/RankingTypes.js:112
+#: frontend/src/JS/Views/Profile.js:328
+#: site/DataControllers/Profiles/Goals.php:60
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:89
+#: site/Routes/Views/Profiles/Index.php:81
+#: site/Routes/Views/Rankings/{ranking}.php:18
+#: site/Routes/Views/Rankings/{ranking}.php:23
 msgid "Medals"
 msgstr "成就"
 
-#: views/rankings.php:14
+#: site/Routes/Views/Rankings/{ranking}.php:24
 msgid "medals ranked by rarity"
 msgstr "按稀有度的成就排名"
 
-#: views/retro_achiever.php:72
+#: site/Routes/Views/Omh/RetroAchiever.php:103
 msgctxt "heading, the medal name Retro Achiever is shown underneath"
 msgid "Medals required for"
 msgstr "达成这些成就以获得"
 
-#: views/retro_achiever.php:5
+#: site/Routes/Views/Omh/RetroAchiever.php:12
 msgid "Medals required for Retro Achiever"
 msgstr "Retro Achiever 所需成就"
 
-#: views/profiles.php:226
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:237
 msgid "Medals to Achieve"
 msgstr "待达成成就"
 
-#: frontend/src/js/layout/bug-reporter.js:61
-#: frontend/src/js/layout/bug-reporter.js:201
+#: frontend/src/JS/UI/BugReporter.js:9
 msgid "Medium"
 msgstr "中"
 
-#: views/home_saros.php:231
+#: site/Routes/Views/Index.php:240
 msgid ""
 "Mention your osu! username in the message and any public note you want to "
 "add (if any), and I'll give you a little heart on your profile and add you "
@@ -1429,40 +1332,36 @@ msgid ""
 "poke me) - Please keep in mind that donating does not come with any extra "
 "features or benefits, it's just for support!"
 msgstr ""
-"在消息中提一下你的 osu! "
-"用户名并附上任意你想公开的留言（如果有的话），我就会给你的资料页点亮小红心，"
-"并将你加入捐赠者名单！（可能要几天我才会注意到，耐心一点，或者戳戳我）——但请"
-"记住，捐赠不会奖励任何附加功能或福利，只是用于支持而已！"
+"在消息中提一下你的 osu! 用户名并附上任意你想公开的留言（如果有的话），我就会"
+"给你的资料页点亮小红心，并将你加入捐赠者名单！（可能要几天我才会注意到，耐心"
+"一点，或者戳戳我）——但请记住，捐赠不会奖励任何附加功能或福利，只是用于支持而"
+"已！"
 
-#: views/archive.php:220
+#: site/Routes/Views/Archive/{id}.php:226
 msgid "Mirrors"
 msgstr "镜像站"
 
-#: views/home_saros.php:143 views/home.php:162
+#: site/Routes/Views/Index.php:153
 msgid "Moderators"
 msgstr "版主"
 
-#: frontend/src/js/utils/requests.js:102
-msgid "More Info"
-msgstr "更多信息"
-
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:11
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:11
 msgid "Most common first"
 msgstr "最常见的在前"
 
-#: views/archive.php:132
+#: site/Routes/Views/Archive/{id}.php:138
 msgid "Most Downloaded"
 msgstr "最多下载"
 
-#: frontend/src/js/views/badges.js:105
+#: frontend/src/JS/Views/Badges.js:26
 msgid "Most players first"
 msgstr "最多玩家在前"
 
-#: views/profiles_home.php:59
+#: site/Routes/Views/Profiles/Index.php:60
 msgid "Most Viewed"
 msgstr "最多查看"
 
-#: views/home_saros.php:113
+#: site/Routes/Views/Index.php:123
 msgid ""
 "Mulraf created Osekai all the way back in 2020 as just a leaderboard site "
 "for medals and all-mode. In 2021, with more team members on board, we "
@@ -1473,160 +1372,156 @@ msgstr ""
 "2021 年更多团队成员加入之后，我们发布了首个新应用：Osekai Medals，所有成就解"
 "决方案的处所。"
 
-#: frontend/src/js/views/badges.js:422
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:47
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:45
+#: frontend/src/JS/Views/Badges.js:17
 msgid "Name"
 msgstr "名称"
 
-#: frontend/src/js/views/medals.js:124
+#: frontend/src/JS/Medals/MedalBeatmaps.js:201
 msgid "Nevermind"
 msgstr "没事了"
 
-#: views/medals.php:87
+#: site/Routes/Views/Medals/{medal}.php:93
 msgid "New Medals are here!"
 msgstr "新成就都在这！"
 
-#: frontend/src/js/views/badges.js:98
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:13
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:13
+#: frontend/src/JS/Views/Badges.js:14
 msgid "Newest first"
 msgstr "新的在前"
 
-#: frontend/src/js/elements/pagination-el.js:119
+#: frontend/src/JS/Views/Rankings.js:138
 msgid "Next page"
 msgstr "下一页"
 
-#: frontend/src/js/views/profiles/FavouriteMedalPicker.js:109
+#: frontend/src/JS/Profiles/FavouriteMedalPicker.js:107
 msgid "No medals match that search"
 msgstr "没有匹配搜索结果的成就"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:174
+#: frontend/src/JS/Profiles/MedalHistory.js:174
 msgid "No medals obtained"
 msgstr "未获得成就"
 
-#: frontend/src/js/views/profiles/MedalHistory.js:132
+#: frontend/src/JS/Profiles/MedalHistory.js:132
 msgid "No medals yet!"
 msgstr "还没有成就！"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:64
+#: frontend/src/JS/Medals/MedalsSuggestions.js:37
+#: frontend/src/JS/Medals/MedalsSuggestions.js:43
 msgid "No recommendations yet"
 msgstr "暂无推荐"
 
-#: frontend/src/js/views/rankings.js:182
+#: frontend/src/JS/Views/Rankings.js:218
 msgid "No results found"
 msgstr "未找到结果"
 
-#: frontend/src/js/views/profiles_home.js:50
+#: frontend/src/JS/Views/ProfilesHome.js:52
 msgid "No users found"
 msgstr "未找到用户"
 
-#: frontend/src/js/views/archive/ui/ArchiveSidebar.js:57
+#: frontend/src/JS/Archive/ui/ArchiveSidebar.js:57
 msgid "No versions here yet!"
 msgstr "还没有版本！"
 
-#: frontend/src/js/views/medals/MedalsUI.js:367
+#: frontend/src/JS/Medals/MedalExtra.js:105
 msgid "Nobody on Osekai has this medal yet, check back later!"
 msgstr "Osekai 目前还无人获得此成就，之后再来看吧！"
 
-#: frontend/src/js/layout/bug-reporter.js:316
-#: frontend/src/js/layout/bug-reporter.js:394
+#: frontend/src/JS/UI/BugReporter.js:17
 msgid "None"
 msgstr "无"
 
-#: frontend/src/js/views/badges.js:456
+#: frontend/src/JS/Badges/BadgesGrid.js:9
 msgid "Normal"
 msgstr "普通"
 
-#: frontend/src/js/views/profiles.js:245
+#: frontend/src/JS/Views/Profile.js:243
 msgid "Not an Osekai member"
 msgstr "不是 Osekai 成员"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:26
+#: frontend/src/JS/Medals/MedalsSuggestions.js:23
 msgid "Not enough medals to show recommendations"
 msgstr "成就不足，暂无法显示推荐"
 
-#: views/profiles_home.php:40
+#: site/Routes/Views/Profiles/Index.php:41
 msgid "Not logged in"
 msgstr "未登录"
 
-#: frontend/src/js/views/medals.js:119
+#: frontend/src/JS/Medals/MedalBeatmaps.js:198
 msgid "Note (optional)"
 msgstr "备注（可选）"
 
-#: frontend/src/js/views/profiles_home.js:89
-#: frontend/src/js/views/profiles_home.js:124
+#: frontend/src/JS/Views/ProfilesHome.js:91
+#: frontend/src/JS/Views/ProfilesHome.js:126
 msgid "Nothing here yet"
 msgstr "这里还什么都没有"
 
-#: templates/page.php:114
+#: site/Routes/Partials/Navbar.php:91
 msgid "notifications"
 msgstr "通知"
 
-#: templates/page.php:132
+#: site/Routes/Partials/Navbar.php:102
 msgid "Notifications"
 msgstr "通知"
 
-#: views/404.php:9
+#: site/Routes/Views/*404.php:15
 msgid "oh no, that page doesn't exist!"
 msgstr "棍母"
 
-#: views/404.php:15
+#: site/Routes/Views/*404.php:21
 msgid "Oh no! We couldn't find what you were looking for!"
 msgstr "正在探寻未知领域！"
 
-#: frontend/src/js/layout/bug-reporter.js:110
+#: frontend/src/JS/UI/BugReporter.js:40
 msgid "OK"
 msgstr "好"
 
-#: frontend/src/js/views/badges.js:97
+#: frontend/src/JS/Views/Badges.js:13
 msgid "Oldest first"
 msgstr "旧的在前"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:71
+#: frontend/src/JS/Archive/ArchiveHome.js:71
 msgid "oldest version"
 msgstr "最老版本"
 
-#: frontend/src/js/ui/notifications.js:54
+#: frontend/src/JS/UI/Notifications.js:47
 msgid "on {title}"
 msgstr "在 {title}"
 
-#: frontend/src/js/ui/notifications.js:71
+#: frontend/src/JS/UI/Notifications.js:64
 msgid "on {title} on Archive"
 msgstr "在 {title} 存档"
 
 #. {titlePossessive} is the english possessive ("peppy's"), use {title} instead. {titleEnding} is vowel, consonant or other (numbers, symbols), for a select if the ending changes.
-#: frontend/src/js/ui/notifications.js:65
+#: frontend/src/JS/UI/Notifications.js:58
 msgid "on {titlePossessive} profile"
 msgstr "在 {titlePossessive} 的个人资料中"
 
-#: views/archive.php:144
+#: site/Routes/Views/Archive/{id}.php:150
 msgid "On This Day"
 msgstr "今日存档"
 
-#: views/404.php:17
+#: site/Routes/Views/*404.php:23
 msgid "Oops, looks like we took a wrong turn somewhere!"
 msgstr "不好，似乎哪里走错了！"
 
-#: views/404.php:11
+#: site/Routes/Views/*404.php:17
 msgid "oops, that page doesn't exist!"
 msgstr "不好，页面不存在！"
 
-#: views/404.php:6
+#: site/Routes/Views/*404.php:12
 msgid "oops, wrong place!"
 msgstr "哦不，走错路了！"
 
-#: views/404.php:8
+#: site/Routes/Views/*404.php:14
 msgid "oops! that doesn't exist!"
 msgstr "糟了！什么也没有！"
 
-#: views/404.php:10
+#: site/Routes/Views/*404.php:16
 msgid "oopsies, this page doesn't exist >w<"
 msgstr "哎呀，没有这个页面 >W<"
 
-#: frontend/src/js/elements/image-drag-area.js:158
-msgid "or click here to upload"
-msgstr "或者点击这里上传"
-
-#: views/medals.php:248
+#: site/Routes/Views/Medals/{medal}.php:254
 msgid ""
 "Osekai can only track the data of so many users without processing times "
 "going through the roof. Beacuse of this, we can't always show every user "
@@ -1635,36 +1530,23 @@ msgstr ""
 "Osekai 只能跟踪一定数量用户的数据，否则处理时间会急剧增加。因此，我们无法总是"
 "显示拥有成就的所有用户。"
 
-#: views/profiles.php:110
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:115
 msgid "Osekai Contributions"
 msgstr "Osekai 贡献"
 
-#: views/home.php:139
-msgid ""
-"Osekai has been in constant development since 2019, and has had lots of "
-"various amazing people working on it over the years! We've tried to document "
-"everyone who's contributed here."
-msgstr ""
-"Osekai 自 2019 年起持续开发，有许多技术精湛的人为之付出多年！我们会尝试在这里"
-"列出所有参与贡献的人。"
-
-#: views/home.php:6
-msgid "Osekai INEX is the next generation of Osekai. Learn More"
-msgstr "Osekai INEX 是 Osekai 的下一代版本。了解更多"
-
-#: views/home_saros.php:6 views/home_saros.php:51
+#: site/Routes/Views/Index.php:14 site/Routes/Views/Index.php:61
 msgid ""
 "Osekai is a collection of apps for osu!, primarily oriented towards medal "
 "hunters and all-mode players!"
 msgstr "Osekai 是一批 osu! 应用的集合，主要面向成就猎手与全模式玩家！"
 
-#: views/licences.php:80
+#: site/Routes/Views/Legal/Licences.php:26
 msgid ""
 "Osekai is built on top of a lot of open source software. Thank you to "
 "everyone who works on these!"
 msgstr "Osekai 使用了很多开源软件。感谢这些软件的每位开发者！"
 
-#: views/home_saros.php:120
+#: site/Routes/Views/Index.php:130
 msgid ""
 "Osekai is entirely open-source, which means if you're any good at PHP, "
 "Javascript, or anything like that, you can hop in and help us make Osekai "
@@ -1673,508 +1555,494 @@ msgstr ""
 "Osekai 完全开源，因此如果你擅长使用 PHP、Javascript 或者类似的语言，尽可以加"
 "入进来，帮助我们让 Osekai 变得更棒！"
 
-#: views/rankings_home.php:5
+#: site/Routes/Views/Rankings/Index.php:9
 msgid "Osekai Rankings • The best alternative ranking for osu!"
 msgstr "Osekai Ranking · osu! 最好的备选排名"
 
-#: views/rankings_home.php:14
+#: site/Routes/Views/Rankings/Index.php:18
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
 msgstr "Osekai Rankings 是查找 osu! 成就、上架谱面等替代排名的最佳去处！"
 
-#: views/archive.php:31
+#: site/Routes/Views/Archive/{id}.php:45
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}，发布于 {date}"
 
-#: views/medals.php:14
+#: site/Routes/Views/Medals/{medal}.php:22
 msgid "osu! medal solutions"
 msgstr "osu! 成就解决方案"
 
-#: views/home_saros.php:56
+#: site/Routes/Views/Index.php:66
 msgid "Our Apps!"
 msgstr "我们的应用！"
 
-#: views/home_saros.php:119
+#: site/Routes/Views/Index.php:129
 msgid "Our Future & How to help!"
 msgstr "我们的未来 & 如何提供帮助！"
 
-#: views/home_saros.php:112
+#: site/Routes/Views/Index.php:122
 msgid "Our Past"
 msgstr "我们的过去"
 
-#: views/medals.php:104
+#: site/Routes/Views/Medals/{medal}.php:110
 msgid "Our recommendations for you"
 msgstr "为你推荐"
 
-#: views/home.php:138
-msgid "Our Team"
-msgstr "我们的团队"
+#: site/Routes/Views/*404.php:7
+#, fuzzy
+#| msgid "User not found"
+msgid "Page not found"
+msgstr "用户未找到"
 
-#: views/home.php:25
-msgid ""
-"Over the years, the previous version of Osekai, known as \"Eclipse\", grew "
-"large and unmaintainable, and in such a state we felt a rewrite was worth "
-"the effort!"
-msgstr ""
-"近年来，旧版 Osekai（也叫 Eclipse）的规模逐渐扩大且愈发难以维护。在此情况下，"
-"我们认为很有必要重写整个网站。"
-
-#: views/profiles_home.php:79
+#: site/Routes/Views/Profiles/Index.php:80
 msgid "Performance"
 msgstr "表现分"
 
-#: frontend/src/js/views/profiles.js:594
+#: frontend/src/JS/Views/Profile.js:609
 msgid "Pick a favourite medal"
 msgstr "选择一个最喜欢的成就"
 
-#: views/404.php:23
+#: site/Routes/Views/*404.php:29
 msgid "pick a place from our nice selection below!"
 msgstr "选一个我们精选的页面！"
 
-#: frontend/src/js/views/profiles/FavouriteMedalPicker.js:48
+#: frontend/src/JS/Profiles/FavouriteMedalPicker.js:46
 msgid "Pick your favourite medal"
 msgstr "选取你最爱的成就"
 
-#: frontend/src/js/elements/comments-section.js:324
+#: frontend/src/JS/Elements/CommentsSection.js:305
 msgid "Pinned Comment"
 msgstr "置顶评论"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:43
+#: frontend/src/JS/Medals/MedalsSuggestions.js:70
 msgid "Planning your medal getaway"
 msgstr "正在规划夺牌路线"
 
-#: frontend/src/js/views/badges.js:423
+#: frontend/src/JS/Views/Badges.js:23
 msgid "Player Count"
 msgstr "玩家数量"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:473
+#: frontend/src/JS/Rankings/RankingTypes.js:455
 msgid "playtime"
 msgstr "游玩时长"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:35
+#: frontend/src/JS/Rankings/RankingTypes.js:33
+#: site/Routes/Views/Rankings/{ranking}.php:63
 msgid "Playtime"
 msgstr "游玩时长"
 
-#: frontend/src/js/layout/bug-reporter.js:32
+#: frontend/src/JS/UI/BugReporter.js:28
 msgid "Please describe the bug in as much detail as possible"
 msgstr "请尽可能详细描述问题"
 
-#: views/rankings_home.php:30
+#: frontend/src/JS/UI/BugReporter.js:30 site/Routes/Api/Feedback.php:18
+msgid "Please describe the problem first"
+msgstr ""
+
+#: site/Routes/Views/Rankings/Index.php:34
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
 msgstr "请不要刷取过多用户！如果你要添加很多人，请联系我们！"
 
-#: frontend/src/js/views/profiles.js:100
-msgid "Please make sure the URL is correct"
-msgstr "请确保 URL 正确"
+#: frontend/src/JS/UI/BugReporter.js:59 site/Routes/Api/Feedback.php:54
+msgid "Please leave a rating or write something first"
+msgstr ""
 
-#: frontend/src/js/layout/bug-reporter.js:312
+#: frontend/src/JS/UI/BugReporter.js:53
 msgid ""
 "Please select a section of the page to give feedback on! If you can't, just "
 "submit with 'None' and try explain!"
 msgstr "请在页面内选择你要反馈的区域！如果无法选择，请以“无”提交并试着说明！"
 
-#: frontend/src/js/layout/bug-reporter.js:310
+#: frontend/src/JS/UI/BugReporter.js:26
 msgid ""
 "Please select a section of the page to report a bug on! If you can't, just "
 "submit with 'None' and try explain."
 msgstr ""
 "请在页面内选择你要报告 Bug 的区域！如果无法选择，请以“无”提交并试着说明。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:226
+#: frontend/src/JS/Archive/ArchiveUI.js:225
 msgid "Previous archived version: {previousVersion}"
 msgstr "上一个存档版本：{previousVersion}"
 
-#: frontend/src/js/elements/pagination-el.js:120
+#: frontend/src/JS/Views/Rankings.js:137
 msgid "Previous page"
 msgstr "上一页"
 
-#: php/Data/Home/Member.php:72 php/Data/Home/Member.php:103
+#: app/Home/Member.php:71
 msgid "Previously: {role}"
 msgstr "前 {role}"
 
-#: frontend/src/js/layout/bug-reporter.js:50
+#: frontend/src/JS/UI/BugReporter.js:33
 msgid "Priority"
 msgstr "优先级"
 
-#: views/elements/footer-inner.php:20
+#: site/Routes/Partials/Footer.php:27
 msgid "Privacy Policy"
 msgstr "隐私政策"
 
-#: templates/page.php:90
+#: site/Routes/Partials/Navbar.php:74
 msgid "process state"
 msgstr "处理状态"
 
-#: views/profiles.php:80
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
 msgid "Profile"
 msgstr "资料"
 
-#: frontend/src/js/layout/navbar.js:22
+#: frontend/src/JS/UI/Settings.js:142
 msgid "Profile links"
 msgstr "个人资料链接"
 
-#: views/404.php:48
+#: site/Routes/Views/*404.php:54
 msgid "profiles"
 msgstr "资料"
 
-#: frontend/src/js/views/profiles.js:102
-msgid "Profiles Home"
-msgstr "Profiles 首页"
-
-#: frontend/src/js/views/rankings/RankingsUtils.js:103
+#: frontend/src/JS/Rankings/RankingTypes.js:87
 msgid "Rank"
 msgstr "排名"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
-#: frontend/src/js/views/rankings/RankingsUtils.js:399
+#: frontend/src/JS/Rankings/RankingTypes.js:381
 msgid "ranked maps"
 msgstr "已上架谱面"
 
-#: php/Data/Profiles/Goals.php:116
+#: site/DataControllers/Profiles/Goals.php:119
 msgid "Ranked Score"
 msgstr "计分成绩总分"
 
-#: views/404.php:47
+#: site/Routes/Views/*404.php:53
 msgid "rankings"
 msgstr "排行榜"
 
-#: views/rankings.php:60
+#: site/Routes/Views/Rankings/{ranking}.php:75
 msgid "Rankings"
 msgstr "排行"
 
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:12
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
 msgstr "最稀有的在前"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:56
-#: frontend/src/js/views/rankings/RankingsUtils.js:139
+#: frontend/src/JS/Rankings/RankingTypes.js:54
+#: frontend/src/JS/Rankings/RankingTypes.js:121
 msgid "Rarest Medal"
 msgstr "最稀有的成就"
 
-#: views/profiles.php:207
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:213
 msgid "Rarest Medals"
 msgstr "最稀有的成就"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:27 views/rankings.php:13
+#: frontend/src/JS/Rankings/RankingTypes.js:25
+#: site/Routes/Views/Rankings/{ranking}.php:23
 msgid "Rarity"
 msgstr "稀有度"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:103
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:101
 msgid "Raw Link"
 msgstr "原始链接"
 
-#: frontend/src/js/views/profiles/Goals.js:106
+#: frontend/src/JS/Profiles/Goals.js:104
 msgid "Reach <0>{value}%</0> of all Medals"
 msgstr "达成 <0>{value}%</0> 的成就"
 
-#: frontend/src/js/views/profiles/Goals.js:116
+#: frontend/src/JS/Profiles/Goals.js:114
 msgid "Reach <0>{value}</0> {typeName}"
 msgstr "达到 <0>{value}</0> {typeName}"
 
-#: frontend/src/js/views/profiles/Goals.js:105
+#: frontend/src/JS/Profiles/Goals.js:103
 msgid "Reach <0>#{value}</0> Country Rank"
 msgstr "达到地区排名 <0>#{value}</0>"
 
-#: frontend/src/js/views/profiles/Goals.js:104
+#: frontend/src/JS/Profiles/Goals.js:102
 msgid "Reach <0>#{value}</0> Global Rank"
 msgstr "达到全球排名 <0>#{value}</0>"
 
-#: frontend/src/js/views/profiles/Goals.js:107
+#: frontend/src/JS/Profiles/Goals.js:105
 msgid "Reach Level <0>{value}</0>"
 msgstr "达到 <0>{value}</0> 级"
 
-#: views/archive.php:139
+#: site/Routes/Views/Archive/{id}.php:145
 msgid "Recently Added"
 msgstr "最近添加"
 
-#: views/profiles_home.php:65
+#: site/Routes/Views/Profiles/Index.php:66
 msgid "Recently Viewed"
 msgstr "最近查看"
 
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:240
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:240
 msgid "release date"
 msgstr "发布日期"
 
-#: views/medals.php:200
+#: site/Routes/Views/Medals/{medal}.php:206
 msgid "Release Date"
 msgstr "发布日期"
 
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:237
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:237
 msgid "released"
 msgstr "发布"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:153
-#: frontend/src/js/views/archive/ArchiveUI.js:44
+#: frontend/src/JS/Archive/ArchiveHome.js:153
+#: frontend/src/JS/Archive/ArchiveUI.js:43
 msgid "released {releaseDate}"
 msgstr "发布于 {releaseDate}"
 
-#: frontend/src/js/elements/image-drag-area.js:137
-msgid "Remove"
-msgstr "移除"
-
-#: templates/page.php:219 views/elements/footer-inner.php:36
+#: site/Routes/Partials/Footer.php:43
 msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "用时 {time} 渲染 / 应用版本 {revision}"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:31 views/rankings.php:33
+#: frontend/src/JS/Rankings/RankingTypes.js:29
+#: site/Routes/Views/Rankings/{ranking}.php:43
 msgid "Replays"
 msgstr "回放次数"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:365
+#: frontend/src/JS/Rankings/RankingTypes.js:347
 msgid "replays watched"
 msgstr "回放被观看次数"
 
-#: frontend/src/js/elements/comments-section.js:398
+#: frontend/src/JS/Elements/CommentsSection.js:29
 msgid "Replies"
 msgstr "回复数量"
 
-#: frontend/src/js/elements/comments-section.js:177
+#: frontend/src/JS/Elements/CommentsSection.js:170
 msgid "Reply"
 msgstr "回复"
 
-#: frontend/src/js/elements/comments-section.js:191
-#: frontend/src/js/views/medals/MedalsUI.js:149
+#: frontend/src/JS/Elements/CommentsSection.js:330
+#: frontend/src/JS/Medals/MedalBeatmaps.js:170
 msgid "Report"
 msgstr "举报"
 
-#: frontend/src/js/elements/comments-section.js:196
+#: frontend/src/JS/Elements/CommentsSection.js:331
 msgid "Report {reportedUsername}'s comment"
 msgstr "举报 {reportedUsername} 的评论"
 
-#: frontend/src/js/views/medals/MedalsUI.js:153
+#: frontend/src/JS/Medals/MedalBeatmaps.js:171
 msgid "Report {songTitle}"
 msgstr "举报 {songTitle}"
 
-#: templates/page.php:139
+#: site/Routes/Partials/Navbar.php:107
 msgid "report a bug"
 msgstr "报告问题"
 
-#: frontend/src/js/layout/bug-reporter.js:308 templates/page.php:111
+#: frontend/src/JS/UI/BugReporter.js:25 site/Routes/Partials/Navbar.php:88
 msgid "Report a bug"
 msgstr "报告异常"
 
-#: frontend/src/js/layout/bug-reporter.js:30
+#: frontend/src/JS/UI/BugReporter.js:27
 msgid "Report a bug with {readableType}"
 msgstr "报告 {readableType} 的问题"
 
-#: views/elements/footer-inner.php:27
+#: site/Routes/Partials/Footer.php:34
 msgid "Report Bugs"
 msgstr "报告异常"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:143
+#: frontend/src/JS/Archive/ArchiveUI.js:142
 msgid "Requires Server"
 msgstr "需要服务器"
 
-#: frontend/src/js/ui/error.js:12
-msgid "Retry"
-msgstr "重试"
+#: frontend/src/JS/Profiles/Bio.js:68
+msgid "Resize editor"
+msgstr ""
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:77
-#: frontend/src/js/views/profiles/Bio.js:80
-#: frontend/src/js/views/profiles/Timeline.js:395
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:75
+#: frontend/src/JS/Profiles/Bio.js:81 frontend/src/JS/Profiles/Timeline.js:396
 msgid "Save"
 msgstr "保存"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:347
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:345
 msgid "Saved your banner!"
 msgstr "已保存你的横幅！"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:337
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:335
 msgid "Saving changes!"
 msgstr "正在保存更改！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:255
+#: frontend/src/JS/Archive/ArchiveUI.js:254
 msgid "Screenshot {screenshotNumber}"
 msgstr "截图 {screenshotNumber}"
 
-#: views/home_saros.php:41
+#: site/Routes/Views/Index.php:51
 msgid "scroll!"
 msgstr "滚动！"
 
-#: views/archive.php:70 views/medals.php:32
+#: site/Routes/Views/Archive/{id}.php:76
+#: site/Routes/Views/Medals/{medal}.php:39
 msgid "search"
 msgstr "搜索"
 
-#: views/rankings.php:77
+#: site/Routes/Views/Rankings/{ranking}.php:92
 msgid "Search"
 msgstr "搜索"
 
-#: views/badges.php:37
+#: site/Routes/Views/Badges/{badge}.php:53
 msgid "Search Badges"
 msgstr "搜索奖牌"
 
-#: views/profiles_home.php:52
+#: site/Routes/Views/Profiles/Index.php:53
 msgid "Search for a user..."
 msgstr "搜索用户..."
 
-#: frontend/src/js/views/profiles/FavouriteMedalPicker.js:54
+#: frontend/src/JS/Profiles/FavouriteMedalPicker.js:52
 msgid "Search your medals..."
 msgstr "搜索你的成就..."
 
-#: frontend/src/js/ui/reportOverlay.js:19
+#: frontend/src/JS/UI/ReportOverlay.js:14
 msgid "Send"
 msgstr "发送"
 
-#: frontend/src/js/layout/bug-reporter.js:129
+#: frontend/src/JS/UI/BugReporter.js:42
 msgid "Sending bug report"
 msgstr "问题报告发送中"
 
-#: frontend/src/js/layout/bug-reporter.js:247
+#: frontend/src/JS/UI/BugReporter.js:62
 msgid "Sending feedback"
 msgstr "反馈发送中"
 
-#: frontend/src/js/layout/bug-reporter.js:95
+#: frontend/src/JS/UI/BugReporter.js:34
 msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr "发送报告将包含你的浏览器、系统和设备信息。"
 
-#: templates/page.php:98
+#: site/Routes/Partials/Navbar.php:79
 msgid "settings"
 msgstr "设置"
 
-#: templates/page.php:29 templates/page.php:149
+#: site/Routes/Partials/Navbar.php:24
 msgid "Settings"
 msgstr "设置"
 
-#: frontend/src/js/views/medals.js:203
+#: frontend/src/JS/Views/Medals.js:248
 msgid "Show All"
 msgstr "显示所有"
 
-#: frontend/src/js/layout/navbar.js:340
+#: frontend/src/JS/UI/Settings.js:89
 msgid "Show experimental"
 msgstr "显示实验性功能"
 
-#: frontend/src/js/views/profiles.js:595
+#: frontend/src/JS/Views/Profile.js:610
 msgid "Show off the one you're proudest of"
 msgstr "向别人展示你最骄傲的成就"
 
-#: frontend/src/js/ui/error.js:20
-msgid "Show trace"
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
+#, fuzzy
+#| msgid "Show trace"
+msgid "Show Packs"
 msgstr "显示跟踪信息"
 
-#: templates/page.php:41
+#: site/Routes/Partials/Navbar.php:34
 msgid "Skip to content"
 msgstr "跳转至内容"
 
-#: frontend/src/js/utils/requests.js:93
-msgid "Slow down! You are being rate limited."
-msgstr "慢着！你的速率受限了。"
-
-#: views/medals.php:151 views/medals.php:152
+#: site/Routes/Views/Medals/{medal}.php:157
+#: site/Routes/Views/Medals/{medal}.php:158
 msgid "Solution"
 msgstr "解决方案"
 
-#: frontend/src/js/views/medals/SolutionElements.js:46
+#: frontend/src/JS/Medals/SolutionElements.js:30
 msgid "Solution Note"
 msgstr "方案备注"
 
-#: templates/base.php:8
+#: site/Routes/Layouts/Base.php:43 site/Routes/Views/Omh/RetroAchiever.php:97
 msgid "Sorry, Javascript is required to view this page!"
 msgstr "抱歉，需要启用 Javascript 才能访问此页面！"
 
-#: frontend/src/js/elements/comments-section.js:443
+#: frontend/src/JS/Elements/CommentsSection.js:86
 msgid "sort by <0>{sortName}</0>"
 msgstr "按 <0>{sortName}</0> 排序"
 
-#: views/elements/footer-inner.php:26
+#: site/Routes/Partials/Footer.php:33
 msgid "Source Code"
 msgstr "源代码"
 
-#: frontend/src/js/views/medals/SolutionElements.js:51
+#: frontend/src/JS/Medals/SolutionElements.js:68
 msgid "Stable Differences"
 msgstr "stable 版本差异"
 
-#: views/home_saros.php:137 views/home.php:152
+#: site/Routes/Views/Index.php:147
 msgid "Staff"
 msgstr "工作人员"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:324
+#: frontend/src/JS/Rankings/RankingTypes.js:306
 msgid "standard deviated accuracy"
 msgstr "标准差准确率"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:283
+#: frontend/src/JS/Rankings/RankingTypes.js:265
 msgid "standard deviated level"
 msgstr "标准差等级"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
-#: frontend/src/js/views/rankings/RankingsUtils.js:231
-#: frontend/src/js/views/rankings/RankingsUtils.js:241
+#: frontend/src/JS/Rankings/RankingTypes.js:213
+#: frontend/src/JS/Rankings/RankingTypes.js:223
 msgid "standard deviated pp"
 msgstr "标准差 pp"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:43
+#: frontend/src/JS/Rankings/RankingTypes.js:41
 msgid "Standard Deviation"
 msgstr "标准差"
 
-#: frontend/src/js/views/profiles/Goals.js:223
+#: frontend/src/JS/Profiles/Goals.js:221
 msgid "Started <0>{time}</0>"
 msgstr "开始于 <0>{time}</0>"
 
-#: frontend/src/js/layout/bug-reporter.js:119
-#: frontend/src/js/layout/bug-reporter.js:236
-#: frontend/src/js/views/archive/ArchiveSubmit.js:37 views/archive.php:75
+#: frontend/src/JS/Archive/ArchiveSubmit.js:35
+#: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:81
 msgid "Submit"
 msgstr "提交"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:21 views/archive.php:126
+#: frontend/src/JS/Archive/ArchiveSubmit.js:19
+#: site/Routes/Views/Archive/{id}.php:132
 msgid "Submit a version"
 msgstr "提交版本"
 
-#: frontend/src/js/views/medals/MedalsUI.js:128
+#: frontend/src/JS/Medals/MedalBeatmaps.js:163
 msgid "Submitted by <0/>"
 msgstr "由 <0/> 提交"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:43
+#: frontend/src/JS/Archive/ArchiveSubmit.js:41
 msgid "Submitting"
 msgstr "提交中"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:423
+#: frontend/src/JS/Rankings/RankingTypes.js:405
 msgid "subscribers"
 msgstr "位订阅者"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:33 views/rankings.php:43
+#: frontend/src/JS/Rankings/RankingTypes.js:31
+#: site/Routes/Views/Rankings/{ranking}.php:53
 msgid "Subscribers"
 msgstr "关注者数量"
 
-#: frontend/src/js/layout/bug-reporter.js:185
+#: frontend/src/JS/UI/BugReporter.js:57
 msgid "Suggestion / Feedback"
 msgstr "建议 / 反馈"
 
-#: templates/page.php:106
+#: site/Routes/Partials/Navbar.php:83
 msgid "suggestions / bugs"
 msgstr "建议 / 报告异常"
 
-#: views/system_error.php:3
-msgid "System Error"
-msgstr "系统错误"
-
-#: frontend/src/js/views/profiles/Goals.js:261
+#: frontend/src/JS/Profiles/Goals.js:259
 msgid "Target"
 msgstr "目标"
 
-#: frontend/src/js/views/rankings.js:79
+#: frontend/src/JS/Views/Rankings.js:269
 msgid "Text"
 msgstr "文本"
 
-#: frontend/src/js/layout/bug-reporter.js:159
-#: frontend/src/js/layout/bug-reporter.js:263
+#: frontend/src/JS/UI/BugReporter.js:15
 msgid "Thank you for your feedback!"
 msgstr "感谢你的反馈！"
 
-#: frontend/src/js/elements/comments-section.js:207
-#: frontend/src/js/views/medals/MedalsUI.js:161
+#: frontend/src/JS/UI/ReportOverlay.js:33
 msgid "Thanks for the report! We'll look into it soon!"
 msgstr "感谢举报！我们会很快调查！"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:49
+#: frontend/src/JS/Archive/ArchiveSubmit.js:47
 msgid "Thanks! We'll take a look soon."
 msgstr "谢谢！我们很快会看看的。"
 
-#: views/home_saros.php:123
+#: site/Routes/Views/Index.php:133
 msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
@@ -2182,21 +2050,21 @@ msgstr ""
 "那也没关系！如果发现了问题，可以使用导航栏中的问题报告工具告诉我们，或者在 "
 "<0>GitHub</0> 报告它们！"
 
-#: views/rankings_home.php:6
+#: site/Routes/Views/Rankings/Index.php:10
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr "查找 osu! 成就、上架谱面等替代排名的最佳去处！"
 
-#: frontend/src/js/layout/bug-reporter.js:103
+#: frontend/src/JS/UI/BugReporter.js:38
 msgid "The following information is sent:"
 msgstr "我们还会同时发送的信息："
 
-#: views/licences.php:6
+#: site/Routes/Views/Legal/Licences.php:10
 msgid "The open source software Osekai is built with"
 msgstr "Osekai 使用的开源软件"
 
-#: views/contact.php:5
+#: site/Routes/Views/Legal/Contact.php:11
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
@@ -2204,255 +2072,247 @@ msgstr ""
 "最快的方法是加入 <0>Osekai Discord 服务器</0>，或者直接在 Discord 上联系我"
 "（Tanza，@tanza3d）！"
 
-#: frontend/src/js/views/profiles/banners/BannerEditor.js:52
+#: frontend/src/JS/Profiles/Banners/BannerEditor.js:50
 msgid "Theme"
 msgstr "主题"
 
-#: frontend/src/js/layout/bug-reporter.js:147
+#: frontend/src/JS/UI/BugReporter.js:45
 msgid "There was an error sending your bug report. Please try again later."
 msgstr "发送问题报告时出错了。请稍后再试。"
 
-#: frontend/src/js/views/medals/MedalsUI.js:70
+#: frontend/src/JS/Medals/MedalBeatmaps.js:89
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr "这张谱面提交于{submittedAgo}。它可能已经失效了！"
 
-#: frontend/src/js/elements/comments-section.js:214
-#: frontend/src/js/views/medals/MedalsUI.js:40
+#: frontend/src/JS/UI/DeleteModal.js:7
 msgid "This cannot be undone!"
 msgstr "该操作不可撤销！"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:143
+#: frontend/src/JS/Archive/ArchiveUI.js:142
 msgid "This client cannot be opened without connecting to a private server."
 msgstr "必须连接到私人服务器才能使用此客户端。"
 
-#: frontend/src/js/views/archive/ArchiveUI.js:140
+#: frontend/src/JS/Archive/ArchiveUI.js:139
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr "此客户端原先会自动更新。我们添加了 _staging 文件来避免这一点。"
 
-#: frontend/src/js/layout/bug-reporter.js:102
+#: frontend/src/JS/UI/BugReporter.js:37
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr "这项信息用来帮助我们调试并修复问题。其中不包含任何个人信息。"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:44
+#: frontend/src/JS/Medals/MedalsSuggestions.js:71
 msgid "This is hard..."
 msgstr "有点难..."
 
-#: frontend/src/js/views/profiles.js:67
+#: frontend/src/JS/Views/Profile.js:70
 msgid "This player isn't ranked here"
 msgstr "该玩家未参与此排名"
 
-#: frontend/src/js/views/profiles.js:100
-msgid "This user does not exist"
-msgstr "用户不存在"
-
-#: frontend/src/js/views/profiles/Goals.js:151
+#: frontend/src/JS/Profiles/Goals.js:149
 msgid "This user doesn't have any goals yet."
 msgstr "该用户还没有目标。"
 
-#: frontend/src/js/views/profiles/Timeline.js:266
+#: frontend/src/JS/Profiles/Timeline.js:265
 msgid "This user hasn't added anything to their timeline yet."
 msgstr "该用户还没有添加时间线内容。"
 
-#: views/profiles.php:151
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:156
 msgid "Timeline"
 msgstr "时间线"
 
-#: frontend/src/js/views/profiles/Timeline.js:48
+#: frontend/src/JS/Profiles/Timeline.js:47
 msgid "Today"
 msgstr "今天"
 
-#: frontend/src/js/views/profiles.js:264
-#: frontend/src/js/views/rankings/RankingsUtils.js:44
+#: frontend/src/JS/Rankings/RankingTypes.js:42
+#: frontend/src/JS/Views/Profile.js:259
 msgid "Total"
 msgstr "总计"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:324
+#: frontend/src/JS/Rankings/RankingTypes.js:306
 msgid "total accuracy"
 msgstr "标准差准确率"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:283
+#: frontend/src/JS/Rankings/RankingTypes.js:265
 msgid "total level"
 msgstr "总等级"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
-#: frontend/src/js/views/rankings/RankingsUtils.js:231
-#: frontend/src/js/views/rankings/RankingsUtils.js:241
+#: frontend/src/JS/Rankings/RankingTypes.js:213
+#: frontend/src/JS/Rankings/RankingTypes.js:223
 msgid "total pp"
 msgstr "总 pp"
 
-#: views/home_saros.php:152
+#: site/Routes/Views/Index.php:162
 msgid "Translators"
 msgstr "翻译者"
 
-#: frontend/src/js/elements/advanced-text-field.js:24
-msgid "Type here..."
-msgstr "在此输入..."
-
-#: views/404.php:14
+#: site/Routes/Views/*404.php:20
 msgid "Uh oh, looks like we hit a dead end!"
 msgstr "呃……死胡同"
 
-#: views/404.php:5
+#: site/Routes/Views/*404.php:11
 msgid "uh oh, you seem to be lost!"
 msgstr "呃呃，你似乎迷路了！"
 
-#: frontend/src/js/views/medals/MedalsUI.js:492
-#: frontend/src/js/views/profiles.js:238
-#: frontend/src/js/views/profiles/MedalsUnachieved.js:239
-#: frontend/src/js/views/profiles/Timeline.js:89
+#: frontend/src/JS/Profiles/MedalsUnachieved.js:239
+#: frontend/src/JS/Profiles/Timeline.js:88 frontend/src/JS/Views/Medals.js:146
+#: frontend/src/JS/Views/Medals.js:158 frontend/src/JS/Views/Profile.js:236
 msgid "Unknown"
 msgstr "未知"
 
-#: frontend/src/js/utils/requests.js:100
-msgid "Unknown backend error, please contact support"
-msgstr "未知后端错误，请联系支持人员"
-
-#: frontend/src/js/views/profiles.js:208
+#: frontend/src/JS/Views/Profile.js:206
 msgid "Unknown country"
 msgstr "未知地区"
 
-#: frontend/src/js/elements/comments-section.js:125
+#: frontend/src/JS/Elements/CommentsSection.js:293
 msgid "Unknown User"
 msgstr "未知用户"
 
-#: frontend/src/js/layout/navbar.js:148
+#: frontend/src/JS/UI/Settings.js:14
 msgid "Unlink"
 msgstr "取消关联"
 
-#: frontend/src/js/views/profiles.js:221
+#: frontend/src/JS/Views/Profile.js:219
 msgid "Unranked"
 msgstr "无排名"
 
-#: frontend/src/js/elements/comments-section.js:393
+#: frontend/src/JS/Elements/CommentsSection.js:28
 msgid "Upvotes"
 msgstr "点赞数量"
 
-#: frontend/src/js/views/rankings.js:78
+#: frontend/src/JS/Views/Rankings.js:268
 msgid "User"
 msgstr "用户"
 
-#: frontend/src/js/views/profiles_home.js:99
+#: frontend/src/JS/Views/ProfilesHome.js:101
 msgid "User {userId}"
 msgstr "用户 {userId}"
 
-#: php/Data/Rankings.php:287
+#: site/DataControllers/Rankings.php:324
 msgid "User already exists"
 msgstr "用户已存在"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:55
+#: frontend/src/JS/Rankings/RankingTypes.js:53
 msgid "User ID"
 msgstr "用户 ID"
 
-#: php/Data/Rankings.php:285
+#: site/DataControllers/Rankings.php:319
 msgid "User not found"
 msgstr "用户未找到"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:54
+#: frontend/src/JS/Rankings/RankingTypes.js:52
 msgid "Username"
 msgstr "用户名"
 
-#: views/rankings_home.php:25
+#: site/Routes/Views/Rankings/Index.php:29
 msgid "Username or ID"
 msgstr "用户名或 ID"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:205
+#: frontend/src/JS/Rankings/RankingTypes.js:187
 msgid "users"
 msgstr "用户持有"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:26 views/badges.php:77
-#: views/rankings.php:8
+#: frontend/src/JS/Rankings/RankingTypes.js:24
+#: site/Routes/Views/Badges/{badge}.php:93
+#: site/Routes/Views/Rankings/{ranking}.php:18
 msgid "Users"
 msgstr "用户"
 
-#: views/rankings.php:29
+#: site/Routes/Views/Rankings/{ranking}.php:39
 msgid "users ranked by accuracy - total and standard deviated!"
 msgstr "按准确率排名 - 总计与标准差！"
 
-#: views/rankings.php:49
+#: site/Routes/Views/Rankings/{ranking}.php:59
 msgid "users ranked by badges"
 msgstr "按主页徽章数排名"
 
-#: views/rankings.php:9
+#: site/Routes/Views/Rankings/{ranking}.php:19
 msgid "users ranked by how many medals they have!"
 msgstr "按成就数排名！"
 
-#: views/rankings.php:24
+#: site/Routes/Views/Rankings/{ranking}.php:34
 msgid "users ranked by level - total and standard deviated!"
 msgstr "按等级排名 - 总计与标准差！"
 
-#: views/rankings.php:39
+#: site/Routes/Views/Rankings/{ranking}.php:49
 msgid "users ranked by mapsets"
 msgstr "按谱面集排名"
 
-#: views/rankings.php:19
+#: site/Routes/Views/Rankings/{ranking}.php:64
+#, fuzzy
+#| msgid "users ranked by pp - total and standard deviated!"
+msgid "users ranked by playtime - total and standard deviated!"
+msgstr "按表现分排名 - 总计与标准差！"
+
+#: site/Routes/Views/Rankings/{ranking}.php:29
 msgid "users ranked by pp - total and standard deviated!"
 msgstr "按表现分排名 - 总计与标准差！"
 
-#: views/rankings.php:34
+#: site/Routes/Views/Rankings/{ranking}.php:44
 msgid "users ranked by replays watched"
 msgstr "按看过的回放数排名"
 
-#: views/rankings.php:44
+#: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "users ranked by subscribers"
 msgstr "按订阅者排名"
 
-#: frontend/src/js/views/profiles/Banners.js:85
+#: frontend/src/JS/Profiles/Banners.js:83
 msgid "using theme {themeName}"
 msgstr "使用主题 {themeName}"
 
-#: frontend/src/js/views/archive/ArchiveSubmit.js:25
+#: frontend/src/JS/Archive/ArchiveSubmit.js:23
 msgid "Version (e.g. b20140127)"
 msgstr "版本（例如：b20140127）"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:68
+#: frontend/src/JS/Archive/ArchiveHome.js:68
 msgid "versions archived"
 msgstr "个归档版本"
 
-#: views/archive.php:229 views/medals.php:184
+#: site/Routes/Views/Archive/{id}.php:235
+#: site/Routes/Views/Medals/{medal}.php:190
 msgid "Video"
 msgstr "视频"
 
-#: views/badges.php:8
+#: site/Routes/Views/Badges/{badge}.php:22
 msgid "view (almost) all of osu!'s badges"
 msgstr "查看 osu! 的（几乎）所有主页徽章"
 
-#: views/archive.php:212 views/home_saros.php:186 views/profiles.php:91
+#: site/Routes/Views/Archive/{id}.php:218 site/Routes/Views/Index.php:195
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:96
 msgid "View on osu!"
 msgstr "在 osu! 查看"
 
-#: views/home_saros.php:187
+#: site/Routes/Views/Index.php:196
 msgid "View on Weblate"
 msgstr "在 Weblate 查看"
 
-#: frontend/src/js/views/archive/ArchiveHome.js:164
+#: frontend/src/JS/Archive/ArchiveHome.js:164
 msgid "View this version!"
 msgstr "查看该版本！"
 
-#: views/home.php:62
-msgid "Visit Profiles!"
-msgstr "查看个人资料！"
-
-#: views/home_saros.php:199
+#: site/Routes/Views/Index.php:208
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
-msgstr "想帮助翻译 Osekai 吗？加入我们的 <0>Discord</0> 并在 #translator-signup "
-"频道咨询！"
+msgstr ""
+"想帮助翻译 Osekai 吗？加入我们的 <0>Discord</0> 并在 #translator-signup 频道"
+"咨询！"
 
-#: frontend/src/js/layout/bug-reporter.js:109
+#: frontend/src/JS/UI/BugReporter.js:39
 msgid "We also record which user reported the bug."
 msgstr "同时我们会记录报告此 Bug 的用户是谁。"
 
-#: frontend/src/js/views/medals/MedalsUI.js:329
+#: frontend/src/JS/Medals/MedalExtra.js:67
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr "我们暂未知晓有谁达成了这个成就，之后再来看吧！"
 
-#: frontend/src/js/layout/bug-reporter.js:123
+#: frontend/src/JS/UI/BugReporter.js:41
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
@@ -2460,7 +2320,7 @@ msgstr ""
 "如果我们需要更多信息，或者问题有了新进展，我们会用 Discord、电子邮件或者其他"
 "方式联系你！"
 
-#: frontend/src/js/layout/bug-reporter.js:240
+#: frontend/src/JS/UI/BugReporter.js:61
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
@@ -2468,12 +2328,12 @@ msgstr ""
 "如果我们需要更多信息，或者有了新进展，我们会用 Discord、电子邮件或者其他方式"
 "联系你！"
 
-#: frontend/src/js/views/profiles.js:70
+#: frontend/src/JS/Views/Profile.js:73
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr "我们仅追踪约8万名玩家，因此 #{rankCutoff} 后的数据并不准确"
 
-#: frontend/src/js/layout/navbar.js:227
+#: frontend/src/JS/UI/Process.js:30
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
@@ -2481,38 +2341,25 @@ msgstr ""
 "我们会逐步刷新每个人的 osu! 数据，并优先处理顶尖玩家。这里会显示下一次轮到你"
 "的时间，变更可能要花上数小时才会生效。"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:18
+#: frontend/src/JS/Medals/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr "我们会查看你拥有的成就，并找到最佳的下一步选择"
 
-#: views/home.php:190
-msgid ""
-"We're always looking for new contributors to help us out with the site, and "
-"we're always looking for new ideas to implement!"
-msgstr "我们一直在寻找新的网站贡献者，也总是期待新的点子！"
-
-#: views/home.php:26
-msgid ""
-"We're hoping to bring over Snapshots soon, but we don't feel right doing it "
-"without doing it properly, so it'll be a little while longer for those!"
-msgstr ""
-"我们希望能尽快让快照部分上线，但是现在做得还不够好……一段时间之后就能见面！"
-
-#: frontend/src/js/views/profiles.js:66
+#: frontend/src/JS/Views/Profile.js:69
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr "我们仍在从 osu! 获取该用户信息，请过几分钟再回来查看"
 
-#: views/profiles.php:48
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:53
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr "我们还在准备你的资料，若干功能可能还不可用，过几分钟再回来看看！"
 
-#: views/home_saros.php:52
+#: site/Routes/Views/Index.php:62
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
@@ -2520,183 +2367,326 @@ msgstr ""
 "我们从 2020 年开始就在开发 Osekai 了，每年都在与社区紧密合作、不断添加新功"
 "能！"
 
-#: views/home.php:24
-msgid ""
-"We've been working on rewriting the entire site from the ground up, and the "
-"rewrite currently features Medals, Rankings, and Badges!"
-msgstr ""
-"我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部分！"
-
-#: frontend/src/js/layout/navbar.js:116
+#: frontend/src/JS/UI/Settings.js:10
 msgid "Weblate account"
 msgstr "Weblate 账户"
 
-#: views/medals.php:69
+#: site/Routes/Views/Medals/{medal}.php:75
 msgid "Welcome back to Osekai Medals, {name}!"
 msgstr "欢迎回到 Osekai 成就，{name}！"
 
-#: views/medals.php:71
+#: site/Routes/Views/Medals/{medal}.php:77
 msgid "Welcome back to Osekai Medals!"
 msgstr "欢迎回到 Osekai 成就！"
 
-#: views/profiles_home.php:19 views/rankings_home.php:12
+#: site/Routes/Views/Profiles/Index.php:20
+#: site/Routes/Views/Rankings/Index.php:16
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "欢迎来到"
 
-#: views/archive.php:112
+#: site/Routes/Views/Archive/{id}.php:118
 msgid "Welcome to <0/>"
 msgstr "欢迎来到 <0/>"
 
-#: frontend/src/js/views/profiles/Goals.js:10
+#: frontend/src/JS/Profiles/Goals.js:8
 msgid "Welcome to Goals"
 msgstr "欢迎使用“目标”"
 
-#: views/home_saros.php:50
+#: site/Routes/Views/Index.php:60
 msgid "Welcome to Osekai!"
 msgstr "欢迎来到 Osekai！"
 
-#: views/home.php:23
-msgid "Welcome to the new Osekai!"
-msgstr "欢迎来到新版 Osekai！"
-
-#: views/profiles.php:159
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:164
 msgid "What are goals?"
 msgstr "什么是“目标”？"
 
-#: frontend/src/js/layout/bug-reporter.js:43
+#: frontend/src/JS/UI/BugReporter.js:32
 msgid "What do you expect to happen? (Optional)"
 msgstr "你预期会发生什么？（选填）"
 
-#: frontend/src/js/views/profiles/Timeline.js:375
+#: frontend/src/JS/Profiles/Timeline.js:376
 msgid "What happened?"
 msgstr "发生了什么？"
 
-#: frontend/src/js/layout/bug-reporter.js:39
+#: frontend/src/JS/UI/BugReporter.js:31
 msgid "What steps can you take to reproduce the bug? (Optional)"
 msgstr "你是经历了哪些步骤发现此 Bug 的？（选填）"
 
-#: frontend/src/js/layout/bug-reporter.js:35
+#: frontend/src/JS/UI/BugReporter.js:29
 msgid "What's the problem?"
 msgstr "发生了什么问题？"
 
-#: frontend/src/js/layout/bug-reporter.js:186
+#: frontend/src/JS/UI/BugReporter.js:58
 msgid "What's your idea?"
 msgstr "你的想法？"
 
-#: templates/page.php:151
-msgid "Where to go when clicking on a profile?"
-msgstr "点击资料时该跳转到？"
-
-#: frontend/src/js/layout/navbar.js:23
+#: frontend/src/JS/UI/Settings.js:142
 msgid "Where to go when visiting a player link"
 msgstr "在哪里访问玩家链接"
 
-#: views/404.php:4
+#: site/Routes/Views/*404.php:10
 msgid "where've we gotten ourselves to?"
 msgstr "我们在哪儿？"
 
-#: views/404.php:13
+#: site/Routes/Views/*404.php:19
 msgid "where've you ended up?"
 msgstr "你到哪去了？"
 
-#: views/404.php:7
+#: site/Routes/Views/*404.php:13
 msgid "where've you gotten yourself to?"
 msgstr "前面的区域，以后再来探索吧！"
 
-#: frontend/src/js/layout/navbar.js:255
+#: frontend/src/JS/UI/Process.js:58
 msgid "Worst case you'll be processed <0/>"
 msgstr "最坏的情况下，处理将在<0/>完成"
 
-#: frontend/src/js/views/profiles/Timeline.js:408
+#: frontend/src/JS/Profiles/Timeline.js:409
 msgid "Write something first!"
 msgstr "先写点什么！"
 
-#: views/rankings_home.php:22
+#: site/Routes/Views/Rankings/Index.php:26
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr "你可以利用这个把缺失的成就添加到“成就”页面，或者提高我们的数据准确性！"
 
-#: frontend/src/js/views/profiles/Timeline.js:264
+#: frontend/src/JS/Profiles/Timeline.js:263
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr "你的时间线上还什么都没有，点击任意位置来添加一条！"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:650
+#: frontend/src/JS/Rankings/RankingColumns.js:126
 msgid "You don't have this medal yet."
 msgstr "你还没有获得这个成就。"
 
-#: frontend/src/js/ui/notifications.js:202
+#: frontend/src/JS/UI/Notifications.js:158
 msgid "You have no notifications!"
 msgstr "还没有通知！"
 
-#: frontend/src/js/views/rankings/RankingsUtils.js:648
+#: frontend/src/JS/Rankings/RankingColumns.js:132
 msgid "You have this medal!"
 msgstr "你已经获得了这个成就！"
 
-#: frontend/src/js/views/profiles/Banners.js:121
+#: frontend/src/JS/Profiles/Banners.js:119
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr "你还没有保存{bannerName}，打开另一个会丢失现在的内容。"
 
-#: frontend/src/js/views/profiles/Bio.js:51
+#: frontend/src/JS/Profiles/Bio.js:52
 msgid "You haven't written a bio yet, hit edit to add one!"
 msgstr "你还没有添加个人简介，点击“编辑”开始吧！"
 
-#: frontend/src/js/views/rankings.js:259
+#: frontend/src/JS/Views/Rankings.js:235
 msgid "You need to log in to view this ranking!"
 msgstr "需要登录才能查看排行榜！"
 
-#: views/404.php:12
+#: site/Routes/Views/*404.php:18
 msgid "you seem to be lost!"
 msgstr "迷途知返！"
 
-#: frontend/src/js/layout/navbar.js:250
+#: frontend/src/JS/UI/Process.js:53
 msgid "You're #{position} in the queue."
 msgstr "你目前排第 {position} 位。"
 
-#: frontend/src/js/layout/navbar.js:220
+#: frontend/src/JS/UI/Process.js:23
 msgid "You're not in the queue."
 msgstr "你不在队列里。"
 
-#: frontend/src/js/views/profiles/Goals.js:340
+#: frontend/src/JS/Profiles/Goals.js:338
 msgid "Your {goalValue} {typeName} goal will be gone for good."
 msgstr "你的 {goalValue} {typeName} 目标将彻底消失。"
 
-#: frontend/src/js/utils/requests.js:88
-msgid "Your account is not currently allowed to do this action."
-msgstr "你的账户暂时无法进行这项操作。"
-
-#: frontend/src/js/views/profiles/Bio.js:84
+#: frontend/src/JS/Profiles/Bio.js:85
 msgid "Your bio can be at most {maxLength} characters"
 msgstr "个人简介最长 {maxLength} 字符"
 
-#: frontend/src/js/views/medals/ui/MedalsSuggestions.js:38
+#: frontend/src/JS/Medals/MedalsSuggestions.js:65
 msgid "Your medal date awaits..."
 msgstr "等着和成就约会..."
 
-#: templates/page.php:184
+#: site/Routes/Partials/Navbar.php:128
 msgid "Your profile"
 msgstr "你的个人资料"
 
-#: views/profiles_home.php:31
+#: site/Routes/Views/Profiles/Index.php:32
 msgid "Your Profile"
 msgstr "你的个人资料"
 
-#: templates/page.php:186
+#: site/Routes/Partials/Navbar.php:129
 msgid "Your profile on osu!"
 msgstr "你的 osu! 个人资料"
 
-#: templates/page.php:165 templates/page.php:175
+#: site/Routes/Partials/Navbar.php:114 site/Routes/Partials/Navbar.php:120
 msgid "Your Profile Picture"
 msgstr "你的个人资料图片"
 
-#: frontend/src/js/views/badges.js:102
+#: frontend/src/JS/Views/Badges.js:20
 msgid "Z to A"
 msgstr "字母表倒序"
+
+#~ msgid "(license text not found)"
+#~ msgstr "(未找到许可文本)"
+
+#~ msgid "Bugs?"
+#~ msgstr "遇到问题？"
+
+#~ msgid "Classic/Eclipse Apps"
+#~ msgstr "经典/Eclipse 应用"
+
+#~ msgid "close"
+#~ msgstr "关闭"
+
+#~ msgid "Coming Soon!"
+#~ msgstr "即将推出！"
+
+#~ msgid "copied!"
+#~ msgstr "已复制！"
+
+#~ msgid "Default"
+#~ msgstr "默认"
+
+#~ msgid "Drag image here"
+#~ msgstr "拖拽图片至此处"
+
+#~ msgid "Drop to upload?"
+#~ msgstr "松开上传？"
+
+#~ msgid "Explore INEX"
+#~ msgstr "探索 INEX"
+
+#~ msgid "Explore osu!'s rankings"
+#~ msgstr "探索 osu! 排行榜"
+
+#~ msgid "Explore our archive of osu! versions, dating from 2007 to now!"
+#~ msgstr "探索我们的 osu! 版本存档，从 2007 年至今！"
+
+#~ msgid "Explore Snapshots"
+#~ msgstr "探索快照"
+
+#~ msgid "Explore the badges of osu!"
+#~ msgstr "探索 osu! 主页徽章"
+
+#~ msgid "Explore the Medals"
+#~ msgstr "探索成就"
+
+#~ msgid "How to help"
+#~ msgstr "如何提供帮助"
+
+#~ msgid ""
+#~ "If you find any bugs, please report them on our github repository at "
+#~ "<0>https://github.com/osekai/inex/issues</0>!"
+#~ msgstr ""
+#~ "如果你遇到任何问题，请在 <0>https://github.com/osekai/inex/issues</0> 向我"
+#~ "们报告！"
+
+#~ msgid ""
+#~ "If you're interested in contributing, please check out the github "
+#~ "repository at <0>https://github.com/osekai/inex</0> or join our "
+#~ "development discord at <1>discord.gg/zJY3W5smpU</1>"
+#~ msgstr ""
+#~ "如果你有兴趣参与贡献，请查看我们的 GitHub 仓库：<0>https://github.com/"
+#~ "osekai/inex</0>，或者加入我们的 Discord 开发频道：<1>discord.gg/"
+#~ "zJY3W5smpU</1>"
+
+#~ msgid "Legacy Donators"
+#~ msgstr "Legacy 捐赠者"
+
+#~ msgid "Loading editor"
+#~ msgstr "正在加载编辑器"
+
+#~ msgid "Loading..."
+#~ msgstr "加载中..."
+
+#~ msgid "Max size <0>{maxSize}MB</0> | Max Files {maxFiles}"
+#~ msgstr "大小上限 <0>{maxSize}MB</0> | 文件上限 {maxFiles}"
+
+#~ msgid "More Info"
+#~ msgstr "更多信息"
+
+#~ msgid "or click here to upload"
+#~ msgstr "或者点击这里上传"
+
+#~ msgid ""
+#~ "Osekai has been in constant development since 2019, and has had lots of "
+#~ "various amazing people working on it over the years! We've tried to "
+#~ "document everyone who's contributed here."
+#~ msgstr ""
+#~ "Osekai 自 2019 年起持续开发，有许多技术精湛的人为之付出多年！我们会尝试在"
+#~ "这里列出所有参与贡献的人。"
+
+#~ msgid "Osekai INEX is the next generation of Osekai. Learn More"
+#~ msgstr "Osekai INEX 是 Osekai 的下一代版本。了解更多"
+
+#~ msgid "Our Team"
+#~ msgstr "我们的团队"
+
+#~ msgid ""
+#~ "Over the years, the previous version of Osekai, known as \"Eclipse\", "
+#~ "grew large and unmaintainable, and in such a state we felt a rewrite was "
+#~ "worth the effort!"
+#~ msgstr ""
+#~ "近年来，旧版 Osekai（也叫 Eclipse）的规模逐渐扩大且愈发难以维护。在此情况"
+#~ "下，我们认为很有必要重写整个网站。"
+
+#~ msgid "Please make sure the URL is correct"
+#~ msgstr "请确保 URL 正确"
+
+#~ msgid "Profiles Home"
+#~ msgstr "Profiles 首页"
+
+#~ msgid "Remove"
+#~ msgstr "移除"
+
+#~ msgid "Retry"
+#~ msgstr "重试"
+
+#~ msgid "Slow down! You are being rate limited."
+#~ msgstr "慢着！你的速率受限了。"
+
+#~ msgid "System Error"
+#~ msgstr "系统错误"
+
+#~ msgid "This user does not exist"
+#~ msgstr "用户不存在"
+
+#~ msgid "Type here..."
+#~ msgstr "在此输入..."
+
+#~ msgid "Unknown backend error, please contact support"
+#~ msgstr "未知后端错误，请联系支持人员"
+
+#~ msgid "Visit Profiles!"
+#~ msgstr "查看个人资料！"
+
+#~ msgid ""
+#~ "We're always looking for new contributors to help us out with the site, "
+#~ "and we're always looking for new ideas to implement!"
+#~ msgstr "我们一直在寻找新的网站贡献者，也总是期待新的点子！"
+
+#~ msgid ""
+#~ "We're hoping to bring over Snapshots soon, but we don't feel right doing "
+#~ "it without doing it properly, so it'll be a little while longer for those!"
+#~ msgstr ""
+#~ "我们希望能尽快让快照部分上线，但是现在做得还不够好……一段时间之后就能见面！"
+
+#~ msgid ""
+#~ "We've been working on rewriting the entire site from the ground up, and "
+#~ "the rewrite currently features Medals, Rankings, and Badges!"
+#~ msgstr ""
+#~ "我们一直在努力从底层重写整个网站，现在已经完成了成就、排行榜和主页徽章部"
+#~ "分！"
+
+#~ msgid "Welcome to the new Osekai!"
+#~ msgstr "欢迎来到新版 Osekai！"
+
+#~ msgid "Where to go when clicking on a profile?"
+#~ msgstr "点击资料时该跳转到？"
+
+#~ msgid "Your account is not currently allowed to do this action."
+#~ msgstr "你的账户暂时无法进行这项操作。"
 
 #~ msgid "Jump to a screenshot"
 #~ msgstr "跳转到截图"
