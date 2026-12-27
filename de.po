@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 13:45+0000\n"
+"PO-Revision-Date: 2026-12-27 19:19+0000\n"
 "Last-Translator: KatSe <kseibert@uni-bremen.de>\n"
-"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/"
-">\n"
+"Language-Team: German <http://weblate.untone.uk/projects/osekai-inex/web/de/>"
+"\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1660,10 +1660,8 @@ msgid "Our recommendations for you"
 msgstr "Unsere Empfehlungen für dich"
 
 #: site/Routes/Views/*404.php:7
-#, fuzzy
-#| msgid "User not found"
 msgid "Page not found"
-msgstr "Benutzer nicht gefunden"
+msgstr "Seite nicht gefunden"
 
 #: site/Routes/Views/Profiles/Index.php:80
 msgid "Performance"
@@ -1708,7 +1706,7 @@ msgstr "Bitte beschreibe den Fehler so detailliert wie möglich"
 
 #: frontend/src/JS/UI/BugReporter.js:30 site/Routes/Api/Feedback.php:18
 msgid "Please describe the problem first"
-msgstr ""
+msgstr "Bitte beschreibe das Problem"
 
 #: site/Routes/Views/Rankings/Index.php:34
 msgid ""
@@ -1720,7 +1718,7 @@ msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:59 site/Routes/Api/Feedback.php:54
 msgid "Please leave a rating or write something first"
-msgstr ""
+msgstr "Bitte hinterlasse eine Bewertung oder schreibe etwas"
 
 #: frontend/src/JS/UI/BugReporter.js:53
 msgid ""
@@ -1920,7 +1918,7 @@ msgstr "Server erforderlich"
 
 #: frontend/src/JS/Profiles/Bio.js:68
 msgid "Resize editor"
-msgstr ""
+msgstr "Größe anpassen"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:75
 #: frontend/src/JS/Profiles/Bio.js:81 frontend/src/JS/Profiles/Timeline.js:396
@@ -2005,10 +2003,8 @@ msgid "Show off the one you're proudest of"
 msgstr "Zeige, worauf du am meisten stolz bist"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
-#, fuzzy
-#| msgid "Show trace"
 msgid "Show Packs"
-msgstr "Trace anzeigen"
+msgstr "Pakete anzeigen"
 
 #: site/Routes/Partials/Navbar.php:34
 msgid "Skip to content"
@@ -2338,10 +2334,8 @@ msgid "users ranked by mapsets"
 msgstr "Benutzer nach Beatmapsets sortiert"
 
 #: site/Routes/Views/Rankings/{ranking}.php:64
-#, fuzzy
-#| msgid "users ranked by pp - total and standard deviated!"
 msgid "users ranked by playtime - total and standard deviated!"
-msgstr "Benutzer nach pp sortiert - Gesamtwert und Standardabweichung!"
+msgstr "Benutzer nach Spielzeit sortiert - Gesamtwert und Standardabweichung!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:29
 msgid "users ranked by pp - total and standard deviated!"
