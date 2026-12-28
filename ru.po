@@ -596,7 +596,7 @@ msgid "Can't find that version!"
 msgstr "Версия не найдена!"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:50
-#: frontend/src/JS/Profiles/Banners.js:125
+#: frontend/src/JS/Profiles/Banners.js:129
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:363
 #: frontend/src/JS/Profiles/Bio.js:77
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:111
@@ -620,7 +620,7 @@ msgstr "Изменить"
 msgid "Change favourite medal"
 msgstr "Изменить любимую медаль"
 
-#: frontend/src/JS/Profiles/Banners.js:138
+#: frontend/src/JS/Profiles/Banners.js:142
 msgid "Change theme"
 msgstr "Изменить тему"
 
@@ -757,11 +757,11 @@ msgstr "<0/> в стране"
 msgid "Country Rank"
 msgstr "Место в стране"
 
-#: frontend/src/JS/Profiles/Banners.js:164
+#: frontend/src/JS/Profiles/Banners.js:168
 msgid "Create a banner"
 msgstr "Создать баннер"
 
-#: frontend/src/JS/Profiles/Banners.js:107
+#: frontend/src/JS/Profiles/Banners.js:111
 msgid "Create Banner"
 msgstr "Создать баннер"
 
@@ -819,11 +819,11 @@ msgstr "Удаляем"
 msgid "Description"
 msgstr "Описание"
 
-#: frontend/src/JS/Profiles/Banners.js:120
+#: frontend/src/JS/Profiles/Banners.js:124
 msgid "Discard"
 msgstr "Продолжить"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid "Discard your changes?"
 msgstr "Отменить внесённые изменения?"
 
@@ -1349,7 +1349,7 @@ msgstr "Сопоставляем шестиугольники..."
 msgid "maybe somewhere below is where you want to be?"
 msgstr "может, ниже есть то место, куда вы хотели попасть?"
 
-#: frontend/src/JS/Elements/MedalIcon.js:102
+#: frontend/src/JS/Elements/MedalIcon.js:107
 msgid "medal"
 msgstr "медаль"
 
@@ -2375,7 +2375,7 @@ msgstr "рейтинг игроков по просмотрам записей �
 msgid "users ranked by subscribers"
 msgstr "рейтинг игроков по подписчикам"
 
-#: frontend/src/JS/Profiles/Banners.js:83
+#: frontend/src/JS/Profiles/Banners.js:87
 msgid "using theme {themeName}"
 msgstr "тема {themeName}"
 
@@ -2598,7 +2598,7 @@ msgstr "У вас нет уведомлений!"
 msgid "You have this medal!"
 msgstr "У вас есть эта медаль!"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."

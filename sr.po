@@ -521,7 +521,7 @@ msgid "Can't find that version!"
 msgstr "Није пронађена та верзија!"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:50
-#: frontend/src/JS/Profiles/Banners.js:125
+#: frontend/src/JS/Profiles/Banners.js:129
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:363
 #: frontend/src/JS/Profiles/Bio.js:77
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:111
@@ -545,7 +545,7 @@ msgstr "Промени"
 msgid "Change favourite medal"
 msgstr "Промени омиљену медаљу"
 
-#: frontend/src/JS/Profiles/Banners.js:138
+#: frontend/src/JS/Profiles/Banners.js:142
 msgid "Change theme"
 msgstr "Промени тему"
 
@@ -673,11 +673,11 @@ msgstr ""
 msgid "Country Rank"
 msgstr "Државни Ранг"
 
-#: frontend/src/JS/Profiles/Banners.js:164
+#: frontend/src/JS/Profiles/Banners.js:168
 msgid "Create a banner"
 msgstr "Направи банер"
 
-#: frontend/src/JS/Profiles/Banners.js:107
+#: frontend/src/JS/Profiles/Banners.js:111
 msgid "Create Banner"
 msgstr "Направи Банер"
 
@@ -735,11 +735,11 @@ msgstr "Брисање"
 msgid "Description"
 msgstr "Опис"
 
-#: frontend/src/JS/Profiles/Banners.js:120
+#: frontend/src/JS/Profiles/Banners.js:124
 msgid "Discard"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid "Discard your changes?"
 msgstr ""
 
@@ -1231,7 +1231,7 @@ msgstr ""
 msgid "maybe somewhere below is where you want to be?"
 msgstr ""
 
-#: frontend/src/JS/Elements/MedalIcon.js:102
+#: frontend/src/JS/Elements/MedalIcon.js:107
 msgid "medal"
 msgstr "медаља"
 
@@ -2227,7 +2227,7 @@ msgstr "корисници рангирани по гледаним снимци
 msgid "users ranked by subscribers"
 msgstr "корисници рангирани по претплатницима"
 
-#: frontend/src/JS/Profiles/Banners.js:83
+#: frontend/src/JS/Profiles/Banners.js:87
 msgid "using theme {themeName}"
 msgstr "користи се тема {themeName}"
 
@@ -2446,7 +2446,7 @@ msgstr "Немаш обавештења!"
 msgid "You have this medal!"
 msgstr "Имаш ову медаљу!"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."

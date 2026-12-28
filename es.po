@@ -553,7 +553,7 @@ msgid "Can't find that version!"
 msgstr "¡No pudimos encontrar esa versión!"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:50
-#: frontend/src/JS/Profiles/Banners.js:125
+#: frontend/src/JS/Profiles/Banners.js:129
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:363
 #: frontend/src/JS/Profiles/Bio.js:77
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:111
@@ -577,7 +577,7 @@ msgstr "Cambiar"
 msgid "Change favourite medal"
 msgstr "Cambiar medalla favorita"
 
-#: frontend/src/JS/Profiles/Banners.js:138
+#: frontend/src/JS/Profiles/Banners.js:142
 msgid "Change theme"
 msgstr "Cambiar tema"
 
@@ -713,11 +713,11 @@ msgstr "Nacional <0/>"
 msgid "Country Rank"
 msgstr "Clasificación nacional"
 
-#: frontend/src/JS/Profiles/Banners.js:164
+#: frontend/src/JS/Profiles/Banners.js:168
 msgid "Create a banner"
 msgstr "Crear un banner"
 
-#: frontend/src/JS/Profiles/Banners.js:107
+#: frontend/src/JS/Profiles/Banners.js:111
 msgid "Create Banner"
 msgstr "Crear Banner"
 
@@ -775,11 +775,11 @@ msgstr "Eliminando"
 msgid "Description"
 msgstr "Descripción"
 
-#: frontend/src/JS/Profiles/Banners.js:120
+#: frontend/src/JS/Profiles/Banners.js:124
 msgid "Discard"
 msgstr "Descartar"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid "Discard your changes?"
 msgstr "¿Descartar los cambios?"
 
@@ -1312,7 +1312,7 @@ msgstr "Emparejando hexágonos..."
 msgid "maybe somewhere below is where you want to be?"
 msgstr "¿tal vez querías ir a uno de los sitios de abajo?"
 
-#: frontend/src/JS/Elements/MedalIcon.js:102
+#: frontend/src/JS/Elements/MedalIcon.js:107
 msgid "medal"
 msgstr "medalla"
 
@@ -2345,7 +2345,7 @@ msgstr "usuarios clasificados por repeticiones vistas"
 msgid "users ranked by subscribers"
 msgstr "usuarios clasificados por suscriptores"
 
-#: frontend/src/JS/Profiles/Banners.js:83
+#: frontend/src/JS/Profiles/Banners.js:87
 msgid "using theme {themeName}"
 msgstr "usando tema {themeName}"
 
@@ -2568,7 +2568,7 @@ msgstr "¡No tienes notificaciones!"
 msgid "You have this medal!"
 msgstr "¡Tienes esta medalla!"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."

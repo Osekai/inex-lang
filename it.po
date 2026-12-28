@@ -551,7 +551,7 @@ msgid "Can't find that version!"
 msgstr "Non trovo quella versione!"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:50
-#: frontend/src/JS/Profiles/Banners.js:125
+#: frontend/src/JS/Profiles/Banners.js:129
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:363
 #: frontend/src/JS/Profiles/Bio.js:77
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:111
@@ -575,7 +575,7 @@ msgstr "Cambia"
 msgid "Change favourite medal"
 msgstr "Cambia medaglia preferita"
 
-#: frontend/src/JS/Profiles/Banners.js:138
+#: frontend/src/JS/Profiles/Banners.js:142
 msgid "Change theme"
 msgstr "Cambia tema"
 
@@ -711,11 +711,11 @@ msgstr "Paese <0/>"
 msgid "Country Rank"
 msgstr "Classifica Paese"
 
-#: frontend/src/JS/Profiles/Banners.js:164
+#: frontend/src/JS/Profiles/Banners.js:168
 msgid "Create a banner"
 msgstr "Crea un banner"
 
-#: frontend/src/JS/Profiles/Banners.js:107
+#: frontend/src/JS/Profiles/Banners.js:111
 msgid "Create Banner"
 msgstr "Crea un Banner"
 
@@ -773,11 +773,11 @@ msgstr "Eliminando"
 msgid "Description"
 msgstr "Descrizione"
 
-#: frontend/src/JS/Profiles/Banners.js:120
+#: frontend/src/JS/Profiles/Banners.js:124
 msgid "Discard"
 msgstr "Scarta"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid "Discard your changes?"
 msgstr "Scarta le modifiche?"
 
@@ -1311,7 +1311,7 @@ msgstr "Abbinando Esagoni..."
 msgid "maybe somewhere below is where you want to be?"
 msgstr "magari è sotto da qualche parte dove vuoi essere?"
 
-#: frontend/src/JS/Elements/MedalIcon.js:102
+#: frontend/src/JS/Elements/MedalIcon.js:107
 msgid "medal"
 msgstr ""
 
@@ -2287,7 +2287,7 @@ msgstr ""
 msgid "users ranked by subscribers"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners.js:83
+#: frontend/src/JS/Profiles/Banners.js:87
 msgid "using theme {themeName}"
 msgstr ""
 
@@ -2484,7 +2484,7 @@ msgstr ""
 msgid "You have this medal!"
 msgstr ""
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."

@@ -538,7 +538,7 @@ msgid "Can't find that version!"
 msgstr "バージョンが見つかりません！"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:50
-#: frontend/src/JS/Profiles/Banners.js:125
+#: frontend/src/JS/Profiles/Banners.js:129
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:363
 #: frontend/src/JS/Profiles/Bio.js:77
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:111
@@ -562,7 +562,7 @@ msgstr "変更"
 msgid "Change favourite medal"
 msgstr "お気に入りのメダルを変更する"
 
-#: frontend/src/JS/Profiles/Banners.js:138
+#: frontend/src/JS/Profiles/Banners.js:142
 msgid "Change theme"
 msgstr "テーマを変更する"
 
@@ -697,11 +697,11 @@ msgstr "国別 <0/>"
 msgid "Country Rank"
 msgstr "国別ランキング"
 
-#: frontend/src/JS/Profiles/Banners.js:164
+#: frontend/src/JS/Profiles/Banners.js:168
 msgid "Create a banner"
 msgstr "バナーを作成する"
 
-#: frontend/src/JS/Profiles/Banners.js:107
+#: frontend/src/JS/Profiles/Banners.js:111
 msgid "Create Banner"
 msgstr "バナーを作成する"
 
@@ -759,11 +759,11 @@ msgstr "削除中"
 msgid "Description"
 msgstr "概要"
 
-#: frontend/src/JS/Profiles/Banners.js:120
+#: frontend/src/JS/Profiles/Banners.js:124
 msgid "Discard"
 msgstr "変更を破棄"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid "Discard your changes?"
 msgstr "変更を破棄しますか？"
 
@@ -1283,7 +1283,7 @@ msgstr "ぴったりの六角形を探しています..."
 msgid "maybe somewhere below is where you want to be?"
 msgstr "以下のページから、お探しの情報が見つかるかもしれません。"
 
-#: frontend/src/JS/Elements/MedalIcon.js:102
+#: frontend/src/JS/Elements/MedalIcon.js:107
 msgid "medal"
 msgstr "メダル"
 
@@ -2297,7 +2297,7 @@ msgstr "ユーザーのリプレイ再生回数ランキング"
 msgid "users ranked by subscribers"
 msgstr "ユーザーのサブスクライブ者数ランキング"
 
-#: frontend/src/JS/Profiles/Banners.js:83
+#: frontend/src/JS/Profiles/Banners.js:87
 msgid "using theme {themeName}"
 msgstr "{themeName}のテーマを使用"
 
@@ -2515,7 +2515,7 @@ msgstr "通知はありません！"
 msgid "You have this medal!"
 msgstr "このメダルを獲得済みです！"
 
-#: frontend/src/JS/Profiles/Banners.js:119
+#: frontend/src/JS/Profiles/Banners.js:123
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
