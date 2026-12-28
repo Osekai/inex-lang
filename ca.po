@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-12 13:45+0000\n"
+"PO-Revision-Date: 2026-12-28 22:36+0000\n"
 "Last-Translator: Agatem <agaatem@gmail.com>\n"
 "Language-Team: Catalan <http://weblate.untone.uk/projects/osekai-inex/web/ca/"
 ">\n"
@@ -1653,10 +1653,8 @@ msgid "Our recommendations for you"
 msgstr "Les nostres recomanacions per a tu"
 
 #: site/Routes/Views/*404.php:7
-#, fuzzy
-#| msgid "User not found"
 msgid "Page not found"
-msgstr "Usuari no trobat"
+msgstr "Pàgina no trobat"
 
 #: site/Routes/Views/Profiles/Index.php:80
 msgid "Performance"
@@ -1701,7 +1699,7 @@ msgstr "Si us plau, descriu l'error amb el màxim detall possible"
 
 #: frontend/src/JS/UI/BugReporter.js:30 site/Routes/Api/Feedback.php:18
 msgid "Please describe the problem first"
-msgstr ""
+msgstr "Si us plau, descriu primer el problema"
 
 #: site/Routes/Views/Rankings/Index.php:34
 msgid ""
@@ -1713,7 +1711,7 @@ msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:59 site/Routes/Api/Feedback.php:54
 msgid "Please leave a rating or write something first"
-msgstr ""
+msgstr "Si us plau, deixa una valoració o escriu alguna cosa primer"
 
 #: frontend/src/JS/UI/BugReporter.js:53
 msgid ""
@@ -1913,7 +1911,7 @@ msgstr "Requereix servidor"
 
 #: frontend/src/JS/Profiles/Bio.js:68
 msgid "Resize editor"
-msgstr ""
+msgstr "Canviar la mida de l'editor"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:75
 #: frontend/src/JS/Profiles/Bio.js:81 frontend/src/JS/Profiles/Timeline.js:396
@@ -1998,10 +1996,8 @@ msgid "Show off the one you're proudest of"
 msgstr "Presumeix de la que més t'enorgulleixi"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
-#, fuzzy
-#| msgid "Show trace"
 msgid "Show Packs"
-msgstr "Mostrar el rastre"
+msgstr "Mostrar paquets"
 
 #: site/Routes/Partials/Navbar.php:34
 msgid "Skip to content"
@@ -2327,10 +2323,9 @@ msgid "users ranked by mapsets"
 msgstr "usuaris classificats per mapsets"
 
 #: site/Routes/Views/Rankings/{ranking}.php:64
-#, fuzzy
-#| msgid "users ranked by pp - total and standard deviated!"
 msgid "users ranked by playtime - total and standard deviated!"
-msgstr "usuaris classificats segons pp - en total i desviació estàndard!"
+msgstr ""
+"usuaris classificats segons temps jugat - en total i desviació estàndard!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:29
 msgid "users ranked by pp - total and standard deviated!"
