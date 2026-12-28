@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-11 22:20+0000\n"
+"PO-Revision-Date: 2026-12-28 18:28+0000\n"
 "Last-Translator: jenki <ujankovic49@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/"
 "medal-solutions/sr/>\n"
@@ -134,6 +134,10 @@ msgid ""
 "<stable-difference>In osu! stable, you need over 3,000,000 score.</stable-"
 "difference>"
 msgstr ""
+"Пређи <i>Yoko Ishida - paraparaMAX I</i> са резултатом преко 100,000.\n"
+"<solution-note important>No-Fail <b>није</b> дозвољен.</solution-note>\n"
+"<stable-difference>У osu! stable, потребно је имати резултат преко 3,000,000"
+".</stable-difference>"
 
 #. Internet! Pack vol.2
 msgctxt "medal 18"
@@ -301,6 +305,15 @@ msgid ""
 "639515567233171476/1237885713979146362\">please join here</a> and show us so "
 "that we can potentially understand it better.</stable-difference>"
 msgstr ""
+"Пређи било коју Approved мапу са оценом А или боље.\n"
+"<stable-difference>У osu! stable, обично није потребно имати оцену А, али "
+"ово је само у посебним случајевима, и ми не знамо зашто.</stable-difference>"
+"\n"
+"<stable-difference>Уколико искусите ситуацију у којој не добијате медаљу "
+"када би требало да је добијете, <a href="
+"\"https://discord.com/channels/639515567233171476/1237885713979146362\""
+">молим Вас уђите овде</a> и покажите нам како бисмо потенцијално разумели "
+"боље.</stable-difference>"
 
 #. Stumbler
 msgctxt "medal 40"
@@ -395,7 +408,7 @@ msgstr ""
 #. Twin Perspectives
 msgctxt "medal 54"
 msgid "Pass any Ranked mania map with 100 combo or more."
-msgstr "Прећи било коју Ranked mania мапу са 100 или више комбо."
+msgstr "Пређи било коју Ranked mania мапу са 100 или више комбо."
 
 #. Rising Star
 msgctxt "medal 55"
@@ -403,7 +416,7 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
-"Прећи било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"Пређи било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
 "коришћења EZ/NF/HT модова."
 
 #. Constellation Prize
@@ -412,6 +425,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Building Confidence
 msgctxt "medal 57"
@@ -419,6 +434,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Insanity Approaches
 msgctxt "medal 58"
@@ -426,6 +443,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. These Clarion Skies
 msgctxt "medal 59"
@@ -433,6 +452,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Above and Beyond
 msgctxt "medal 60"
@@ -440,6 +461,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Supremacy
 msgctxt "medal 61"
@@ -447,6 +470,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Absolution
 msgctxt "medal 62"
@@ -454,6 +479,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Totality
 msgctxt "medal 63"
@@ -461,6 +488,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Business As Usual
 msgctxt "medal 64"
@@ -468,6 +497,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Building Steam
 msgctxt "medal 65"
@@ -475,6 +506,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Moving Forward
 msgctxt "medal 66"
@@ -482,6 +515,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Paradigm Shift
 msgctxt "medal 67"
@@ -489,6 +524,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Anguish Quelled
 msgctxt "medal 68"
@@ -496,6 +533,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Never Give Up
 msgctxt "medal 69"
@@ -503,6 +542,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Aberration
 msgctxt "medal 70"
@@ -510,6 +551,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. My First Don
 msgctxt "medal 71"
@@ -517,6 +560,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Katsu Katsu Katsu
 msgctxt "medal 72"
@@ -524,6 +569,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Not Even Trying
 msgctxt "medal 73"
@@ -531,6 +578,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Face Your Demons
 msgctxt "medal 74"
@@ -538,6 +587,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. The Demon Within
 msgctxt "medal 75"
@@ -545,6 +596,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Drumbreaker
 msgctxt "medal 76"
@@ -552,6 +605,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. The Godfather
 msgctxt "medal 77"
@@ -559,6 +614,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Rhythm Incarnate
 msgctxt "medal 78"
@@ -566,6 +623,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. A Slice Of Life
 msgctxt "medal 79"
@@ -574,6 +633,9 @@ msgid ""
 "EZ/NF/HT mods.\n"
 "<solution-note advice>dont fail</solution-note>"
 msgstr ""
+"Пређи било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова.\n"
+"<solution-note advice>немој пасти</solution-note>"
 
 #. Dashing Ever Forward
 msgctxt "medal 80"
@@ -581,6 +643,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Zesty Disposition
 msgctxt "medal 81"
@@ -588,6 +652,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Hyperdash ON!
 msgctxt "medal 82"
@@ -595,6 +661,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. It's Raining Fruit
 msgctxt "medal 83"
@@ -602,6 +670,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Fruit Ninja
 msgctxt "medal 84"
@@ -609,6 +679,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Dreamcatcher
 msgctxt "medal 85"
@@ -616,6 +688,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Lord of the Catch
 msgctxt "medal 86"
@@ -623,6 +697,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. First Steps
 msgctxt "medal 87"
@@ -630,6 +706,8 @@ msgid ""
 "Pass any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. No Normal Player
 msgctxt "medal 88"
@@ -637,6 +715,8 @@ msgid ""
 "Pass any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Impulse Drive
 msgctxt "medal 89"
@@ -644,6 +724,8 @@ msgid ""
 "Pass any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Hyperspeed
 msgctxt "medal 90"
@@ -651,6 +733,8 @@ msgid ""
 "Pass any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Ever Onwards
 msgctxt "medal 91"
@@ -658,6 +742,8 @@ msgid ""
 "Pass any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Another Surpassed
 msgctxt "medal 92"
@@ -665,6 +751,8 @@ msgid ""
 "Pass any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Extra Credit
 msgctxt "medal 93"
@@ -672,6 +760,8 @@ msgid ""
 "Pass any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Maniac
 msgctxt "medal 94"
@@ -679,6 +769,8 @@ msgid ""
 "Pass any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"Пређи било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Keeping Time
 msgctxt "medal 95"
@@ -686,6 +778,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. To Your Own Beat
 msgctxt "medal 96"
@@ -693,6 +787,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Big Drums
 msgctxt "medal 97"
@@ -700,6 +796,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Adversity Overcome
 msgctxt "medal 98"
@@ -707,6 +805,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Demonslayer
 msgctxt "medal 99"
@@ -714,6 +814,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Rhythm's Call
 msgctxt "medal 100"
@@ -721,6 +823,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Time Everlasting
 msgctxt "medal 101"
@@ -728,6 +832,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. The Drummer's Throne
 msgctxt "medal 102"
@@ -735,6 +841,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Sweet And Sour
 msgctxt "medal 103"
@@ -742,6 +850,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Reaching The Core
 msgctxt "medal 104"
@@ -749,6 +859,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Clean Platter
 msgctxt "medal 105"
@@ -756,6 +868,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Between The Rain
 msgctxt "medal 106"
@@ -763,6 +877,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Addicted
 msgctxt "medal 107"
@@ -770,6 +886,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Quickening
 msgctxt "medal 108"
@@ -777,6 +895,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Supersonic
 msgctxt "medal 109"
@@ -784,6 +904,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Dashing Scarlet
 msgctxt "medal 110"
@@ -791,6 +913,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Keystruck
 msgctxt "medal 111"
@@ -798,6 +922,8 @@ msgid ""
 "PFC any Ranked <star-rating>1</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>1</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Keying In
 msgctxt "medal 112"
@@ -805,6 +931,8 @@ msgid ""
 "PFC any Ranked <star-rating>2</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>2</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Hyperflow
 msgctxt "medal 113"
@@ -812,6 +940,8 @@ msgid ""
 "PFC any Ranked <star-rating>3</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>3</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Breakthrough
 msgctxt "medal 114"
@@ -819,6 +949,8 @@ msgid ""
 "PFC any Ranked <star-rating>4</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>4</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Everything Extra
 msgctxt "medal 115"
@@ -826,6 +958,8 @@ msgid ""
 "PFC any Ranked <star-rating>5</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>5</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Level Breaker
 msgctxt "medal 116"
@@ -833,6 +967,8 @@ msgid ""
 "PFC any Ranked <star-rating>6</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>6</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Step Up
 msgctxt "medal 117"
@@ -840,6 +976,8 @@ msgid ""
 "PFC any Ranked <star-rating>7</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>7</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Behind The Veil
 msgctxt "medal 118"
@@ -847,6 +985,8 @@ msgid ""
 "PFC any Ranked <star-rating>8</star-rating> map (after mods) without using "
 "EZ/NF/HT mods."
 msgstr ""
+"PFC било коју Ranked <star-rating>8</star-rating> мапу (након модова) без "
+"коришћења EZ/NF/HT модова."
 
 #. Finality
 msgctxt "medal 119"
@@ -917,12 +1057,12 @@ msgstr ""
 #. Perseverance
 msgctxt "medal 132"
 msgid "Pass any map that is 7+ minutes long."
-msgstr "Прећи било коју мапу која је дугачка 7+ минута."
+msgstr "Пређи било коју мапу која је дугачка 7+ минута."
 
 #. Feel The Burn
 msgctxt "medal 133"
 msgid "PFC any map that is 7+ minutes long."
-msgstr ""
+msgstr "PFC било коју мапу која је дугачка 7+ минута."
 
 #. Time Dilation
 msgctxt "medal 134"
@@ -945,7 +1085,7 @@ msgstr ""
 #. Afterimage
 msgctxt "medal 136"
 msgid "Pass any map, using only the mods below."
-msgstr "Прећи било коју мапу, користећи само модове испод."
+msgstr "Пређи било коју мапу, користећи само модове испод."
 
 #. To The Core
 msgctxt "medal 137"
@@ -957,12 +1097,12 @@ msgstr ""
 #. Prepared
 msgctxt "medal 138"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "PFC било коју мапу, користећи модове испод."
 
 #. Eclipse
 msgctxt "medal 139"
 msgid "Pass any map, using the mods below."
-msgstr "Прећи било коју мапу, користећи модове испод."
+msgstr "Пређи било коју мапу, користећи модове испод."
 
 #. Reckless Abandon
 msgctxt "medal 140"
@@ -970,6 +1110,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC било коју мапу која је <star-rating>3+</star-rating> (након модова), "
+"користећи модове испод."
 
 #. Tunnel Vision
 msgctxt "medal 141"
@@ -989,16 +1131,18 @@ msgid ""
 "PFC any map that is <star-rating>4+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC било коју мапу која је <star-rating>4+</star-rating> (након модова), "
+"користећи модове испод."
 
 #. Up For The Challenge
 msgctxt "medal 143"
 msgid "PFC any map with AR10+, OD10+, and HP10+."
-msgstr ""
+msgstr "PFC било коју мапу која има AR10+, OD10+, и HP10+."
 
 #. Lights Out
 msgctxt "medal 144"
 msgid "Pass any map, using the mods below."
-msgstr "Прећи било коју мапу, користећи модове испод."
+msgstr "Пређи било коју мапу, користећи модове испод."
 
 #. Unstoppable
 msgctxt "medal 145"
@@ -1029,12 +1173,12 @@ msgstr ""
 #. Camera Shy
 msgctxt "medal 147"
 msgid "PFC any map, using the mods below."
-msgstr ""
+msgstr "PFC било коју мапу, користећи модове испод."
 
 #. The Sum Of All Fears
 msgctxt "medal 148"
 msgid "\"PFC\" any map, but miss on the very first or very last combo."
-msgstr ""
+msgstr "\"PFC\" било коју мапу, али промаши први или последњи комбо."
 
 #. Dekasight
 msgctxt "medal 149"
@@ -1042,11 +1186,13 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC било коју мапу која је <star-rating>3+</star-rating> (након модова), "
+"користећи модове испод."
 
 #. Hour Before The Dawn
 msgctxt "medal 150"
 msgid "PFC any difficulty of <i>ginkiha - EOS</i>."
-msgstr ""
+msgstr "PFC било коју тежину мапе <i>ginkiha - EOS</i>."
 
 #. Slow And Steady
 msgctxt "medal 151"
@@ -1054,6 +1200,8 @@ msgid ""
 "PFC any map that is <star-rating>3+</star-rating> (after mods), using the "
 "mods below."
 msgstr ""
+"PFC било коју мапу која је <star-rating>3+</star-rating> (након модова), "
+"користећи модове испод."
 
 #. No Time To Spare
 msgctxt "medal 152"
@@ -1062,6 +1210,10 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"PFC било коју мапу која је дугачка 30 секунди или краће (након модова), "
+"користећи модове испод.\n"
+"<solution-note advice>DT и NC могу бити коришћени, небитно која је у питању"
+".</solution-note>"
 
 #. Sognare
 msgctxt "medal 153"
@@ -1078,16 +1230,20 @@ msgid ""
 "below.\n"
 "<solution-note advice>DT and NC can be used interchangeably.</solution-note>"
 msgstr ""
+"PFC било коју тежину мапе <i>cYsmix - House With Legs</i> користећи модове "
+"испод.\n"
+"<solution-note advice>DT и NC могу бити коришћени, небитно која је у питању"
+".</solution-note>"
 
 #. Realität
 msgctxt "medal 155"
 msgid "Pass <i>LeaF - Evanescent</i> with 90%+ accuracy."
-msgstr "Прећи <i>LeaF - Evanescent</i> са прецизношћу од 90%+."
+msgstr "Пређи <i>LeaF - Evanescent</i> са прецизношћу од 90%+."
 
 #. Our Mechanical Benefactors
 msgctxt "medal 156"
 msgid "Pass <i>Traktion - The Near Distant Future</i> with 85%+ accuracy."
-msgstr "Прећи <i>Traktion - The Near Distant Future</i> са прецизношћу од 85%+."
+msgstr "Пређи <i>Traktion - The Near Distant Future</i> са прецизношћу од 85%+."
 
 #. Meticulous
 msgctxt "medal 157"
@@ -1103,6 +1259,9 @@ msgid ""
 "<solution-note advice>Using other mods (e.g. HDHR) is allowed.</solution-"
 "note>"
 msgstr ""
+"PFC било коју мапу која је CS7.8+ (након модова), користећи модове испод.\n"
+"<solution-note advice>Дозвољено је користити и друге модове (на пример HDHR"
+").</solution-note>"
 
 #. Equilibrium
 msgctxt "medal 159"
@@ -1143,6 +1302,12 @@ msgid ""
 "<solution-note>DT and NC are interchangeable, and using other mods alongside "
 "DT/NC (e.g. HDSDDT, SDNCHR) is allowed.</solution-note>"
 msgstr ""
+"PFC било коју тежину мапе<i>cYsmix - Classic Pursuit</i> која је <star-"
+"rating>2.5+</star-rating> (након модова), користећи оба модова наведена "
+"испод.\n"
+"<solution-note>DT и NC могу бити коришћени, небитно која је у питању, и "
+"могуће је користити друге модове поред DT/NC (на пример HDSDDT, SDNCHR"
+").</solution-note>"
 
 #. The Girl in the Forest
 msgctxt "medal 171"
@@ -1153,6 +1318,7 @@ msgstr ""
 msgctxt "medal 172"
 msgid "PFC any <star-rating>4+</star-rating> map, using the mods below."
 msgstr ""
+"PFC било коју <star-rating>4+</star-rating> мапу, користећи модове испод."
 
 #. True Torment
 msgctxt "medal 173"
@@ -1266,6 +1432,10 @@ msgid ""
 "<stable-difference>In osu! stable, you can use ranked key mods in the mania "
 "convert, unlike osu! lazer.</stable-difference>"
 msgstr ""
+"PFC <i>Culprate - Relucent feat. ZES</i>.\n"
+"<stable-difference>У osu! stable, дозвољено је користити модове за промену "
+"броја кључа на конвертовану мапу за mania, за разлику од osu! lazer.</stable-"
+"difference>"
 
 #. Under The Stars
 msgctxt "medal 196"
@@ -1811,7 +1981,7 @@ msgid ""
 "<solution-note important>Difficulty reduction mods, including No Fail (NF), "
 "are not allowed.</solution-note>"
 msgstr ""
-"Прећи сваку тежину мапе <i>Thank You Scientist - Mr. Invisible</i>, "
+"Пређи сваку тежину мапе <i>Thank You Scientist - Mr. Invisible</i>, "
 "користећи HD.\n"
 "<solution-note important>Олакшавајући модови, укључујући No Fail (NF), нису "
 "дозвољени.</solution-note>"
@@ -1878,17 +2048,17 @@ msgstr ""
 #. Not Again
 msgctxt "medal 279"
 msgid "Pass <i>ARForest - Regret.</i> with exactly 1 miss and 99%+ accuracy."
-msgstr "Прећи <i>ARForest - Regret.</i> са тачно 1 промашај и 99%+ прецизност."
+msgstr "Пређи <i>ARForest - Regret.</i> са тачно 1 промашај и 99%+ прецизност."
 
 #. Final Boss
 msgctxt "medal 280"
 msgid "Pass <i>Yooh - RPG [Divinity]</i> with 92%+ accuracy."
-msgstr "Прећи <i>Yooh - RPG [Divinity]</i> са прецизношћу од 92%+."
+msgstr "Пређи <i>Yooh - RPG [Divinity]</i> са прецизношћу од 92%+."
 
 #. Beast Mode
 msgctxt "medal 281"
 msgid "Pass <i>meganeko - Feral [Veracious]</i> with 98%+ accuracy."
-msgstr "Прећи <i>meganeko - Feral [Veracious]</i> са прецизношћу од 98%+."
+msgstr "Пређи <i>meganeko - Feral [Veracious]</i> са прецизношћу од 98%+."
 
 #. MUZZ Pack
 msgctxt "medal 284"
@@ -2035,7 +2205,7 @@ msgid ""
 "<solution-note advice>This medal is doable on converts, as long as the star "
 "rating of the convert is 100+.</solution-note>"
 msgstr ""
-"Прећи било коју мапу која је <star-rating>100+</star-rating> (након модова)."
+"Пређи било коју мапу која је <star-rating>100+</star-rating> (након модова)."
 "\n"
 "<solution-note advice>Ова медаља је достижна на конверте, све док је оцена "
 "звезде конверта 100+.</solution-note>"
@@ -2232,14 +2402,14 @@ msgid ""
 "<solution-note advice>Remember to enable storyboard and enjoy the experience!"
 "</solution-note>"
 msgstr ""
-"Прећи <i>KNOWER - Time Traveler</i> са прецизношћу од 75%+.\n"
+"Пређи <i>KNOWER - Time Traveler</i> са прецизношћу од 75%+.\n"
 "<solution-note advice>Запамти да укључиш сториборд и уживај у искуству"
 "!</solution-note>"
 
 #. Abrogation
 msgctxt "medal 322"
 msgid "Pass <i>aran - Graces of Heaven</i> with 72%+ accuracy."
-msgstr "Прећи <i>aran - Graces of Heaven</i> са прецизношћу од 72%+."
+msgstr "Пређи <i>aran - Graces of Heaven</i> са прецизношћу од 72%+."
 
 #. Internment
 msgctxt "medal 323"
@@ -2278,7 +2448,7 @@ msgstr ""
 #. Anabasis
 msgctxt "medal 324"
 msgid "Pass <i>Kikuo - Sight, Noise, Life and the Earth</i>."
-msgstr "Прећи <i>Kikuo - Sight, Noise, Life and the Earth</i>."
+msgstr "Пређи <i>Kikuo - Sight, Noise, Life and the Earth</i>."
 
 #. Project Loved: Summer 2023
 msgctxt "medal 325"
@@ -2512,7 +2682,7 @@ msgid ""
 "Pass any map with 15 or more mods enabled.\n"
 "<solution-note advice>Difficulty reducing mods are allowed.</solution-note>"
 msgstr ""
-"Прећи било коју мапу са 15 или више модова упаљених.\n"
+"Пређи било коју мапу са 15 или више модова упаљених.\n"
 "<solution-note advice>Модови за олакшаванје су дозвољени.</solution-note>"
 
 #. Project Loved: Best of 2024
@@ -2529,7 +2699,7 @@ msgid ""
 "Pass any difficulty of <i>Xyris - Nefelibata</i> with the Floating Fruits "
 "mod."
 msgstr ""
-"Прећи било коју тежину мапе <i>Xyris - Nefelibata</i> са Floating Fruits "
+"Пређи било коју тежину мапе <i>Xyris - Nefelibata</i> са Floating Fruits "
 "модом."
 
 #. Up To Eleven
