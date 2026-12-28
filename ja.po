@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-10 14:30+0000\n"
-"Last-Translator: RAiMEi_BOTTliUM <pettobotoruleiming@gmail.com>\n"
+"PO-Revision-Date: 2026-12-28 03:36+0000\n"
+"Last-Translator: vanity8 <vanity.rhythm@gmail.com>\n"
 "Language-Team: Japanese <http://weblate.untone.uk/projects/osekai-inex/web/"
 "ja/>\n"
 "Language: ja\n"
@@ -1616,10 +1616,8 @@ msgid "Our recommendations for you"
 msgstr "あなたへのおすすめ"
 
 #: site/Routes/Views/*404.php:7
-#, fuzzy
-#| msgid "User not found"
 msgid "Page not found"
-msgstr "ユーザーが見つかりませんでした"
+msgstr "ページが見つかりませんでした"
 
 #: site/Routes/Views/Profiles/Index.php:80
 msgid "Performance"
@@ -1664,7 +1662,7 @@ msgstr "バグについて詳細に説明してください"
 
 #: frontend/src/JS/UI/BugReporter.js:30 site/Routes/Api/Feedback.php:18
 msgid "Please describe the problem first"
-msgstr ""
+msgstr "問題の内容を記入してください"
 
 #: site/Routes/Views/Rankings/Index.php:34
 msgid ""
@@ -1676,7 +1674,7 @@ msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:59 site/Routes/Api/Feedback.php:54
 msgid "Please leave a rating or write something first"
-msgstr ""
+msgstr "評価またはコメントを記入してください"
 
 #: frontend/src/JS/UI/BugReporter.js:53
 msgid ""
@@ -1874,7 +1872,7 @@ msgstr "サーバー接続が必要"
 
 #: frontend/src/JS/Profiles/Bio.js:68
 msgid "Resize editor"
-msgstr ""
+msgstr "エディターのサイズを変更"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:75
 #: frontend/src/JS/Profiles/Bio.js:81 frontend/src/JS/Profiles/Timeline.js:396
@@ -1959,10 +1957,8 @@ msgid "Show off the one you're proudest of"
 msgstr "自慢のメダルを飾ろう"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
-#, fuzzy
-#| msgid "Show trace"
 msgid "Show Packs"
-msgstr "エラー詳細を表示"
+msgstr "パックを表示"
 
 #: site/Routes/Partials/Navbar.php:34
 msgid "Skip to content"
@@ -2286,10 +2282,8 @@ msgid "users ranked by mapsets"
 msgstr "ユーザーのマップセット数ランキング"
 
 #: site/Routes/Views/Rankings/{ranking}.php:64
-#, fuzzy
-#| msgid "users ranked by pp - total and standard deviated!"
 msgid "users ranked by playtime - total and standard deviated!"
-msgstr "ユーザーのppランキング（合計値・標準偏差補正値）"
+msgstr "ユーザーのプレイ時間ランキング（合計値・標準偏差補正値）"
 
 #: site/Routes/Views/Rankings/{ranking}.php:29
 msgid "users ranked by pp - total and standard deviated!"
