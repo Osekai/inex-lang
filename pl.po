@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-28 03:36+0000\n"
+"PO-Revision-Date: 2026-12-28 05:36+0000\n"
 "Last-Translator: Krystian Ptach-Żurakowski <zielonookikrystian@gmail.com>\n"
 "Language-Team: Polish <http://weblate.untone.uk/projects/osekai-inex/web/pl/>"
 "\n"
@@ -417,7 +417,7 @@ msgstr "Dodano w {tipDate}"
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
-"Dodaj kogoś do Osekai – osoba ta pojawi się w rankingach w ciągu 1–5 dni!"
+"Dodaj kogoś do Osekai - osoba ta pojawi się w rankingach w ciągu 1-5 dni!"
 
 #: frontend/src/JS/Profiles/Timeline.js:359
 msgid "Add timeline point"
@@ -2019,7 +2019,7 @@ msgstr "Pokaż ten, z którego jesteś najbardziej dumny"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
 msgid "Show Packs"
-msgstr "Pokaż Paczki"
+msgstr "Pokaż paczki"
 
 #: site/Routes/Partials/Navbar.php:34
 msgid "Skip to content"
@@ -2341,7 +2341,7 @@ msgstr "gracze sortowani według liczby medali jakich posiadają!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:34
 msgid "users ranked by level - total and standard deviated!"
-msgstr "gracze sortowani według poziomu – suma i odchylenie standardowe!"
+msgstr "gracze sortowani według poziomu - suma i odchylenie standardowe!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:49
 msgid "users ranked by mapsets"
@@ -2353,7 +2353,7 @@ msgstr "gracze sortowani według czasu gry - suma oraz odchylenie standardowe!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:29
 msgid "users ranked by pp - total and standard deviated!"
-msgstr "gracze sortowani według pp – suma oraz odchylenie standardowe!"
+msgstr "gracze sortowani według pp - suma oraz odchylenie standardowe!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:44
 msgid "users ranked by replays watched"
