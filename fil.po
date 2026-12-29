@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 09:36+0000\n"
+"PO-Revision-Date: 2026-12-29 23:36+0000\n"
 "Last-Translator: paraliyzed_evo <paraliyzedevo@gmail.com>\n"
 "Language-Team: Filipino <http://weblate.untone.uk/projects/osekai-inex/web/"
 "fil/>\n"
@@ -23,7 +23,7 @@ msgstr "(sa araw ng paglabas!)"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:430
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# badge} other {# badges}}"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:358
 msgid ""
@@ -34,30 +34,36 @@ msgstr ""
 
 #: site/Routes/Views/Badges/{badge}.php:36
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# manlalaro} other {# manlalaro}}: {users}"
 
 #: frontend/src/JS/Profiles/Goals.js:110
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Makakuha ng <0>#</0> badge} other {Makakuha ng <0>#</0> "
+"badges}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/JS/Profiles/Goals.js:109
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Makakuha ng <0>#</0> SS Rank} other {Makakuha ng <0>#</"
+"0> SS Ranks}}"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# araw pagkatapos ng release)} other {(# araw "
+"pagkatapos ng release)}}"
 
 #: frontend/src/JS/Utils/PlayTime.js:11
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# araw} other {# araw}}"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# download} other {# downloads}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: vendor/tirian/framework/frontend/src/translations/time.js:78
@@ -74,32 +80,36 @@ msgstr "{got}/{total} nakuha"
 
 #: frontend/src/JS/Utils/PlayTime.js:14
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# oras} other {# oras}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/JS/Rankings/RankingTypes.js:382
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# loved map} other {# loved maps}}"
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:63
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# map} other {# maps}}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:113
 #: frontend/src/JS/Views/ProfilesHome.js:134
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {# medalya} other {# medalya}}"
 
 #: frontend/src/JS/Views/Profile.js:339
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># medalya</0> ({percentage}%)} other {<0># "
+"medalya</0> ({percentage}%)}}"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
+"{medalCount, plural, one {<0>#</0> bagong medalya} other {<0>#</0> bagong "
+"medalya}}"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
@@ -118,35 +128,42 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {# medal pa bago ka makarating sa {clubRank}% club!}"
+" other {# medal pa bago ka makarating sa {clubRank}% club!}}"
 
 #: frontend/src/JS/Views/Profile.js:418
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> medal pa bago ang <1/> <2/>} other {<0>#</"
+"0> medal pa bago ang <1/> <2/>}}"
 
 #: frontend/src/JS/Views/Profile.js:348
 msgid "{medalsToGoText} until <0/>"
-msgstr ""
+msgstr "{medalsToGoText} until <0/>"
 
 #: frontend/src/JS/Utils/PlayTime.js:17
 msgid "{mins, plural, one {# minute} other {# minutes}}"
-msgstr ""
+msgstr "{mins, plural, one {# minuto} other {# minuto}}"
 
 #: frontend/src/JS/Badges/BadgesGrid.js:186
 msgid "{playerCount, plural, one {# player} other {# players}}"
-msgstr ""
+msgstr "{playerCount, plural, one {# manlalaro} other {# manlalaro}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/JS/Rankings/RankingTypes.js:382
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:176
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Walang medal na nakuha, habang may # bagong "
+"batch na lumabas} other {Walang medal na nakuha, habang may # bagong batch "
+"na lumabas}}"
 
 #: frontend/src/JS/Views/Profile.js:432
 msgid ""
