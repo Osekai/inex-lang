@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-05 17:29+0000\n"
+"PO-Revision-Date: 2026-12-29 05:36+0000\n"
 "Last-Translator: NyuPenyu <nyupenyu01@gmail.com>\n"
-"Language-Team: Malay <http://weblate.untone.uk/projects/osekai-inex/web/ms/"
-">\n"
+"Language-Team: Malay <http://weblate.untone.uk/projects/osekai-inex/web/ms/>"
+"\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,176 +22,205 @@ msgstr "(pada hari keluaran!)"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:430
 msgid "{badgeCount, plural, one {# badge} other {# badges}}"
-msgstr ""
+msgstr "{badgeCount, plural, one {# pingat} other {# pingat}}"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:358
 msgid ""
 "{bannerName} will be gone for good, and any links to it will stop working."
 msgstr ""
+"{bannerName} akan hilang selama-lamanya dan apa-apa pautan kepadanya akan "
+"berhenti berfungsi."
 
 #: site/Routes/Views/Badges/{badge}.php:36
 msgid "{count, plural, one {# player} other {# players}}: {users}"
-msgstr ""
+msgstr "{count, plural, one {# pemain} other {# pemain}}: {users}"
 
 #: frontend/src/JS/Profiles/Goals.js:110
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
 msgstr ""
+"{count, plural, one {Memperoleh <0>#</0> Pingat} other {Memperoleh <0>#</0> "
+"Pingat}}"
 
 #. SS is an osu! rank, keep it in English
 #: frontend/src/JS/Profiles/Goals.js:109
 msgid ""
 "{count, plural, one {Get <0>#</0> SS Rank} other {Get <0>#</0> SS Ranks}}"
 msgstr ""
+"{count, plural, one {Mendapat <0>#</0> Rank SS} other {Mendapat <0>#</0> "
+"Rank SS}}"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:62
 msgid ""
 "{days, plural, one {(# day after release)} other {(# days after release)}}"
 msgstr ""
+"{days, plural, one {(# hari selepas diterbitkan)} other {(# hari selepas "
+"diterbitkan)}}"
 
 #: frontend/src/JS/Utils/PlayTime.js:11
 msgid "{days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "{days, plural, one {# hari} other {# hari}}"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:120
 msgid "{downloads, plural, one {# download} other {# downloads}}"
-msgstr ""
+msgstr "{downloads, plural, one {# muat turun} other {# muat turun}}"
 
 #. {duration} is already translated, like "4 years, 2 months". This is for a time in the past. If your language can't make this grammatical, translate it as just {simple}, which is already translated like "4 years ago".
 #: vendor/tirian/framework/frontend/src/translations/time.js:78
 msgid "{duration} ago"
-msgstr ""
+msgstr "{duration} yang lepas"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:220
 msgid "{firstName} + {otherCount} more"
-msgstr ""
+msgstr "{firstName} + {otherCount} lagi"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:245
 msgid "{got}/{total} obtained"
-msgstr ""
+msgstr "{got}/{total} diperoleh"
 
 #: frontend/src/JS/Utils/PlayTime.js:14
 msgid "{hours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{hours, plural, one {# jam} other {# jam}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/JS/Rankings/RankingTypes.js:382
 msgid "{lovedCount, plural, one {# loved map} other {# loved maps}}"
-msgstr ""
+msgstr "{lovedCount, plural, one {# peta loved} other {# peta-peta loved}}"
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:63
 msgid "{mapsCount, plural, one {# map} other {# maps}}"
-msgstr ""
+msgstr "{mapsCount, plural, one {# peta} other {# peta}}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:113
 #: frontend/src/JS/Views/ProfilesHome.js:134
 msgid "{medalCount, plural, one {# medal} other {# medals}}"
-msgstr ""
+msgstr "{medalCount, plural, one {# pingat} other {# pingat}}"
 
 #: frontend/src/JS/Views/Profile.js:339
 msgid ""
 "{medalCount, plural, one {<0># medal</0> ({percentage}%)} other {<0># "
 "medals</0> ({percentage}%)}}"
 msgstr ""
+"{medalCount, plural, one {<0># pingat</0> ({percentage}%)} other {<0># "
+"pingat</0> ({percentage}%)}}"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:185
 msgid ""
 "{medalCount, plural, one {<0>#</0> new medal} other {<0>#</0> new medals}}"
 msgstr ""
+"{medalCount, plural, one {<0>#</0> pingat baharu} other {<0>#</0> pingat "
+"baharu}}"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:134
 msgid "{medalName} · {percentage}% of users have this"
-msgstr ""
+msgstr "{medalName} · {percentage}% pemain mempunyai ini"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:56
 msgid "{medalName} · achieved {obtainedDate}"
-msgstr ""
+msgstr "{medalName} · diperoleh pada {obtainedDate}"
 
 #: frontend/src/JS/Views/Medals.js:193
+#, fuzzy
 msgid "{medalName} video"
-msgstr ""
+msgstr "{medalName} video"
 
 #: frontend/src/JS/Views/Profile.js:349
 msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
+"{medalsToGo, plural, one {# pingat sehingga anda mendapati kelab "
+"{clubRank}%!} other {# pingat sehingga anda mendapati kelab {clubRank}%!}}"
 
 #: frontend/src/JS/Views/Profile.js:418
 msgid ""
 "{medalsToGo, plural, one {<0>#</0> medal until <1/> <2/>} other {<0>#</0> "
 "medals until <1/> <2/>}}"
 msgstr ""
+"{medalsToGo, plural, one {<0>#</0> pingat sehingga <1/> <2/>} other {<0>#</"
+"0> pingat sehingga <1/> <2/>}}"
 
 #: frontend/src/JS/Views/Profile.js:348
 msgid "{medalsToGoText} until <0/>"
-msgstr ""
+msgstr "{medalsToGoText} sehingga <0/>"
 
 #: frontend/src/JS/Utils/PlayTime.js:17
 msgid "{mins, plural, one {# minute} other {# minutes}}"
-msgstr ""
+msgstr "{mins, plural, one {# minit} other {# minit}}"
 
 #: frontend/src/JS/Badges/BadgesGrid.js:186
 msgid "{playerCount, plural, one {# player} other {# players}}"
-msgstr ""
+msgstr "{playerCount, plural, one {# pemain} other {# pemain}}"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/JS/Rankings/RankingTypes.js:382
 msgid "{rankedCount, plural, one {# ranked map} other {# ranked maps}}"
-msgstr ""
+msgstr "{rankedCount, plural, one {# peta ranked} other {# peta ranked}}"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:176
 msgid ""
 "{releaseCount, plural, one {No medals obtained, while # new batch came out} "
 "other {No medals obtained, while # new batches came out}}"
 msgstr ""
+"{releaseCount, plural, one {Tiada pingat baharu diperoleh, semasa # kelompok "
+"baharu diterbitkan} other {Tiada pingat baharu diperoleh, semasa # kelompok "
+"baharu diterbitkan}}"
 
 #: frontend/src/JS/Views/Profile.js:432
 msgid ""
 "{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> medal achieved} "
 "other {<0>{achieved}</0>/<1>#</1> medals achieved}}"
 msgstr ""
+"{releasedCount, plural, one {<0>{achieved}</0>/<1>#</1> pingat diperoleh} "
+"other {<0>{achieved}</0>/<1>#</1> pingat diperoleh}}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:348
 msgid "{replayCount, plural, one {# replay watched} other {# replays watched}}"
 msgstr ""
+"{replayCount, plural, one {# tontonan ulangan} other {# tontonan ulangan}}"
 
 #: frontend/src/JS/Elements/CommentsSection.js:271
 msgid "{replyCount, plural, one {# Reply} other {# Replies}}"
-msgstr ""
+msgstr "{replyCount, plural, one {# Balas} other {# Balasan}}"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:209
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
 msgstr ""
+"{restCount, plural, one {Tunjukkan # lebih banyak perubahan} other {"
+"Tunjukkan # lebih banyak perubahan}}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:458
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{stdevHours, plural, one {# jam} other {# jam}}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:406
 msgid "{subscriberCount, plural, one {# subscriber} other {# subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {# pelanggan} other {# pelanggan}}"
 
 #: frontend/src/JS/Medals/MedalExtra.js:81
 msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
+"{userCount, plural, one {# pengguna (+{earnedCount})} other {# pengguna "
+"(+{earnedCount})}}"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:245
 #: frontend/src/JS/Views/Profile.js:475
 msgid "{userCount, plural, one {# user} other {# users}}"
-msgstr ""
+msgstr "{userCount, plural, one {# pengguna} other {# pengguna}}"
 
 #: frontend/src/JS/Views/Profile.js:630
 msgid ""
 "{userCount, plural, one {<0>{percentage}%</0> of users · # user} other "
 "{<0>{percentage}%</0> of users · # users}}"
 msgstr ""
+"{userCount, plural, one {<0>{percentage}%</0> pengguna · # pengguna} other "
+"{<0>{percentage}%</0> of pengguna · # pengguna}}"
 
 #: frontend/src/JS/Medals/MedalExtra.js:95 frontend/src/JS/Views/Badges.js:110
 msgid "{userCount, plural, one {<0>#</0> user} other {<0>#</0> users}}"
-msgstr ""
+msgstr "{userCount, plural, one {<0>#</0> pengguna} other {<0>#</0> pengguna}}"
 
 #: frontend/src/JS/Medals/MedalExtra.js:96
 msgid ""
@@ -199,18 +228,23 @@ msgid ""
 "<1>#</1> user who has this medal.} other {This list contains <0>{maxAdoption}"
 "</0> out of <1>#</1> users who have this medal.}}"
 msgstr ""
+"{userCount, plural, one {Senarai ini menggandungi <0> {maxAdoption}</0> "
+"daripada <1>#</1> pengguna yang mempunyai pingat ini.} other {enarai ini "
+"menggandungi <0>{maxAdoption}</0> daripada  <1>#</1> pengguna yang mempunyai "
+"pingat ini.}}"
 
 #: frontend/src/JS/Rankings/RankingColumns.js:15
 msgid "{value, plural, one {# hour} other {# hours}}"
-msgstr ""
+msgstr "{value, plural, one {# jam} other {# jam}}"
 
 #: frontend/src/JS/Rankings/RankingColumns.js:12
 msgid "{value} accuracy"
-msgstr ""
+msgstr "{value} ketepatan"
 
 #: frontend/src/JS/Rankings/RankingColumns.js:9
+#, fuzzy
 msgid "{value} level"
-msgstr ""
+msgstr "{value} level"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:65
 msgid ""
@@ -218,224 +252,244 @@ msgid ""
 "{oldestYear} to now} other {archiving <0>#</0> osu! versions from "
 "{oldestYear} to now}}"
 msgstr ""
+"{versionCount, plural, one {mengarkibkan <0>#</0> versi osu! daripada "
+"{oldestYear} sehingga sekarang} other {mengarkibkan <0>#</0>versi osu! "
+"daripada {oldestYear} sehingga sekarang}}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:62
+#, fuzzy
 msgid "#<0/> Global"
-msgstr ""
+msgstr "#<0/> Global"
 
 #: site/DataControllers/Profiles/Goals.php:73
 msgid "% Medals"
-msgstr ""
+msgstr "% Pingat"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:197
 msgid "<0/> Achieved"
-msgstr ""
+msgstr "<0/> Diperoleh"
 
 #: frontend/src/JS/UI/Notifications.js:42
 msgid "<0/> commented on a medal"
-msgstr ""
+msgstr "<0/> pernah komen pada pingat"
 
 #: frontend/src/JS/UI/Notifications.js:44
 msgid "<0/> commented on a version on Archive"
-msgstr ""
+msgstr "<0/> pernah komen pada sebuah versi di Arkib"
 
 #: frontend/src/JS/UI/Notifications.js:43
 msgid "<0/> commented on your profile"
-msgstr ""
+msgstr "<0/> pernah komen di profil anda"
 
 #: frontend/src/JS/UI/Notifications.js:52
 msgid "<0/> replied to a comment"
-msgstr ""
+msgstr "<0/> balas kepada komen"
 
 #: frontend/src/JS/UI/Notifications.js:47
 #: frontend/src/JS/UI/Notifications.js:50
 #: frontend/src/JS/UI/Notifications.js:64
 msgid "<0/> replied to your comment"
-msgstr ""
+msgstr "<0/> balas kepada komen anda"
 
 #: frontend/src/JS/Views/Profile.js:473
 msgid "<0>{percentage}%</0> of users"
-msgstr ""
+msgstr "<0>{percentage}%</0> pengguna"
 
 #: frontend/src/JS/Views/Profile.js:334
 msgid "<0>#{countryRank}</0> Country"
-msgstr ""
+msgstr "<0>#{countryRank}</0> Negara"
 
 #: frontend/src/JS/Views/Profile.js:333
+#, fuzzy
 msgid "<0>#{globalRank}</0> Global"
-msgstr ""
+msgstr "<0>#{globalRank}</0> Global"
 
 #: frontend/src/JS/Views/Profile.js:268
 msgid "<0>#{stdevCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{stdevCountry}</0> Negara"
 
 #: frontend/src/JS/Views/Profile.js:267
+#, fuzzy
 msgid "<0>#{stdevGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{stdevGlobal}</0> Global"
 
 #: frontend/src/JS/Views/Profile.js:282
 msgid "<0>#{totalCountry}</0> Country"
-msgstr ""
+msgstr "<0>#{totalCountry}</0> Negara"
 
 #: frontend/src/JS/Views/Profile.js:281
+#, fuzzy
 msgid "<0>#{totalGlobal}</0> Global"
-msgstr ""
+msgstr "<0>#{totalGlobal}</0> Global"
 
 #: site/Routes/Views/Omh/RetroAchiever.php:13
 msgid ""
 "A list of every medal required for the \"Retro Achiever\" medal on the osu! "
 "Medal Hunters Discord server!"
 msgstr ""
+"Senarai bagi setiap pingat yang diperlukan untuk pingat \"Retro Achiever\" "
+"di server Discord osu! Medal Hunters!"
 
 #: frontend/src/JS/Views/Badges.js:19
 msgid "A to Z"
-msgstr ""
+msgstr "A ke Z"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
 msgid "About"
-msgstr ""
+msgstr "Tentang"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:104
 msgid "Account"
-msgstr ""
+msgstr "Akaun"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:28
 #: site/Routes/Views/Rankings/{ranking}.php:38
 msgid "Accuracy"
-msgstr ""
+msgstr "Ketepatan"
 
 #: frontend/src/JS/Views/Profile.js:479 frontend/src/JS/Views/Profile.js:633
 msgid "Achieved {obtainedDate}"
-msgstr ""
+msgstr "Diperoleh pada {obtainedDate}"
 
 #: frontend/src/JS/Medals/MedalExtra.js:142
 msgid "Achieved at {achievedAt}"
-msgstr ""
+msgstr "Diperoleh di {achievedAt}"
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:200
 #: frontend/src/JS/Profiles/Goals.js:272
 #: frontend/src/JS/Profiles/Timeline.js:396
 #: site/Routes/Views/Rankings/Index.php:32
 msgid "Add"
-msgstr ""
+msgstr "Tambah"
 
 #: site/Routes/Views/Rankings/Index.php:22
 msgid "Add A User"
-msgstr ""
+msgstr "Tambah pengguna"
 
 #: frontend/src/JS/Profiles/Timeline.js:318
 msgid "Add another"
-msgstr ""
+msgstr "Tambah lagi"
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:196
 msgid "Add beatmap"
-msgstr ""
+msgstr "Tambah peta rentak"
 
 #: site/Routes/Views/Medals/{medal}.php:179
 msgid "Add Beatmap"
-msgstr ""
+msgstr "Tambah peta rentak"
 
 #: frontend/src/JS/Profiles/Timeline.js:188
 msgid "Add on {tipDate}"
-msgstr ""
+msgstr "Tambah {tipDate}"
 
 #: site/Routes/Views/Rankings/Index.php:24
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
+"Tambah seseorang di Osekai - ia akan mengambil 1-5 hari untuk mereka muncul "
+"di pangkat!"
 
 #: frontend/src/JS/Profiles/Timeline.js:359
 msgid "Add timeline point"
-msgstr ""
+msgstr "Tambah titik garisan masa"
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:218
 msgid "Added beatmap!"
-msgstr ""
+msgstr "Peta rentak ditambah!"
 
 #: frontend/src/JS/Views/RankingsHome.js:53
 msgid "Added user to ranking"
-msgstr ""
+msgstr "Pengguna telah ditambah dalam pangkat"
 
 #: frontend/src/JS/Medals/SolutionElements.js:42
 msgid "Advice"
-msgstr ""
+msgstr "Nasihat"
 
 #: app/Home/Member.php:65
 msgid "also known as {names}"
-msgstr ""
+msgstr "juga dikenali sebagai {names}"
 
 #: site/Routes/Views/Legal/Contact.php:12
 msgid "Alternatively, you can shoot me a mail at archie@untone.uk"
 msgstr ""
+"Secara alternatifnya, anda boleh menghantar e-mel ke saya di archie@untone.uk"
 
 #: app/Home/Member.php:84
 msgctxt "former team member"
 msgid "Alumni"
-msgstr ""
+msgstr "Alumni"
 
 #: site/Routes/Views/Profiles/Index.php:22
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
 msgstr ""
+"Lihat secara mendalam profil osu! anda, dengan pingat, garis masa, matlamat, "
+"dan banyak lagi - kini di INEX!"
 
 #: site/Routes/Views/Index.php:126
 msgid ""
 "And that brings us to now, with you looking at our homepage! We hope you "
 "enjoy using our site, and here's to many new awesome things to come!"
 msgstr ""
+"Dan itu membawa kita ke saat ini, di mana anda sedang melihat halaman utama "
+"kami! Kami berharap anda menikmati menggunakan laman kami, dan semoga banyak "
+"perkara hebat baru menanti!"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:29
 msgid "Anything else we should know? (optional)"
-msgstr ""
+msgstr "Ada apa-apa lagi yang perlu kami ketahui? (pilihan)"
 
 #: site/Routes/Views/*404.php:55
 msgid "archive"
-msgstr ""
+msgstr "arkib"
 
 #: site/Routes/Views/Archive/{id}.php:79
 msgid "Archive Home"
-msgstr ""
+msgstr "Rumah Arkib"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:156
 msgid "archived by {archiverName}"
-msgstr ""
+msgstr "diarkibkan oleh {archiverName}"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:54
 #: frontend/src/JS/Archive/ui/ArchiveSidebar.js:26
 msgid "archived by <0/>"
-msgstr ""
+msgstr "diarkibkan oleh <0/>"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:57
 msgid "archiver unknown"
-msgstr ""
+msgstr "pengarkib tidak diketahui"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:70
 msgid "archivers"
-msgstr ""
+msgstr "pengarkib-pengarkib"
 
 #: site/Routes/Views/Archive/{id}.php:42
 msgid "archiving osu! versions from 2007 to now"
-msgstr ""
+msgstr "mengarkib versi osu! dari 2007 sehingga kini"
 
 #: site/Routes/Views/Index.php:207
 msgid ""
 "Are you a translator? Link your Weblate account in the settings popup (see "
 "navbar)! If you have over 100 strings translated you'll show up here."
 msgstr ""
+"Adakah anda penterjemah? Hubungkan akaun Weblate anda dalam pop timbul "
+"tetapan (lihat bar navigasi)! Jika anda telah menterjemahkan lebih daripada "
+"100 rentetan, anda akan muncul di sini."
 
 #: frontend/src/JS/UI/DeleteModal.js:7
 msgid "Are you sure you want to delete this post?"
-msgstr ""
+msgstr "Adakah anda pasti ingin memadam kiriman ini?"
 
 #. Goes in front of the number in relative times, so "in 2 hours" becomes "in around 2 hours" and "3 days ago" becomes "around 3 days ago". Only translate the word for around/about.
 #: vendor/tirian/framework/frontend/src/translations/time.js:30
 msgid "around {number}"
-msgstr ""
+msgstr "sekitar {number}"
 
 #: site/Routes/Views/*404.php:59
 msgid "art by {artist}"
-msgstr ""
+msgstr "seni oleh {artist}"
 
 #: frontend/src/JS/Views/Profile.js:351
 msgid "At the top."
