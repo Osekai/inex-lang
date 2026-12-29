@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-24 23:36+0000\n"
+"PO-Revision-Date: 2026-12-29 15:36+0000\n"
 "Last-Translator: Mikicrep <mikicrepoffical@gmail.com>\n"
 "Language-Team: Serbian <http://weblate.untone.uk/projects/osekai-inex/web/sr/"
 ">\n"
@@ -1699,52 +1699,52 @@ msgstr "Сиров линк"
 
 #: frontend/src/JS/Profiles/Goals.js:104
 msgid "Reach <0>{value}%</0> of all Medals"
-msgstr ""
+msgstr "Скупи <0>{value}%</0> од свих Медаља"
 
 #: frontend/src/JS/Profiles/Goals.js:114
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "Скупи <0>{value}</0> {typeName}"
 
 #: frontend/src/JS/Profiles/Goals.js:103
 msgid "Reach <0>#{value}</0> Country Rank"
-msgstr ""
+msgstr "Достигни <0>#{value}</0> Место у држави"
 
 #: frontend/src/JS/Profiles/Goals.js:102
 msgid "Reach <0>#{value}</0> Global Rank"
-msgstr ""
+msgstr "Достигни <0>#{value}</0> Место у свету"
 
 #: frontend/src/JS/Profiles/Goals.js:105
 msgid "Reach Level <0>{value}</0>"
-msgstr ""
+msgstr "Достигни <0>#{value}</0> Ниво"
 
 #: site/Routes/Views/Archive/{id}.php:145
 msgid "Recently Added"
-msgstr ""
+msgstr "Скоро Додано"
 
 #: site/Routes/Views/Profiles/Index.php:66
 msgid "Recently Viewed"
-msgstr ""
+msgstr "Скоро Погледано"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:240
 msgid "release date"
-msgstr ""
+msgstr "датум изласка"
 
 #: site/Routes/Views/Medals/{medal}.php:206
 msgid "Release Date"
-msgstr ""
+msgstr "Датум Изласка"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:237
 msgid "released"
-msgstr ""
+msgstr "изашло"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:153
 #: frontend/src/JS/Archive/ArchiveUI.js:43
 msgid "released {releaseDate}"
-msgstr ""
+msgstr "изашло {releaseDate}"
 
 #: site/Routes/Partials/Footer.php:43
 msgid "Rendered in {time} / Application Revision {revision}"
-msgstr ""
+msgstr "Генерисано {time} / Ревизија Апликације {revision}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:29
 #: site/Routes/Views/Rankings/{ranking}.php:43
@@ -1770,23 +1770,23 @@ msgstr "Пријава"
 
 #: frontend/src/JS/Elements/CommentsSection.js:331
 msgid "Report {reportedUsername}'s comment"
-msgstr ""
+msgstr "Пријави {reportedUsername} коментар"
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:171
 msgid "Report {songTitle}"
-msgstr ""
+msgstr "Пријави {songTitle}"
 
 #: site/Routes/Partials/Navbar.php:107
 msgid "report a bug"
-msgstr ""
+msgstr "пријави софтверску грешку"
 
 #: frontend/src/JS/UI/BugReporter.js:25 site/Routes/Partials/Navbar.php:88
 msgid "Report a bug"
-msgstr ""
+msgstr "Пријави софтверску грешку"
 
 #: frontend/src/JS/UI/BugReporter.js:27
 msgid "Report a bug with {readableType}"
-msgstr ""
+msgstr "Пријави софтверску грешку са {readableType}"
 
 #: site/Routes/Partials/Footer.php:34
 msgid "Report Bugs"
@@ -1794,11 +1794,11 @@ msgstr "Пријави Багове"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:142
 msgid "Requires Server"
-msgstr ""
+msgstr "Захтева Сервер"
 
 #: frontend/src/JS/Profiles/Bio.js:68
 msgid "Resize editor"
-msgstr ""
+msgstr "Промени величину уређивача"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:75
 #: frontend/src/JS/Profiles/Bio.js:81 frontend/src/JS/Profiles/Timeline.js:396
@@ -1811,32 +1811,32 @@ msgstr "Сачувај твој банер!"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:335
 msgid "Saving changes!"
-msgstr ""
+msgstr "Чување промена!"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:254
 msgid "Screenshot {screenshotNumber}"
-msgstr ""
+msgstr "Screenshot {screenshotNumber}"
 
 #: site/Routes/Views/Index.php:51
 msgid "scroll!"
-msgstr ""
+msgstr "скролуј!"
 
 #: site/Routes/Views/Archive/{id}.php:76
 #: site/Routes/Views/Medals/{medal}.php:39
 msgid "search"
-msgstr ""
+msgstr "претражи"
 
 #: site/Routes/Views/Rankings/{ranking}.php:92
 msgid "Search"
-msgstr ""
+msgstr "Претражи"
 
 #: site/Routes/Views/Badges/{badge}.php:53
 msgid "Search Badges"
-msgstr ""
+msgstr "Претражи Беџеве"
 
 #: site/Routes/Views/Profiles/Index.php:53
 msgid "Search for a user..."
-msgstr ""
+msgstr "Претражи корисника...."
 
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:52
 msgid "Search your medals..."
@@ -1848,17 +1848,18 @@ msgstr "Пошаљи"
 
 #: frontend/src/JS/UI/BugReporter.js:42
 msgid "Sending bug report"
-msgstr ""
+msgstr "Слање пријаве за софтверску грешку"
 
 #: frontend/src/JS/UI/BugReporter.js:62
 msgid "Sending feedback"
-msgstr ""
+msgstr "Слање повратне информације"
 
 #: frontend/src/JS/UI/BugReporter.js:34
 msgid ""
 "Sending this report will include information about your browser, OS, and "
 "device."
 msgstr ""
+"Слање ове пријаве ће послати и информације о претраживачу, OS-у и уређају."
 
 #: site/Routes/Partials/Navbar.php:79
 msgid "settings"
@@ -1878,7 +1879,7 @@ msgstr "Прикажи експериментално"
 
 #: frontend/src/JS/Views/Profile.js:610
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Покажи оно на шта си најпоноснији"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
 #, fuzzy
