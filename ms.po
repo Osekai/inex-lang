@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-29 08:36+0000\n"
+"PO-Revision-Date: 2026-12-29 10:36+0000\n"
 "Last-Translator: NyuPenyu <nyupenyu01@gmail.com>\n"
 "Language-Team: Malay <http://weblate.untone.uk/projects/osekai-inex/web/ms/>"
 "\n"
@@ -2027,107 +2027,114 @@ msgstr "ketepatan sisihan piawai"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:265
 msgid "standard deviated level"
-msgstr "level sisihan piawai"
+msgstr "sisihan level piawai"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/JS/Rankings/RankingTypes.js:213
 #: frontend/src/JS/Rankings/RankingTypes.js:223
 msgid "standard deviated pp"
-msgstr ""
+msgstr "sisihan pp piawai"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:41
 msgid "Standard Deviation"
-msgstr ""
+msgstr "Sisihan Standard"
 
 #: frontend/src/JS/Profiles/Goals.js:221
 msgid "Started <0>{time}</0>"
-msgstr ""
+msgstr "Dimulakan <0>{time}</0>"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:35
 #: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:81
 msgid "Submit"
-msgstr ""
+msgstr "Hantar"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:19
 #: site/Routes/Views/Archive/{id}.php:132
 msgid "Submit a version"
-msgstr ""
+msgstr "Hantar versi"
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:163
 msgid "Submitted by <0/>"
-msgstr ""
+msgstr "Dihantar oleh <0/>"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:41
 msgid "Submitting"
-msgstr ""
+msgstr "Menghantar"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:405
 msgid "subscribers"
-msgstr ""
+msgstr "pelanggan"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:31
 #: site/Routes/Views/Rankings/{ranking}.php:53
 msgid "Subscribers"
-msgstr ""
+msgstr "Pelanggan"
 
 #: frontend/src/JS/UI/BugReporter.js:57
 msgid "Suggestion / Feedback"
-msgstr ""
+msgstr "Cadangan / Maklum balas"
 
 #: site/Routes/Partials/Navbar.php:83
 msgid "suggestions / bugs"
-msgstr ""
+msgstr "cadangan / bug"
 
 #: frontend/src/JS/Profiles/Goals.js:259
 msgid "Target"
-msgstr ""
+msgstr "Matlamat"
 
 #: frontend/src/JS/Views/Rankings.js:269
 msgid "Text"
-msgstr ""
+msgstr "Teks"
 
 #: frontend/src/JS/UI/BugReporter.js:15
 msgid "Thank you for your feedback!"
-msgstr ""
+msgstr "Terima kasih atas maklum balas anda!"
 
 #: frontend/src/JS/UI/ReportOverlay.js:33
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Terima kasih atas laporan itu! Kami akan menyiasatnya tidak lama lagi!"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:47
 msgid "Thanks! We'll take a look soon."
-msgstr ""
+msgstr "Terima kasih! Kami akan menyiasatnya tidak lama lagi."
 
 #: site/Routes/Views/Index.php:133
 msgid ""
 "That's fine as well! If you run into any bugs, you can use the bug reporter "
 "in the navbar to let us know, or report them on our Github <0>here</0>!"
 msgstr ""
+"Itupun baik juga! Jika anda menemui sebarang bug, anda boleh menggunakan "
+"pelapor bug di bar navigasi untuk memberitahu kami, atau melaporkannya di "
+"Github kami <0>di sini</0>!"
 
 #: site/Routes/Views/Rankings/Index.php:10
 msgid ""
 "the best place to find alternative osu! rankings for medals, ranked maps, "
 "and more!"
 msgstr ""
+"tempat terbaik untuk mencari penarafan osu! alternatif untuk pingat, peta "
+"ranked, dan banyak lagi!"
 
 #: frontend/src/JS/UI/BugReporter.js:38
 msgid "The following information is sent:"
-msgstr ""
+msgstr "Maklumat berikut telah dihantar:"
 
 #: site/Routes/Views/Legal/Licences.php:10
 msgid "The open source software Osekai is built with"
-msgstr ""
+msgstr "Perisian sumber terbuka Osekai dibina dengan"
 
 #: site/Routes/Views/Legal/Contact.php:11
 msgid ""
 "The quickest way is to join the <0>Osekai Discord server</0> or contact me "
 "(Tanza) directly on Discord at @tanza3d!"
 msgstr ""
+"Cara terpantas adalah untuk menyertai <0>Discord server Osekai</0> atau "
+"menghubungi saya (Tanza) terus di Discord di @tanza3d!"
 
 #: frontend/src/JS/Profiles/Banners/BannerEditor.js:50
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: frontend/src/JS/UI/BugReporter.js:45
 msgid "There was an error sending your bug report. Please try again later."
