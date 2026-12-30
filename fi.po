@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-22 20:36+0000\n"
+"PO-Revision-Date: 2026-12-30 19:36+0000\n"
 "Last-Translator: Alfie <cosmoere@gmail.com>\n"
 "Language-Team: Finnish <http://weblate.untone.uk/projects/osekai-inex/web/fi/"
 ">\n"
@@ -1705,12 +1705,12 @@ msgstr ""
 
 #: frontend/src/JS/Rankings/RankingTypes.js:87
 msgid "Rank"
-msgstr ""
+msgstr "Sijoitus"
 
 #. Ranked and Loved are osu! beatmap statuses, keep them in English
 #: frontend/src/JS/Rankings/RankingTypes.js:381
 msgid "ranked maps"
-msgstr ""
+msgstr "ranked-kartat"
 
 #: site/DataControllers/Profiles/Goals.php:119
 msgid "Ranked Score"
@@ -1718,15 +1718,15 @@ msgstr ""
 
 #: site/Routes/Views/*404.php:53
 msgid "rankings"
-msgstr ""
+msgstr "sijoitukset"
 
 #: site/Routes/Views/Rankings/{ranking}.php:75
 msgid "Rankings"
-msgstr ""
+msgstr "Sijoitukset"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:12
 msgid "Rarest first"
-msgstr "Harvinaisin ensin"
+msgstr "Harvinaisimmat ensin"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:54
 #: frontend/src/JS/Rankings/RankingTypes.js:121
@@ -1752,7 +1752,7 @@ msgstr "Ansaitse <0>{value}%</0> kaikista mitaleista"
 
 #: frontend/src/JS/Profiles/Goals.js:114
 msgid "Reach <0>{value}</0> {typeName}"
-msgstr ""
+msgstr "Ansaitse <0>{value}</0>{typeName}"
 
 #: frontend/src/JS/Profiles/Goals.js:103
 msgid "Reach <0>#{value}</0> Country Rank"
@@ -1885,11 +1885,11 @@ msgstr "Etsi merkkejä"
 
 #: site/Routes/Views/Profiles/Index.php:53
 msgid "Search for a user..."
-msgstr ""
+msgstr "Etsi käyttäjää..."
 
 #: frontend/src/JS/Profiles/FavouriteMedalPicker.js:52
 msgid "Search your medals..."
-msgstr ""
+msgstr "Etsi mitalejasi..."
 
 #: frontend/src/JS/UI/ReportOverlay.js:14
 msgid "Send"
@@ -1897,11 +1897,11 @@ msgstr "Lähetä"
 
 #: frontend/src/JS/UI/BugReporter.js:42
 msgid "Sending bug report"
-msgstr ""
+msgstr "Lähetetään bugin ilmianto"
 
 #: frontend/src/JS/UI/BugReporter.js:62
 msgid "Sending feedback"
-msgstr ""
+msgstr "Lähetetään palaute"
 
 #: frontend/src/JS/UI/BugReporter.js:34
 msgid ""
@@ -1922,14 +1922,12 @@ msgid "Show All"
 msgstr "Näytä kaikki"
 
 #: frontend/src/JS/UI/Settings.js:89
-#, fuzzy
-#| msgid "Experimental"
 msgid "Show experimental"
-msgstr "Kokeellinen"
+msgstr "Näytä kokeelliset"
 
 #: frontend/src/JS/Views/Profile.js:610
 msgid "Show off the one you're proudest of"
-msgstr ""
+msgstr "Esittele sitä, josta olet ylpein"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
 msgid "Show Packs"
@@ -1963,7 +1961,7 @@ msgstr "Lähdekoodi"
 
 #: frontend/src/JS/Medals/SolutionElements.js:68
 msgid "Stable Differences"
-msgstr ""
+msgstr "Stable-erot"
 
 #: site/Routes/Views/Index.php:147
 msgid "Staff"
@@ -2008,7 +2006,7 @@ msgstr "Lähettäjä: <0/>"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:41
 msgid "Submitting"
-msgstr ""
+msgstr "Lähetetään"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:405
 msgid "subscribers"
@@ -2041,7 +2039,7 @@ msgstr "Kiitos palautteestasi!"
 
 #: frontend/src/JS/UI/ReportOverlay.js:33
 msgid "Thanks for the report! We'll look into it soon!"
-msgstr ""
+msgstr "Kiitos ilmiannostasi! Tutkimme asiaa pian!"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:47
 msgid "Thanks! We'll take a look soon."
