@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-30 02:36+0000\n"
+"PO-Revision-Date: 2026-12-30 04:36+0000\n"
 "Last-Translator: NyuPenyu <nyupenyu01@gmail.com>\n"
 "Language-Team: Malay <http://weblate.untone.uk/projects/osekai-inex/web/ms/>"
 "\n"
@@ -14,7 +14,7 @@ msgstr ""
 
 #: site/Routes/Views/Badges/{badge}.php:30
 msgid ", +{count} more"
-msgstr "+{count} lagi"
+msgstr ", +{count} lagi"
 
 #: frontend/src/JS/Profiles/MedalHistory.js:61
 msgid "(on release day!)"
@@ -119,7 +119,6 @@ msgid "{medalName} · achieved {obtainedDate}"
 msgstr "{medalName} · diperoleh pada {obtainedDate}"
 
 #: frontend/src/JS/Views/Medals.js:193
-#, fuzzy
 msgid "{medalName} video"
 msgstr "{medalName} video"
 
@@ -242,7 +241,6 @@ msgid "{value} accuracy"
 msgstr "{value} ketepatan"
 
 #: frontend/src/JS/Rankings/RankingColumns.js:9
-#, fuzzy
 msgid "{value} level"
 msgstr "{value} level"
 
@@ -257,7 +255,6 @@ msgstr ""
 "daripada {oldestYear} sehingga sekarang}}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:62
-#, fuzzy
 msgid "#<0/> Global"
 msgstr "#<0/> Global"
 
@@ -300,7 +297,6 @@ msgid "<0>#{countryRank}</0> Country"
 msgstr "<0>#{countryRank}</0> Negara"
 
 #: frontend/src/JS/Views/Profile.js:333
-#, fuzzy
 msgid "<0>#{globalRank}</0> Global"
 msgstr "<0>#{globalRank}</0> Global"
 
@@ -309,7 +305,6 @@ msgid "<0>#{stdevCountry}</0> Country"
 msgstr "<0>#{stdevCountry}</0> Negara"
 
 #: frontend/src/JS/Views/Profile.js:267
-#, fuzzy
 msgid "<0>#{stdevGlobal}</0> Global"
 msgstr "<0>#{stdevGlobal}</0> Global"
 
@@ -318,7 +313,6 @@ msgid "<0>#{totalCountry}</0> Country"
 msgstr "<0>#{totalCountry}</0> Negara"
 
 #: frontend/src/JS/Views/Profile.js:281
-#, fuzzy
 msgid "<0>#{totalGlobal}</0> Global"
 msgstr "<0>#{totalGlobal}</0> Global"
 
@@ -799,91 +793,99 @@ msgid ""
 "Don't worry, we've got your back. Explore some of our popular sections below "
 "and find your way back on track."
 msgstr ""
+"Jangan risau, kami ada di sisi anda. Terokai beberapa bahagian popular kami "
+"di bawah dan temui jalan kembali ke landasan yang betul."
 
 #: site/Routes/Views/Index.php:215
 msgid "Donators"
-msgstr ""
+msgstr "Penderma"
 
 #: frontend/src/JS/Profiles/Goals.js:188
 msgid "Done"
-msgstr ""
+msgstr "Siap"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:78
 #: frontend/src/JS/Archive/ArchiveUI.js:96
 msgid "Download"
-msgstr ""
+msgstr "Muat Turun"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:73
 msgid "Download from Osekai servers"
-msgstr ""
+msgstr "Muat turun dari server Osekai"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:26
 msgid "Download link"
-msgstr ""
+msgstr "Pautan muat turun"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:69
 msgid "downloads"
-msgstr ""
+msgstr "muat turun"
 
 #: frontend/src/JS/Profiles/Timeline.js:294
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:148
 msgid "Edit"
-msgstr ""
+msgstr "Sunting"
 
 #: frontend/src/JS/Profiles/Timeline.js:361
 msgid "Edit timeline point"
-msgstr ""
+msgstr "Sunting titik garis masa"
 
 #: frontend/src/JS/UI/BugReporter.js:44
 msgid "Error sending bug report"
-msgstr ""
+msgstr "Ralat menghantar laporan bug"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:143
 msgid "Every medal obtained!"
-msgstr ""
+msgstr "Semua pingat diperoleh!"
 
 #: site/Routes/Views/Index.php:115
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
 msgstr ""
+"Terokai dan muat turun arkib dedikasi untuk versi-versi osu! lampau, dari "
+"2007 sehingga kini!"
 
 #: site/Routes/Views/Index.php:85
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
 msgstr ""
+"Terokai kedudukan pemain interaktif merentas pingat, pemetaan, pp semua mod, "
+"dan banyak lagi"
 
 #: site/Routes/Views/Index.php:75
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
 msgstr ""
+"Terokai penyelesaian, tinggalkan komen, dan cadangkan peta rentak untuk "
+"setiap pingat di osu!, semuanya di satu tempat!"
 
 #: frontend/src/JS/Medals/SolutionElements.js:47
 #: site/Routes/Views/Medals/{medal}.php:200
 msgid "Extra Info"
-msgstr ""
+msgstr "Maklumat lebih"
 
 #: frontend/src/JS/Views/Profile.js:623
 msgid "Favourite Medal"
-msgstr ""
+msgstr "Pingat Kegemaran"
 
 #: site/Routes/Partials/Navbar.php:89
 msgid "Feature request / Other feedback"
-msgstr ""
+msgstr "Permintaan ciri / Maklum balas lain"
 
 #: frontend/src/JS/UI/BugReporter.js:63
 msgid "Feedback sent!"
-msgstr ""
+msgstr "Maklum balas dihantar!"
 
 #: frontend/src/JS/Views/Badges.js:25
 msgid "Fewest players first"
-msgstr ""
+msgstr "Pemain paling sikit dahulu"
 
 #: site/Routes/Views/Medals/{medal}.php:45
 msgid "Filter"
-msgstr ""
+msgstr "Penapis"
 
 #: site/Routes/Views/Index.php:125
 msgid ""
@@ -965,7 +967,6 @@ msgid "Give feedback about {readableType}"
 msgstr "Berikan maklum balas berkenaan {readableType}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:187
-#, fuzzy
 msgid "Global <0/>"
 msgstr "Global <0/>"
 
@@ -2147,441 +2148,479 @@ msgstr "Tema"
 #: frontend/src/JS/UI/BugReporter.js:45
 msgid "There was an error sending your bug report. Please try again later."
 msgstr ""
+"Terdapat ralat apabila menghantar laporan bug anda. Sila cuba lagi kemudian."
 
 #: frontend/src/JS/Medals/MedalBeatmaps.js:89
 msgid "This beatmap was submitted {submittedAgo}. It may not work anymore!"
 msgstr ""
+"Peta rentak ini dihantar {submittedAgo}. Ia mungkin tidak berfungsi lagi!"
 
 #: frontend/src/JS/UI/DeleteModal.js:7
 msgid "This cannot be undone!"
-msgstr ""
+msgstr "Ini tidak boleh dibatalkan!"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:142
 msgid "This client cannot be opened without connecting to a private server."
-msgstr ""
+msgstr "Klien ini tidak boleh dibuka tanpa disambung ke server peribadi."
 
 #: frontend/src/JS/Archive/ArchiveUI.js:139
 msgid ""
 "This client originally auto-updated. We've applied a _staging file to "
 "prevent this."
 msgstr ""
+"Klien ini pada asalnya mengemas kini secara automatik. Kami telah menerapkan "
+"fail _staging untuk menghalangnya."
 
 #: frontend/src/JS/UI/BugReporter.js:37
 msgid ""
 "This information is sent to help us debug and fix bugs. It does not include "
 "any personal information."
 msgstr ""
+"Maklumat ini dihantar untuk membantu kami debug dan baiki bug. Ia tidak "
+"mengandungi apa-apa maklumat peribadi."
 
 #: frontend/src/JS/Medals/MedalsSuggestions.js:71
 msgid "This is hard..."
-msgstr ""
+msgstr "Ni susah..."
 
 #: frontend/src/JS/Views/Profile.js:70
 msgid "This player isn't ranked here"
-msgstr ""
+msgstr "Pemain tidak dipangkat disini"
 
 #: frontend/src/JS/Profiles/Goals.js:149
 msgid "This user doesn't have any goals yet."
-msgstr ""
+msgstr "Pengguna ini tidak mempunyai apa-apa matlamat lagi."
 
 #: frontend/src/JS/Profiles/Timeline.js:265
 msgid "This user hasn't added anything to their timeline yet."
-msgstr ""
+msgstr "Pengguna ini tidak menambah apa-apa lagi ke garis masa mereka lagi."
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:156
 msgid "Timeline"
-msgstr ""
+msgstr "Garis masa"
 
 #: frontend/src/JS/Profiles/Timeline.js:47
 msgid "Today"
-msgstr ""
+msgstr "Hari ini"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:42
 #: frontend/src/JS/Views/Profile.js:259
 msgid "Total"
-msgstr ""
+msgstr "Jumlah"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:306
 msgid "total accuracy"
-msgstr ""
+msgstr "jumlah ketepatan"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:265
 msgid "total level"
-msgstr ""
+msgstr "jumlah level"
 
 #. pp is an osu! term, keep it in English
 #. pp is an osu! term, keep it in English
 #: frontend/src/JS/Rankings/RankingTypes.js:213
 #: frontend/src/JS/Rankings/RankingTypes.js:223
 msgid "total pp"
-msgstr ""
+msgstr "jumlah pp"
 
 #: site/Routes/Views/Index.php:162
 msgid "Translators"
-msgstr ""
+msgstr "Penterjemah"
 
 #: site/Routes/Views/*404.php:20
 msgid "Uh oh, looks like we hit a dead end!"
-msgstr ""
+msgstr "Alamak, nampak seperti kita di hujung jalan!"
 
 #: site/Routes/Views/*404.php:11
 msgid "uh oh, you seem to be lost!"
-msgstr ""
+msgstr "waduh, kamu macam sesat!"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:239
 #: frontend/src/JS/Profiles/Timeline.js:88 frontend/src/JS/Views/Medals.js:146
 #: frontend/src/JS/Views/Medals.js:158 frontend/src/JS/Views/Profile.js:236
 msgid "Unknown"
-msgstr ""
+msgstr "Tidak diketahui"
 
 #: frontend/src/JS/Views/Profile.js:206
 msgid "Unknown country"
-msgstr ""
+msgstr "Negara tidak diketahui"
 
 #: frontend/src/JS/Elements/CommentsSection.js:293
 msgid "Unknown User"
-msgstr ""
+msgstr "Pengguna tidak diketahui"
 
 #: frontend/src/JS/UI/Settings.js:14
 msgid "Unlink"
-msgstr ""
+msgstr "Nyahpautan"
 
 #: frontend/src/JS/Views/Profile.js:219
 msgid "Unranked"
-msgstr ""
+msgstr "Nyahranked"
 
 #: frontend/src/JS/Elements/CommentsSection.js:28
 msgid "Upvotes"
-msgstr ""
+msgstr "Undi naik"
 
 #: frontend/src/JS/Views/Rankings.js:268
 msgid "User"
-msgstr ""
+msgstr "Pengguna"
 
 #: frontend/src/JS/Views/ProfilesHome.js:101
 msgid "User {userId}"
-msgstr ""
+msgstr "Pengguna {userId}"
 
 #: site/DataControllers/Rankings.php:324
 msgid "User already exists"
-msgstr ""
+msgstr "Pengguna sudah wujud"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:53
 msgid "User ID"
-msgstr ""
+msgstr "ID Pengguna"
 
 #: site/DataControllers/Rankings.php:319
 msgid "User not found"
-msgstr ""
+msgstr "Pengguna tidak dijumpai"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:52
 msgid "Username"
-msgstr ""
+msgstr "Nama pengguna"
 
 #: site/Routes/Views/Rankings/Index.php:29
 msgid "Username or ID"
-msgstr ""
+msgstr "Nama pengguna atau ID"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:187
 msgid "users"
-msgstr ""
+msgstr "pengguna"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:24
 #: site/Routes/Views/Badges/{badge}.php:93
 #: site/Routes/Views/Rankings/{ranking}.php:18
 msgid "Users"
-msgstr ""
+msgstr "Pengguna"
 
 #: site/Routes/Views/Rankings/{ranking}.php:39
 msgid "users ranked by accuracy - total and standard deviated!"
-msgstr ""
+msgstr "pengguna disusun mengikut ketepatan - jumlah dan sisihan standard!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:59
 msgid "users ranked by badges"
-msgstr ""
+msgstr "pengguna disusun mengikut lencana"
 
 #: site/Routes/Views/Rankings/{ranking}.php:19
 msgid "users ranked by how many medals they have!"
-msgstr ""
+msgstr "pengguna disusun mengikut jumlah pingat yang mereka ada!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:34
 msgid "users ranked by level - total and standard deviated!"
-msgstr ""
+msgstr "pengguna disusun mengikut level - jumlah dan sisihan standard!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:49
 msgid "users ranked by mapsets"
-msgstr ""
+msgstr "pengguna disusun mengikut set peta"
 
 #: site/Routes/Views/Rankings/{ranking}.php:64
 msgid "users ranked by playtime - total and standard deviated!"
-msgstr ""
+msgstr "pengguna disusun mengikut masa permainan - jumlah dan sisihan standard!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:29
 msgid "users ranked by pp - total and standard deviated!"
-msgstr ""
+msgstr "pengguna disusun mengikut pp - jumlah dan sisihan standard!"
 
 #: site/Routes/Views/Rankings/{ranking}.php:44
 msgid "users ranked by replays watched"
-msgstr ""
+msgstr "pengguna disusun mengikut tontonan ulangan"
 
 #: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "users ranked by subscribers"
-msgstr ""
+msgstr "pengguna disusun mengikut pelanggan"
 
 #: frontend/src/JS/Profiles/Banners.js:87
 msgid "using theme {themeName}"
-msgstr ""
+msgstr "menggunakan tema {themeName}"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:23
 msgid "Version (e.g. b20140127)"
-msgstr ""
+msgstr "Versi (e.g. b20140127)"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:68
 msgid "versions archived"
-msgstr ""
+msgstr "versi diarkib"
 
 #: site/Routes/Views/Archive/{id}.php:235
 #: site/Routes/Views/Medals/{medal}.php:190
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: site/Routes/Views/Badges/{badge}.php:22
 msgid "view (almost) all of osu!'s badges"
-msgstr ""
+msgstr "lihat (hampir) semua lencana di osu!"
 
 #: site/Routes/Views/Archive/{id}.php:218 site/Routes/Views/Index.php:195
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:96
 msgid "View on osu!"
-msgstr ""
+msgstr "lihat di osu!"
 
 #: site/Routes/Views/Index.php:196
 msgid "View on Weblate"
-msgstr ""
+msgstr "Lihat di Weblate"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:164
 msgid "View this version!"
-msgstr ""
+msgstr "Lihat versi ini!"
 
 #: site/Routes/Views/Index.php:208
 msgid ""
 "Want to help translate Osekai? Join our <0>Discord</0> and ask in the "
 "#translator-signup channel!"
 msgstr ""
+"Mahu bantu terjemah Osekai? Sertai <0>Discord</0> kami dan tanya di saluran "
+"#translator-signup!"
 
 #: frontend/src/JS/UI/BugReporter.js:39
 msgid "We also record which user reported the bug."
-msgstr ""
+msgstr "Kami juga rekod pengguna mana yang melaporkan bug tersebut."
 
 #: frontend/src/JS/Medals/MedalExtra.js:67
 msgid "We don't know anyone who's achieved this medal yet, check back later!"
 msgstr ""
+"Kami tidak tahu sesiapa yang memperoleh pingat ini lagi, lihat semula "
+"kemudian!"
 
 #: frontend/src/JS/UI/BugReporter.js:41
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this issue!"
 msgstr ""
+"Kami mungkin cuba menghubungi anda melalui Discord, e-mel, atau kaedah lain "
+"jika kita memerlukan maklumat lanjut atau mempunyai kemas kini mengenai isu "
+"ini!"
 
 #: frontend/src/JS/UI/BugReporter.js:61
 msgid ""
 "We might try get in contact through Discord, e-mail, or other methods if we "
 "need more information or have updates for this!"
 msgstr ""
+"Kami mungkin cuba menghubungi anda melalui Discord, e-mel, atau kaedah lain "
+"jika kita memerlukan maklumat lanjut atau mempunyai kemas kini untuk perkara "
+"ini!"
 
 #: frontend/src/JS/Views/Profile.js:73
 msgid ""
 "We only track around 80k players, so ranks past #{rankCutoff} aren't accurate"
 msgstr ""
+"Kami hanya menjejaki kira-kira 80 ribu pemain, jadi pangkat melebihi "
+"#{rankCutoff} tidak tepat"
 
 #: frontend/src/JS/UI/Process.js:30
 msgid ""
 "We slowly refresh everyone's osu! data, prioritizing top players first. This "
 "shows when yours is next. Changes can take a few hours to appear."
 msgstr ""
+"Kami secara beransur-ansur menyegerakkan semula data osu! semua orang, "
+"memberi keutamaan kepada pemain teratas terlebih dahulu. Ini menunjukkan "
+"bila giliran anda seterusnya. Perubahan mungkin mengambil masa beberapa jam "
+"untuk muncul."
 
 #: frontend/src/JS/Medals/MedalsSuggestions.js:18
 msgid ""
 "We'll check what medals you have, and find which ones would be best to go "
 "for next"
 msgstr ""
+"Kami akan memeriksa pingat yang anda miliki dan mencari yang terbaik untuk "
+"dituju seterusnya"
 
 #: frontend/src/JS/Views/Profile.js:69
 msgid ""
 "We're still grabbing this player's data from osu!, check back in a few "
 "minutes"
 msgstr ""
+"Kami masih mengambil data pemain ini daripada osu!, sila semak semula dalam "
+"beberapa minit"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:53
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
 msgstr ""
+"Kami masih menyediakan profil anda, jadi beberapa ciri mungkin tidak "
+"tersedia. Sila cuba semula dalam beberapa minit!"
 
 #: site/Routes/Views/Index.php:62
 msgid ""
 "We've been making Osekai since 2020, and continue to add new features and "
 "work closely with the community every year!"
 msgstr ""
+"Kami telah membuat Osekai sejak 2020, dan terus menambah ciri-ciri baharu "
+"serta bekerjasama rapat dengan komuniti setiap tahun!"
 
 #: frontend/src/JS/UI/Settings.js:10
 msgid "Weblate account"
-msgstr ""
+msgstr "Akaun Weblate"
 
 #: site/Routes/Views/Medals/{medal}.php:75
 msgid "Welcome back to Osekai Medals, {name}!"
-msgstr ""
+msgstr "Selamat kembali ke Osekai Medals, {name}!"
 
 #: site/Routes/Views/Medals/{medal}.php:77
 msgid "Welcome back to Osekai Medals!"
-msgstr ""
+msgstr "Selamat kembali ke Osekai Medals!"
 
 #: site/Routes/Views/Profiles/Index.php:20
 #: site/Routes/Views/Rankings/Index.php:16
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
-msgstr ""
+msgstr "Selamat datang ke"
 
 #: site/Routes/Views/Archive/{id}.php:118
 msgid "Welcome to <0/>"
-msgstr ""
+msgstr "Selamat datang ke <0/>"
 
 #: frontend/src/JS/Profiles/Goals.js:8
 msgid "Welcome to Goals"
-msgstr ""
+msgstr "Selamat Datang ke Matlamat"
 
 #: site/Routes/Views/Index.php:60
 msgid "Welcome to Osekai!"
-msgstr ""
+msgstr "Selamat Datang ke Osekai!"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:164
 msgid "What are goals?"
-msgstr ""
+msgstr "Apakah itu matlamat?"
 
 #: frontend/src/JS/UI/BugReporter.js:32
 msgid "What do you expect to happen? (Optional)"
-msgstr ""
+msgstr "Apa yang anda fikir akan berlaku? (Pilihan)"
 
 #: frontend/src/JS/Profiles/Timeline.js:376
 msgid "What happened?"
-msgstr ""
+msgstr "Apa yang berlaku?"
 
 #: frontend/src/JS/UI/BugReporter.js:31
 msgid "What steps can you take to reproduce the bug? (Optional)"
 msgstr ""
+"Apakah langkah-langkah yang boleh anda ambil untuk menghasilkan semula bug "
+"itu? (Pilihan)"
 
 #: frontend/src/JS/UI/BugReporter.js:29
 msgid "What's the problem?"
-msgstr ""
+msgstr "Apakah masalahnya?"
 
 #: frontend/src/JS/UI/BugReporter.js:58
 msgid "What's your idea?"
-msgstr ""
+msgstr "Apakah idea anda?"
 
 #: frontend/src/JS/UI/Settings.js:142
 msgid "Where to go when visiting a player link"
-msgstr ""
+msgstr "Dimana untuk pergi apabila melawat pautan seorang pemain"
 
 #: site/Routes/Views/*404.php:10
 msgid "where've we gotten ourselves to?"
-msgstr ""
+msgstr "kita kat mana?"
 
 #: site/Routes/Views/*404.php:19
 msgid "where've you ended up?"
-msgstr ""
+msgstr "kau kat mana?"
 
 #: site/Routes/Views/*404.php:13
 msgid "where've you gotten yourself to?"
-msgstr ""
+msgstr "kau kat mana eh?"
 
 #: frontend/src/JS/UI/Process.js:58
 msgid "Worst case you'll be processed <0/>"
-msgstr ""
+msgstr "Kes paling teruk anda akan diproses <0/>"
 
 #: frontend/src/JS/Profiles/Timeline.js:409
 msgid "Write something first!"
-msgstr ""
+msgstr "Tulis sesuatu dahulu!"
 
 #: site/Routes/Views/Rankings/Index.php:26
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
 msgstr ""
+"Anda boleh guna ini untuk menambahkan lencana ke Badges, atau menambahbaik "
+"ketepatan data kami!"
 
 #: frontend/src/JS/Profiles/Timeline.js:263
 msgid ""
 "You don't have any items on your timeline yet, click anywhere along it to "
 "add one!"
 msgstr ""
+"Anda tidak mempunyai apa-apa perkara di garis masa anda, tekan dimana-mana "
+"di atasnya untuk menambah satu perkara!"
 
 #: frontend/src/JS/Rankings/RankingColumns.js:126
 msgid "You don't have this medal yet."
-msgstr ""
+msgstr "Anda tidak mempunyai pingat ini lagi."
 
 #: frontend/src/JS/UI/Notifications.js:158
 msgid "You have no notifications!"
-msgstr ""
+msgstr "Anda tidak mempunyai pemberitahuan!"
 
 #: frontend/src/JS/Rankings/RankingColumns.js:132
 msgid "You have this medal!"
-msgstr ""
+msgstr "Anda mempunyai pingat ini!"
 
 #: frontend/src/JS/Profiles/Banners.js:123
 msgid ""
 "You have unsaved changes on {bannerName}, opening another banner will lose "
 "them."
 msgstr ""
+"Anda mempunyai perubahan yang tidak disimpan di {bannerName}, membuka banner "
+"yang lain akan menghilangkannya."
 
 #: frontend/src/JS/Profiles/Bio.js:52
 msgid "You haven't written a bio yet, hit edit to add one!"
-msgstr ""
+msgstr "Anda tidak menulis keterangan lagi, tekan sunting untuk menambahnya!"
 
 #: frontend/src/JS/Views/Rankings.js:235
 msgid "You need to log in to view this ranking!"
-msgstr ""
+msgstr "Anda perlu log masuk untuk melihat pangkat ini!"
 
 #: site/Routes/Views/*404.php:18
 msgid "you seem to be lost!"
-msgstr ""
+msgstr "anda kelihatan sesat!"
 
 #: frontend/src/JS/UI/Process.js:53
 msgid "You're #{position} in the queue."
-msgstr ""
+msgstr "Kamu berada di posisi nombor #{position} dalam barisan."
 
 #: frontend/src/JS/UI/Process.js:23
 msgid "You're not in the queue."
-msgstr ""
+msgstr "Anda tidak berada di dalam barisan."
 
 #: frontend/src/JS/Profiles/Goals.js:338
 msgid "Your {goalValue} {typeName} goal will be gone for good."
-msgstr ""
+msgstr "Matlamat {goalValue} {typeName} anda akan hilang selama-lamanya."
 
 #: frontend/src/JS/Profiles/Bio.js:85
 msgid "Your bio can be at most {maxLength} characters"
-msgstr ""
+msgstr "Bio anda paling banyak hanya boleh mengandungi {maxLength} karakter"
 
 #: frontend/src/JS/Medals/MedalsSuggestions.js:65
 msgid "Your medal date awaits..."
-msgstr ""
+msgstr "Tarikh pingat anda menanti..."
 
 #: site/Routes/Partials/Navbar.php:128
 msgid "Your profile"
-msgstr ""
+msgstr "Profil anda"
 
 #: site/Routes/Views/Profiles/Index.php:32
 msgid "Your Profile"
-msgstr ""
+msgstr "Profil Anda"
 
 #: site/Routes/Partials/Navbar.php:129
 msgid "Your profile on osu!"
-msgstr ""
+msgstr "Profil anda di osu!"
 
 #: site/Routes/Partials/Navbar.php:114 site/Routes/Partials/Navbar.php:120
 msgid "Your Profile Picture"
-msgstr ""
+msgstr "Gambar Profil Anda"
 
 #: frontend/src/JS/Views/Badges.js:20
 msgid "Z to A"
-msgstr ""
+msgstr "Z ke A"
 
 #~ msgid "(license text not found)"
 #~ msgstr "(teks lesen tidak dijumpai)"
