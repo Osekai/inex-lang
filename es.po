@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
-"PO-Revision-Date: 2026-12-28 22:36+0000\n"
+"PO-Revision-Date: 2027-01-01 22:36+0000\n"
 "Last-Translator: Sandro Álvarez Novojilov <sandrovideojuego@gmail.com>\n"
 "Language-Team: Spanish <http://weblate.untone.uk/projects/osekai-inex/web/es/"
 ">\n"
@@ -32,99 +32,71 @@ msgstr ""
 "funcionar."
 
 #: site/Routes/Views/Archive/{id}.php:70
-#, fuzzy
-#| msgid "{userCount, plural, one {# user} other {# users}}"
 msgid "{count, plural, one {# archiver} other {# archivers}}"
-msgstr "{userCount, plural, one {# usuario} other {# usuarios}}"
+msgstr "{count, plural, one {# archivador} other {# archivadores}}"
 
 #: site/Routes/Views/Badges/{badge}.php:39
 #: site/Routes/Views/Badges/{badge}.php:61
-#, fuzzy
-#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
 msgid "{count, plural, one {# badge} other {# badges}}"
-msgstr "{badgeCount, plural, one {# insignia} other {# insignias}}"
+msgstr "{count, plural, one {# insignia} other {# insignias}}"
 
 #: site/Routes/Views/Medals/{medal}.php:97
 #: site/Routes/Views/Medals/{medal}.php:152
-#, fuzzy
-#| msgid "{mapsCount, plural, one {# map} other {# maps}}"
 msgid "{count, plural, one {# beatmap} other {# beatmaps}}"
-msgstr "{mapsCount, plural, one {# mapa} other {# mapas}}"
+msgstr "{count, plural, one {# mapa} other {# mapas}}"
 
 #: site/Routes/Views/Medals/{medal}.php:178
-#, fuzzy
-#| msgid "{mins, plural, one {# minute} other {# minutes}}"
 msgid "{count, plural, one {# comment} other {# comments}}"
-msgstr "{mins, plural, one {# minuto} other {# minutos}}"
+msgstr "{count, plural, one {# comentario} other {# comentarios}}"
 
 #: site/Routes/Views/Archive/{id}.php:69 site/Routes/Views/Archive/{id}.php:80
 #: site/Routes/Views/Archive/{id}.php:157
-#, fuzzy
-#| msgid "{downloads, plural, one {# download} other {# downloads}}"
 msgid "{count, plural, one {# download} other {# downloads}}"
-msgstr "{downloads, plural, one {# descarga} other {# descargas}}"
+msgstr "{count, plural, one {# descarga} other {# descargas}}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:185
-#, fuzzy
-#| msgid "{hours, plural, one {# hour} other {# hours}}"
 msgid "{count, plural, one {# in progress} other {# in progress}}"
-msgstr "{hours, plural, one {# hora} other {# horas}}"
+msgstr "{count, plural, one {# en progreso} other {# en progreso}}"
 
 #: site/Routes/Views/Medals/{medal}.php:151
 #: site/Routes/Views/Medals/{medal}.php:172
-#, fuzzy
-#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
 msgid "{count, plural, one {# medal} other {# medals}}"
-msgstr "{medalCount, plural, one {# medalla} other {# medallas}}"
+msgstr "{count, plural, one {# medalla} other {# medallas}}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
-#, fuzzy
-#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
 msgid "{count, plural, one {# medal} other {# medals}} ({percentage}%)"
-msgstr "{medalCount, plural, one {# medalla} other {# medallas}}"
+msgstr "{count, plural, one {# medalla} other {# medallas}} ({percentage} %)"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:134
-#, fuzzy
-#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
 msgid "{count, plural, one {# medal} other {# medals}} until {club}"
-msgstr "{medalCount, plural, one {# medalla} other {# medallas}}"
+msgstr "{count, plural, one {# medalla} other {# medallas}} hasta {club}"
 
 #: site/Routes/Views/Badges/{badge}.php:40
 #: site/Routes/Views/Badges/{badge}.php:49
 #: site/Routes/Views/Badges/{badge}.php:95
-#, fuzzy
-#| msgid "{playerCount, plural, one {# player} other {# players}}"
 msgid "{count, plural, one {# player} other {# players}}"
-msgstr "{playerCount, plural, one {# jugador} other {# jugadores}}"
+msgstr "{count, plural, one {# jugador} other {# jugadores}}"
 
 #: site/Routes/Views/Badges/{badge}.php:84
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# jugador} other {# jugadores}}: {users}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:190
-#, fuzzy
-#| msgid "{mins, plural, one {# minute} other {# minutes}}"
 msgid "{count, plural, one {# point} other {# points}}"
-msgstr "{mins, plural, one {# minuto} other {# minutos}}"
+msgstr "{count, plural, one {# punto} other {# puntos}}"
 
 #: site/Routes/Views/Medals/{medal}.php:113
-#, fuzzy
-#| msgid "{userCount, plural, one {# user} other {# users}}"
 msgid "{count, plural, one {# user} other {# users}}"
-msgstr "{userCount, plural, one {# usuario} other {# usuarios}}"
+msgstr "{count, plural, one {# usuario} other {# usuarios}}"
 
 #: site/Routes/Views/Archive/{id}.php:68
-#, fuzzy
-#| msgid "{userCount, plural, one {# user} other {# users}}"
 msgid "{count, plural, one {# version} other {# versions}}"
-msgstr "{userCount, plural, one {# usuario} other {# usuarios}}"
+msgstr "{count, plural, one {# versión} other {# versiones}}"
 
 #: site/Routes/Views/Archive/{id}.php:158
 #: site/Routes/Views/Profiles/Index.php:27
-#, fuzzy
-#| msgid "{userCount, plural, one {# user} other {# users}}"
 msgid "{count, plural, one {# view} other {# views}}"
-msgstr "{userCount, plural, one {# usuario} other {# usuarios}}"
+msgstr "{count, plural, one {# visita} other {# visitas}}"
 
 #: frontend/src/JS/Profiles/Goals.js:110
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -238,10 +210,8 @@ msgid "{mins, plural, one {# minute} other {# minutes}}"
 msgstr "{mins, plural, one {# minuto} other {# minutos}}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:73
-#, fuzzy
-#| msgid "Your Profile Picture"
 msgid "{name}'s profile picture"
-msgstr "Tu Foto de Perfil"
+msgstr "La foto de perfil de {name}"
 
 #: frontend/src/JS/Badges/BadgesGrid.js:186
 msgid "{playerCount, plural, one {# player} other {# players}}"
@@ -350,16 +320,12 @@ msgstr ""
 "osu! desde {oldestYear} hasta la actualidad}}"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:120
-#, fuzzy
-#| msgid "<0>#{totalCountry}</0> Country"
 msgid "#{global} Global, #{country} Country"
-msgstr "<0>#{totalCountry}</0> Nacional"
+msgstr "#{global} global, #{country} nacional"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:63
-#, fuzzy
-#| msgid "<0>#{globalRank}</0> Global"
 msgid "#{rank} Global"
-msgstr "<0>#{globalRank}</0> Global"
+msgstr "#{rank} global"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:249
 msgid "#<0/> Global"
@@ -503,10 +469,8 @@ msgid "Added user to ranking"
 msgstr "Usuario añadido a la clasificación"
 
 #: site/Routes/Views/Medals/{medal}.php:112
-#, fuzzy
-#| msgid "Medal Adoption"
 msgid "Adoption"
-msgstr "Obtención de la medalla"
+msgstr "Obtención"
 
 #: app/Text.php:39 frontend/src/JS/Medals/SolutionElements.js:42
 msgid "Advice"
@@ -545,10 +509,8 @@ msgstr ""
 "que están por venir!"
 
 #: site/Routes/Views/Medals/{medal}.php:60
-#, fuzzy
-#| msgid "Gamemode"
 msgid "Any gamemode"
-msgstr "Modo de juego"
+msgstr "Cualquier modo de juego"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:29
 msgid "Anything else we should know? (optional)"
@@ -656,16 +618,12 @@ msgid "Best case you'll be processed <0/>"
 msgstr "En el mejor de los casos, tus datos se procesarán <0/>"
 
 #: site/Routes/Views/Badges/{badge}.php:68
-#, fuzzy
-#| msgid "Browse versions"
 msgid "Browse badges"
-msgstr "Ver versiones"
+msgstr "Ver insignias"
 
 #: site/Routes/Views/Medals/{medal}.php:196
-#, fuzzy
-#| msgid "Browse versions"
 msgid "Browse medals"
-msgstr "Ver versiones"
+msgstr "Ver medallas"
 
 #: site/Routes/Views/Archive/{id}.php:120
 #: site/Routes/Views/Archive/{id}.php:202
@@ -1003,7 +961,7 @@ msgstr "Solicitud de característica / Otra sugerencia"
 
 #: site/Routes/Views/Archive/{id}.php:92
 msgid "Featured"
-msgstr ""
+msgstr "Destacado"
 
 #: frontend/src/JS/UI/BugReporter.js:63
 msgid "Feedback sent!"
@@ -1029,8 +987,6 @@ msgstr ""
 "aplicaciones!"
 
 #: site/Routes/Views/Profiles/Index.php:49
-#, fuzzy
-#| msgid "Find a Profile"
 msgid "Find a profile"
 msgstr "Encontrar un perfil"
 
@@ -1056,7 +1012,7 @@ msgstr "Primera persona en obtenerla"
 
 #: site/Routes/Views/Medals/{medal}.php:133
 msgid "First achieved by {user} on {date}"
-msgstr ""
+msgstr "Obtenida por primera vez por {user} el {date}"
 
 #: frontend/src/JS/Badges/BadgesGrid.js:185
 msgid "first awarded {awardedDate}"
@@ -1180,10 +1136,8 @@ msgid "held by"
 msgstr "poseedores"
 
 #: site/Routes/Views/Medals/{medal}.php:110
-#, fuzzy
-#| msgid "<0>{percentage}%</0> of users"
 msgid "Held by {percentage}% of users"
-msgstr "<0>{percentage} %</0> de los usuarios"
+msgstr "Poseída por el {percentage} % de los usuarios"
 
 #: site/Routes/Views/Archive/{id}.php:262
 msgid ""
@@ -1279,10 +1233,8 @@ msgid "Joined osu!"
 msgstr "Se unió a osu!"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:211
-#, fuzzy
-#| msgid "Joined osu!"
 msgid "Joined osu! {date}"
-msgstr "Se unió a osu!"
+msgstr "Se unió a osu! el {date}"
 
 #: frontend/src/JS/UI/Settings.js:111
 msgid "Language"
@@ -1298,7 +1250,7 @@ msgstr "Última vez procesado <0/>"
 
 #: site/Routes/Views/Medals/{medal}.php:66
 msgid "Lazer only"
-msgstr ""
+msgstr "Solo en lazer"
 
 #: site/Routes/Views/Profiles/Index.php:113
 msgid "Leaderboard"
@@ -1560,23 +1512,19 @@ msgstr "Moderadores"
 
 #: site/Routes/Views/Medals/{medal}.php:77
 msgid "Mods"
-msgstr ""
+msgstr "Mods"
 
 #: site/Routes/Views/Badges/{badge}.php:64
-#, fuzzy
-#| msgid "Badges"
 msgid "Most Badges"
-msgstr "Insignias"
+msgstr "Con más insignias"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:11
 msgid "Most common first"
 msgstr "Más comunes primero"
 
 #: site/Routes/Views/Medals/{medal}.php:180
-#, fuzzy
-#| msgid "Most Viewed"
 msgid "Most Discussed"
-msgstr "Más visitados"
+msgstr "Más comentados"
 
 #: site/Routes/Views/Archive/{id}.php:83 site/Routes/Views/Archive/{id}.php:270
 msgid "Most Downloaded"
@@ -1613,20 +1561,16 @@ msgid "Nevermind"
 msgstr "Da igual"
 
 #: site/Routes/Views/Medals/{medal}.php:172
-#, fuzzy
-#| msgid "% Medals"
 msgid "New Medals"
-msgstr "% medallas"
+msgstr "Nuevas medallas"
 
 #: site/Routes/Views/Medals/{medal}.php:262
 msgid "New Medals are here!"
 msgstr "¡Nuevas medallas han llegado!"
 
 #: site/Routes/Views/Badges/{badge}.php:52
-#, fuzzy
-#| msgid "Newest first"
 msgid "Newest Badges"
-msgstr "Más recientes primero"
+msgstr "Insignias más recientes"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:13
 #: frontend/src/JS/Views/Badges.js:14
@@ -1921,7 +1865,7 @@ msgstr ""
 
 #: site/Routes/Views/Medals/{medal}.php:161
 msgid "Popular This Month"
-msgstr ""
+msgstr "Lo más popular este mes"
 
 #: frontend/src/JS/Archive/ArchiveUI.js:225
 msgid "Previous archived version: {previousVersion}"
@@ -2047,14 +1991,12 @@ msgstr "lanzada"
 
 #: site/Routes/Views/Archive/{id}.php:177
 #: site/Routes/Views/Medals/{medal}.php:130
-#, fuzzy
-#| msgid "release date"
 msgid "Released {date}"
-msgstr "fecha de salida"
+msgstr "Lanzado el {date}"
 
 #: site/Routes/Views/Archive/{id}.php:172
 msgid "Released {date}, archived by {user}"
-msgstr ""
+msgstr "Lanzado el {date}, archivado por {user}"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:153
 #: frontend/src/JS/Archive/ArchiveUI.js:43
@@ -2237,7 +2179,7 @@ msgstr "Diferencias con stable"
 
 #: site/Routes/Views/Medals/{medal}.php:64
 msgid "Stable only"
-msgstr ""
+msgstr "Solo en stable"
 
 #: site/Routes/Views/Index.php:147
 msgid "Staff"
@@ -2396,7 +2338,7 @@ msgstr "Esto es difícil..."
 
 #: site/Routes/Views/Medals/{medal}.php:180
 msgid "This month"
-msgstr ""
+msgstr "Este mes"
 
 #: frontend/src/JS/Views/Profile.js:70
 msgid "This player isn't ranked here"
@@ -2421,10 +2363,8 @@ msgstr "Hoy"
 
 #: site/Routes/Views/Medals/{medal}.php:102
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:200
-#, fuzzy
-#| msgid "Comments"
 msgid "Top Comments"
-msgstr "Comentarios"
+msgstr "Mejores comentarios"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:42
 #: frontend/src/JS/Views/Profile.js:259
@@ -2583,16 +2523,12 @@ msgid "Video"
 msgstr "Vídeo"
 
 #: site/Routes/Views/Badges/{badge}.php:109
-#, fuzzy
-#| msgid "View on Weblate"
 msgid "View badge"
-msgstr "Ver en Weblate"
+msgstr "Ver insignia"
 
 #: site/Routes/Views/Medals/{medal}.php:120
-#, fuzzy
-#| msgid "medal"
 msgid "View medal"
-msgstr "medalla"
+msgstr "Ver medalla"
 
 #: site/Routes/Views/Archive/{id}.php:350 site/Routes/Views/Index.php:195
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:208
@@ -2605,32 +2541,24 @@ msgid "View on Weblate"
 msgstr "Ver en Weblate"
 
 #: site/Routes/Views/Profiles/{user}/{gamemode}.php:207
-#, fuzzy
-#| msgid "profiles"
 msgid "View profile"
-msgstr "perfiles"
+msgstr "Ver perfil"
 
 #: site/Routes/Views/Rankings/{ranking}.php:115
-#, fuzzy
-#| msgid "rankings"
 msgid "View ranking"
-msgstr "clasificaciones"
+msgstr "Ver clasificación"
 
 #: site/Routes/Views/Rankings/Index.php:40
-#, fuzzy
-#| msgid "rankings"
 msgid "View rankings"
-msgstr "clasificaciones"
+msgstr "Ver clasificaciones"
 
 #: frontend/src/JS/Archive/ArchiveHome.js:164
 msgid "View this version!"
 msgstr "¡Ver esta versión!"
 
 #: site/Routes/Views/Archive/{id}.php:167
-#, fuzzy
-#| msgid "View this version!"
 msgid "View version"
-msgstr "¡Ver esta versión!"
+msgstr "Ver versión"
 
 #: site/Routes/Views/Index.php:208
 msgid ""
@@ -2642,7 +2570,7 @@ msgstr ""
 
 #: site/Routes/Views/Medals/{medal}.php:122
 msgid "Watch video"
-msgstr ""
+msgstr "Ver vídeo"
 
 #: frontend/src/JS/UI/BugReporter.js:39
 msgid "We also record which user reported the bug."
