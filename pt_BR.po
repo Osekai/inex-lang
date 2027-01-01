@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: site/Routes/Views/Badges/{badge}.php:30
+#: site/Routes/Views/Badges/{badge}.php:78
 msgid ", +{count} more"
 msgstr ", +{count} a mais"
 
@@ -31,9 +31,100 @@ msgstr ""
 "{bannerName} vai sumir para sempre, e todos os links para ele vão parar de "
 "funcionar."
 
-#: site/Routes/Views/Badges/{badge}.php:36
+#: site/Routes/Views/Archive/{id}.php:70
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# archiver} other {# archivers}}"
+msgstr "{userCount, plural, one {# usuário} other {# usuários}}"
+
+#: site/Routes/Views/Badges/{badge}.php:39
+#: site/Routes/Views/Badges/{badge}.php:61
+#, fuzzy
+#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
+msgid "{count, plural, one {# badge} other {# badges}}"
+msgstr "{badgeCount, plural, one {# badge} other {# badges}}"
+
+#: site/Routes/Views/Medals/{medal}.php:97
+#: site/Routes/Views/Medals/{medal}.php:152
+#, fuzzy
+#| msgid "{mapsCount, plural, one {# map} other {# maps}}"
+msgid "{count, plural, one {# beatmap} other {# beatmaps}}"
+msgstr "{mapsCount, plural, one {# mapa} other {# mapas}}"
+
+#: site/Routes/Views/Medals/{medal}.php:178
+#, fuzzy
+#| msgid "{mins, plural, one {# minute} other {# minutes}}"
+msgid "{count, plural, one {# comment} other {# comments}}"
+msgstr "{mins, plural, one {# minuto} other {# minutos}}"
+
+#: site/Routes/Views/Archive/{id}.php:69 site/Routes/Views/Archive/{id}.php:80
+#: site/Routes/Views/Archive/{id}.php:157
+#, fuzzy
+#| msgid "{downloads, plural, one {# download} other {# downloads}}"
+msgid "{count, plural, one {# download} other {# downloads}}"
+msgstr "{downloads, plural, one {# download} other {# downloads}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:185
+#, fuzzy
+#| msgid "{hours, plural, one {# hour} other {# hours}}"
+msgid "{count, plural, one {# in progress} other {# in progress}}"
+msgstr "{hours, plural, one {# hora} other {# horas}}"
+
+#: site/Routes/Views/Medals/{medal}.php:151
+#: site/Routes/Views/Medals/{medal}.php:172
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}}"
+msgstr "{medalCount, plural, one {# medalha} other {# medalhas}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}} ({percentage}%)"
+msgstr "{medalCount, plural, one {# medalha} other {# medalhas}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:134
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}} until {club}"
+msgstr "{medalCount, plural, one {# medalha} other {# medalhas}}"
+
+#: site/Routes/Views/Badges/{badge}.php:40
+#: site/Routes/Views/Badges/{badge}.php:49
+#: site/Routes/Views/Badges/{badge}.php:95
+#, fuzzy
+#| msgid "{playerCount, plural, one {# player} other {# players}}"
+msgid "{count, plural, one {# player} other {# players}}"
+msgstr "{playerCount, plural, one {# jogador} other {# jogadores}}"
+
+#: site/Routes/Views/Badges/{badge}.php:84
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# jogador} other {# jogadores}}: {users}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:190
+#, fuzzy
+#| msgid "{mins, plural, one {# minute} other {# minutes}}"
+msgid "{count, plural, one {# point} other {# points}}"
+msgstr "{mins, plural, one {# minuto} other {# minutos}}"
+
+#: site/Routes/Views/Medals/{medal}.php:113
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# user} other {# users}}"
+msgstr "{userCount, plural, one {# usuário} other {# usuários}}"
+
+#: site/Routes/Views/Archive/{id}.php:68
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# version} other {# versions}}"
+msgstr "{userCount, plural, one {# usuário} other {# usuários}}"
+
+#: site/Routes/Views/Archive/{id}.php:158
+#: site/Routes/Views/Profiles/Index.php:27
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# view} other {# views}}"
+msgstr "{userCount, plural, one {# usuário} other {# usuários}}"
 
 #: frontend/src/JS/Profiles/Goals.js:110
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -146,6 +237,12 @@ msgstr "{medalsToGoText} até <0/>"
 msgid "{mins, plural, one {# minute} other {# minutes}}"
 msgstr "{mins, plural, one {# minuto} other {# minutos}}"
 
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:73
+#, fuzzy
+#| msgid "Your Profile Picture"
+msgid "{name}'s profile picture"
+msgstr "Sua foto de perfil"
+
 #: frontend/src/JS/Badges/BadgesGrid.js:186
 msgid "{playerCount, plural, one {# player} other {# players}}"
 msgstr "{playerCount, plural, one {# jogador} other {# jogadores}}"
@@ -254,7 +351,19 @@ msgstr ""
 "{oldestYear} até hoje} other {arquivando <0>#</0> versões do osu! de "
 "{oldestYear} até hoje}}"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:62
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:120
+#, fuzzy
+#| msgid "<0>#{totalCountry}</0> Country"
+msgid "#{global} Global, #{country} Country"
+msgstr "<0>#{totalCountry}</0> no País"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:63
+#, fuzzy
+#| msgid "<0>#{globalRank}</0> Global"
+msgid "#{rank} Global"
+msgstr "<0>#{globalRank}</0> Global"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:249
 msgid "#<0/> Global"
 msgstr "#<0/> Global"
 
@@ -262,7 +371,7 @@ msgstr "#<0/> Global"
 msgid "% Medals"
 msgstr "% de Medalhas"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:197
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:384
 msgid "<0/> Achieved"
 msgstr "<0/> Conquistadas"
 
@@ -328,16 +437,16 @@ msgstr ""
 msgid "A to Z"
 msgstr "De A a Z"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:334
 msgid "About"
 msgstr "Sobre"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:104
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:291
 msgid "Account"
 msgstr "Conta"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:28
-#: site/Routes/Views/Rankings/{ranking}.php:38
+#: site/Routes/Views/Rankings/{ranking}.php:39
 msgid "Accuracy"
 msgstr "Precisão"
 
@@ -352,11 +461,11 @@ msgstr "Conquistada em {achievedAt}"
 #: frontend/src/JS/Medals/MedalBeatmaps.js:200
 #: frontend/src/JS/Profiles/Goals.js:272
 #: frontend/src/JS/Profiles/Timeline.js:396
-#: site/Routes/Views/Rankings/Index.php:32
+#: site/Routes/Views/Rankings/Index.php:64
 msgid "Add"
 msgstr "Adicionar"
 
-#: site/Routes/Views/Rankings/Index.php:22
+#: site/Routes/Views/Rankings/Index.php:54
 msgid "Add A User"
 msgstr "Adicionar um usuário"
 
@@ -368,7 +477,7 @@ msgstr "Adicionar outro"
 msgid "Add beatmap"
 msgstr "Adicionar beatmap"
 
-#: site/Routes/Views/Medals/{medal}.php:179
+#: site/Routes/Views/Medals/{medal}.php:348
 msgid "Add Beatmap"
 msgstr "Adicionar Beatmap"
 
@@ -376,7 +485,7 @@ msgstr "Adicionar Beatmap"
 msgid "Add on {tipDate}"
 msgstr "Adicionar em {tipDate}"
 
-#: site/Routes/Views/Rankings/Index.php:24
+#: site/Routes/Views/Rankings/Index.php:56
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
@@ -395,7 +504,13 @@ msgstr "Beatmap adicionado!"
 msgid "Added user to ranking"
 msgstr "Usuário adicionado ao ranking"
 
-#: frontend/src/JS/Medals/SolutionElements.js:42
+#: site/Routes/Views/Medals/{medal}.php:112
+#, fuzzy
+#| msgid "Medal Adoption"
+msgid "Adoption"
+msgstr "Adoção de Medalha"
+
+#: app/Text.php:39 frontend/src/JS/Medals/SolutionElements.js:42
 msgid "Advice"
 msgstr "Conselho"
 
@@ -412,7 +527,7 @@ msgctxt "former team member"
 msgid "Alumni"
 msgstr "Ex-membro"
 
-#: site/Routes/Views/Profiles/Index.php:22
+#: site/Routes/Views/Profiles/Index.php:60
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
@@ -429,6 +544,12 @@ msgstr ""
 "Esperamos que goste de usar nosso site, e que venham muitas novidades "
 "incríveis!"
 
+#: site/Routes/Views/Medals/{medal}.php:60
+#, fuzzy
+#| msgid "Gamemode"
+msgid "Any gamemode"
+msgstr "Mode de jogo"
+
 #: frontend/src/JS/Archive/ArchiveSubmit.js:29
 msgid "Anything else we should know? (optional)"
 msgstr "Há mais alguma coisa que deveríamos saber? (opcional)"
@@ -437,7 +558,7 @@ msgstr "Há mais alguma coisa que deveríamos saber? (opcional)"
 msgid "archive"
 msgstr "archive"
 
-#: site/Routes/Views/Archive/{id}.php:79
+#: site/Routes/Views/Archive/{id}.php:211
 msgid "Archive Home"
 msgstr "Início do Archive"
 
@@ -457,10 +578,6 @@ msgstr "arquivador desconhecido"
 #: frontend/src/JS/Archive/ArchiveHome.js:70
 msgid "archivers"
 msgstr "arquivadores"
-
-#: site/Routes/Views/Archive/{id}.php:42
-msgid "archiving osu! versions from 2007 to now"
-msgstr "arquivando versões do osu! de 2007 até hoje"
 
 #: site/Routes/Views/Index.php:207
 msgid ""
@@ -492,8 +609,8 @@ msgstr "No topo."
 msgid "Automatically Updated"
 msgstr "Atualizado automaticamente"
 
-#: site/Routes/Views/Archive/{id}.php:159
-#: site/Routes/Views/Medals/{medal}.php:130
+#: site/Routes/Views/Archive/{id}.php:291
+#: site/Routes/Views/Medals/{medal}.php:299
 msgid "Back"
 msgstr "Voltar"
 
@@ -508,19 +625,20 @@ msgstr "badges"
 #: frontend/src/JS/Rankings/RankingTypes.js:16
 #: frontend/src/JS/Rankings/RankingTypes.js:32
 #: site/DataControllers/Profiles/Goals.php:131
-#: site/Routes/Views/Rankings/{ranking}.php:58
+#: site/Routes/Views/Rankings/{ranking}.php:59
+#: site/Routes/Views/Rankings/Index.php:36
 msgid "Badges"
 msgstr "Badges"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:93
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:280
 msgid "Banners"
 msgstr "Banners"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:129
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:316
 msgid "Beatmap Suggestion Upvotes"
 msgstr "Votos em Sugestões de Beatmap"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:125
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:312
 msgid "Beatmap Suggestions"
 msgstr "Sugestões de Beatmap"
 
@@ -528,7 +646,8 @@ msgstr "Sugestões de Beatmap"
 msgid "Beatmap URL"
 msgstr "URL do beatmap"
 
-#: site/Routes/Views/Medals/{medal}.php:178
+#: site/Routes/Views/Medals/{medal}.php:97
+#: site/Routes/Views/Medals/{medal}.php:347
 msgid "Beatmaps"
 msgstr "Beatmaps"
 
@@ -536,7 +655,21 @@ msgstr "Beatmaps"
 msgid "Best case you'll be processed <0/>"
 msgstr "No melhor caso, você será processado <0/>"
 
-#: site/Routes/Views/Archive/{id}.php:70 site/Routes/Views/Archive/{id}.php:122
+#: site/Routes/Views/Badges/{badge}.php:68
+#, fuzzy
+#| msgid "Browse versions"
+msgid "Browse badges"
+msgstr "Explorar versões"
+
+#: site/Routes/Views/Medals/{medal}.php:196
+#, fuzzy
+#| msgid "Browse versions"
+msgid "Browse medals"
+msgstr "Explorar versões"
+
+#: site/Routes/Views/Archive/{id}.php:120
+#: site/Routes/Views/Archive/{id}.php:202
+#: site/Routes/Views/Archive/{id}.php:254
 msgid "Browse versions"
 msgstr "Explorar versões"
 
@@ -544,7 +677,7 @@ msgstr "Explorar versões"
 msgid "Bug report sent!"
 msgstr "Relatório de bug enviado!"
 
-#: site/Routes/Views/Medals/{medal}.php:59
+#: site/Routes/Views/Medals/{medal}.php:228
 msgid "Can't find that medal!"
 msgstr "Não foi possível encontrar essa medalha!"
 
@@ -581,25 +714,17 @@ msgstr "Trocar medalha favorita"
 msgid "Change theme"
 msgstr "Trocar tema"
 
-#: site/Routes/Views/Archive/{id}.php:217
+#: site/Routes/Views/Archive/{id}.php:349
 msgid "Changelog"
 msgstr "Registro de alterações"
 
-#: site/Routes/Views/Index.php:95
+#: site/Routes/Views/Badges/{badge}.php:24 site/Routes/Views/Index.php:95
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
 "Veja todos os badges de todo o osu!, junto com quais jogadores os têm e "
 "quando os conseguiram!"
-
-#: site/Routes/Views/Profiles/Index.php:12
-msgid ""
-"Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
-"more, for every single osu! user!"
-msgstr ""
-"Confira o Osekai Profiles! Com estatísticas, medalhas, metas, linha do tempo "
-"e mais, para todos os usuários do osu!"
 
 #: site/Routes/Views/Index.php:131
 msgid ""
@@ -609,7 +734,7 @@ msgstr ""
 "Confira nosso <0>Github</0> ou entre no nosso servidor do Discord, onde "
 "discutimos desenvolvimento <1>aqui</1>!"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:25
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:29
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
@@ -630,7 +755,7 @@ msgid "Click here to view what information is sent."
 msgstr "Clique aqui para ver quais informações são enviadas."
 
 #: frontend/src/JS/UI/BugReporter.js:14 frontend/src/JS/UI/Settings.js:124
-#: site/Routes/Views/Badges/{badge}.php:71
+#: site/Routes/Views/Badges/{badge}.php:144
 msgid "Close"
 msgstr "Fechar"
 
@@ -642,10 +767,10 @@ msgstr "Club"
 msgid "Column"
 msgstr "Coluna"
 
-#: site/Routes/Views/Archive/{id}.php:199
-#: site/Routes/Views/Medals/{medal}.php:268
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:118
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:136
+#: site/Routes/Views/Archive/{id}.php:331
+#: site/Routes/Views/Medals/{medal}.php:437
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:305
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:323
 msgid "Comments"
 msgstr "Comentários"
 
@@ -705,7 +830,7 @@ msgstr "Não foi possível carregar esta versão. Tente novamente daqui a pouco!
 msgid "Country"
 msgstr "País"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:191
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:378
 msgid "Country <0/>"
 msgstr "País <0/>"
 
@@ -771,7 +896,8 @@ msgstr "Excluir este ponto da linha do tempo?"
 msgid "Deleting"
 msgstr "Deletando"
 
-#: site/Routes/Views/Archive/{id}.php:210
+#: site/Routes/Views/Archive/{id}.php:162
+#: site/Routes/Views/Archive/{id}.php:342
 msgid "Description"
 msgstr "Descrição"
 
@@ -821,7 +947,7 @@ msgid "downloads"
 msgstr "downloads"
 
 #: frontend/src/JS/Profiles/Timeline.js:294
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:148
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:335
 msgid "Edit"
 msgstr "Editar"
 
@@ -837,7 +963,7 @@ msgstr "Erro ao enviar relatório de bug"
 msgid "Every medal obtained!"
 msgstr "Todas as medalhas obtidas!"
 
-#: site/Routes/Views/Index.php:115
+#: site/Routes/Views/Archive/{id}.php:45 site/Routes/Views/Index.php:115
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
@@ -845,7 +971,7 @@ msgstr ""
 "Explore e baixe um arquivo dedicado de versões antigas do osu!, de 2007 até "
 "hoje!"
 
-#: site/Routes/Views/Index.php:85
+#: site/Routes/Views/Index.php:85 site/Routes/Views/Rankings/Index.php:12
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -853,7 +979,7 @@ msgstr ""
 "Explore rankings interativos de jogadores em medalhas, mapping, pp em todos "
 "os modos e muito mais"
 
-#: site/Routes/Views/Index.php:75
+#: site/Routes/Views/Index.php:75 site/Routes/Views/Medals/{medal}.php:28
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -861,18 +987,23 @@ msgstr ""
 "Explore soluções, deixe comentários e sugira beatmaps para cada medalha do "
 "osu!, tudo em um só lugar!"
 
-#: frontend/src/JS/Medals/SolutionElements.js:47
-#: site/Routes/Views/Medals/{medal}.php:200
+#: app/Text.php:40 frontend/src/JS/Medals/SolutionElements.js:47
+#: site/Routes/Views/Medals/{medal}.php:369
 msgid "Extra Info"
 msgstr "Informações adicionais"
 
 #: frontend/src/JS/Views/Profile.js:623
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
 msgid "Favourite Medal"
 msgstr "Medalha favorita"
 
 #: site/Routes/Partials/Navbar.php:89
 msgid "Feature request / Other feedback"
 msgstr "Solicitação de recurso / Outros comentários"
+
+#: site/Routes/Views/Archive/{id}.php:92
+msgid "Featured"
+msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:63
 msgid "Feedback sent!"
@@ -882,7 +1013,7 @@ msgstr "Feedback enviado!"
 msgid "Fewest players first"
 msgstr "Menos jogadores primeiro"
 
-#: site/Routes/Views/Medals/{medal}.php:45
+#: site/Routes/Views/Medals/{medal}.php:214
 msgid "Filter"
 msgstr "Filtrar"
 
@@ -896,7 +1027,13 @@ msgstr ""
 "desenvolvida, com Tanza liderando a maior parte do desenvolvimento e do "
 "design. Recentemente, no final de 2026, todos os aplicativos foram portados!"
 
-#: site/Routes/Views/Profiles/Index.php:50
+#: site/Routes/Views/Profiles/Index.php:49
+#, fuzzy
+#| msgid "Find a Profile"
+msgid "Find a profile"
+msgstr "Encontrar um perfil"
+
+#: site/Routes/Views/Profiles/Index.php:88
 msgid "Find a Profile"
 msgstr "Encontrar um perfil"
 
@@ -908,19 +1045,24 @@ msgstr "Encontrando a melhor correspondência para você..."
 msgid "Finding your least favourite medals..."
 msgstr "Encontrando suas medalhas menos favoritas..."
 
-#: site/Routes/Views/Badges/{badge}.php:88
+#: site/Routes/Views/Badges/{badge}.php:161
 msgid "first achieved <0>2 years ago</0>"
 msgstr "obtida pela primeira vez <0>2 anos</0>"
 
-#: site/Routes/Views/Medals/{medal}.php:218
+#: site/Routes/Views/Medals/{medal}.php:387
 msgid "First Achieved By"
 msgstr "Obtida pela primeira vez por"
+
+#: site/Routes/Views/Medals/{medal}.php:133
+msgid "First achieved by {user} on {date}"
+msgstr ""
 
 #: frontend/src/JS/Badges/BadgesGrid.js:185
 msgid "first awarded {awardedDate}"
 msgstr "concedido pela primeira vez {awardedDate}"
 
-#: site/Routes/Views/Badges/{badge}.php:35
+#: site/Routes/Views/Badges/{badge}.php:83
+#: site/Routes/Views/Badges/{badge}.php:96
 msgid "First awarded {date}"
 msgstr "Concedido pela primeira vez {date}"
 
@@ -949,7 +1091,7 @@ msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr ""
 "Consiga 60 medalhas primeiro e depois teremos algumas para mostrar a você!"
 
-#: site/Routes/Views/Index.php:105
+#: site/Routes/Views/Index.php:105 site/Routes/Views/Profiles/Index.php:15
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -965,7 +1107,7 @@ msgstr "Enviar feedback"
 msgid "Give feedback about {readableType}"
 msgstr "Dar feedback sobre {readableType}"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:187
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:374
 msgid "Global <0/>"
 msgstr "Global <0/>"
 
@@ -973,7 +1115,8 @@ msgstr "Global <0/>"
 msgid "Global Rank"
 msgstr "Ranking global"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:163
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:185
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:350
 msgid "Goals"
 msgstr "Metas"
 
@@ -989,11 +1132,11 @@ msgstr ""
 "defina um objetivo e clique em adicionar. Manteremos seu progresso "
 "atualizado e marcaremos a meta como concluída assim que você alcançá-la!"
 
-#: site/Routes/Views/Archive/{id}.php:81
+#: site/Routes/Views/Archive/{id}.php:213
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Tem alguma versão que ainda não temos? Envie para nós!"
 
-#: site/Routes/Views/Archive/{id}.php:129
+#: site/Routes/Views/Archive/{id}.php:261
 msgid "Got an old osu! version?"
 msgstr "Você tem uma versão antiga do osu!?"
 
@@ -1035,7 +1178,13 @@ msgstr "Grupo"
 msgid "held by"
 msgstr "detido por"
 
-#: site/Routes/Views/Archive/{id}.php:130
+#: site/Routes/Views/Medals/{medal}.php:110
+#, fuzzy
+#| msgid "<0>{percentage}%</0> of users"
+msgid "Held by {percentage}% of users"
+msgstr "<0>{percentage}%</0> dos usuários"
+
+#: site/Routes/Views/Archive/{id}.php:262
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1099,7 +1248,7 @@ msgstr ""
 "coisas do tipo, fique à vontade para entrar em contato conosco pelo Discord. "
 "Estamos sempre procurando mais ajuda para manter o site funcionando!"
 
-#: frontend/src/JS/Medals/SolutionElements.js:52
+#: app/Text.php:38 frontend/src/JS/Medals/SolutionElements.js:52
 msgid "Important"
 msgstr "Importante"
 
@@ -1120,12 +1269,18 @@ msgstr "Parece que você encontrou uma página que não existe!"
 msgid "It'll be gone for good."
 msgstr "Será excluído permanentemente."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:111
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:298
 msgid "Joined Osekai"
 msgstr "Entrou no Osekai"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:107
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:294
 msgid "Joined osu!"
+msgstr "Entrou no osu!"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:211
+#, fuzzy
+#| msgid "Joined osu!"
+msgid "Joined osu! {date}"
 msgstr "Entrou no osu!"
 
 #: frontend/src/JS/UI/Settings.js:111
@@ -1140,7 +1295,11 @@ msgstr "Último processamento"
 msgid "Last processed <0/>"
 msgstr "Último processamento <0/>"
 
-#: site/Routes/Views/Profiles/Index.php:75
+#: site/Routes/Views/Medals/{medal}.php:66
+msgid "Lazer only"
+msgstr ""
+
+#: site/Routes/Views/Profiles/Index.php:113
 msgid "Leaderboard"
 msgstr "Tabela de classificação"
 
@@ -1192,7 +1351,7 @@ msgstr ""
 
 #: frontend/src/JS/Rankings/RankingTypes.js:27
 #: site/DataControllers/Profiles/Goals.php:90
-#: site/Routes/Views/Rankings/{ranking}.php:33
+#: site/Routes/Views/Rankings/{ranking}.php:34
 msgid "Level"
 msgstr "Nível"
 
@@ -1221,8 +1380,8 @@ msgstr "Carregar mais"
 msgid "load more?"
 msgstr "carregar mais?"
 
-#: site/Routes/Views/Archive/{id}.php:200
-#: site/Routes/Views/Medals/{medal}.php:269
+#: site/Routes/Views/Archive/{id}.php:332
+#: site/Routes/Views/Medals/{medal}.php:438
 msgid "loading"
 msgstr "carregar"
 
@@ -1246,23 +1405,23 @@ msgstr "Faça login para receber recomendações de medalhas!"
 msgid "Log in to see if you have this medal!"
 msgstr "Faça login para verificar se você possui esta medalha!"
 
-#: site/Routes/Views/Archive/{id}.php:83
+#: site/Routes/Views/Archive/{id}.php:215
 msgid "Log in to submit"
 msgstr "Faça login para enviar"
 
-#: site/Routes/Views/Archive/{id}.php:134
+#: site/Routes/Views/Archive/{id}.php:266
 msgid "Log in to submit a version"
 msgstr "Faça login para enviar uma versão"
 
-#: site/Routes/Views/Medals/{medal}.php:49
+#: site/Routes/Views/Medals/{medal}.php:218
 msgid "Log in to use Filter"
 msgstr "Faça login para usar o filtro"
 
-#: site/Routes/Views/Medals/{medal}.php:50
+#: site/Routes/Views/Medals/{medal}.php:219
 msgid "Log in to use this feature"
 msgstr "Fça login para usar este recurso"
 
-#: site/Routes/Views/Profiles/Index.php:42
+#: site/Routes/Views/Profiles/Index.php:80
 msgid "Log in to view & edit your profile"
 msgstr "Faça login para visualizar e editar seu perfil"
 
@@ -1292,13 +1451,14 @@ msgid "mapped by {mapperName}"
 msgstr "mapeado por {mapperName}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:15
-#: site/Routes/Views/Rankings/{ranking}.php:48
-#: site/Routes/Views/Rankings/{ranking}.php:53
+#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "Mappers"
 msgstr "Mappers"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:30
-#: site/Routes/Views/Rankings/{ranking}.php:48
+#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/Index.php:33
 msgid "Mapsets"
 msgstr "Mapsets"
 
@@ -1322,11 +1482,11 @@ msgstr "medal"
 msgid "Medal"
 msgstr "Medalha"
 
-#: site/Routes/Views/Medals/{medal}.php:231
+#: site/Routes/Views/Medals/{medal}.php:400
 msgid "Medal Adoption"
 msgstr "Adoção de Medalha"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:231
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:418
 msgid "Medal History"
 msgstr "Histórico de Medalha"
 
@@ -1334,7 +1494,7 @@ msgstr "Histórico de Medalha"
 msgid "Medal Name"
 msgstr "Nome da Medalha"
 
-#: site/Routes/Views/Medals/{medal}.php:243
+#: site/Routes/Views/Medals/{medal}.php:412
 msgid "Medal Owners"
 msgstr "Proprietários de Medalhas"
 
@@ -1346,14 +1506,17 @@ msgstr "medalhas"
 #: frontend/src/JS/Rankings/RankingTypes.js:112
 #: frontend/src/JS/Views/Profile.js:328
 #: site/DataControllers/Profiles/Goals.php:60
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:89
-#: site/Routes/Views/Profiles/Index.php:81
-#: site/Routes/Views/Rankings/{ranking}.php:18
-#: site/Routes/Views/Rankings/{ranking}.php:23
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:126
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:276
+#: site/Routes/Views/Profiles/Index.php:45
+#: site/Routes/Views/Profiles/Index.php:119
+#: site/Routes/Views/Rankings/{ranking}.php:19
+#: site/Routes/Views/Rankings/{ranking}.php:24
+#: site/Routes/Views/Rankings/Index.php:28
 msgid "Medals"
 msgstr "Medalhas"
 
-#: site/Routes/Views/Rankings/{ranking}.php:24
+#: site/Routes/Views/Rankings/{ranking}.php:25
 msgid "medals ranked by rarity"
 msgstr "medalhas ranqueadas pela raridade"
 
@@ -1366,7 +1529,7 @@ msgstr "Medalhas necessárias para"
 msgid "Medals required for Retro Achiever"
 msgstr "Medalhas necessárias para Conquistador Retrô"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:237
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:424
 msgid "Medals to Achieve"
 msgstr "Medalhas a serem conquistadas"
 
@@ -1388,7 +1551,7 @@ msgstr ""
 "eu perceba, seja paciente ou me cutuque) - Tenha em mente que doar não traz "
 "nenhum recurso ou benefício extra, é apenas para suporte!"
 
-#: site/Routes/Views/Archive/{id}.php:226
+#: site/Routes/Views/Archive/{id}.php:358
 msgid "Mirrors"
 msgstr "Reflexos"
 
@@ -1396,11 +1559,27 @@ msgstr "Reflexos"
 msgid "Moderators"
 msgstr "Moderadores"
 
+#: site/Routes/Views/Medals/{medal}.php:77
+msgid "Mods"
+msgstr ""
+
+#: site/Routes/Views/Badges/{badge}.php:64
+#, fuzzy
+#| msgid "Badges"
+msgid "Most Badges"
+msgstr "Badges"
+
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:11
 msgid "Most common first"
 msgstr "Mais comuns primeiro"
 
-#: site/Routes/Views/Archive/{id}.php:138
+#: site/Routes/Views/Medals/{medal}.php:180
+#, fuzzy
+#| msgid "Most Viewed"
+msgid "Most Discussed"
+msgstr "Mais visto"
+
+#: site/Routes/Views/Archive/{id}.php:83 site/Routes/Views/Archive/{id}.php:270
 msgid "Most Downloaded"
 msgstr "Mais baixado"
 
@@ -1408,7 +1587,8 @@ msgstr "Mais baixado"
 msgid "Most players first"
 msgstr "Primeiro, a maioria dos jogadores"
 
-#: site/Routes/Views/Profiles/Index.php:60
+#: site/Routes/Views/Profiles/Index.php:30
+#: site/Routes/Views/Profiles/Index.php:98
 msgid "Most Viewed"
 msgstr "Mais visto"
 
@@ -1433,9 +1613,21 @@ msgstr "Nome"
 msgid "Nevermind"
 msgstr "Deixar pra lá"
 
-#: site/Routes/Views/Medals/{medal}.php:93
+#: site/Routes/Views/Medals/{medal}.php:172
+#, fuzzy
+#| msgid "% Medals"
+msgid "New Medals"
+msgstr "% de Medalhas"
+
+#: site/Routes/Views/Medals/{medal}.php:262
 msgid "New Medals are here!"
 msgstr "Novas medalhas estão aqui!"
+
+#: site/Routes/Views/Badges/{badge}.php:52
+#, fuzzy
+#| msgid "Newest first"
+msgid "Newest Badges"
+msgstr "Mais recentes primeiro"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:13
 #: frontend/src/JS/Views/Badges.js:14
@@ -1495,7 +1687,7 @@ msgstr "Não é membro do Osekai"
 msgid "Not enough medals to show recommendations"
 msgstr "Medalhas insuficientes para mostrar recomendações"
 
-#: site/Routes/Views/Profiles/Index.php:41
+#: site/Routes/Views/Profiles/Index.php:79
 msgid "Not logged in"
 msgstr "Não logado"
 
@@ -1549,7 +1741,8 @@ msgstr "em {title} no Archive"
 msgid "on {titlePossessive} profile"
 msgstr "no perfil de {titlePossessive}"
 
-#: site/Routes/Views/Archive/{id}.php:150
+#: site/Routes/Views/Archive/{id}.php:116
+#: site/Routes/Views/Archive/{id}.php:282
 msgid "On This Day"
 msgstr "Neste dia"
 
@@ -1573,7 +1766,7 @@ msgstr "ops! Isso não existe!"
 msgid "oopsies, this page doesn't exist >w<"
 msgstr "ops, esta página não existe >w<"
 
-#: site/Routes/Views/Medals/{medal}.php:254
+#: site/Routes/Views/Medals/{medal}.php:423
 msgid ""
 "Osekai can only track the data of so many users without processing times "
 "going through the roof. Beacuse of this, we can't always show every user "
@@ -1583,7 +1776,7 @@ msgstr ""
 "que o tempo de processamento dispare. Por causa disso, nem sempre podemos "
 "mostrar todos os usuários que têm uma medalha."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:115
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:302
 msgid "Osekai Contributions"
 msgstr "Contribuições Osekai"
 
@@ -1613,11 +1806,11 @@ msgstr ""
 "em PHP, JavaScript ou algo do tipo, pode entrar e nos ajudar a deixar o "
 "Osekai ainda mais incrível!"
 
-#: site/Routes/Views/Rankings/Index.php:9
+#: site/Routes/Views/Rankings/Index.php:11
 msgid "Osekai Rankings • The best alternative ranking for osu!"
 msgstr "Osekai Rankings • A melhor classificação alternativa para osu!"
 
-#: site/Routes/Views/Rankings/Index.php:18
+#: site/Routes/Views/Rankings/Index.php:50
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
@@ -1625,13 +1818,9 @@ msgstr ""
 "O Osekai Rankings é um lugar para encontrar classificações alternativas de "
 "medalhas do osu!, mapas ranqueados e muito mais!"
 
-#: site/Routes/Views/Archive/{id}.php:45
+#: site/Routes/Views/Archive/{id}.php:125
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}, lançado em {date}"
-
-#: site/Routes/Views/Medals/{medal}.php:22
-msgid "osu! medal solutions"
-msgstr "soluções para medalhas do osu!"
 
 #: site/Routes/Views/Index.php:66
 msgid "Our Apps!"
@@ -1645,7 +1834,7 @@ msgstr "Nosso futuro e como ajudar!"
 msgid "Our Past"
 msgstr "Nosso passado"
 
-#: site/Routes/Views/Medals/{medal}.php:110
+#: site/Routes/Views/Medals/{medal}.php:279
 msgid "Our recommendations for you"
 msgstr "Nossas recomendações para você"
 
@@ -1655,7 +1844,8 @@ msgstr "Nossas recomendações para você"
 msgid "Page not found"
 msgstr "Usuário não encontrado"
 
-#: site/Routes/Views/Profiles/Index.php:80
+#: site/Routes/Views/Profiles/Index.php:42
+#: site/Routes/Views/Profiles/Index.php:118
 msgid "Performance"
 msgstr "Performance"
 
@@ -1688,7 +1878,7 @@ msgid "playtime"
 msgstr "tempo de jogo"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:33
-#: site/Routes/Views/Rankings/{ranking}.php:63
+#: site/Routes/Views/Rankings/{ranking}.php:64
 msgid "Playtime"
 msgstr "Tempo de jogo"
 
@@ -1700,7 +1890,7 @@ msgstr "Descreva o bug com o máximo de detalhes possível"
 msgid "Please describe the problem first"
 msgstr ""
 
-#: site/Routes/Views/Rankings/Index.php:34
+#: site/Routes/Views/Rankings/Index.php:66
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
@@ -1728,6 +1918,10 @@ msgstr ""
 "Selecione uma seção da página para relatar um erro! Se não conseguir, envie "
 "com 'Nenhuma' e tente explicar."
 
+#: site/Routes/Views/Medals/{medal}.php:161
+msgid "Popular This Month"
+msgstr ""
+
 #: frontend/src/JS/Archive/ArchiveUI.js:225
 msgid "Previous archived version: {previousVersion}"
 msgstr "Versão arquivada anterior: {previousVersion}"
@@ -1752,7 +1946,7 @@ msgstr "Política de Privacidade"
 msgid "process state"
 msgstr "estado do processo"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:272
 msgid "Profile"
 msgstr "Perfil"
 
@@ -1781,7 +1975,7 @@ msgstr "Pontuação ranqueada"
 msgid "rankings"
 msgstr "rankings"
 
-#: site/Routes/Views/Rankings/{ranking}.php:75
+#: site/Routes/Views/Rankings/{ranking}.php:126
 msgid "Rankings"
 msgstr "Rankings"
 
@@ -1794,12 +1988,14 @@ msgstr "Os mais raros primeiro"
 msgid "Rarest Medal"
 msgstr "Medalha mais rara"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:213
+#: site/Routes/Views/Medals/{medal}.php:192
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:150
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:400
 msgid "Rarest Medals"
 msgstr "Medalhas mais rara"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:25
-#: site/Routes/Views/Rankings/{ranking}.php:23
+#: site/Routes/Views/Rankings/{ranking}.php:24
 msgid "Rarity"
 msgstr "Raridade"
 
@@ -1827,11 +2023,12 @@ msgstr "Alcance a classificação global <0>#{value}</0>"
 msgid "Reach Level <0>{value}</0>"
 msgstr "“Alcance o nível <0>{value}</0>”"
 
-#: site/Routes/Views/Archive/{id}.php:145
+#: site/Routes/Views/Archive/{id}.php:106
+#: site/Routes/Views/Archive/{id}.php:277
 msgid "Recently Added"
 msgstr "Adicionados recentemente"
 
-#: site/Routes/Views/Profiles/Index.php:66
+#: site/Routes/Views/Profiles/Index.php:104
 msgid "Recently Viewed"
 msgstr "Visualizados recentemente"
 
@@ -1839,13 +2036,24 @@ msgstr "Visualizados recentemente"
 msgid "release date"
 msgstr "data de lançamento"
 
-#: site/Routes/Views/Medals/{medal}.php:206
+#: site/Routes/Views/Medals/{medal}.php:375
 msgid "Release Date"
 msgstr "Data de lançamento"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:237
 msgid "released"
 msgstr "lançado"
+
+#: site/Routes/Views/Archive/{id}.php:177
+#: site/Routes/Views/Medals/{medal}.php:130
+#, fuzzy
+#| msgid "release date"
+msgid "Released {date}"
+msgstr "data de lançamento"
+
+#: site/Routes/Views/Archive/{id}.php:172
+msgid "Released {date}, archived by {user}"
+msgstr ""
 
 #: frontend/src/JS/Archive/ArchiveHome.js:153
 #: frontend/src/JS/Archive/ArchiveUI.js:43
@@ -1857,7 +2065,7 @@ msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "Renderizado em {time} / Revisão do aplicativo {revision}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:29
-#: site/Routes/Views/Rankings/{ranking}.php:43
+#: site/Routes/Views/Rankings/{ranking}.php:44
 msgid "Replays"
 msgstr "Replays"
 
@@ -1931,20 +2139,20 @@ msgstr "Captura de tela {screenshotNumber}"
 msgid "scroll!"
 msgstr "rolar!"
 
-#: site/Routes/Views/Archive/{id}.php:76
-#: site/Routes/Views/Medals/{medal}.php:39
+#: site/Routes/Views/Archive/{id}.php:208
+#: site/Routes/Views/Medals/{medal}.php:208
 msgid "search"
 msgstr "pesquisar"
 
-#: site/Routes/Views/Rankings/{ranking}.php:92
+#: site/Routes/Views/Rankings/{ranking}.php:143
 msgid "Search"
 msgstr "Pesquisar"
 
-#: site/Routes/Views/Badges/{badge}.php:53
+#: site/Routes/Views/Badges/{badge}.php:126
 msgid "Search Badges"
 msgstr "Pesquisar distintivos"
 
-#: site/Routes/Views/Profiles/Index.php:53
+#: site/Routes/Views/Profiles/Index.php:91
 msgid "Search for a user..."
 msgstr "Pesquisar um usuário..."
 
@@ -1992,7 +2200,7 @@ msgstr "Programa experimental"
 msgid "Show off the one you're proudest of"
 msgstr "Mostre aquele de que você mais se orgulha"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:403
 #, fuzzy
 #| msgid "Show trace"
 msgid "Show Packs"
@@ -2002,8 +2210,9 @@ msgstr "Mostrar rastro"
 msgid "Skip to content"
 msgstr "Ir para o conteúdo"
 
-#: site/Routes/Views/Medals/{medal}.php:157
-#: site/Routes/Views/Medals/{medal}.php:158
+#: site/Routes/Views/Medals/{medal}.php:71
+#: site/Routes/Views/Medals/{medal}.php:326
+#: site/Routes/Views/Medals/{medal}.php:327
 msgid "Solution"
 msgstr "Solução"
 
@@ -2024,9 +2233,13 @@ msgstr "ordenar por <0>{sortName}</0>"
 msgid "Source Code"
 msgstr "Código-fonte"
 
-#: frontend/src/JS/Medals/SolutionElements.js:68
+#: app/Text.php:86 frontend/src/JS/Medals/SolutionElements.js:68
 msgid "Stable Differences"
 msgstr "Diferenças estáveis"
+
+#: site/Routes/Views/Medals/{medal}.php:64
+msgid "Stable only"
+msgstr ""
 
 #: site/Routes/Views/Index.php:147
 msgid "Staff"
@@ -2048,6 +2261,9 @@ msgid "standard deviated pp"
 msgstr "pp desviada padrão"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:41
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:160
+#: site/Routes/Views/Rankings/{ranking}.php:85
+#: site/Routes/Views/Rankings/Index.php:30
 msgid "Standard Deviation"
 msgstr "Desvio padrão"
 
@@ -2056,12 +2272,12 @@ msgid "Started <0>{time}</0>"
 msgstr "Iniciado <0>{time}</0>"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:35
-#: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:81
+#: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:213
 msgid "Submit"
 msgstr "Enviar"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:19
-#: site/Routes/Views/Archive/{id}.php:132
+#: site/Routes/Views/Archive/{id}.php:264
 msgid "Submit a version"
 msgstr "Enviar uma versão"
 
@@ -2078,7 +2294,7 @@ msgid "subscribers"
 msgstr "assinantes"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:31
-#: site/Routes/Views/Rankings/{ranking}.php:53
+#: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "Subscribers"
 msgstr "Assinantes"
 
@@ -2118,14 +2334,6 @@ msgstr ""
 "Tudo bem também! Se você encontrar algum bug, pode usar o botão de relatório "
 "de bugs na barra de navegação para nos avisar ou relatá-los em nosso GitHub "
 "<0>here</0>!"
-
-#: site/Routes/Views/Rankings/Index.php:10
-msgid ""
-"the best place to find alternative osu! rankings for medals, ranked maps, "
-"and more!"
-msgstr ""
-"o melhor lugar para encontrar rankings alternativos de osu! para medalhas, "
-"mapas ranqueados e muito mais!"
 
 #: frontend/src/JS/UI/BugReporter.js:38
 msgid "The following information is sent:"
@@ -2183,6 +2391,10 @@ msgstr ""
 msgid "This is hard..."
 msgstr "Isto é difícil..."
 
+#: site/Routes/Views/Medals/{medal}.php:180
+msgid "This month"
+msgstr ""
+
 #: frontend/src/JS/Views/Profile.js:70
 msgid "This player isn't ranked here"
 msgstr "Este jogador não está classificado aqui"
@@ -2195,7 +2407,8 @@ msgstr "Este usuário ainda não tem nenhuma meta."
 msgid "This user hasn't added anything to their timeline yet."
 msgstr "Este usuário ainda não adicionou nada à sua linha do tempo."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:156
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:190
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:343
 msgid "Timeline"
 msgstr "Linha do tempo"
 
@@ -2203,8 +2416,17 @@ msgstr "Linha do tempo"
 msgid "Today"
 msgstr "Hoje"
 
+#: site/Routes/Views/Medals/{medal}.php:102
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:200
+#, fuzzy
+#| msgid "Comments"
+msgid "Top Comments"
+msgstr "Comentários"
+
 #: frontend/src/JS/Rankings/RankingTypes.js:42
 #: frontend/src/JS/Views/Profile.js:259
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:163
+#: site/Routes/Views/Rankings/{ranking}.php:86
 msgid "Total"
 msgstr "Total"
 
@@ -2238,6 +2460,7 @@ msgstr "Ops, parece que você está perdido!"
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:239
 #: frontend/src/JS/Profiles/Timeline.js:88 frontend/src/JS/Views/Medals.js:146
 #: frontend/src/JS/Views/Medals.js:158 frontend/src/JS/Views/Profile.js:236
+#: site/DataControllers/Comments.php:56
 msgid "Unknown"
 msgstr "Desconhecido"
 
@@ -2269,7 +2492,7 @@ msgstr "Usuário"
 msgid "User {userId}"
 msgstr "Usuário {userId}"
 
-#: site/DataControllers/Rankings.php:324
+#: site/DataControllers/Rankings.php:332
 msgid "User already exists"
 msgstr "Usuário já existe"
 
@@ -2277,7 +2500,7 @@ msgstr "Usuário já existe"
 msgid "User ID"
 msgstr "ID do usuário"
 
-#: site/DataControllers/Rankings.php:319
+#: site/DataControllers/Rankings.php:327
 msgid "User not found"
 msgstr "Usuário não encontrado"
 
@@ -2285,7 +2508,7 @@ msgstr "Usuário não encontrado"
 msgid "Username"
 msgstr "Nome de usuário"
 
-#: site/Routes/Views/Rankings/Index.php:29
+#: site/Routes/Views/Rankings/Index.php:61
 msgid "Username or ID"
 msgstr "Nome de usuário ou ID"
 
@@ -2294,46 +2517,47 @@ msgid "users"
 msgstr "usuários"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:24
-#: site/Routes/Views/Badges/{badge}.php:93
-#: site/Routes/Views/Rankings/{ranking}.php:18
+#: site/Routes/Views/Badges/{badge}.php:105
+#: site/Routes/Views/Badges/{badge}.php:166
+#: site/Routes/Views/Rankings/{ranking}.php:19
 msgid "Users"
 msgstr "Usuários"
 
-#: site/Routes/Views/Rankings/{ranking}.php:39
+#: site/Routes/Views/Rankings/{ranking}.php:40
 msgid "users ranked by accuracy - total and standard deviated!"
 msgstr "usuários classificados por precisão — total e desvio padrão!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:59
+#: site/Routes/Views/Rankings/{ranking}.php:60
 msgid "users ranked by badges"
 msgstr "usuários classificados por emblemas"
 
-#: site/Routes/Views/Rankings/{ranking}.php:19
+#: site/Routes/Views/Rankings/{ranking}.php:20
 msgid "users ranked by how many medals they have!"
 msgstr "usuários classificados pela quantidade de medalhas que possuem!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:34
+#: site/Routes/Views/Rankings/{ranking}.php:35
 msgid "users ranked by level - total and standard deviated!"
 msgstr "usuários classificados por nível — total e desvio padrão!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/{ranking}.php:50
 msgid "users ranked by mapsets"
 msgstr "usuários classificados por conjuntos de mapas"
 
-#: site/Routes/Views/Rankings/{ranking}.php:64
+#: site/Routes/Views/Rankings/{ranking}.php:65
 #, fuzzy
 #| msgid "users ranked by pp - total and standard deviated!"
 msgid "users ranked by playtime - total and standard deviated!"
 msgstr "usuários classificados por pp — total e desvio padrão!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:29
+#: site/Routes/Views/Rankings/{ranking}.php:30
 msgid "users ranked by pp - total and standard deviated!"
 msgstr "usuários classificados por pp — total e desvio padrão!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:44
+#: site/Routes/Views/Rankings/{ranking}.php:45
 msgid "users ranked by replays watched"
 msgstr "usuários classificados por replays assistidos"
 
-#: site/Routes/Views/Rankings/{ranking}.php:54
+#: site/Routes/Views/Rankings/{ranking}.php:55
 msgid "users ranked by subscribers"
 msgstr "usuários classificados por inscritos"
 
@@ -2349,17 +2573,26 @@ msgstr "Versão (ex.: b20140127)"
 msgid "versions archived"
 msgstr "versões arquivadas"
 
-#: site/Routes/Views/Archive/{id}.php:235
-#: site/Routes/Views/Medals/{medal}.php:190
+#: site/Routes/Views/Archive/{id}.php:367
+#: site/Routes/Views/Medals/{medal}.php:359
 msgid "Video"
 msgstr "Vídeo"
 
-#: site/Routes/Views/Badges/{badge}.php:22
-msgid "view (almost) all of osu!'s badges"
-msgstr "visualizar (quase) todos os emblemas do osu!"
+#: site/Routes/Views/Badges/{badge}.php:109
+#, fuzzy
+#| msgid "View on Weblate"
+msgid "View badge"
+msgstr "Ver no Weblate"
 
-#: site/Routes/Views/Archive/{id}.php:218 site/Routes/Views/Index.php:195
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:96
+#: site/Routes/Views/Medals/{medal}.php:120
+#, fuzzy
+#| msgid "medal"
+msgid "View medal"
+msgstr "medal"
+
+#: site/Routes/Views/Archive/{id}.php:350 site/Routes/Views/Index.php:195
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:208
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:283
 msgid "View on osu!"
 msgstr "Ver no osu!"
 
@@ -2367,8 +2600,32 @@ msgstr "Ver no osu!"
 msgid "View on Weblate"
 msgstr "Ver no Weblate"
 
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:207
+#, fuzzy
+#| msgid "profiles"
+msgid "View profile"
+msgstr "perfis"
+
+#: site/Routes/Views/Rankings/{ranking}.php:115
+#, fuzzy
+#| msgid "rankings"
+msgid "View ranking"
+msgstr "rankings"
+
+#: site/Routes/Views/Rankings/Index.php:40
+#, fuzzy
+#| msgid "rankings"
+msgid "View rankings"
+msgstr "rankings"
+
 #: frontend/src/JS/Archive/ArchiveHome.js:164
 msgid "View this version!"
+msgstr "Ver esta versão!"
+
+#: site/Routes/Views/Archive/{id}.php:167
+#, fuzzy
+#| msgid "View this version!"
+msgid "View version"
 msgstr "Ver esta versão!"
 
 #: site/Routes/Views/Index.php:208
@@ -2378,6 +2635,10 @@ msgid ""
 msgstr ""
 "Quer ajudar a traduzir o Osekai? Entre no nosso <0>Discord</0> e peça acesso "
 "no canal #translator-signup!"
+
+#: site/Routes/Views/Medals/{medal}.php:122
+msgid "Watch video"
+msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:39
 msgid "We also record which user reported the bug."
@@ -2438,7 +2699,7 @@ msgstr ""
 "Ainda estamos buscando os dados deste jogador no osu!. Volte em alguns "
 "minutos"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:53
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:240
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
@@ -2459,21 +2720,21 @@ msgstr ""
 msgid "Weblate account"
 msgstr "Conta do Weblate"
 
-#: site/Routes/Views/Medals/{medal}.php:75
+#: site/Routes/Views/Medals/{medal}.php:244
 msgid "Welcome back to Osekai Medals, {name}!"
 msgstr "Boas-vindas de volta ao Osekai Medals, {name}!"
 
-#: site/Routes/Views/Medals/{medal}.php:77
+#: site/Routes/Views/Medals/{medal}.php:246
 msgid "Welcome back to Osekai Medals!"
 msgstr "Bem-vindo de volta ao Osekai Medals!"
 
-#: site/Routes/Views/Profiles/Index.php:20
-#: site/Routes/Views/Rankings/Index.php:16
+#: site/Routes/Views/Profiles/Index.php:58
+#: site/Routes/Views/Rankings/Index.php:48
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Bem-vindo ao"
 
-#: site/Routes/Views/Archive/{id}.php:118
+#: site/Routes/Views/Archive/{id}.php:250
 msgid "Welcome to <0/>"
 msgstr "Bem-vindo ao <0/>"
 
@@ -2485,7 +2746,7 @@ msgstr "Bem-vindo ao Goals"
 msgid "Welcome to Osekai!"
 msgstr "Bem-vindo de volta ao Osekai!"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:164
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:351
 msgid "What are goals?"
 msgstr "O que são metas?"
 
@@ -2533,7 +2794,7 @@ msgstr "Na pior das hipóteses, você será processado <0/>"
 msgid "Write something first!"
 msgstr "Escreva algo primeiro!"
 
-#: site/Routes/Views/Rankings/Index.php:26
+#: site/Routes/Views/Rankings/Index.php:58
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
@@ -2608,7 +2869,7 @@ msgstr "A data da sua medalha está chegando..."
 msgid "Your profile"
 msgstr "Seu perfil"
 
-#: site/Routes/Views/Profiles/Index.php:32
+#: site/Routes/Views/Profiles/Index.php:70
 msgid "Your Profile"
 msgstr "Seu perfil"
 
@@ -2623,6 +2884,29 @@ msgstr "Sua foto de perfil"
 #: frontend/src/JS/Views/Badges.js:20
 msgid "Z to A"
 msgstr "De Z a A"
+
+#~ msgid "archiving osu! versions from 2007 to now"
+#~ msgstr "arquivando versões do osu! de 2007 até hoje"
+
+#~ msgid ""
+#~ "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
+#~ "more, for every single osu! user!"
+#~ msgstr ""
+#~ "Confira o Osekai Profiles! Com estatísticas, medalhas, metas, linha do "
+#~ "tempo e mais, para todos os usuários do osu!"
+
+#~ msgid "osu! medal solutions"
+#~ msgstr "soluções para medalhas do osu!"
+
+#~ msgid ""
+#~ "the best place to find alternative osu! rankings for medals, ranked maps, "
+#~ "and more!"
+#~ msgstr ""
+#~ "o melhor lugar para encontrar rankings alternativos de osu! para "
+#~ "medalhas, mapas ranqueados e muito mais!"
+
+#~ msgid "view (almost) all of osu!'s badges"
+#~ msgstr "visualizar (quase) todos os emblemas do osu!"
 
 #~ msgid "(license text not found)"
 #~ msgstr "(texto da licença não encontrado)"

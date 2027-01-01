@@ -3,8 +3,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 03:19+0000\n"
 "PO-Revision-Date: 2026-12-30 04:36+0000\n"
 "Last-Translator: NyuPenyu <nyupenyu01@gmail.com>\n"
-"Language-Team: Malay <http://weblate.untone.uk/projects/osekai-inex/web/ms/>"
-"\n"
+"Language-Team: Malay <http://weblate.untone.uk/projects/osekai-inex/web/ms/"
+">\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: site/Routes/Views/Badges/{badge}.php:30
+#: site/Routes/Views/Badges/{badge}.php:78
 msgid ", +{count} more"
 msgstr ", +{count} lagi"
 
@@ -31,9 +31,100 @@ msgstr ""
 "{bannerName} akan hilang selama-lamanya dan apa-apa pautan kepadanya akan "
 "berhenti berfungsi."
 
-#: site/Routes/Views/Badges/{badge}.php:36
+#: site/Routes/Views/Archive/{id}.php:70
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# archiver} other {# archivers}}"
+msgstr "{userCount, plural, one {# pengguna} other {# pengguna}}"
+
+#: site/Routes/Views/Badges/{badge}.php:39
+#: site/Routes/Views/Badges/{badge}.php:61
+#, fuzzy
+#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
+msgid "{count, plural, one {# badge} other {# badges}}"
+msgstr "{badgeCount, plural, one {# pingat} other {# pingat}}"
+
+#: site/Routes/Views/Medals/{medal}.php:97
+#: site/Routes/Views/Medals/{medal}.php:152
+#, fuzzy
+#| msgid "{mapsCount, plural, one {# map} other {# maps}}"
+msgid "{count, plural, one {# beatmap} other {# beatmaps}}"
+msgstr "{mapsCount, plural, one {# peta} other {# peta}}"
+
+#: site/Routes/Views/Medals/{medal}.php:178
+#, fuzzy
+#| msgid "{mins, plural, one {# minute} other {# minutes}}"
+msgid "{count, plural, one {# comment} other {# comments}}"
+msgstr "{mins, plural, one {# minit} other {# minit}}"
+
+#: site/Routes/Views/Archive/{id}.php:69 site/Routes/Views/Archive/{id}.php:80
+#: site/Routes/Views/Archive/{id}.php:157
+#, fuzzy
+#| msgid "{downloads, plural, one {# download} other {# downloads}}"
+msgid "{count, plural, one {# download} other {# downloads}}"
+msgstr "{downloads, plural, one {# muat turun} other {# muat turun}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:185
+#, fuzzy
+#| msgid "{hours, plural, one {# hour} other {# hours}}"
+msgid "{count, plural, one {# in progress} other {# in progress}}"
+msgstr "{hours, plural, one {# jam} other {# jam}}"
+
+#: site/Routes/Views/Medals/{medal}.php:151
+#: site/Routes/Views/Medals/{medal}.php:172
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}}"
+msgstr "{medalCount, plural, one {# pingat} other {# pingat}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}} ({percentage}%)"
+msgstr "{medalCount, plural, one {# pingat} other {# pingat}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:134
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}} until {club}"
+msgstr "{medalCount, plural, one {# pingat} other {# pingat}}"
+
+#: site/Routes/Views/Badges/{badge}.php:40
+#: site/Routes/Views/Badges/{badge}.php:49
+#: site/Routes/Views/Badges/{badge}.php:95
+#, fuzzy
+#| msgid "{playerCount, plural, one {# player} other {# players}}"
+msgid "{count, plural, one {# player} other {# players}}"
+msgstr "{playerCount, plural, one {# pemain} other {# pemain}}"
+
+#: site/Routes/Views/Badges/{badge}.php:84
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# pemain} other {# pemain}}: {users}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:190
+#, fuzzy
+#| msgid "{mins, plural, one {# minute} other {# minutes}}"
+msgid "{count, plural, one {# point} other {# points}}"
+msgstr "{mins, plural, one {# minit} other {# minit}}"
+
+#: site/Routes/Views/Medals/{medal}.php:113
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# user} other {# users}}"
+msgstr "{userCount, plural, one {# pengguna} other {# pengguna}}"
+
+#: site/Routes/Views/Archive/{id}.php:68
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# version} other {# versions}}"
+msgstr "{userCount, plural, one {# pengguna} other {# pengguna}}"
+
+#: site/Routes/Views/Archive/{id}.php:158
+#: site/Routes/Views/Profiles/Index.php:27
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# view} other {# views}}"
+msgstr "{userCount, plural, one {# pengguna} other {# pengguna}}"
 
 #: frontend/src/JS/Profiles/Goals.js:110
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -127,8 +218,8 @@ msgid ""
 "{medalsToGo, plural, one {# medal to go until you get to {clubRank}% club!} "
 "other {# medals to go until you get to {clubRank}% club!}}"
 msgstr ""
-"{medalsToGo, plural, one {# pingat sehingga anda mendapati kelab "
-"{clubRank}%!} other {# pingat sehingga anda mendapati kelab {clubRank}%!}}"
+"{medalsToGo, plural, one {# pingat sehingga anda mendapati kelab {clubRank}"
+"%!} other {# pingat sehingga anda mendapati kelab {clubRank}%!}}"
 
 #: frontend/src/JS/Views/Profile.js:418
 msgid ""
@@ -145,6 +236,12 @@ msgstr "{medalsToGoText} sehingga <0/>"
 #: frontend/src/JS/Utils/PlayTime.js:17
 msgid "{mins, plural, one {# minute} other {# minutes}}"
 msgstr "{mins, plural, one {# minit} other {# minit}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:73
+#, fuzzy
+#| msgid "Your Profile Picture"
+msgid "{name}'s profile picture"
+msgstr "Gambar Profil Anda"
 
 #: frontend/src/JS/Badges/BadgesGrid.js:186
 msgid "{playerCount, plural, one {# player} other {# players}}"
@@ -185,8 +282,8 @@ msgstr "{replyCount, plural, one {# Balas} other {# Balasan}}"
 msgid ""
 "{restCount, plural, one {Show # more change} other {Show # more changes}}"
 msgstr ""
-"{restCount, plural, one {Tunjukkan # lebih banyak perubahan} other {"
-"Tunjukkan # lebih banyak perubahan}}"
+"{restCount, plural, one {Tunjukkan # lebih banyak perubahan} other "
+"{Tunjukkan # lebih banyak perubahan}}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:458
 msgid "{stdevHours, plural, one {# hour} other {# hours}}"
@@ -201,8 +298,8 @@ msgid ""
 "{userCount, plural, one {# user (+{earnedCount})} other {# users (+"
 "{earnedCount})}}"
 msgstr ""
-"{userCount, plural, one {# pengguna (+{earnedCount})} other {# pengguna "
-"(+{earnedCount})}}"
+"{userCount, plural, one {# pengguna (+{earnedCount})} other {# pengguna (+"
+"{earnedCount})}}"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:245
 #: frontend/src/JS/Views/Profile.js:475
@@ -254,7 +351,19 @@ msgstr ""
 "{oldestYear} sehingga sekarang} other {mengarkibkan <0>#</0>versi osu! "
 "daripada {oldestYear} sehingga sekarang}}"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:62
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:120
+#, fuzzy
+#| msgid "<0>#{totalCountry}</0> Country"
+msgid "#{global} Global, #{country} Country"
+msgstr "<0>#{totalCountry}</0> Negara"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:63
+#, fuzzy
+#| msgid "<0>#{globalRank}</0> Global"
+msgid "#{rank} Global"
+msgstr "<0>#{globalRank}</0> Global"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:249
 msgid "#<0/> Global"
 msgstr "#<0/> Global"
 
@@ -262,7 +371,7 @@ msgstr "#<0/> Global"
 msgid "% Medals"
 msgstr "% Pingat"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:197
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:384
 msgid "<0/> Achieved"
 msgstr "<0/> Diperoleh"
 
@@ -328,16 +437,16 @@ msgstr ""
 msgid "A to Z"
 msgstr "A ke Z"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:334
 msgid "About"
 msgstr "Tentang"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:104
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:291
 msgid "Account"
 msgstr "Akaun"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:28
-#: site/Routes/Views/Rankings/{ranking}.php:38
+#: site/Routes/Views/Rankings/{ranking}.php:39
 msgid "Accuracy"
 msgstr "Ketepatan"
 
@@ -352,11 +461,11 @@ msgstr "Diperoleh di {achievedAt}"
 #: frontend/src/JS/Medals/MedalBeatmaps.js:200
 #: frontend/src/JS/Profiles/Goals.js:272
 #: frontend/src/JS/Profiles/Timeline.js:396
-#: site/Routes/Views/Rankings/Index.php:32
+#: site/Routes/Views/Rankings/Index.php:64
 msgid "Add"
 msgstr "Tambah"
 
-#: site/Routes/Views/Rankings/Index.php:22
+#: site/Routes/Views/Rankings/Index.php:54
 msgid "Add A User"
 msgstr "Tambah pengguna"
 
@@ -368,7 +477,7 @@ msgstr "Tambah lagi"
 msgid "Add beatmap"
 msgstr "Tambah peta rentak"
 
-#: site/Routes/Views/Medals/{medal}.php:179
+#: site/Routes/Views/Medals/{medal}.php:348
 msgid "Add Beatmap"
 msgstr "Tambah peta rentak"
 
@@ -376,7 +485,7 @@ msgstr "Tambah peta rentak"
 msgid "Add on {tipDate}"
 msgstr "Tambah {tipDate}"
 
-#: site/Routes/Views/Rankings/Index.php:24
+#: site/Routes/Views/Rankings/Index.php:56
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
@@ -395,7 +504,13 @@ msgstr "Peta rentak ditambah!"
 msgid "Added user to ranking"
 msgstr "Pengguna telah ditambah dalam pangkat"
 
-#: frontend/src/JS/Medals/SolutionElements.js:42
+#: site/Routes/Views/Medals/{medal}.php:112
+#, fuzzy
+#| msgid "Medal Adoption"
+msgid "Adoption"
+msgstr "Penerimaan Pingat"
+
+#: app/Text.php:39 frontend/src/JS/Medals/SolutionElements.js:42
 msgid "Advice"
 msgstr "Nasihat"
 
@@ -413,7 +528,7 @@ msgctxt "former team member"
 msgid "Alumni"
 msgstr "Alumni"
 
-#: site/Routes/Views/Profiles/Index.php:22
+#: site/Routes/Views/Profiles/Index.php:60
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
@@ -430,6 +545,12 @@ msgstr ""
 "kami! Kami berharap anda menikmati menggunakan laman kami, dan semoga banyak "
 "perkara hebat baru menanti!"
 
+#: site/Routes/Views/Medals/{medal}.php:60
+#, fuzzy
+#| msgid "Gamemode"
+msgid "Any gamemode"
+msgstr "Mod mainan"
+
 #: frontend/src/JS/Archive/ArchiveSubmit.js:29
 msgid "Anything else we should know? (optional)"
 msgstr "Ada apa-apa lagi yang perlu kami ketahui? (pilihan)"
@@ -438,7 +559,7 @@ msgstr "Ada apa-apa lagi yang perlu kami ketahui? (pilihan)"
 msgid "archive"
 msgstr "arkib"
 
-#: site/Routes/Views/Archive/{id}.php:79
+#: site/Routes/Views/Archive/{id}.php:211
 msgid "Archive Home"
 msgstr "Rumah Arkib"
 
@@ -458,10 +579,6 @@ msgstr "pengarkib tidak diketahui"
 #: frontend/src/JS/Archive/ArchiveHome.js:70
 msgid "archivers"
 msgstr "pengarkib-pengarkib"
-
-#: site/Routes/Views/Archive/{id}.php:42
-msgid "archiving osu! versions from 2007 to now"
-msgstr "mengarkib versi osu! dari 2007 sehingga kini"
 
 #: site/Routes/Views/Index.php:207
 msgid ""
@@ -493,8 +610,8 @@ msgstr "Di puncak."
 msgid "Automatically Updated"
 msgstr "Dikemaskini secara Automatik"
 
-#: site/Routes/Views/Archive/{id}.php:159
-#: site/Routes/Views/Medals/{medal}.php:130
+#: site/Routes/Views/Archive/{id}.php:291
+#: site/Routes/Views/Medals/{medal}.php:299
 msgid "Back"
 msgstr "Kembali"
 
@@ -509,19 +626,20 @@ msgstr "Lencana"
 #: frontend/src/JS/Rankings/RankingTypes.js:16
 #: frontend/src/JS/Rankings/RankingTypes.js:32
 #: site/DataControllers/Profiles/Goals.php:131
-#: site/Routes/Views/Rankings/{ranking}.php:58
+#: site/Routes/Views/Rankings/{ranking}.php:59
+#: site/Routes/Views/Rankings/Index.php:36
 msgid "Badges"
 msgstr "Lencana"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:93
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:280
 msgid "Banners"
 msgstr "Banner"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:129
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:316
 msgid "Beatmap Suggestion Upvotes"
 msgstr "Undi Atas Saranan Peta Rentak"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:125
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:312
 msgid "Beatmap Suggestions"
 msgstr "Saranan Peta Rentak"
 
@@ -529,7 +647,8 @@ msgstr "Saranan Peta Rentak"
 msgid "Beatmap URL"
 msgstr "URL Peta Rentak"
 
-#: site/Routes/Views/Medals/{medal}.php:178
+#: site/Routes/Views/Medals/{medal}.php:97
+#: site/Routes/Views/Medals/{medal}.php:347
 msgid "Beatmaps"
 msgstr "Peta Rentak"
 
@@ -537,7 +656,21 @@ msgstr "Peta Rentak"
 msgid "Best case you'll be processed <0/>"
 msgstr "Dalam kes terbaik anda akan diproses <0/>"
 
-#: site/Routes/Views/Archive/{id}.php:70 site/Routes/Views/Archive/{id}.php:122
+#: site/Routes/Views/Badges/{badge}.php:68
+#, fuzzy
+#| msgid "Browse versions"
+msgid "Browse badges"
+msgstr "Layari versi"
+
+#: site/Routes/Views/Medals/{medal}.php:196
+#, fuzzy
+#| msgid "Browse versions"
+msgid "Browse medals"
+msgstr "Layari versi"
+
+#: site/Routes/Views/Archive/{id}.php:120
+#: site/Routes/Views/Archive/{id}.php:202
+#: site/Routes/Views/Archive/{id}.php:254
 msgid "Browse versions"
 msgstr "Layari versi"
 
@@ -545,7 +678,7 @@ msgstr "Layari versi"
 msgid "Bug report sent!"
 msgstr "Laporan bug dihantar!"
 
-#: site/Routes/Views/Medals/{medal}.php:59
+#: site/Routes/Views/Medals/{medal}.php:228
 msgid "Can't find that medal!"
 msgstr "Tidak dapat jumpa pingat itu!"
 
@@ -582,25 +715,17 @@ msgstr "Tukar pingat kegemaran"
 msgid "Change theme"
 msgstr "Tukar tema"
 
-#: site/Routes/Views/Archive/{id}.php:217
+#: site/Routes/Views/Archive/{id}.php:349
 msgid "Changelog"
 msgstr "Log perubahan"
 
-#: site/Routes/Views/Index.php:95
+#: site/Routes/Views/Badges/{badge}.php:24 site/Routes/Views/Index.php:95
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
 "Semak semua lencana di seluruh osu!, serta pemain mana yang memilikinya dan "
 "bila mereka memperolehnya!"
-
-#: site/Routes/Views/Profiles/Index.php:12
-msgid ""
-"Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
-"more, for every single osu! user!"
-msgstr ""
-"Semak Profil Osekai! Menampilkan statistik, pingat, matlamat, garis masa, "
-"dan banyak lagi, untuk setiap pengguna osu!"
 
 #: site/Routes/Views/Index.php:131
 msgid ""
@@ -610,7 +735,7 @@ msgstr ""
 "Lawati <0>Github</0> kami atau sertai server Discord kami di mana kami "
 "membincangkan pembangunan <1>di sini</1>!"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:25
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:29
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
@@ -631,7 +756,7 @@ msgid "Click here to view what information is sent."
 msgstr "Klik disini untuk melihat maklumat apa yang dihantar."
 
 #: frontend/src/JS/UI/BugReporter.js:14 frontend/src/JS/UI/Settings.js:124
-#: site/Routes/Views/Badges/{badge}.php:71
+#: site/Routes/Views/Badges/{badge}.php:144
 msgid "Close"
 msgstr "Tutup"
 
@@ -643,10 +768,10 @@ msgstr "Kelab"
 msgid "Column"
 msgstr "Ruang Menegak"
 
-#: site/Routes/Views/Archive/{id}.php:199
-#: site/Routes/Views/Medals/{medal}.php:268
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:118
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:136
+#: site/Routes/Views/Archive/{id}.php:331
+#: site/Routes/Views/Medals/{medal}.php:437
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:305
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:323
 msgid "Comments"
 msgstr "Komen"
 
@@ -706,7 +831,7 @@ msgstr "Tidak dapat memuatkan versi ini, cuba lagi sebentar lagi!"
 msgid "Country"
 msgstr "Negara"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:191
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:378
 msgid "Country <0/>"
 msgstr "Negara <0/>"
 
@@ -772,7 +897,8 @@ msgstr "Padam titik garis masa ini?"
 msgid "Deleting"
 msgstr "Sedang padam"
 
-#: site/Routes/Views/Archive/{id}.php:210
+#: site/Routes/Views/Archive/{id}.php:162
+#: site/Routes/Views/Archive/{id}.php:342
 msgid "Description"
 msgstr "Keterangan"
 
@@ -822,7 +948,7 @@ msgid "downloads"
 msgstr "muat turun"
 
 #: frontend/src/JS/Profiles/Timeline.js:294
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:148
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:335
 msgid "Edit"
 msgstr "Sunting"
 
@@ -838,7 +964,7 @@ msgstr "Ralat menghantar laporan bug"
 msgid "Every medal obtained!"
 msgstr "Semua pingat diperoleh!"
 
-#: site/Routes/Views/Index.php:115
+#: site/Routes/Views/Archive/{id}.php:45 site/Routes/Views/Index.php:115
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
@@ -846,7 +972,7 @@ msgstr ""
 "Terokai dan muat turun arkib dedikasi untuk versi-versi osu! lampau, dari "
 "2007 sehingga kini!"
 
-#: site/Routes/Views/Index.php:85
+#: site/Routes/Views/Index.php:85 site/Routes/Views/Rankings/Index.php:12
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -854,7 +980,7 @@ msgstr ""
 "Terokai kedudukan pemain interaktif merentas pingat, pemetaan, pp semua mod, "
 "dan banyak lagi"
 
-#: site/Routes/Views/Index.php:75
+#: site/Routes/Views/Index.php:75 site/Routes/Views/Medals/{medal}.php:28
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -862,18 +988,23 @@ msgstr ""
 "Terokai penyelesaian, tinggalkan komen, dan cadangkan peta rentak untuk "
 "setiap pingat di osu!, semuanya di satu tempat!"
 
-#: frontend/src/JS/Medals/SolutionElements.js:47
-#: site/Routes/Views/Medals/{medal}.php:200
+#: app/Text.php:40 frontend/src/JS/Medals/SolutionElements.js:47
+#: site/Routes/Views/Medals/{medal}.php:369
 msgid "Extra Info"
 msgstr "Maklumat lebih"
 
 #: frontend/src/JS/Views/Profile.js:623
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
 msgid "Favourite Medal"
 msgstr "Pingat Kegemaran"
 
 #: site/Routes/Partials/Navbar.php:89
 msgid "Feature request / Other feedback"
 msgstr "Permintaan ciri / Maklum balas lain"
+
+#: site/Routes/Views/Archive/{id}.php:92
+msgid "Featured"
+msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:63
 msgid "Feedback sent!"
@@ -883,7 +1014,7 @@ msgstr "Maklum balas dihantar!"
 msgid "Fewest players first"
 msgstr "Pemain paling sikit dahulu"
 
-#: site/Routes/Views/Medals/{medal}.php:45
+#: site/Routes/Views/Medals/{medal}.php:214
 msgid "Filter"
 msgstr "Penapis"
 
@@ -897,7 +1028,13 @@ msgstr ""
 "Tanza memimpin kebanyakan pembangunan dan reka bentuk, dan baru sahaja pada "
 "akhir 2026 semua aplikasi berjaya dipindahkan!"
 
-#: site/Routes/Views/Profiles/Index.php:50
+#: site/Routes/Views/Profiles/Index.php:49
+#, fuzzy
+#| msgid "Find a Profile"
+msgid "Find a profile"
+msgstr "Cari Profil"
+
+#: site/Routes/Views/Profiles/Index.php:88
 msgid "Find a Profile"
 msgstr "Cari Profil"
 
@@ -909,19 +1046,24 @@ msgstr "Mencari padanan terbaik untuk anda..."
 msgid "Finding your least favourite medals..."
 msgstr "Mencari pingat yang anda paling kurang gemari..."
 
-#: site/Routes/Views/Badges/{badge}.php:88
+#: site/Routes/Views/Badges/{badge}.php:161
 msgid "first achieved <0>2 years ago</0>"
 msgstr "dicapai buat pertama kali <0>2 tahun yang lalu</0>"
 
-#: site/Routes/Views/Medals/{medal}.php:218
+#: site/Routes/Views/Medals/{medal}.php:387
 msgid "First Achieved By"
 msgstr "Kali Pertama Dicapai oleh"
+
+#: site/Routes/Views/Medals/{medal}.php:133
+msgid "First achieved by {user} on {date}"
+msgstr ""
 
 #: frontend/src/JS/Badges/BadgesGrid.js:185
 msgid "first awarded {awardedDate}"
 msgstr "pertama kali dianugerahkan {awardedDate}"
 
-#: site/Routes/Views/Badges/{badge}.php:35
+#: site/Routes/Views/Badges/{badge}.php:83
+#: site/Routes/Views/Badges/{badge}.php:96
 msgid "First awarded {date}"
 msgstr "Pertama sekali dianugerahkan {date}"
 
@@ -950,7 +1092,7 @@ msgstr "Mod mainan"
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "Dapatkan 60 pingat dahulu, dan kami akan mempunyai saranan untuk anda!"
 
-#: site/Routes/Views/Index.php:105
+#: site/Routes/Views/Index.php:105 site/Routes/Views/Profiles/Index.php:15
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -966,7 +1108,7 @@ msgstr "Berikan maklum balas"
 msgid "Give feedback about {readableType}"
 msgstr "Berikan maklum balas berkenaan {readableType}"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:187
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:374
 msgid "Global <0/>"
 msgstr "Global <0/>"
 
@@ -974,7 +1116,8 @@ msgstr "Global <0/>"
 msgid "Global Rank"
 msgstr "Pangkat Global"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:163
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:185
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:350
 msgid "Goals"
 msgstr "Matlamat"
 
@@ -990,11 +1133,11 @@ msgstr ""
 "matlamat, tetapkan sasaran dan tekan tambah, dan kami akan mengemas kini "
 "kemajuan anda serta menandanya sebagai selesai apabila anda mencapainya!"
 
-#: site/Routes/Views/Archive/{id}.php:81
+#: site/Routes/Views/Archive/{id}.php:213
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Ada versi yang kami tiada? Hantarkan kepada kami!"
 
-#: site/Routes/Views/Archive/{id}.php:129
+#: site/Routes/Views/Archive/{id}.php:261
 msgid "Got an old osu! version?"
 msgstr "Mempunyai versi osu! yang lama?"
 
@@ -1035,7 +1178,13 @@ msgstr "Kumpulan"
 msgid "held by"
 msgstr "dipegang oleh"
 
-#: site/Routes/Views/Archive/{id}.php:130
+#: site/Routes/Views/Medals/{medal}.php:110
+#, fuzzy
+#| msgid "<0>{percentage}%</0> of users"
+msgid "Held by {percentage}% of users"
+msgstr "<0>{percentage}%</0> pengguna"
+
+#: site/Routes/Views/Archive/{id}.php:262
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1102,7 +1251,7 @@ msgstr ""
 "mencari bantuan tambahan untuk mengendalikan laman web ini dan memastikan ia "
 "terus beroperasi!"
 
-#: frontend/src/JS/Medals/SolutionElements.js:52
+#: app/Text.php:38 frontend/src/JS/Medals/SolutionElements.js:52
 msgid "Important"
 msgstr "Penting"
 
@@ -1123,12 +1272,18 @@ msgstr "Nampaknya anda telah terserempak dengan halaman yang tidak wujud!"
 msgid "It'll be gone for good."
 msgstr "Ia akan hilang untuk selamanya."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:111
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:298
 msgid "Joined Osekai"
 msgstr "Menyertai Osekai"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:107
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:294
 msgid "Joined osu!"
+msgstr "Menyertai osu!"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:211
+#, fuzzy
+#| msgid "Joined osu!"
+msgid "Joined osu! {date}"
 msgstr "Menyertai osu!"
 
 #: frontend/src/JS/UI/Settings.js:111
@@ -1143,7 +1298,11 @@ msgstr "Diproses terakhir"
 msgid "Last processed <0/>"
 msgstr "Diproses terakhir <0/>"
 
-#: site/Routes/Views/Profiles/Index.php:75
+#: site/Routes/Views/Medals/{medal}.php:66
+msgid "Lazer only"
+msgstr ""
+
+#: site/Routes/Views/Profiles/Index.php:113
 msgid "Leaderboard"
 msgstr "Papan pendahulu"
 
@@ -1192,7 +1351,7 @@ msgstr ""
 
 #: frontend/src/JS/Rankings/RankingTypes.js:27
 #: site/DataControllers/Profiles/Goals.php:90
-#: site/Routes/Views/Rankings/{ranking}.php:33
+#: site/Routes/Views/Rankings/{ranking}.php:34
 msgid "Level"
 msgstr "Level"
 
@@ -1221,8 +1380,8 @@ msgstr "Muat Lebih"
 msgid "load more?"
 msgstr "muat lagi?"
 
-#: site/Routes/Views/Archive/{id}.php:200
-#: site/Routes/Views/Medals/{medal}.php:269
+#: site/Routes/Views/Archive/{id}.php:332
+#: site/Routes/Views/Medals/{medal}.php:438
 msgid "loading"
 msgstr "muatkan"
 
@@ -1246,23 +1405,23 @@ msgstr "Log masuk untuk mendapatkan saranan pingat!"
 msgid "Log in to see if you have this medal!"
 msgstr "Log masuk untuk lihat jika anda mempunyai pingat ini!"
 
-#: site/Routes/Views/Archive/{id}.php:83
+#: site/Routes/Views/Archive/{id}.php:215
 msgid "Log in to submit"
 msgstr "Log masuk untuk hantar"
 
-#: site/Routes/Views/Archive/{id}.php:134
+#: site/Routes/Views/Archive/{id}.php:266
 msgid "Log in to submit a version"
 msgstr "Log masuk untuk hantar satu versi"
 
-#: site/Routes/Views/Medals/{medal}.php:49
+#: site/Routes/Views/Medals/{medal}.php:218
 msgid "Log in to use Filter"
 msgstr "Log masuk untuk menggunakan Penapis"
 
-#: site/Routes/Views/Medals/{medal}.php:50
+#: site/Routes/Views/Medals/{medal}.php:219
 msgid "Log in to use this feature"
 msgstr "Log masuk untuk menggunakan ciri ini"
 
-#: site/Routes/Views/Profiles/Index.php:42
+#: site/Routes/Views/Profiles/Index.php:80
 msgid "Log in to view & edit your profile"
 msgstr "Log masuk untuk melihat & sunting profil anda"
 
@@ -1292,13 +1451,14 @@ msgid "mapped by {mapperName}"
 msgstr "petaan {mapperName}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:15
-#: site/Routes/Views/Rankings/{ranking}.php:48
-#: site/Routes/Views/Rankings/{ranking}.php:53
+#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "Mappers"
 msgstr "Pemeta"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:30
-#: site/Routes/Views/Rankings/{ranking}.php:48
+#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/Index.php:33
 msgid "Mapsets"
 msgstr "Set peta"
 
@@ -1323,11 +1483,11 @@ msgstr "pingat"
 msgid "Medal"
 msgstr "Pingat"
 
-#: site/Routes/Views/Medals/{medal}.php:231
+#: site/Routes/Views/Medals/{medal}.php:400
 msgid "Medal Adoption"
 msgstr "Penerimaan Pingat"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:231
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:418
 msgid "Medal History"
 msgstr "Sejarah Pingat"
 
@@ -1335,7 +1495,7 @@ msgstr "Sejarah Pingat"
 msgid "Medal Name"
 msgstr "Nama Pingat"
 
-#: site/Routes/Views/Medals/{medal}.php:243
+#: site/Routes/Views/Medals/{medal}.php:412
 msgid "Medal Owners"
 msgstr "Pemilik Pingat"
 
@@ -1347,14 +1507,17 @@ msgstr "pingat"
 #: frontend/src/JS/Rankings/RankingTypes.js:112
 #: frontend/src/JS/Views/Profile.js:328
 #: site/DataControllers/Profiles/Goals.php:60
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:89
-#: site/Routes/Views/Profiles/Index.php:81
-#: site/Routes/Views/Rankings/{ranking}.php:18
-#: site/Routes/Views/Rankings/{ranking}.php:23
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:126
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:276
+#: site/Routes/Views/Profiles/Index.php:45
+#: site/Routes/Views/Profiles/Index.php:119
+#: site/Routes/Views/Rankings/{ranking}.php:19
+#: site/Routes/Views/Rankings/{ranking}.php:24
+#: site/Routes/Views/Rankings/Index.php:28
 msgid "Medals"
 msgstr "Pingat"
 
-#: site/Routes/Views/Rankings/{ranking}.php:24
+#: site/Routes/Views/Rankings/{ranking}.php:25
 msgid "medals ranked by rarity"
 msgstr "pingat disusun oleh kelangkaan"
 
@@ -1367,7 +1530,7 @@ msgstr "Pingat diperlukan untuk"
 msgid "Medals required for Retro Achiever"
 msgstr "Pingat diperlukan untuk Retro Achiever"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:237
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:424
 msgid "Medals to Achieve"
 msgstr "Pingat untuk Diperoleh"
 
@@ -1390,7 +1553,7 @@ msgstr ""
 "bahawa menderma tidak memberikan sebarang ciri atau manfaat tambahan, ia "
 "hanya untuk sokongan!"
 
-#: site/Routes/Views/Archive/{id}.php:226
+#: site/Routes/Views/Archive/{id}.php:358
 msgid "Mirrors"
 msgstr "Mirror"
 
@@ -1398,11 +1561,27 @@ msgstr "Mirror"
 msgid "Moderators"
 msgstr "Moderator"
 
+#: site/Routes/Views/Medals/{medal}.php:77
+msgid "Mods"
+msgstr ""
+
+#: site/Routes/Views/Badges/{badge}.php:64
+#, fuzzy
+#| msgid "Badges"
+msgid "Most Badges"
+msgstr "Lencana"
+
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:11
 msgid "Most common first"
 msgstr "Paling kerap dahulu"
 
-#: site/Routes/Views/Archive/{id}.php:138
+#: site/Routes/Views/Medals/{medal}.php:180
+#, fuzzy
+#| msgid "Most Viewed"
+msgid "Most Discussed"
+msgstr "Paling banyak ditonton"
+
+#: site/Routes/Views/Archive/{id}.php:83 site/Routes/Views/Archive/{id}.php:270
 msgid "Most Downloaded"
 msgstr "Paling banyak dimuat turun"
 
@@ -1410,7 +1589,8 @@ msgstr "Paling banyak dimuat turun"
 msgid "Most players first"
 msgstr "Paling banyak pemain dahulu"
 
-#: site/Routes/Views/Profiles/Index.php:60
+#: site/Routes/Views/Profiles/Index.php:30
+#: site/Routes/Views/Profiles/Index.php:98
 msgid "Most Viewed"
 msgstr "Paling banyak ditonton"
 
@@ -1435,9 +1615,21 @@ msgstr "Nama"
 msgid "Nevermind"
 msgstr "Tidak mengapa"
 
-#: site/Routes/Views/Medals/{medal}.php:93
+#: site/Routes/Views/Medals/{medal}.php:172
+#, fuzzy
+#| msgid "% Medals"
+msgid "New Medals"
+msgstr "% Pingat"
+
+#: site/Routes/Views/Medals/{medal}.php:262
 msgid "New Medals are here!"
 msgstr "Pingat-pingat baharu sudah tiba!"
+
+#: site/Routes/Views/Badges/{badge}.php:52
+#, fuzzy
+#| msgid "Newest first"
+msgid "Newest Badges"
+msgstr "Terbaru dahulu"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:13
 #: frontend/src/JS/Views/Badges.js:14
@@ -1498,7 +1690,7 @@ msgstr "Bukan ahli Osekai"
 msgid "Not enough medals to show recommendations"
 msgstr "Tidak cukup pingat untuk menunjukkan saranan"
 
-#: site/Routes/Views/Profiles/Index.php:41
+#: site/Routes/Views/Profiles/Index.php:79
 msgid "Not logged in"
 msgstr "Tidak log masuk"
 
@@ -1552,7 +1744,8 @@ msgstr "pada {title} di Arkib"
 msgid "on {titlePossessive} profile"
 msgstr "di profil {titlePossessive}"
 
-#: site/Routes/Views/Archive/{id}.php:150
+#: site/Routes/Views/Archive/{id}.php:116
+#: site/Routes/Views/Archive/{id}.php:282
 msgid "On This Day"
 msgstr "Pada Hari Ini"
 
@@ -1576,7 +1769,7 @@ msgstr "alamak! ianya tidak wujud!"
 msgid "oopsies, this page doesn't exist >w<"
 msgstr "sori, laman ini tak wujud >w<"
 
-#: site/Routes/Views/Medals/{medal}.php:254
+#: site/Routes/Views/Medals/{medal}.php:423
 msgid ""
 "Osekai can only track the data of so many users without processing times "
 "going through the roof. Beacuse of this, we can't always show every user "
@@ -1586,7 +1779,7 @@ msgstr ""
 "menyebabkan masa pemprosesan meningkat secara mendadak. Oleh sebab itu, kami "
 "tidak selalu dapat memaparkan setiap pengguna yang mempunyai pingat."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:115
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:302
 msgid "Osekai Contributions"
 msgstr "Sumbangan Osekai"
 
@@ -1616,11 +1809,11 @@ msgstr ""
 "dalam PHP, Javascript, atau apa-apa yang serupa, anda boleh menyertai dan "
 "membantu kami menjadikan Osekai lebih hebat!"
 
-#: site/Routes/Views/Rankings/Index.php:9
+#: site/Routes/Views/Rankings/Index.php:11
 msgid "Osekai Rankings • The best alternative ranking for osu!"
 msgstr "Peringkat Osekai • Penarafan alternatif terbaik untuk osu!"
 
-#: site/Routes/Views/Rankings/Index.php:18
+#: site/Routes/Views/Rankings/Index.php:50
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
@@ -1628,13 +1821,9 @@ msgstr ""
 "Osekai Rankings adalah tempat untuk mencari penarafan alternatif bagi pingat "
 "osu!, peta berperingkat, dan banyak lagi!"
 
-#: site/Routes/Views/Archive/{id}.php:45
+#: site/Routes/Views/Archive/{id}.php:125
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}, diterbitkan {date}"
-
-#: site/Routes/Views/Medals/{medal}.php:22
-msgid "osu! medal solutions"
-msgstr "penyelesaian pingat osu!"
 
 #: site/Routes/Views/Index.php:66
 msgid "Our Apps!"
@@ -1648,7 +1837,7 @@ msgstr "Masa Depan Kami & Cara untuk Bantu!"
 msgid "Our Past"
 msgstr "Sejarah Kami"
 
-#: site/Routes/Views/Medals/{medal}.php:110
+#: site/Routes/Views/Medals/{medal}.php:279
 msgid "Our recommendations for you"
 msgstr "Saranan kami untuk anda"
 
@@ -1656,7 +1845,8 @@ msgstr "Saranan kami untuk anda"
 msgid "Page not found"
 msgstr "Laman tidak dijumpai"
 
-#: site/Routes/Views/Profiles/Index.php:80
+#: site/Routes/Views/Profiles/Index.php:42
+#: site/Routes/Views/Profiles/Index.php:118
 msgid "Performance"
 msgstr "Prestasi"
 
@@ -1689,7 +1879,7 @@ msgid "playtime"
 msgstr "masa permainan"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:33
-#: site/Routes/Views/Rankings/{ranking}.php:63
+#: site/Routes/Views/Rankings/{ranking}.php:64
 msgid "Playtime"
 msgstr "Masa Permainan"
 
@@ -1701,7 +1891,7 @@ msgstr "Sila terangkan bug itu dengan terperinci yang sebanyak mungkin"
 msgid "Please describe the problem first"
 msgstr "Sila terangkan masalah itu dahulu"
 
-#: site/Routes/Views/Rankings/Index.php:34
+#: site/Routes/Views/Rankings/Index.php:66
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
@@ -1729,6 +1919,10 @@ msgstr ""
 "Sila pilih bahagian halaman untuk melaporkan bug! Jika anda tidak boleh, "
 "hanya hantar dengan 'Tiada' dan cuba terangkan."
 
+#: site/Routes/Views/Medals/{medal}.php:161
+msgid "Popular This Month"
+msgstr ""
+
 #: frontend/src/JS/Archive/ArchiveUI.js:225
 msgid "Previous archived version: {previousVersion}"
 msgstr "Versi yang sudah diarkib sebelum ini: {previousVersion}"
@@ -1753,7 +1947,7 @@ msgstr "Polisi Privasi"
 msgid "process state"
 msgstr "keadaan memproses"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:272
 msgid "Profile"
 msgstr "Profil"
 
@@ -1782,7 +1976,7 @@ msgstr "Skor Dipangkat"
 msgid "rankings"
 msgstr "pangkat"
 
-#: site/Routes/Views/Rankings/{ranking}.php:75
+#: site/Routes/Views/Rankings/{ranking}.php:126
 msgid "Rankings"
 msgstr "Pangkat"
 
@@ -1795,12 +1989,14 @@ msgstr "Paling kelangkaan dahulu"
 msgid "Rarest Medal"
 msgstr "Pingat Paling Jarang"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:213
+#: site/Routes/Views/Medals/{medal}.php:192
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:150
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:400
 msgid "Rarest Medals"
 msgstr "Pingat Paling Jarang"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:25
-#: site/Routes/Views/Rankings/{ranking}.php:23
+#: site/Routes/Views/Rankings/{ranking}.php:24
 msgid "Rarity"
 msgstr "Kelangkaan"
 
@@ -1828,11 +2024,12 @@ msgstr "Memperolehi <0>#{value}</0> Peringkat Global"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Memperolehi Level <0>{value}</0>"
 
-#: site/Routes/Views/Archive/{id}.php:145
+#: site/Routes/Views/Archive/{id}.php:106
+#: site/Routes/Views/Archive/{id}.php:277
 msgid "Recently Added"
 msgstr "Baru Ditambah"
 
-#: site/Routes/Views/Profiles/Index.php:66
+#: site/Routes/Views/Profiles/Index.php:104
 msgid "Recently Viewed"
 msgstr "Baru Dilihat"
 
@@ -1840,13 +2037,24 @@ msgstr "Baru Dilihat"
 msgid "release date"
 msgstr "tarikh diterbitkan"
 
-#: site/Routes/Views/Medals/{medal}.php:206
+#: site/Routes/Views/Medals/{medal}.php:375
 msgid "Release Date"
 msgstr "Tarikh Diterbitkan"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:237
 msgid "released"
 msgstr "diterbitkan"
+
+#: site/Routes/Views/Archive/{id}.php:177
+#: site/Routes/Views/Medals/{medal}.php:130
+#, fuzzy
+#| msgid "release date"
+msgid "Released {date}"
+msgstr "tarikh diterbitkan"
+
+#: site/Routes/Views/Archive/{id}.php:172
+msgid "Released {date}, archived by {user}"
+msgstr ""
 
 #: frontend/src/JS/Archive/ArchiveHome.js:153
 #: frontend/src/JS/Archive/ArchiveUI.js:43
@@ -1858,7 +2066,7 @@ msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "Direnderkan dalam {time} / Semakan Aplikasi {revision}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:29
-#: site/Routes/Views/Rankings/{ranking}.php:43
+#: site/Routes/Views/Rankings/{ranking}.php:44
 msgid "Replays"
 msgstr "Ulangan"
 
@@ -1932,20 +2140,20 @@ msgstr "Tangkap layar {screenshotNumber}"
 msgid "scroll!"
 msgstr "tatal!"
 
-#: site/Routes/Views/Archive/{id}.php:76
-#: site/Routes/Views/Medals/{medal}.php:39
+#: site/Routes/Views/Archive/{id}.php:208
+#: site/Routes/Views/Medals/{medal}.php:208
 msgid "search"
 msgstr "cari"
 
-#: site/Routes/Views/Rankings/{ranking}.php:92
+#: site/Routes/Views/Rankings/{ranking}.php:143
 msgid "Search"
 msgstr "Cari"
 
-#: site/Routes/Views/Badges/{badge}.php:53
+#: site/Routes/Views/Badges/{badge}.php:126
 msgid "Search Badges"
 msgstr "Cari Lencana"
 
-#: site/Routes/Views/Profiles/Index.php:53
+#: site/Routes/Views/Profiles/Index.php:91
 msgid "Search for a user..."
 msgstr "Cari pengguna..."
 
@@ -1993,7 +2201,7 @@ msgstr "Tunjuk eksperimental"
 msgid "Show off the one you're proudest of"
 msgstr "Tunjukkan satu yang anda paling bangga"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:403
 msgid "Show Packs"
 msgstr "Tunjuk Pek"
 
@@ -2001,8 +2209,9 @@ msgstr "Tunjuk Pek"
 msgid "Skip to content"
 msgstr "Langkau ke kandungan"
 
-#: site/Routes/Views/Medals/{medal}.php:157
-#: site/Routes/Views/Medals/{medal}.php:158
+#: site/Routes/Views/Medals/{medal}.php:71
+#: site/Routes/Views/Medals/{medal}.php:326
+#: site/Routes/Views/Medals/{medal}.php:327
 msgid "Solution"
 msgstr "Penyelesaian"
 
@@ -2022,9 +2231,13 @@ msgstr "susun mengikut <0>{sortName}</0>"
 msgid "Source Code"
 msgstr "Kod Sumber"
 
-#: frontend/src/JS/Medals/SolutionElements.js:68
+#: app/Text.php:86 frontend/src/JS/Medals/SolutionElements.js:68
 msgid "Stable Differences"
 msgstr "Perbezaan Stable"
+
+#: site/Routes/Views/Medals/{medal}.php:64
+msgid "Stable only"
+msgstr ""
 
 #: site/Routes/Views/Index.php:147
 msgid "Staff"
@@ -2046,6 +2259,9 @@ msgid "standard deviated pp"
 msgstr "sisihan pp piawai"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:41
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:160
+#: site/Routes/Views/Rankings/{ranking}.php:85
+#: site/Routes/Views/Rankings/Index.php:30
 msgid "Standard Deviation"
 msgstr "Sisihan Standard"
 
@@ -2054,12 +2270,12 @@ msgid "Started <0>{time}</0>"
 msgstr "Dimulakan <0>{time}</0>"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:35
-#: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:81
+#: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:213
 msgid "Submit"
 msgstr "Hantar"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:19
-#: site/Routes/Views/Archive/{id}.php:132
+#: site/Routes/Views/Archive/{id}.php:264
 msgid "Submit a version"
 msgstr "Hantar versi"
 
@@ -2076,7 +2292,7 @@ msgid "subscribers"
 msgstr "pelanggan"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:31
-#: site/Routes/Views/Rankings/{ranking}.php:53
+#: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "Subscribers"
 msgstr "Pelanggan"
 
@@ -2116,14 +2332,6 @@ msgstr ""
 "Itupun baik juga! Jika anda menemui sebarang bug, anda boleh menggunakan "
 "pelapor bug di bar navigasi untuk memberitahu kami, atau melaporkannya di "
 "Github kami <0>di sini</0>!"
-
-#: site/Routes/Views/Rankings/Index.php:10
-msgid ""
-"the best place to find alternative osu! rankings for medals, ranked maps, "
-"and more!"
-msgstr ""
-"tempat terbaik untuk mencari penarafan osu! alternatif untuk pingat, peta "
-"ranked, dan banyak lagi!"
 
 #: frontend/src/JS/UI/BugReporter.js:38
 msgid "The following information is sent:"
@@ -2183,6 +2391,10 @@ msgstr ""
 msgid "This is hard..."
 msgstr "Ni susah..."
 
+#: site/Routes/Views/Medals/{medal}.php:180
+msgid "This month"
+msgstr ""
+
 #: frontend/src/JS/Views/Profile.js:70
 msgid "This player isn't ranked here"
 msgstr "Pemain tidak dipangkat disini"
@@ -2195,7 +2407,8 @@ msgstr "Pengguna ini tidak mempunyai apa-apa matlamat lagi."
 msgid "This user hasn't added anything to their timeline yet."
 msgstr "Pengguna ini tidak menambah apa-apa lagi ke garis masa mereka lagi."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:156
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:190
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:343
 msgid "Timeline"
 msgstr "Garis masa"
 
@@ -2203,8 +2416,17 @@ msgstr "Garis masa"
 msgid "Today"
 msgstr "Hari ini"
 
+#: site/Routes/Views/Medals/{medal}.php:102
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:200
+#, fuzzy
+#| msgid "Comments"
+msgid "Top Comments"
+msgstr "Komen"
+
 #: frontend/src/JS/Rankings/RankingTypes.js:42
 #: frontend/src/JS/Views/Profile.js:259
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:163
+#: site/Routes/Views/Rankings/{ranking}.php:86
 msgid "Total"
 msgstr "Jumlah"
 
@@ -2238,6 +2460,7 @@ msgstr "waduh, kamu macam sesat!"
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:239
 #: frontend/src/JS/Profiles/Timeline.js:88 frontend/src/JS/Views/Medals.js:146
 #: frontend/src/JS/Views/Medals.js:158 frontend/src/JS/Views/Profile.js:236
+#: site/DataControllers/Comments.php:56
 msgid "Unknown"
 msgstr "Tidak diketahui"
 
@@ -2269,7 +2492,7 @@ msgstr "Pengguna"
 msgid "User {userId}"
 msgstr "Pengguna {userId}"
 
-#: site/DataControllers/Rankings.php:324
+#: site/DataControllers/Rankings.php:332
 msgid "User already exists"
 msgstr "Pengguna sudah wujud"
 
@@ -2277,7 +2500,7 @@ msgstr "Pengguna sudah wujud"
 msgid "User ID"
 msgstr "ID Pengguna"
 
-#: site/DataControllers/Rankings.php:319
+#: site/DataControllers/Rankings.php:327
 msgid "User not found"
 msgstr "Pengguna tidak dijumpai"
 
@@ -2285,7 +2508,7 @@ msgstr "Pengguna tidak dijumpai"
 msgid "Username"
 msgstr "Nama pengguna"
 
-#: site/Routes/Views/Rankings/Index.php:29
+#: site/Routes/Views/Rankings/Index.php:61
 msgid "Username or ID"
 msgstr "Nama pengguna atau ID"
 
@@ -2294,44 +2517,46 @@ msgid "users"
 msgstr "pengguna"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:24
-#: site/Routes/Views/Badges/{badge}.php:93
-#: site/Routes/Views/Rankings/{ranking}.php:18
+#: site/Routes/Views/Badges/{badge}.php:105
+#: site/Routes/Views/Badges/{badge}.php:166
+#: site/Routes/Views/Rankings/{ranking}.php:19
 msgid "Users"
 msgstr "Pengguna"
 
-#: site/Routes/Views/Rankings/{ranking}.php:39
+#: site/Routes/Views/Rankings/{ranking}.php:40
 msgid "users ranked by accuracy - total and standard deviated!"
 msgstr "pengguna disusun mengikut ketepatan - jumlah dan sisihan standard!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:59
+#: site/Routes/Views/Rankings/{ranking}.php:60
 msgid "users ranked by badges"
 msgstr "pengguna disusun mengikut lencana"
 
-#: site/Routes/Views/Rankings/{ranking}.php:19
+#: site/Routes/Views/Rankings/{ranking}.php:20
 msgid "users ranked by how many medals they have!"
 msgstr "pengguna disusun mengikut jumlah pingat yang mereka ada!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:34
+#: site/Routes/Views/Rankings/{ranking}.php:35
 msgid "users ranked by level - total and standard deviated!"
 msgstr "pengguna disusun mengikut level - jumlah dan sisihan standard!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/{ranking}.php:50
 msgid "users ranked by mapsets"
 msgstr "pengguna disusun mengikut set peta"
 
-#: site/Routes/Views/Rankings/{ranking}.php:64
+#: site/Routes/Views/Rankings/{ranking}.php:65
 msgid "users ranked by playtime - total and standard deviated!"
-msgstr "pengguna disusun mengikut masa permainan - jumlah dan sisihan standard!"
+msgstr ""
+"pengguna disusun mengikut masa permainan - jumlah dan sisihan standard!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:29
+#: site/Routes/Views/Rankings/{ranking}.php:30
 msgid "users ranked by pp - total and standard deviated!"
 msgstr "pengguna disusun mengikut pp - jumlah dan sisihan standard!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:44
+#: site/Routes/Views/Rankings/{ranking}.php:45
 msgid "users ranked by replays watched"
 msgstr "pengguna disusun mengikut tontonan ulangan"
 
-#: site/Routes/Views/Rankings/{ranking}.php:54
+#: site/Routes/Views/Rankings/{ranking}.php:55
 msgid "users ranked by subscribers"
 msgstr "pengguna disusun mengikut pelanggan"
 
@@ -2347,17 +2572,26 @@ msgstr "Versi (e.g. b20140127)"
 msgid "versions archived"
 msgstr "versi diarkib"
 
-#: site/Routes/Views/Archive/{id}.php:235
-#: site/Routes/Views/Medals/{medal}.php:190
+#: site/Routes/Views/Archive/{id}.php:367
+#: site/Routes/Views/Medals/{medal}.php:359
 msgid "Video"
 msgstr "Video"
 
-#: site/Routes/Views/Badges/{badge}.php:22
-msgid "view (almost) all of osu!'s badges"
-msgstr "lihat (hampir) semua lencana di osu!"
+#: site/Routes/Views/Badges/{badge}.php:109
+#, fuzzy
+#| msgid "View on Weblate"
+msgid "View badge"
+msgstr "Lihat di Weblate"
 
-#: site/Routes/Views/Archive/{id}.php:218 site/Routes/Views/Index.php:195
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:96
+#: site/Routes/Views/Medals/{medal}.php:120
+#, fuzzy
+#| msgid "medal"
+msgid "View medal"
+msgstr "pingat"
+
+#: site/Routes/Views/Archive/{id}.php:350 site/Routes/Views/Index.php:195
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:208
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:283
 msgid "View on osu!"
 msgstr "lihat di osu!"
 
@@ -2365,8 +2599,32 @@ msgstr "lihat di osu!"
 msgid "View on Weblate"
 msgstr "Lihat di Weblate"
 
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:207
+#, fuzzy
+#| msgid "profiles"
+msgid "View profile"
+msgstr "profil"
+
+#: site/Routes/Views/Rankings/{ranking}.php:115
+#, fuzzy
+#| msgid "rankings"
+msgid "View ranking"
+msgstr "pangkat"
+
+#: site/Routes/Views/Rankings/Index.php:40
+#, fuzzy
+#| msgid "rankings"
+msgid "View rankings"
+msgstr "pangkat"
+
 #: frontend/src/JS/Archive/ArchiveHome.js:164
 msgid "View this version!"
+msgstr "Lihat versi ini!"
+
+#: site/Routes/Views/Archive/{id}.php:167
+#, fuzzy
+#| msgid "View this version!"
+msgid "View version"
 msgstr "Lihat versi ini!"
 
 #: site/Routes/Views/Index.php:208
@@ -2376,6 +2634,10 @@ msgid ""
 msgstr ""
 "Mahu bantu terjemah Osekai? Sertai <0>Discord</0> kami dan tanya di saluran "
 "#translator-signup!"
+
+#: site/Routes/Views/Medals/{medal}.php:122
+msgid "Watch video"
+msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:39
 msgid "We also record which user reported the bug."
@@ -2438,7 +2700,7 @@ msgstr ""
 "Kami masih mengambil data pemain ini daripada osu!, sila semak semula dalam "
 "beberapa minit"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:53
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:240
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
@@ -2458,21 +2720,21 @@ msgstr ""
 msgid "Weblate account"
 msgstr "Akaun Weblate"
 
-#: site/Routes/Views/Medals/{medal}.php:75
+#: site/Routes/Views/Medals/{medal}.php:244
 msgid "Welcome back to Osekai Medals, {name}!"
 msgstr "Selamat kembali ke Osekai Medals, {name}!"
 
-#: site/Routes/Views/Medals/{medal}.php:77
+#: site/Routes/Views/Medals/{medal}.php:246
 msgid "Welcome back to Osekai Medals!"
 msgstr "Selamat kembali ke Osekai Medals!"
 
-#: site/Routes/Views/Profiles/Index.php:20
-#: site/Routes/Views/Rankings/Index.php:16
+#: site/Routes/Views/Profiles/Index.php:58
+#: site/Routes/Views/Rankings/Index.php:48
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Selamat datang ke"
 
-#: site/Routes/Views/Archive/{id}.php:118
+#: site/Routes/Views/Archive/{id}.php:250
 msgid "Welcome to <0/>"
 msgstr "Selamat datang ke <0/>"
 
@@ -2484,7 +2746,7 @@ msgstr "Selamat Datang ke Matlamat"
 msgid "Welcome to Osekai!"
 msgstr "Selamat Datang ke Osekai!"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:164
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:351
 msgid "What are goals?"
 msgstr "Apakah itu matlamat?"
 
@@ -2534,7 +2796,7 @@ msgstr "Kes paling teruk anda akan diproses <0/>"
 msgid "Write something first!"
 msgstr "Tulis sesuatu dahulu!"
 
-#: site/Routes/Views/Rankings/Index.php:26
+#: site/Routes/Views/Rankings/Index.php:58
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
@@ -2606,7 +2868,7 @@ msgstr "Tarikh pingat anda menanti..."
 msgid "Your profile"
 msgstr "Profil anda"
 
-#: site/Routes/Views/Profiles/Index.php:32
+#: site/Routes/Views/Profiles/Index.php:70
 msgid "Your Profile"
 msgstr "Profil Anda"
 
@@ -2621,6 +2883,29 @@ msgstr "Gambar Profil Anda"
 #: frontend/src/JS/Views/Badges.js:20
 msgid "Z to A"
 msgstr "Z ke A"
+
+#~ msgid "archiving osu! versions from 2007 to now"
+#~ msgstr "mengarkib versi osu! dari 2007 sehingga kini"
+
+#~ msgid ""
+#~ "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
+#~ "more, for every single osu! user!"
+#~ msgstr ""
+#~ "Semak Profil Osekai! Menampilkan statistik, pingat, matlamat, garis masa, "
+#~ "dan banyak lagi, untuk setiap pengguna osu!"
+
+#~ msgid "osu! medal solutions"
+#~ msgstr "penyelesaian pingat osu!"
+
+#~ msgid ""
+#~ "the best place to find alternative osu! rankings for medals, ranked maps, "
+#~ "and more!"
+#~ msgstr ""
+#~ "tempat terbaik untuk mencari penarafan osu! alternatif untuk pingat, peta "
+#~ "ranked, dan banyak lagi!"
+
+#~ msgid "view (almost) all of osu!'s badges"
+#~ msgstr "lihat (hampir) semua lencana di osu!"
 
 #~ msgid "(license text not found)"
 #~ msgstr "(teks lesen tidak dijumpai)"

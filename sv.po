@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: site/Routes/Views/Badges/{badge}.php:30
+#: site/Routes/Views/Badges/{badge}.php:78
 msgid ", +{count} more"
 msgstr ", +{count} till"
 
@@ -30,9 +30,100 @@ msgid ""
 msgstr ""
 "{bannerName} kommer att raderas och länkar till den kommer att sluta fungera."
 
-#: site/Routes/Views/Badges/{badge}.php:36
+#: site/Routes/Views/Archive/{id}.php:70
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# archiver} other {# archivers}}"
+msgstr "{userCount, plural, one {# användare} other {# användare}}"
+
+#: site/Routes/Views/Badges/{badge}.php:39
+#: site/Routes/Views/Badges/{badge}.php:61
+#, fuzzy
+#| msgid "{badgeCount, plural, one {# badge} other {# badges}}"
+msgid "{count, plural, one {# badge} other {# badges}}"
+msgstr "{badgeCount, plural, one {# märke} other {# märken}}"
+
+#: site/Routes/Views/Medals/{medal}.php:97
+#: site/Routes/Views/Medals/{medal}.php:152
+#, fuzzy
+#| msgid "{mapsCount, plural, one {# map} other {# maps}}"
+msgid "{count, plural, one {# beatmap} other {# beatmaps}}"
+msgstr "{mapsCount, plural, one {# beatmap} other {# beatmaps}}"
+
+#: site/Routes/Views/Medals/{medal}.php:178
+#, fuzzy
+#| msgid "{mins, plural, one {# minute} other {# minutes}}"
+msgid "{count, plural, one {# comment} other {# comments}}"
+msgstr "{mins, plural, one {# minut} other {# minuter}}"
+
+#: site/Routes/Views/Archive/{id}.php:69 site/Routes/Views/Archive/{id}.php:80
+#: site/Routes/Views/Archive/{id}.php:157
+#, fuzzy
+#| msgid "{downloads, plural, one {# download} other {# downloads}}"
+msgid "{count, plural, one {# download} other {# downloads}}"
+msgstr "{downloads, plural, one {# nedladdning} other {# nedladdningar}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:185
+#, fuzzy
+#| msgid "{hours, plural, one {# hour} other {# hours}}"
+msgid "{count, plural, one {# in progress} other {# in progress}}"
+msgstr "{hours, plural, one {# timme} other {# timmar}}"
+
+#: site/Routes/Views/Medals/{medal}.php:151
+#: site/Routes/Views/Medals/{medal}.php:172
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}}"
+msgstr "{medalCount, plural, one {# medalj} other {# medaljer}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}} ({percentage}%)"
+msgstr "{medalCount, plural, one {# medalj} other {# medaljer}}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:134
+#, fuzzy
+#| msgid "{medalCount, plural, one {# medal} other {# medals}}"
+msgid "{count, plural, one {# medal} other {# medals}} until {club}"
+msgstr "{medalCount, plural, one {# medalj} other {# medaljer}}"
+
+#: site/Routes/Views/Badges/{badge}.php:40
+#: site/Routes/Views/Badges/{badge}.php:49
+#: site/Routes/Views/Badges/{badge}.php:95
+#, fuzzy
+#| msgid "{playerCount, plural, one {# player} other {# players}}"
+msgid "{count, plural, one {# player} other {# players}}"
+msgstr "{playerCount, plural, one {# spelare} other {# spelare}}"
+
+#: site/Routes/Views/Badges/{badge}.php:84
 msgid "{count, plural, one {# player} other {# players}}: {users}"
 msgstr "{count, plural, one {# spelare} other {# spelare}}: {users}"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:190
+#, fuzzy
+#| msgid "{mins, plural, one {# minute} other {# minutes}}"
+msgid "{count, plural, one {# point} other {# points}}"
+msgstr "{mins, plural, one {# minut} other {# minuter}}"
+
+#: site/Routes/Views/Medals/{medal}.php:113
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# user} other {# users}}"
+msgstr "{userCount, plural, one {# användare} other {# användare}}"
+
+#: site/Routes/Views/Archive/{id}.php:68
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# version} other {# versions}}"
+msgstr "{userCount, plural, one {# användare} other {# användare}}"
+
+#: site/Routes/Views/Archive/{id}.php:158
+#: site/Routes/Views/Profiles/Index.php:27
+#, fuzzy
+#| msgid "{userCount, plural, one {# user} other {# users}}"
+msgid "{count, plural, one {# view} other {# views}}"
+msgstr "{userCount, plural, one {# användare} other {# användare}}"
 
 #: frontend/src/JS/Profiles/Goals.js:110
 msgid "{count, plural, one {Earn <0>#</0> Badge} other {Earn <0>#</0> Badges}}"
@@ -141,6 +232,12 @@ msgstr "{medalsToGoText} tills <0/>"
 msgid "{mins, plural, one {# minute} other {# minutes}}"
 msgstr "{mins, plural, one {# minut} other {# minuter}}"
 
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:73
+#, fuzzy
+#| msgid "Your Profile Picture"
+msgid "{name}'s profile picture"
+msgstr "Din Profilbild"
+
 #: frontend/src/JS/Badges/BadgesGrid.js:186
 msgid "{playerCount, plural, one {# player} other {# players}}"
 msgstr "{playerCount, plural, one {# spelare} other {# spelare}}"
@@ -247,7 +344,19 @@ msgstr ""
 "{oldestYear} till nu} other {har arkiverat <0>#</0> osu! versioner från "
 "{oldestYear} till nu}}"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:62
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:120
+#, fuzzy
+#| msgid "<0>#{totalCountry}</0> Country"
+msgid "#{global} Global, #{country} Country"
+msgstr "<0>#{totalCountry}</0> Nationell"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:63
+#, fuzzy
+#| msgid "<0>#{globalRank}</0> Global"
+msgid "#{rank} Global"
+msgstr "<0>#{globalRank}</0> Global"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:249
 msgid "#<0/> Global"
 msgstr "#<0/> Global"
 
@@ -255,7 +364,7 @@ msgstr "#<0/> Global"
 msgid "% Medals"
 msgstr "% Medaljer"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:197
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:384
 msgid "<0/> Achieved"
 msgstr "<0/> Uppnådda"
 
@@ -321,16 +430,16 @@ msgstr ""
 msgid "A to Z"
 msgstr "A till Ö"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:334
 msgid "About"
 msgstr "Om"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:104
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:291
 msgid "Account"
 msgstr "Konto"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:28
-#: site/Routes/Views/Rankings/{ranking}.php:38
+#: site/Routes/Views/Rankings/{ranking}.php:39
 msgid "Accuracy"
 msgstr "Träffsäkerhet"
 
@@ -345,11 +454,11 @@ msgstr "Uppnådd {achievedAt}"
 #: frontend/src/JS/Medals/MedalBeatmaps.js:200
 #: frontend/src/JS/Profiles/Goals.js:272
 #: frontend/src/JS/Profiles/Timeline.js:396
-#: site/Routes/Views/Rankings/Index.php:32
+#: site/Routes/Views/Rankings/Index.php:64
 msgid "Add"
 msgstr "Lägg till"
 
-#: site/Routes/Views/Rankings/Index.php:22
+#: site/Routes/Views/Rankings/Index.php:54
 msgid "Add A User"
 msgstr "Lägg till en användare"
 
@@ -361,7 +470,7 @@ msgstr "Lägg till fler"
 msgid "Add beatmap"
 msgstr "Lägg till beatmap"
 
-#: site/Routes/Views/Medals/{medal}.php:179
+#: site/Routes/Views/Medals/{medal}.php:348
 msgid "Add Beatmap"
 msgstr "Lägg till Beatmap"
 
@@ -369,7 +478,7 @@ msgstr "Lägg till Beatmap"
 msgid "Add on {tipDate}"
 msgstr "Lägg till på {tipDate}"
 
-#: site/Routes/Views/Rankings/Index.php:24
+#: site/Routes/Views/Rankings/Index.php:56
 msgid ""
 "Add someone to Osekai - they'll take 1-5 days to show up in the rankings!"
 msgstr ""
@@ -388,7 +497,13 @@ msgstr "Lade till beatmap!"
 msgid "Added user to ranking"
 msgstr "La till användare till rankning"
 
-#: frontend/src/JS/Medals/SolutionElements.js:42
+#: site/Routes/Views/Medals/{medal}.php:112
+#, fuzzy
+#| msgid "Medal Adoption"
+msgid "Adoption"
+msgstr "Medalj uppnådd av"
+
+#: app/Text.php:39 frontend/src/JS/Medals/SolutionElements.js:42
 msgid "Advice"
 msgstr "Tips"
 
@@ -405,7 +520,7 @@ msgctxt "former team member"
 msgid "Alumni"
 msgstr "Alumni"
 
-#: site/Routes/Views/Profiles/Index.php:22
+#: site/Routes/Views/Profiles/Index.php:60
 msgid ""
 "An in-depth look at your osu! profile, with medals, timeline, goals, and "
 "more - now on INEX!"
@@ -422,6 +537,12 @@ msgstr ""
 "du njuter av att använda våran webbsida, och skål till alla nya saker som "
 "kommer!"
 
+#: site/Routes/Views/Medals/{medal}.php:60
+#, fuzzy
+#| msgid "Gamemode"
+msgid "Any gamemode"
+msgstr "Spelläge"
+
 #: frontend/src/JS/Archive/ArchiveSubmit.js:29
 msgid "Anything else we should know? (optional)"
 msgstr "Någonting annat vi borde veta? (frivillig)"
@@ -430,7 +551,7 @@ msgstr "Någonting annat vi borde veta? (frivillig)"
 msgid "archive"
 msgstr "arkiv"
 
-#: site/Routes/Views/Archive/{id}.php:79
+#: site/Routes/Views/Archive/{id}.php:211
 msgid "Archive Home"
 msgstr "Arkiv Hem"
 
@@ -450,10 +571,6 @@ msgstr "arkivarie okänd"
 #: frontend/src/JS/Archive/ArchiveHome.js:70
 msgid "archivers"
 msgstr "arkiverare"
-
-#: site/Routes/Views/Archive/{id}.php:42
-msgid "archiving osu! versions from 2007 to now"
-msgstr "har arkiverat osu! versioner från 2007 till nu"
 
 #: site/Routes/Views/Index.php:207
 msgid ""
@@ -485,8 +602,8 @@ msgstr "På toppen."
 msgid "Automatically Updated"
 msgstr "Automatiskt Uppdaterade"
 
-#: site/Routes/Views/Archive/{id}.php:159
-#: site/Routes/Views/Medals/{medal}.php:130
+#: site/Routes/Views/Archive/{id}.php:291
+#: site/Routes/Views/Medals/{medal}.php:299
 msgid "Back"
 msgstr "Tillbaka"
 
@@ -501,19 +618,20 @@ msgstr "märken"
 #: frontend/src/JS/Rankings/RankingTypes.js:16
 #: frontend/src/JS/Rankings/RankingTypes.js:32
 #: site/DataControllers/Profiles/Goals.php:131
-#: site/Routes/Views/Rankings/{ranking}.php:58
+#: site/Routes/Views/Rankings/{ranking}.php:59
+#: site/Routes/Views/Rankings/Index.php:36
 msgid "Badges"
 msgstr "Märken"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:93
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:280
 msgid "Banners"
 msgstr "Banderoller"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:129
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:316
 msgid "Beatmap Suggestion Upvotes"
 msgstr "Röster på Beatmap Förslag"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:125
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:312
 msgid "Beatmap Suggestions"
 msgstr "Beatmap Förslag"
 
@@ -521,7 +639,8 @@ msgstr "Beatmap Förslag"
 msgid "Beatmap URL"
 msgstr "Beatmap länk"
 
-#: site/Routes/Views/Medals/{medal}.php:178
+#: site/Routes/Views/Medals/{medal}.php:97
+#: site/Routes/Views/Medals/{medal}.php:347
 msgid "Beatmaps"
 msgstr "Beatmaps"
 
@@ -529,7 +648,21 @@ msgstr "Beatmaps"
 msgid "Best case you'll be processed <0/>"
 msgstr "I bästa fall blir du bearbetad <0/>"
 
-#: site/Routes/Views/Archive/{id}.php:70 site/Routes/Views/Archive/{id}.php:122
+#: site/Routes/Views/Badges/{badge}.php:68
+#, fuzzy
+#| msgid "Browse versions"
+msgid "Browse badges"
+msgstr "Kolla igenom versioner"
+
+#: site/Routes/Views/Medals/{medal}.php:196
+#, fuzzy
+#| msgid "Browse versions"
+msgid "Browse medals"
+msgstr "Kolla igenom versioner"
+
+#: site/Routes/Views/Archive/{id}.php:120
+#: site/Routes/Views/Archive/{id}.php:202
+#: site/Routes/Views/Archive/{id}.php:254
 msgid "Browse versions"
 msgstr "Kolla igenom versioner"
 
@@ -537,7 +670,7 @@ msgstr "Kolla igenom versioner"
 msgid "Bug report sent!"
 msgstr "Bugg rapport skickad!"
 
-#: site/Routes/Views/Medals/{medal}.php:59
+#: site/Routes/Views/Medals/{medal}.php:228
 msgid "Can't find that medal!"
 msgstr "Kan inte hitta den medaljen!"
 
@@ -574,25 +707,17 @@ msgstr "Byt favorit medalj"
 msgid "Change theme"
 msgstr "Byt tema"
 
-#: site/Routes/Views/Archive/{id}.php:217
+#: site/Routes/Views/Archive/{id}.php:349
 msgid "Changelog"
 msgstr "Ändringslogg"
 
-#: site/Routes/Views/Index.php:95
+#: site/Routes/Views/Badges/{badge}.php:24 site/Routes/Views/Index.php:95
 msgid ""
 "Check out every badge across the entirety of osu!, along with which players "
 "have them, and when they got them!"
 msgstr ""
 "Spana in varenda märke genom hela osu!, vilka spelare som har dem och när de "
 "fick dem!"
-
-#: site/Routes/Views/Profiles/Index.php:12
-msgid ""
-"Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
-"more, for every single osu! user!"
-msgstr ""
-"Kolla in Osekai Profiles! Som har statistik, medaljer, mål, tidslinje och "
-"mer, för varenda osu! användare!"
 
 #: site/Routes/Views/Index.php:131
 msgid ""
@@ -602,7 +727,7 @@ msgstr ""
 "Kolla in våran <0>Github</0> eller gå med i våran Discord server där vi "
 "diskuterar utvecklingen <1>här</1>!"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:25
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:29
 msgid ""
 "Check out the Osekai Profiles page for {username}! Including stats, medals, "
 "goals, timeline, and more!"
@@ -623,7 +748,7 @@ msgid "Click here to view what information is sent."
 msgstr "Klicka här för att se vilken information som blev skickad."
 
 #: frontend/src/JS/UI/BugReporter.js:14 frontend/src/JS/UI/Settings.js:124
-#: site/Routes/Views/Badges/{badge}.php:71
+#: site/Routes/Views/Badges/{badge}.php:144
 msgid "Close"
 msgstr "Stäng"
 
@@ -635,10 +760,10 @@ msgstr "Klubb"
 msgid "Column"
 msgstr "Kolumn"
 
-#: site/Routes/Views/Archive/{id}.php:199
-#: site/Routes/Views/Medals/{medal}.php:268
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:118
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:136
+#: site/Routes/Views/Archive/{id}.php:331
+#: site/Routes/Views/Medals/{medal}.php:437
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:305
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:323
 msgid "Comments"
 msgstr "Kommentarer"
 
@@ -698,7 +823,7 @@ msgstr "Kunde inte ladda den här versionen, försök igen om en stund!"
 msgid "Country"
 msgstr "Land"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:191
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:378
 msgid "Country <0/>"
 msgstr "Nationell <0/>"
 
@@ -764,7 +889,8 @@ msgstr "Ta bort denna tidslinje punkt?"
 msgid "Deleting"
 msgstr "Raderar"
 
-#: site/Routes/Views/Archive/{id}.php:210
+#: site/Routes/Views/Archive/{id}.php:162
+#: site/Routes/Views/Archive/{id}.php:342
 msgid "Description"
 msgstr "Beskrivning"
 
@@ -814,7 +940,7 @@ msgid "downloads"
 msgstr "nedladdningar"
 
 #: frontend/src/JS/Profiles/Timeline.js:294
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:148
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:335
 msgid "Edit"
 msgstr "Redigera"
 
@@ -830,7 +956,7 @@ msgstr "Fel vid sändning av bugg rapport"
 msgid "Every medal obtained!"
 msgstr "Alla medaljer avklarade!"
 
-#: site/Routes/Views/Index.php:115
+#: site/Routes/Views/Archive/{id}.php:45 site/Routes/Views/Index.php:115
 msgid ""
 "Explore and download a dedicated archive of past osu! versions, from 2007 to "
 "now!"
@@ -838,7 +964,7 @@ msgstr ""
 "Utforska och ladda ned ett dedikerat akriv av gamla osu! versioner, från "
 "2007 till nu!"
 
-#: site/Routes/Views/Index.php:85
+#: site/Routes/Views/Index.php:85 site/Routes/Views/Rankings/Index.php:12
 msgid ""
 "Explore interactive player rankings across medals, mapping, all-mode pp, and "
 "more"
@@ -846,7 +972,7 @@ msgstr ""
 "Utforska interaktiva spelar rankning genom medaljer, mapping, alla-spellägen "
 "pp, och mer"
 
-#: site/Routes/Views/Index.php:75
+#: site/Routes/Views/Index.php:75 site/Routes/Views/Medals/{medal}.php:28
 msgid ""
 "Explore solutions, leave comments, and suggest beatmaps on every medal "
 "across osu!, all in one place!"
@@ -854,18 +980,23 @@ msgstr ""
 "Utforska lösningar, lämna kommentarer och ge förslag på beatmaps på varje "
 "medalj i osu!, allt på samma ställe!"
 
-#: frontend/src/JS/Medals/SolutionElements.js:47
-#: site/Routes/Views/Medals/{medal}.php:200
+#: app/Text.php:40 frontend/src/JS/Medals/SolutionElements.js:47
+#: site/Routes/Views/Medals/{medal}.php:369
 msgid "Extra Info"
 msgstr "Extra Info"
 
 #: frontend/src/JS/Views/Profile.js:623
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:147
 msgid "Favourite Medal"
 msgstr "Favorit Medalj"
 
 #: site/Routes/Partials/Navbar.php:89
 msgid "Feature request / Other feedback"
 msgstr "Efterfråga funktion / Annan feedback"
+
+#: site/Routes/Views/Archive/{id}.php:92
+msgid "Featured"
+msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:63
 msgid "Feedback sent!"
@@ -875,7 +1006,7 @@ msgstr "Feedback skickad!"
 msgid "Fewest players first"
 msgstr "Minst spelare först"
 
-#: site/Routes/Views/Medals/{medal}.php:45
+#: site/Routes/Views/Medals/{medal}.php:214
 msgid "Filter"
 msgstr "Filtrera"
 
@@ -889,7 +1020,13 @@ msgstr ""
 "med Tanza som ledde största delen av utvecklingen och designen. Senare i "
 "2026 blev alla andra appar också portade!"
 
-#: site/Routes/Views/Profiles/Index.php:50
+#: site/Routes/Views/Profiles/Index.php:49
+#, fuzzy
+#| msgid "Find a Profile"
+msgid "Find a profile"
+msgstr "Hitta en Profil"
+
+#: site/Routes/Views/Profiles/Index.php:88
 msgid "Find a Profile"
 msgstr "Hitta en Profil"
 
@@ -901,19 +1038,24 @@ msgstr "Hittar den bästa matchen för dig..."
 msgid "Finding your least favourite medals..."
 msgstr "Hittar dina minst omtyckta medaljer..."
 
-#: site/Routes/Views/Badges/{badge}.php:88
+#: site/Routes/Views/Badges/{badge}.php:161
 msgid "first achieved <0>2 years ago</0>"
 msgstr "först uppnådd <0>2 år sedan</0>"
 
-#: site/Routes/Views/Medals/{medal}.php:218
+#: site/Routes/Views/Medals/{medal}.php:387
 msgid "First Achieved By"
 msgstr "Först Uppnådd Av"
+
+#: site/Routes/Views/Medals/{medal}.php:133
+msgid "First achieved by {user} on {date}"
+msgstr ""
 
 #: frontend/src/JS/Badges/BadgesGrid.js:185
 msgid "first awarded {awardedDate}"
 msgstr "först vunnen {awardedDate}"
 
-#: site/Routes/Views/Badges/{badge}.php:35
+#: site/Routes/Views/Badges/{badge}.php:83
+#: site/Routes/Views/Badges/{badge}.php:96
 msgid "First awarded {date}"
 msgstr "Först vunnen {date}"
 
@@ -941,7 +1083,7 @@ msgstr "Spelläge"
 msgid "Get 60 medals first, and then we'll have some to show you!"
 msgstr "Skaffa 60 medaljer först, sedan kommer vi ha några att visa dig!"
 
-#: site/Routes/Views/Index.php:105
+#: site/Routes/Views/Index.php:105 site/Routes/Views/Profiles/Index.php:15
 msgid ""
 "Get in-depth information about your osu! profile, map out your past in a "
 "timeline, and create future goals!"
@@ -957,7 +1099,7 @@ msgstr "Ge feedback"
 msgid "Give feedback about {readableType}"
 msgstr "Ge feedback om {readableType}"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:187
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:374
 msgid "Global <0/>"
 msgstr "Global <0/>"
 
@@ -965,7 +1107,8 @@ msgstr "Global <0/>"
 msgid "Global Rank"
 msgstr "Global Rank"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:163
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:185
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:350
 msgid "Goals"
 msgstr "Mål"
 
@@ -981,11 +1124,11 @@ msgstr ""
 "och klicka på lägg till, så håller vi koll på din utveckling och markerar "
 "den som klar då du klarat målet!"
 
-#: site/Routes/Views/Archive/{id}.php:81
+#: site/Routes/Views/Archive/{id}.php:213
 msgid "Got a version we don't have? Send it to us!"
 msgstr "Har du en version som vi inte har? Skicka den till oss!"
 
-#: site/Routes/Views/Archive/{id}.php:129
+#: site/Routes/Views/Archive/{id}.php:261
 msgid "Got an old osu! version?"
 msgstr "Har du en gammal osu! version?"
 
@@ -1027,7 +1170,13 @@ msgstr "Grupp"
 msgid "held by"
 msgstr "uppnådd av"
 
-#: site/Routes/Views/Archive/{id}.php:130
+#: site/Routes/Views/Medals/{medal}.php:110
+#, fuzzy
+#| msgid "<0>{percentage}%</0> of users"
+msgid "Held by {percentage}% of users"
+msgstr "<0>{percentage}%</0> av användare"
+
+#: site/Routes/Views/Archive/{id}.php:262
 msgid ""
 "Help us keep osu!'s history alive. If you've got a version we don't have "
 "yet, send it our way!"
@@ -1092,7 +1241,7 @@ msgstr ""
 "liknande, ta gärna konktakt med oss på våran Discord, vi letar alltid efter "
 "mer hjälp som håller sidan levande!"
 
-#: frontend/src/JS/Medals/SolutionElements.js:52
+#: app/Text.php:38 frontend/src/JS/Medals/SolutionElements.js:52
 msgid "Important"
 msgstr "Viktigt"
 
@@ -1113,12 +1262,18 @@ msgstr "Det verkar som att du har snubblat in på en sida som inte finns!"
 msgid "It'll be gone for good."
 msgstr "Den kommer vara borta för alltid."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:111
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:298
 msgid "Joined Osekai"
 msgstr "Gick med i Osekai"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:107
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:294
 msgid "Joined osu!"
+msgstr "Gick med i osu!"
+
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:211
+#, fuzzy
+#| msgid "Joined osu!"
+msgid "Joined osu! {date}"
 msgstr "Gick med i osu!"
 
 #: frontend/src/JS/UI/Settings.js:111
@@ -1133,7 +1288,11 @@ msgstr "Senast bearbetad"
 msgid "Last processed <0/>"
 msgstr "Senast beararbetad <0/>"
 
-#: site/Routes/Views/Profiles/Index.php:75
+#: site/Routes/Views/Medals/{medal}.php:66
+msgid "Lazer only"
+msgstr ""
+
+#: site/Routes/Views/Profiles/Index.php:113
 msgid "Leaderboard"
 msgstr "Topplista"
 
@@ -1182,7 +1341,7 @@ msgstr ""
 
 #: frontend/src/JS/Rankings/RankingTypes.js:27
 #: site/DataControllers/Profiles/Goals.php:90
-#: site/Routes/Views/Rankings/{ranking}.php:33
+#: site/Routes/Views/Rankings/{ranking}.php:34
 msgid "Level"
 msgstr "Nivå"
 
@@ -1211,8 +1370,8 @@ msgstr "Ladda Mer"
 msgid "load more?"
 msgstr "ladda mer?"
 
-#: site/Routes/Views/Archive/{id}.php:200
-#: site/Routes/Views/Medals/{medal}.php:269
+#: site/Routes/Views/Archive/{id}.php:332
+#: site/Routes/Views/Medals/{medal}.php:438
 msgid "loading"
 msgstr "laddar"
 
@@ -1236,23 +1395,23 @@ msgstr "Logga in för att få medalj rekommendationer!"
 msgid "Log in to see if you have this medal!"
 msgstr "Logga in för att se om du har den här medaljen!"
 
-#: site/Routes/Views/Archive/{id}.php:83
+#: site/Routes/Views/Archive/{id}.php:215
 msgid "Log in to submit"
 msgstr "Logga in för att skicka in"
 
-#: site/Routes/Views/Archive/{id}.php:134
+#: site/Routes/Views/Archive/{id}.php:266
 msgid "Log in to submit a version"
 msgstr "Logga in för att skicka in en version"
 
-#: site/Routes/Views/Medals/{medal}.php:49
+#: site/Routes/Views/Medals/{medal}.php:218
 msgid "Log in to use Filter"
 msgstr "Logga in för att använda Filter"
 
-#: site/Routes/Views/Medals/{medal}.php:50
+#: site/Routes/Views/Medals/{medal}.php:219
 msgid "Log in to use this feature"
 msgstr "Logga in för att använda den här funktionen"
 
-#: site/Routes/Views/Profiles/Index.php:42
+#: site/Routes/Views/Profiles/Index.php:80
 msgid "Log in to view & edit your profile"
 msgstr "Logga in för att se & ändra din profil"
 
@@ -1282,13 +1441,14 @@ msgid "mapped by {mapperName}"
 msgstr "skapad av {mapperName}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:15
-#: site/Routes/Views/Rankings/{ranking}.php:48
-#: site/Routes/Views/Rankings/{ranking}.php:53
+#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "Mappers"
 msgstr "Mappare"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:30
-#: site/Routes/Views/Rankings/{ranking}.php:48
+#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/Index.php:33
 msgid "Mapsets"
 msgstr "Mapsets"
 
@@ -1312,11 +1472,11 @@ msgstr "medalj"
 msgid "Medal"
 msgstr "Medalj"
 
-#: site/Routes/Views/Medals/{medal}.php:231
+#: site/Routes/Views/Medals/{medal}.php:400
 msgid "Medal Adoption"
 msgstr "Medalj uppnådd av"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:231
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:418
 msgid "Medal History"
 msgstr "Medaljhistorik"
 
@@ -1324,7 +1484,7 @@ msgstr "Medaljhistorik"
 msgid "Medal Name"
 msgstr "Medaljnamn"
 
-#: site/Routes/Views/Medals/{medal}.php:243
+#: site/Routes/Views/Medals/{medal}.php:412
 msgid "Medal Owners"
 msgstr "Medaljägare"
 
@@ -1336,14 +1496,17 @@ msgstr "medaljer"
 #: frontend/src/JS/Rankings/RankingTypes.js:112
 #: frontend/src/JS/Views/Profile.js:328
 #: site/DataControllers/Profiles/Goals.php:60
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:89
-#: site/Routes/Views/Profiles/Index.php:81
-#: site/Routes/Views/Rankings/{ranking}.php:18
-#: site/Routes/Views/Rankings/{ranking}.php:23
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:126
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:276
+#: site/Routes/Views/Profiles/Index.php:45
+#: site/Routes/Views/Profiles/Index.php:119
+#: site/Routes/Views/Rankings/{ranking}.php:19
+#: site/Routes/Views/Rankings/{ranking}.php:24
+#: site/Routes/Views/Rankings/Index.php:28
 msgid "Medals"
 msgstr "Medaljer"
 
-#: site/Routes/Views/Rankings/{ranking}.php:24
+#: site/Routes/Views/Rankings/{ranking}.php:25
 msgid "medals ranked by rarity"
 msgstr "medaljer rankade efter sällsynthet"
 
@@ -1356,7 +1519,7 @@ msgstr "Medaljer som krävs för"
 msgid "Medals required for Retro Achiever"
 msgstr "Medaljer som krävs för Retro Achiever"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:237
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:424
 msgid "Medals to Achieve"
 msgstr "Medaljer att uppnå"
 
@@ -1379,7 +1542,7 @@ msgstr ""
 "donationer kommer inte med några extra funktioner eller förmåner, det är "
 "endast för stöd!"
 
-#: site/Routes/Views/Archive/{id}.php:226
+#: site/Routes/Views/Archive/{id}.php:358
 msgid "Mirrors"
 msgstr "Speglar"
 
@@ -1387,11 +1550,27 @@ msgstr "Speglar"
 msgid "Moderators"
 msgstr "Moderatorer"
 
+#: site/Routes/Views/Medals/{medal}.php:77
+msgid "Mods"
+msgstr ""
+
+#: site/Routes/Views/Badges/{badge}.php:64
+#, fuzzy
+#| msgid "Badges"
+msgid "Most Badges"
+msgstr "Märken"
+
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:11
 msgid "Most common first"
 msgstr "Vanligast först"
 
-#: site/Routes/Views/Archive/{id}.php:138
+#: site/Routes/Views/Medals/{medal}.php:180
+#, fuzzy
+#| msgid "Most Viewed"
+msgid "Most Discussed"
+msgstr "Mest Sedda"
+
+#: site/Routes/Views/Archive/{id}.php:83 site/Routes/Views/Archive/{id}.php:270
 msgid "Most Downloaded"
 msgstr "Flest Nedladdningar"
 
@@ -1399,7 +1578,8 @@ msgstr "Flest Nedladdningar"
 msgid "Most players first"
 msgstr "Flest spelare först"
 
-#: site/Routes/Views/Profiles/Index.php:60
+#: site/Routes/Views/Profiles/Index.php:30
+#: site/Routes/Views/Profiles/Index.php:98
 msgid "Most Viewed"
 msgstr "Mest Sedda"
 
@@ -1424,9 +1604,21 @@ msgstr "Namn"
 msgid "Nevermind"
 msgstr "Äsch, glöm det"
 
-#: site/Routes/Views/Medals/{medal}.php:93
+#: site/Routes/Views/Medals/{medal}.php:172
+#, fuzzy
+#| msgid "% Medals"
+msgid "New Medals"
+msgstr "% Medaljer"
+
+#: site/Routes/Views/Medals/{medal}.php:262
 msgid "New Medals are here!"
 msgstr "Nya medaljer är här!"
+
+#: site/Routes/Views/Badges/{badge}.php:52
+#, fuzzy
+#| msgid "Newest first"
+msgid "Newest Badges"
+msgstr "Nyast först"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:13
 #: frontend/src/JS/Views/Badges.js:14
@@ -1486,7 +1678,7 @@ msgstr "Inte medlem i Osekai"
 msgid "Not enough medals to show recommendations"
 msgstr "Inte tillräckligt många medaljer för att visa rekommendationer"
 
-#: site/Routes/Views/Profiles/Index.php:41
+#: site/Routes/Views/Profiles/Index.php:79
 msgid "Not logged in"
 msgstr "Inte inloggad"
 
@@ -1540,7 +1732,8 @@ msgstr "på {title} på Archive"
 msgid "on {titlePossessive} profile"
 msgstr "på {titlePossessive} profil"
 
-#: site/Routes/Views/Archive/{id}.php:150
+#: site/Routes/Views/Archive/{id}.php:116
+#: site/Routes/Views/Archive/{id}.php:282
 msgid "On This Day"
 msgstr "Denna Dag"
 
@@ -1564,7 +1757,7 @@ msgstr "Hoppsan! Finns inte!"
 msgid "oopsies, this page doesn't exist >w<"
 msgstr "hoppsan, ser ut som att den sida inte finns >w<"
 
-#: site/Routes/Views/Medals/{medal}.php:254
+#: site/Routes/Views/Medals/{medal}.php:423
 msgid ""
 "Osekai can only track the data of so many users without processing times "
 "going through the roof. Beacuse of this, we can't always show every user "
@@ -1574,7 +1767,7 @@ msgstr ""
 "gång utan att bearbetnings tiderna blir allt för höga. På grund av detta kan "
 "vi inte alltid visa alla användare som har en medalj."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:115
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:302
 msgid "Osekai Contributions"
 msgstr "Osekai Bidrag"
 
@@ -1604,11 +1797,11 @@ msgstr ""
 "eller någonting sådant, så kan du hoppa in och hjälpa oss göra Osekai ännu "
 "bättre!"
 
-#: site/Routes/Views/Rankings/Index.php:9
+#: site/Routes/Views/Rankings/Index.php:11
 msgid "Osekai Rankings • The best alternative ranking for osu!"
 msgstr "Osekai Rankings • Det bästa alternativa ranking systemet för osu!"
 
-#: site/Routes/Views/Rankings/Index.php:18
+#: site/Routes/Views/Rankings/Index.php:50
 msgid ""
 "Osekai Rankings is a place to find alternative rankings for osu! medals, "
 "ranked maps, and more!"
@@ -1616,13 +1809,9 @@ msgstr ""
 "Osekai Rankings är ett ställa att hitta alternativa rankings för osu! som "
 "medaljer, rankade beatmaps och mer!"
 
-#: site/Routes/Views/Archive/{id}.php:45
+#: site/Routes/Views/Archive/{id}.php:125
 msgid "osu! {version}, released {date}"
 msgstr "osu! {version}, släppt {date}"
-
-#: site/Routes/Views/Medals/{medal}.php:22
-msgid "osu! medal solutions"
-msgstr "lösningar för osu!-medaljer"
 
 #: site/Routes/Views/Index.php:66
 msgid "Our Apps!"
@@ -1636,7 +1825,7 @@ msgstr "Våran Framtid & Hur du kan hjälpa till!"
 msgid "Our Past"
 msgstr "Vår Historia"
 
-#: site/Routes/Views/Medals/{medal}.php:110
+#: site/Routes/Views/Medals/{medal}.php:279
 msgid "Our recommendations for you"
 msgstr "Rekommenderat för dig"
 
@@ -1644,7 +1833,8 @@ msgstr "Rekommenderat för dig"
 msgid "Page not found"
 msgstr "Sidan hittades inte"
 
-#: site/Routes/Views/Profiles/Index.php:80
+#: site/Routes/Views/Profiles/Index.php:42
+#: site/Routes/Views/Profiles/Index.php:118
 msgid "Performance"
 msgstr "Prestation"
 
@@ -1677,7 +1867,7 @@ msgid "playtime"
 msgstr "speltid"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:33
-#: site/Routes/Views/Rankings/{ranking}.php:63
+#: site/Routes/Views/Rankings/{ranking}.php:64
 msgid "Playtime"
 msgstr "Speltid"
 
@@ -1689,7 +1879,7 @@ msgstr "Var snäll att beskriva buggen med så mycket detaljer som möjligt"
 msgid "Please describe the problem first"
 msgstr "Beskriv problemet först"
 
-#: site/Routes/Views/Rankings/Index.php:34
+#: site/Routes/Views/Rankings/Index.php:66
 msgid ""
 "Please do not spam lots of users! If you have lots of people to add, contact "
 "us!"
@@ -1717,6 +1907,10 @@ msgstr ""
 "Var snäll att välja en del av sidan att raportera en bug på! Om du inte kan "
 "välj 'Ingen' och försök att förklara."
 
+#: site/Routes/Views/Medals/{medal}.php:161
+msgid "Popular This Month"
+msgstr ""
+
 #: frontend/src/JS/Archive/ArchiveUI.js:225
 msgid "Previous archived version: {previousVersion}"
 msgstr "Tidigare arkiverad version: {previousVersion}"
@@ -1741,7 +1935,7 @@ msgstr "Integritetspolicy"
 msgid "process state"
 msgstr "bearbetnings status"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:85
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:272
 msgid "Profile"
 msgstr "Profil"
 
@@ -1770,7 +1964,7 @@ msgstr "Rankade Resultat"
 msgid "rankings"
 msgstr "rankningar"
 
-#: site/Routes/Views/Rankings/{ranking}.php:75
+#: site/Routes/Views/Rankings/{ranking}.php:126
 msgid "Rankings"
 msgstr "Rankningar"
 
@@ -1783,12 +1977,14 @@ msgstr "Sällsyntast först"
 msgid "Rarest Medal"
 msgstr "Sällsyntaste Medaljen"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:213
+#: site/Routes/Views/Medals/{medal}.php:192
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:150
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:400
 msgid "Rarest Medals"
 msgstr "Sällsyntaste Medaljerna"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:25
-#: site/Routes/Views/Rankings/{ranking}.php:23
+#: site/Routes/Views/Rankings/{ranking}.php:24
 msgid "Rarity"
 msgstr "Sällsynthet"
 
@@ -1816,11 +2012,12 @@ msgstr "Uppnå <0>#{value}</0> Global Rank"
 msgid "Reach Level <0>{value}</0>"
 msgstr "Uppnå Nivå <0>{value}</0>"
 
-#: site/Routes/Views/Archive/{id}.php:145
+#: site/Routes/Views/Archive/{id}.php:106
+#: site/Routes/Views/Archive/{id}.php:277
 msgid "Recently Added"
 msgstr "Senast Tillagda"
 
-#: site/Routes/Views/Profiles/Index.php:66
+#: site/Routes/Views/Profiles/Index.php:104
 msgid "Recently Viewed"
 msgstr "Senast Visade"
 
@@ -1828,13 +2025,24 @@ msgstr "Senast Visade"
 msgid "release date"
 msgstr "utgivningsdatum"
 
-#: site/Routes/Views/Medals/{medal}.php:206
+#: site/Routes/Views/Medals/{medal}.php:375
 msgid "Release Date"
 msgstr "Utgivningsdatum"
 
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:237
 msgid "released"
 msgstr "släppt"
+
+#: site/Routes/Views/Archive/{id}.php:177
+#: site/Routes/Views/Medals/{medal}.php:130
+#, fuzzy
+#| msgid "release date"
+msgid "Released {date}"
+msgstr "utgivningsdatum"
+
+#: site/Routes/Views/Archive/{id}.php:172
+msgid "Released {date}, archived by {user}"
+msgstr ""
 
 #: frontend/src/JS/Archive/ArchiveHome.js:153
 #: frontend/src/JS/Archive/ArchiveUI.js:43
@@ -1846,7 +2054,7 @@ msgid "Rendered in {time} / Application Revision {revision}"
 msgstr "Renderad på {time} / Applikationsrevision {revision}"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:29
-#: site/Routes/Views/Rankings/{ranking}.php:43
+#: site/Routes/Views/Rankings/{ranking}.php:44
 msgid "Replays"
 msgstr "Repriser"
 
@@ -1920,20 +2128,20 @@ msgstr "Skärmdump {screenshotNumber}"
 msgid "scroll!"
 msgstr "skrolla!"
 
-#: site/Routes/Views/Archive/{id}.php:76
-#: site/Routes/Views/Medals/{medal}.php:39
+#: site/Routes/Views/Archive/{id}.php:208
+#: site/Routes/Views/Medals/{medal}.php:208
 msgid "search"
 msgstr "sök"
 
-#: site/Routes/Views/Rankings/{ranking}.php:92
+#: site/Routes/Views/Rankings/{ranking}.php:143
 msgid "Search"
 msgstr "Sök"
 
-#: site/Routes/Views/Badges/{badge}.php:53
+#: site/Routes/Views/Badges/{badge}.php:126
 msgid "Search Badges"
 msgstr "Sök Märken"
 
-#: site/Routes/Views/Profiles/Index.php:53
+#: site/Routes/Views/Profiles/Index.php:91
 msgid "Search for a user..."
 msgstr "Sök efter en användare..."
 
@@ -1981,7 +2189,7 @@ msgstr "Visa experimentella"
 msgid "Show off the one you're proudest of"
 msgstr "Visa upp den du är mest stolt över"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:216
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:403
 msgid "Show Packs"
 msgstr "Visa paket"
 
@@ -1989,8 +2197,9 @@ msgstr "Visa paket"
 msgid "Skip to content"
 msgstr "Direkt till innehåll"
 
-#: site/Routes/Views/Medals/{medal}.php:157
-#: site/Routes/Views/Medals/{medal}.php:158
+#: site/Routes/Views/Medals/{medal}.php:71
+#: site/Routes/Views/Medals/{medal}.php:326
+#: site/Routes/Views/Medals/{medal}.php:327
 msgid "Solution"
 msgstr "Lösning"
 
@@ -2010,9 +2219,13 @@ msgstr "sortera efter <0>{sortName}</0>"
 msgid "Source Code"
 msgstr "Källkod"
 
-#: frontend/src/JS/Medals/SolutionElements.js:68
+#: app/Text.php:86 frontend/src/JS/Medals/SolutionElements.js:68
 msgid "Stable Differences"
 msgstr "Stable Skillnader"
+
+#: site/Routes/Views/Medals/{medal}.php:64
+msgid "Stable only"
+msgstr ""
 
 #: site/Routes/Views/Index.php:147
 msgid "Staff"
@@ -2034,6 +2247,9 @@ msgid "standard deviated pp"
 msgstr "standard pp avvikelse"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:41
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:160
+#: site/Routes/Views/Rankings/{ranking}.php:85
+#: site/Routes/Views/Rankings/Index.php:30
 msgid "Standard Deviation"
 msgstr "Standard Avvikelse"
 
@@ -2042,12 +2258,12 @@ msgid "Started <0>{time}</0>"
 msgstr "Påbörjad <0>{time}</0>"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:35
-#: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:81
+#: frontend/src/JS/UI/BugReporter.js:12 site/Routes/Views/Archive/{id}.php:213
 msgid "Submit"
 msgstr "Skicka"
 
 #: frontend/src/JS/Archive/ArchiveSubmit.js:19
-#: site/Routes/Views/Archive/{id}.php:132
+#: site/Routes/Views/Archive/{id}.php:264
 msgid "Submit a version"
 msgstr "Skicka in en version"
 
@@ -2064,7 +2280,7 @@ msgid "subscribers"
 msgstr "följare"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:31
-#: site/Routes/Views/Rankings/{ranking}.php:53
+#: site/Routes/Views/Rankings/{ranking}.php:54
 msgid "Subscribers"
 msgstr "Följare"
 
@@ -2104,14 +2320,6 @@ msgstr ""
 "Det är också okej! Om du råkar på några buggar, då kan du rapportera dem "
 "genom bug rapporteraren i navigationsbaren för att meddela oss, eller "
 "rapportera dem på våran Github <0>här</0>!"
-
-#: site/Routes/Views/Rankings/Index.php:10
-msgid ""
-"the best place to find alternative osu! rankings for medals, ranked maps, "
-"and more!"
-msgstr ""
-"det bästa ställe att hitta alternativa osu! rankningar för medaljer, rankade "
-"mappar och mer!"
 
 #: frontend/src/JS/UI/BugReporter.js:38
 msgid "The following information is sent:"
@@ -2172,6 +2380,10 @@ msgstr ""
 msgid "This is hard..."
 msgstr "Tänker väldigt hårt..."
 
+#: site/Routes/Views/Medals/{medal}.php:180
+msgid "This month"
+msgstr ""
+
 #: frontend/src/JS/Views/Profile.js:70
 msgid "This player isn't ranked here"
 msgstr "Denna spelare är inte rankad här"
@@ -2184,7 +2396,8 @@ msgstr "Den här användaren har inga mål ännu."
 msgid "This user hasn't added anything to their timeline yet."
 msgstr "Den här användaren har ännu inte lagt till något på sin tidslinje."
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:156
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:190
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:343
 msgid "Timeline"
 msgstr "Tidslinje"
 
@@ -2192,8 +2405,17 @@ msgstr "Tidslinje"
 msgid "Today"
 msgstr "Idag"
 
+#: site/Routes/Views/Medals/{medal}.php:102
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:200
+#, fuzzy
+#| msgid "Comments"
+msgid "Top Comments"
+msgstr "Kommentarer"
+
 #: frontend/src/JS/Rankings/RankingTypes.js:42
 #: frontend/src/JS/Views/Profile.js:259
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:163
+#: site/Routes/Views/Rankings/{ranking}.php:86
 msgid "Total"
 msgstr "Total"
 
@@ -2227,6 +2449,7 @@ msgstr "Åh eh, du ser ut att ha gått vilse!"
 #: frontend/src/JS/Profiles/MedalsUnachieved.js:239
 #: frontend/src/JS/Profiles/Timeline.js:88 frontend/src/JS/Views/Medals.js:146
 #: frontend/src/JS/Views/Medals.js:158 frontend/src/JS/Views/Profile.js:236
+#: site/DataControllers/Comments.php:56
 msgid "Unknown"
 msgstr "Okänd"
 
@@ -2258,7 +2481,7 @@ msgstr "Användare"
 msgid "User {userId}"
 msgstr "Användare {userId}"
 
-#: site/DataControllers/Rankings.php:324
+#: site/DataControllers/Rankings.php:332
 msgid "User already exists"
 msgstr "Användare finns redan"
 
@@ -2266,7 +2489,7 @@ msgstr "Användare finns redan"
 msgid "User ID"
 msgstr "Användar ID"
 
-#: site/DataControllers/Rankings.php:319
+#: site/DataControllers/Rankings.php:327
 msgid "User not found"
 msgstr "Användare inte hittad"
 
@@ -2274,7 +2497,7 @@ msgstr "Användare inte hittad"
 msgid "Username"
 msgstr "Användarnamn"
 
-#: site/Routes/Views/Rankings/Index.php:29
+#: site/Routes/Views/Rankings/Index.php:61
 msgid "Username or ID"
 msgstr "Användarnamn eller ID"
 
@@ -2283,44 +2506,45 @@ msgid "users"
 msgstr "användare"
 
 #: frontend/src/JS/Rankings/RankingTypes.js:24
-#: site/Routes/Views/Badges/{badge}.php:93
-#: site/Routes/Views/Rankings/{ranking}.php:18
+#: site/Routes/Views/Badges/{badge}.php:105
+#: site/Routes/Views/Badges/{badge}.php:166
+#: site/Routes/Views/Rankings/{ranking}.php:19
 msgid "Users"
 msgstr "Användare"
 
-#: site/Routes/Views/Rankings/{ranking}.php:39
+#: site/Routes/Views/Rankings/{ranking}.php:40
 msgid "users ranked by accuracy - total and standard deviated!"
 msgstr "användare rankade efter träffsäkerhet - total och standard avvikelse!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:59
+#: site/Routes/Views/Rankings/{ranking}.php:60
 msgid "users ranked by badges"
 msgstr "användare rankade efter märken"
 
-#: site/Routes/Views/Rankings/{ranking}.php:19
+#: site/Routes/Views/Rankings/{ranking}.php:20
 msgid "users ranked by how many medals they have!"
 msgstr "användare rankade efter mängd medaljer de har!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:34
+#: site/Routes/Views/Rankings/{ranking}.php:35
 msgid "users ranked by level - total and standard deviated!"
 msgstr "användare rankade efter nivå - total och standard avvikelse!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:49
+#: site/Routes/Views/Rankings/{ranking}.php:50
 msgid "users ranked by mapsets"
 msgstr "användare rankade efter mapsets"
 
-#: site/Routes/Views/Rankings/{ranking}.php:64
+#: site/Routes/Views/Rankings/{ranking}.php:65
 msgid "users ranked by playtime - total and standard deviated!"
 msgstr "användare rankade efter speltid - total och standard avvikelse!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:29
+#: site/Routes/Views/Rankings/{ranking}.php:30
 msgid "users ranked by pp - total and standard deviated!"
 msgstr "användare rankade efter pp - total och standard avvikelse!"
 
-#: site/Routes/Views/Rankings/{ranking}.php:44
+#: site/Routes/Views/Rankings/{ranking}.php:45
 msgid "users ranked by replays watched"
 msgstr "användare rankade efter repriser sedda"
 
-#: site/Routes/Views/Rankings/{ranking}.php:54
+#: site/Routes/Views/Rankings/{ranking}.php:55
 msgid "users ranked by subscribers"
 msgstr "användare rankade efter följare"
 
@@ -2336,17 +2560,26 @@ msgstr "Version (e.g. b20140127)"
 msgid "versions archived"
 msgstr "versioner arkiverade"
 
-#: site/Routes/Views/Archive/{id}.php:235
-#: site/Routes/Views/Medals/{medal}.php:190
+#: site/Routes/Views/Archive/{id}.php:367
+#: site/Routes/Views/Medals/{medal}.php:359
 msgid "Video"
 msgstr "Video"
 
-#: site/Routes/Views/Badges/{badge}.php:22
-msgid "view (almost) all of osu!'s badges"
-msgstr "kolla in (nästan) alla osu!s märken"
+#: site/Routes/Views/Badges/{badge}.php:109
+#, fuzzy
+#| msgid "View on Weblate"
+msgid "View badge"
+msgstr "Se Weblate profil"
 
-#: site/Routes/Views/Archive/{id}.php:218 site/Routes/Views/Index.php:195
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:96
+#: site/Routes/Views/Medals/{medal}.php:120
+#, fuzzy
+#| msgid "medal"
+msgid "View medal"
+msgstr "medalj"
+
+#: site/Routes/Views/Archive/{id}.php:350 site/Routes/Views/Index.php:195
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:208
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:283
 msgid "View on osu!"
 msgstr "Se osu! profil!"
 
@@ -2354,8 +2587,32 @@ msgstr "Se osu! profil!"
 msgid "View on Weblate"
 msgstr "Se Weblate profil"
 
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:207
+#, fuzzy
+#| msgid "profiles"
+msgid "View profile"
+msgstr "profiler"
+
+#: site/Routes/Views/Rankings/{ranking}.php:115
+#, fuzzy
+#| msgid "rankings"
+msgid "View ranking"
+msgstr "rankningar"
+
+#: site/Routes/Views/Rankings/Index.php:40
+#, fuzzy
+#| msgid "rankings"
+msgid "View rankings"
+msgstr "rankningar"
+
 #: frontend/src/JS/Archive/ArchiveHome.js:164
 msgid "View this version!"
+msgstr "Se denna version!"
+
+#: site/Routes/Views/Archive/{id}.php:167
+#, fuzzy
+#| msgid "View this version!"
+msgid "View version"
 msgstr "Se denna version!"
 
 #: site/Routes/Views/Index.php:208
@@ -2365,6 +2622,10 @@ msgid ""
 msgstr ""
 "Vill du hjälpa till att översätta Osekai? Gå med i vår <0>Discord</0> och "
 "fråga i kanalen #translator-signup!"
+
+#: site/Routes/Views/Medals/{medal}.php:122
+msgid "Watch video"
+msgstr ""
 
 #: frontend/src/JS/UI/BugReporter.js:39
 msgid "We also record which user reported the bug."
@@ -2422,7 +2683,7 @@ msgstr ""
 "Vi håller fortfarande på att hämta den här spelarens data från osu!, kom "
 "tillbaka om några minuter"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:53
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:240
 msgid ""
 "We're still preparing your profile so a few features may be unavailable, "
 "check back in a few minutes!"
@@ -2442,21 +2703,21 @@ msgstr ""
 msgid "Weblate account"
 msgstr "Weblate konto"
 
-#: site/Routes/Views/Medals/{medal}.php:75
+#: site/Routes/Views/Medals/{medal}.php:244
 msgid "Welcome back to Osekai Medals, {name}!"
 msgstr "Välkommen tillbaka till Osekai Medals, {name}!"
 
-#: site/Routes/Views/Medals/{medal}.php:77
+#: site/Routes/Views/Medals/{medal}.php:246
 msgid "Welcome back to Osekai Medals!"
 msgstr "Välkommen tillbaka till Osekai Medals!"
 
-#: site/Routes/Views/Profiles/Index.php:20
-#: site/Routes/Views/Rankings/Index.php:16
+#: site/Routes/Views/Profiles/Index.php:58
+#: site/Routes/Views/Rankings/Index.php:48
 msgctxt "app homepage, the app name is shown underneath"
 msgid "Welcome to"
 msgstr "Välkommen till"
 
-#: site/Routes/Views/Archive/{id}.php:118
+#: site/Routes/Views/Archive/{id}.php:250
 msgid "Welcome to <0/>"
 msgstr "Välkommen till <0/>"
 
@@ -2468,7 +2729,7 @@ msgstr "Välkommen till Mål"
 msgid "Welcome to Osekai!"
 msgstr "Välkommen till Osekai!"
 
-#: site/Routes/Views/Profiles/{user}/{gamemode}.php:164
+#: site/Routes/Views/Profiles/{user}/{gamemode}.php:351
 msgid "What are goals?"
 msgstr "Vad är mål?"
 
@@ -2516,7 +2777,7 @@ msgstr "I värsta fall blir du bearbetad <0/>"
 msgid "Write something first!"
 msgstr "Skriv något först!"
 
-#: site/Routes/Views/Rankings/Index.php:26
+#: site/Routes/Views/Rankings/Index.php:58
 msgid ""
 "You can use this to add missing badges to Badges, or improve our data "
 "accuracy!"
@@ -2589,7 +2850,7 @@ msgstr "Din medalj dejt väntar..."
 msgid "Your profile"
 msgstr "Din profil"
 
-#: site/Routes/Views/Profiles/Index.php:32
+#: site/Routes/Views/Profiles/Index.php:70
 msgid "Your Profile"
 msgstr "Din Profil"
 
@@ -2604,6 +2865,29 @@ msgstr "Din Profilbild"
 #: frontend/src/JS/Views/Badges.js:20
 msgid "Z to A"
 msgstr "Ö till A"
+
+#~ msgid "archiving osu! versions from 2007 to now"
+#~ msgstr "har arkiverat osu! versioner från 2007 till nu"
+
+#~ msgid ""
+#~ "Check out Osekai Profiles! Featuring stats, medals, goals, timeline, and "
+#~ "more, for every single osu! user!"
+#~ msgstr ""
+#~ "Kolla in Osekai Profiles! Som har statistik, medaljer, mål, tidslinje och "
+#~ "mer, för varenda osu! användare!"
+
+#~ msgid "osu! medal solutions"
+#~ msgstr "lösningar för osu!-medaljer"
+
+#~ msgid ""
+#~ "the best place to find alternative osu! rankings for medals, ranked maps, "
+#~ "and more!"
+#~ msgstr ""
+#~ "det bästa ställe att hitta alternativa osu! rankningar för medaljer, "
+#~ "rankade mappar och mer!"
+
+#~ msgid "view (almost) all of osu!'s badges"
+#~ msgstr "kolla in (nästan) alla osu!s märken"
 
 #~ msgid "(license text not found)"
 #~ msgstr "(kan inte hitta licens text)"
